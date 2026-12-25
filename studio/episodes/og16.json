@@ -1,0 +1,5854 @@
+{
+  "id": "og16",
+  "leadInSeconds": 0.4,
+  "voice": "am_michael",
+  "facts": {
+    "spine_ft": {
+      "value": 36,
+      "unit": "ft",
+      "basis": "inference",
+      "source": "S4: column rebuilt on a computer, 11.1 m"
+    },
+    "estimate_1996_ft": {
+      "value": 30,
+      "unit": "ft",
+      "basis": "inference",
+      "source": "S5 via S1: 9.2 m total length"
+    },
+    "year_1996": {
+      "value": 1996,
+      "unit": "year",
+      "basis": "measured",
+      "source": "S5: publication year"
+    },
+    "estimate_2025_ft": {
+      "value": 54,
+      "unit": "ft",
+      "basis": "inference",
+      "source": "S1: 16.4 m total length"
+    },
+    "danish_estimate_ft": {
+      "value": 80,
+      "unit": "ft",
+      "basis": "inference",
+      "source": "S1: 24.3 m, one rare individual"
+    },
+    "width_ratio": {
+      "value": 1.5,
+      "unit": "ratio",
+      "basis": "arithmetic",
+      "source": "S1 and S2: 23 cm / 15.5 cm"
+    },
+    "radius_mm": {
+      "value": 115,
+      "unit": "mm",
+      "basis": "measured",
+      "source": "S2: Vertebra I radius"
+    },
+    "doubling": {
+      "value": 2,
+      "unit": "ratio",
+      "basis": "arithmetic",
+      "source": "Diameter is twice the radius"
+    },
+    "diameter_cm": {
+      "value": 23,
+      "unit": "cm",
+      "basis": "arithmetic",
+      "source": "S2: assumes a round vertebra"
+    },
+    "stout_fineness": {
+      "value": 4.5,
+      "unit": "ratio",
+      "basis": "illustrative",
+      "source": "Drawing choice for a great-white-like body, not a published value"
+    },
+    "slim_fineness": {
+      "value": 6.08,
+      "unit": "ratio",
+      "basis": "inference",
+      "source": "S1 Figure 5C: highly tentative reconstruction"
+    },
+    "overshoot_ft": {
+      "value": 6,
+      "unit": "ft",
+      "basis": "arithmetic",
+      "source": "36 minus 30"
+    },
+    "diver_ft": {
+      "value": 6,
+      "unit": "ft",
+      "basis": "illustrative",
+      "source": "Drawing choice: a tall adult without swim fins"
+    },
+    "diameter_in": {
+      "value": 9,
+      "unit": "in",
+      "basis": "arithmetic",
+      "source": "23 cm / 2.54 = 9.06 in"
+    },
+    "vertebra_count": {
+      "value": 141,
+      "unit": "count",
+      "basis": "measured",
+      "source": "S1 and S4: preserved vertebrae of the Belgian column"
+    },
+    "danish_count": {
+      "value": 20,
+      "unit": "count",
+      "basis": "measured",
+      "source": "S2: about 20 vertebrae found in 1978"
+    },
+    "danish_left": {
+      "value": 3,
+      "unit": "count",
+      "basis": "measured",
+      "source": "S2: remains of at least three vertebrae"
+    },
+    "year_1978": {
+      "value": 1978,
+      "unit": "year",
+      "basis": "measured",
+      "source": "S2: discovery at Gram"
+    },
+    "year_1989": {
+      "value": 1989,
+      "unit": "year",
+      "basis": "measured",
+      "source": "S2: damage during a move"
+    },
+    "year_2017": {
+      "value": 2017,
+      "unit": "year",
+      "basis": "measured",
+      "source": "S2: fragments recognised"
+    },
+    "year_2022": {
+      "value": 2022,
+      "unit": "year",
+      "basis": "measured",
+      "source": "S4: publication year"
+    },
+    "year_2025": {
+      "value": 2025,
+      "unit": "year",
+      "basis": "measured",
+      "source": "S1: publication year"
+    },
+    "year_2026": {
+      "value": 2026,
+      "unit": "year",
+      "basis": "measured",
+      "source": "S2: publication year"
+    },
+    "tooth_low_ft": {
+      "value": 50,
+      "unit": "ft",
+      "basis": "inference",
+      "source": "C30 in OG16_script_v2.md: older tooth estimates cited by S1, low end"
+    },
+    "tooth_high_ft": {
+      "value": 65,
+      "unit": "ft",
+      "basis": "inference",
+      "source": "C30 in OG16_script_v2.md: older tooth estimates cited by S1, high end"
+    },
+    "species_count": {
+      "value": 165,
+      "unit": "count",
+      "basis": "measured",
+      "source": "S1: species with body proportions"
+    },
+    "white_count": {
+      "value": 16,
+      "unit": "count",
+      "basis": "measured",
+      "source": "S5 via S1: great whites behind the 1996 line"
+    },
+    "white_min_ft": {
+      "value": 6,
+      "unit": "ft",
+      "basis": "measured",
+      "source": "S5 via S1: smallest great white used"
+    },
+    "white_max_ft": {
+      "value": 12,
+      "unit": "ft",
+      "basis": "measured",
+      "source": "S5 via S1: largest great white used"
+    },
+    "belgian_width_cm": {
+      "value": 15.5,
+      "unit": "cm",
+      "basis": "measured",
+      "source": "S1: widest Belgian vertebra"
+    },
+    "belgian_width_in": {
+      "value": 6,
+      "unit": "in",
+      "basis": "arithmetic",
+      "source": "15.5 cm / 2.54 = 6.1 in"
+    },
+    "head_ft": {
+      "value": 6,
+      "unit": "ft",
+      "basis": "inference",
+      "source": "S1: 1.8 m head"
+    },
+    "tail_ft": {
+      "value": 12,
+      "unit": "ft",
+      "basis": "inference",
+      "source": "S1: 3.6 m tail"
+    },
+    "gap_ft": {
+      "value": 24,
+      "unit": "ft",
+      "basis": "arithmetic",
+      "source": "54 minus 30; 7.2 m is 23.6 ft"
+    },
+    "smaller_ft": {
+      "value": 49,
+      "unit": "ft",
+      "basis": "arithmetic",
+      "source": "Our arithmetic: head and tail a quarter smaller"
+    },
+    "bigger_ft": {
+      "value": 58,
+      "unit": "ft",
+      "basis": "arithmetic",
+      "source": "Our arithmetic: head and tail a quarter bigger"
+    },
+    "second_piece_cm": {
+      "value": 22.4,
+      "unit": "cm",
+      "basis": "measured",
+      "source": "S2: Vertebra II, at least"
+    },
+    "try_50_ft": {
+      "value": 50,
+      "unit": "ft",
+      "basis": "illustrative",
+      "source": "Our arithmetic: a trial length"
+    },
+    "try_60_ft": {
+      "value": 60,
+      "unit": "ft",
+      "basis": "illustrative",
+      "source": "Our arithmetic: a trial length"
+    },
+    "try_74_ft": {
+      "value": 74,
+      "unit": "ft",
+      "basis": "arithmetic",
+      "source": "50 x 23 / 15.5"
+    },
+    "try_89_ft": {
+      "value": 89,
+      "unit": "ft",
+      "basis": "arithmetic",
+      "source": "60 x 23 / 15.5"
+    },
+    "growth_ft": {
+      "value": 92,
+      "unit": "ft",
+      "basis": "inference",
+      "source": "S2 (C15): growth model, highly tentative"
+    },
+    "species_1996_ft": {
+      "value": 50,
+      "unit": "ft",
+      "basis": "inference",
+      "source": "C31, Perez et al. 2021: more than 50 ft for the largest, as reported from S5"
+    },
+    "age_myr": {
+      "value": 11,
+      "unit": "million years",
+      "basis": "measured",
+      "source": "S2: about 10.8 million years, rounded"
+    },
+    "estimate_2022_ft": {
+      "value": 52,
+      "unit": "ft",
+      "basis": "inference",
+      "source": "S4: Cooper et al. 2022, 15.9 m total length"
+    },
+    "radius_in": {
+      "value": 4.5,
+      "unit": "in",
+      "basis": "arithmetic",
+      "source": "115 mm / 25.4 = 4.53 in"
+    },
+    "second_piece_in": {
+      "value": 8.8,
+      "unit": "in",
+      "basis": "arithmetic",
+      "source": "22.4 cm / 2.54 = 8.82 in"
+    }
+  },
+  "scenes": [
+    {
+      "id": "0-01",
+      "kind": "shots",
+      "narration": "This is one shark. A hundred and forty-one vertebrae from its spine, found near Antwerp, Belgium.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-spine-reveal.mp4",
+          "note": "RECONSTRUCTION. VERTEBRAE DRAWN THICKER THAN SCALE. GAPS NOT SHOWN."
+        }
+      ],
+      "texts": [
+        {
+          "text": "141 VERTEBRAE",
+          "facts": [
+            "vertebra_count"
+          ],
+          "cue": "hundred",
+          "at": [
+            110,
+            760
+          ],
+          "size": 120,
+          "tone": "accent"
+        },
+        {
+          "text": "ONE SHARK",
+          "facts": [],
+          "cue": "spine",
+          "at": [
+            110,
+            890
+          ],
+          "size": 64,
+          "tone": "quiet"
+        }
+      ],
+      "cues": {
+        "hundred": {
+          "word": "hundred",
+          "nth": 1
+        },
+        "spine": {
+          "word": "spine",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "0-02",
+      "kind": "lengths",
+      "narration": "In 1996, scientists used the widest one to estimate a megalodon about thirty feet long. In 2025, another team took on the same skeleton with a different method and got fifty-four.",
+      "holdSeconds": 0.35,
+      "pxPerFt": 22,
+      "originX": 168,
+      "rulerY": 975,
+      "texts": [
+        {
+          "text": "1996",
+          "facts": [
+            "year_1996"
+          ],
+          "cue": "year",
+          "at": [
+            890,
+            160
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "30 FT",
+          "facts": [
+            "estimate_1996_ft"
+          ],
+          "cue": "thirty",
+          "at": [
+            890,
+            222
+          ],
+          "size": 110
+        },
+        {
+          "text": "2025",
+          "facts": [
+            "year_2025"
+          ],
+          "cue": "another",
+          "at": [
+            1420,
+            590
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "54 FT",
+          "facts": [
+            "estimate_2025_ft"
+          ],
+          "cue": "fifty-four",
+          "at": [
+            1420,
+            655
+          ],
+          "size": 130,
+          "tone": "accent"
+        }
+      ],
+      "items": [
+        {
+          "id": "early",
+          "shape": "shark-stout",
+          "fact": "estimate_1996_ft",
+          "evidence": "inference",
+          "lane": [
+            150,
+            440
+          ],
+          "body": "plain"
+        },
+        {
+          "id": "late",
+          "shape": "shark-slim",
+          "fact": "estimate_2025_ft",
+          "evidence": "inference",
+          "lane": [
+            470,
+            935
+          ],
+          "body": "plain",
+          "cue": "fifty-four"
+        },
+        {
+          "id": "diver",
+          "shape": "diver",
+          "fact": "diver_ft",
+          "offsetFt": 33,
+          "evidence": "reference",
+          "lane": [
+            400,
+            455
+          ]
+        }
+      ],
+      "cues": {
+        "year": {
+          "word": "1996",
+          "nth": 1
+        },
+        "thirty": {
+          "word": "thirty",
+          "nth": 1
+        },
+        "another": {
+          "word": "another",
+          "nth": 1
+        },
+        "fifty-four": {
+          "word": "fifty-four",
+          "nth": 1
+        }
+      },
+      "disclosure": "DIVER: 6 FT. BODY SHAPES ARE INFERENCE."
+    },
+    {
+      "id": "0-03",
+      "kind": "lengths",
+      "narration": "Same fossil. Nearly twenty-four extra feet.",
+      "holdSeconds": 0.35,
+      "pxPerFt": 22,
+      "originX": 168,
+      "rulerY": 975,
+      "texts": [
+        {
+          "text": "SAME FOSSIL",
+          "facts": [],
+          "at": [
+            890,
+            150
+          ],
+          "size": 64,
+          "tone": "quiet"
+        },
+        {
+          "text": "NEARLY +24 FT",
+          "facts": [
+            "gap_ft"
+          ],
+          "cue": "nearly",
+          "at": [
+            890,
+            215
+          ],
+          "size": 120,
+          "tone": "accent"
+        }
+      ],
+      "items": [
+        {
+          "id": "early",
+          "shape": "shark-stout",
+          "fact": "estimate_1996_ft",
+          "evidence": "inference",
+          "lane": [
+            150,
+            440
+          ],
+          "body": "plain"
+        },
+        {
+          "id": "late",
+          "shape": "shark-slim",
+          "fact": "estimate_2025_ft",
+          "evidence": "inference",
+          "lane": [
+            470,
+            935
+          ],
+          "body": "plain"
+        },
+        {
+          "id": "diver",
+          "shape": "diver",
+          "fact": "diver_ft",
+          "offsetFt": 33,
+          "evidence": "reference",
+          "lane": [
+            400,
+            455
+          ]
+        }
+      ],
+      "marks": [
+        {
+          "fromFact": "estimate_1996_ft",
+          "toFact": "estimate_2025_ft",
+          "y": 482,
+          "cue": "nearly"
+        }
+      ],
+      "cues": {
+        "nearly": {
+          "word": "nearly",
+          "nth": 1
+        }
+      },
+      "disclosure": "DIVER: 6 FT. BODY SHAPES ARE INFERENCE."
+    },
+    {
+      "id": "0-04",
+      "kind": "shots",
+      "narration": "Then they went further. Using an even bigger vertebra, from a fossil that was thought to be lost, they got to about eighty.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-vertebra-pair.mp4",
+          "shade": "none",
+          "note": "RECONSTRUCTION. FOSSIL VERTEBRAE."
+        }
+      ],
+      "texts": [
+        {
+          "text": "AN EVEN BIGGER VERTEBRA",
+          "facts": [],
+          "cue": "vertebra",
+          "at": [
+            110,
+            170
+          ],
+          "size": 60
+        },
+        {
+          "text": "THOUGHT TO BE LOST",
+          "facts": [],
+          "cue": "lost",
+          "at": [
+            110,
+            250
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "ABOUT 80 FT",
+          "facts": [
+            "danish_estimate_ft"
+          ],
+          "cue": "about",
+          "at": [
+            110,
+            320
+          ],
+          "size": 120,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "lost": {
+          "word": "lost",
+          "nth": 1
+        },
+        "about": {
+          "word": "about",
+          "nth": 1
+        },
+        "vertebra": {
+          "word": "vertebra",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "0-05",
+      "kind": "shots",
+      "narration": "So how big was megalodon, really? We're going to rebuild this shark one piece at a time, and mark the exact spot where the fossils run out and the math takes over.",
+      "holdSeconds": 0.6,
+      "shots": [
+        {
+          "file": "assets/shot-ai-swim-emerge.mp4",
+          "startAt": 5.5,
+          "shade": "left",
+          "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/shot-xray-swim.mp4",
+          "cue": "rebuild",
+          "startAt": 3,
+          "shade": "none",
+          "note": "RECONSTRUCTION, NOT TO SCALE. BLUE: INFERRED. SPINE GAPS NOT SHOWN."
+        }
+      ],
+      "texts": [
+        {
+          "text": "HOW BIG WAS",
+          "facts": [],
+          "cue": "how",
+          "at": [
+            110,
+            620
+          ],
+          "size": 96,
+          "until": "rebuild"
+        },
+        {
+          "text": "MEGALODON,",
+          "facts": [],
+          "cue": "megalodon",
+          "at": [
+            110,
+            705
+          ],
+          "size": 150,
+          "tone": "accent",
+          "until": "rebuild"
+        },
+        {
+          "text": "REALLY?",
+          "facts": [],
+          "cue": "really",
+          "at": [
+            110,
+            860
+          ],
+          "size": 96,
+          "until": "rebuild"
+        },
+        {
+          "text": "WHERE DO THE FOSSILS RUN OUT?",
+          "facts": [],
+          "cue": "spot",
+          "at": [
+            110,
+            882
+          ],
+          "size": 72
+        }
+      ],
+      "cues": {
+        "rebuild": {
+          "word": "rebuild",
+          "nth": 1
+        },
+        "how": {
+          "word": "how",
+          "nth": 1
+        },
+        "megalodon": {
+          "word": "megalodon",
+          "nth": 1
+        },
+        "really": {
+          "word": "really",
+          "nth": 1
+        },
+        "spot": {
+          "word": "spot",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "1-01",
+      "kind": "shots",
+      "narration": "Start with what we have, which isn't much. A shark's skeleton is cartilage, and cartilage rarely survives as a fossil. What usually gets left behind is teeth and, once in a while, some vertebrae. Even those vertebrae aren't bone. They're cartilage, hardened with minerals.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-body-fades.mp4",
+          "note": "RECONSTRUCTION, NOT TO SCALE. BLUE: INFERRED. SPINE GAPS NOT SHOWN."
+        },
+        {
+          "file": "assets/still-cretoxyrhina.jpg",
+          "cue": "once",
+          "credit": "Photo: Neil Pezzoni, CC BY 4.0. Cropped, color adjusted.",
+          "grade": "brightness(0.8) contrast(1.1)",
+          "zoom": [
+            1.05,
+            1.2
+          ],
+          "focus": [
+            50,
+            40
+          ],
+          "shade": "left"
+        },
+        {
+          "file": "assets/shot-lone-vertebra.mp4",
+          "cue": "even",
+          "shade": "left",
+          "note": "RECONSTRUCTION"
+        }
+      ],
+      "texts": [
+        {
+          "text": "CARTILAGE RARELY SURVIVES",
+          "facts": [],
+          "cue": "rarely",
+          "at": [
+            110,
+            882
+          ],
+          "size": 72,
+          "until": "once"
+        },
+        {
+          "text": "A RARE EXCEPTION",
+          "facts": [],
+          "cue": "while",
+          "at": [
+            110,
+            480
+          ],
+          "size": 72,
+          "until": "even"
+        },
+        {
+          "text": "CRETOXYRHINA, ANOTHER ANCIENT SHARK",
+          "facts": [],
+          "cue": "while",
+          "at": [
+            110,
+            570
+          ],
+          "size": 44,
+          "tone": "quiet",
+          "until": "even"
+        },
+        {
+          "text": "CARTILAGE,",
+          "facts": [],
+          "cue": "cartilage-3",
+          "at": [
+            110,
+            420
+          ],
+          "size": 120,
+          "tone": "accent"
+        },
+        {
+          "text": "NOT BONE",
+          "facts": [],
+          "cue": "cartilage-3",
+          "at": [
+            110,
+            560
+          ],
+          "size": 120
+        }
+      ],
+      "cues": {
+        "once": {
+          "word": "once",
+          "nth": 1
+        },
+        "even": {
+          "word": "even",
+          "nth": 1
+        },
+        "rarely": {
+          "word": "rarely",
+          "nth": 1
+        },
+        "while": {
+          "word": "while",
+          "nth": 1
+        },
+        "cartilage-3": {
+          "word": "cartilage",
+          "nth": 3
+        }
+      }
+    },
+    {
+      "id": "1-02",
+      "kind": "shots",
+      "narration": "Nobody has ever found a complete megalodon. We have teeth, some vertebrae, tiny scales, and a few fragments of cartilage. Those giant jaws people pose inside at museums are reconstructions.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/still-hunters.jpg",
+          "credit": "Photo: Virginia State Parks staff, CC BY 2.0. Cropped, color adjusted.",
+          "note": "FOSSIL HUNTING, VIRGINIA",
+          "grade": "brightness(0.85)",
+          "focus": [
+            50,
+            55
+          ],
+          "focusTo": [
+            50,
+            75
+          ],
+          "zoom": [
+            1.05,
+            1.15
+          ],
+          "shade": "bottom"
+        },
+        {
+          "file": "assets/shot-lone-tooth.mp4",
+          "cue": "teeth",
+          "startAt": 1,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION",
+          "zoom": [
+            1,
+            1.2
+          ]
+        },
+        {
+          "file": "assets/shot-fragments.mp4",
+          "cue": "fragments",
+          "startAt": 4,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION"
+        },
+        {
+          "file": "assets/still-jaw-1909.jpg",
+          "cue": "giant",
+          "credit": "Photo: American Museum of Natural History, 1909. Cropped, color adjusted.",
+          "grade": "brightness(0.85)",
+          "focus": [
+            50,
+            20
+          ],
+          "focusTo": [
+            50,
+            45
+          ],
+          "shade": "left"
+        }
+      ],
+      "texts": [
+        {
+          "text": "NO COMPLETE MEGALODON",
+          "facts": [],
+          "cue": "complete",
+          "at": [
+            110,
+            869
+          ],
+          "size": 84,
+          "until": "giant"
+        },
+        {
+          "text": "MUSEUM JAWS",
+          "facts": [],
+          "cue": "jaws",
+          "at": [
+            110,
+            420
+          ],
+          "size": 96
+        },
+        {
+          "text": "ARE RECONSTRUCTIONS",
+          "facts": [],
+          "cue": "reconstructions",
+          "at": [
+            110,
+            530
+          ],
+          "size": 88,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "fragments": {
+          "word": "fragments",
+          "nth": 1
+        },
+        "giant": {
+          "word": "giant",
+          "nth": 1
+        },
+        "complete": {
+          "word": "complete",
+          "nth": 1
+        },
+        "jaws": {
+          "word": "jaws",
+          "nth": 1
+        },
+        "reconstructions": {
+          "word": "reconstructions",
+          "nth": 1
+        },
+        "teeth": {
+          "word": "teeth",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "1-03",
+      "kind": "shots",
+      "narration": "So when a movie, a museum sign, and a documentary give you three different lengths, nobody's necessarily lying. They may just be filling in the missing body in different ways.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/still-brussels.jpg",
+          "credit": "Photo: Benoît Prieur, CC0.",
+          "grade": "brightness(0.75)",
+          "zoom": [
+            1.02,
+            1.14
+          ],
+          "shade": "left",
+          "note": "MUSEUM HALL, BRUSSELS. FOSSIL NOT IN VIEW."
+        },
+        {
+          "file": "assets/shot-stout-to-slim.mp4",
+          "cue": "nobody's",
+          "startAt": 11.5,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION, NOT TO SCALE. BLUE: INFERRED. SPINE GAPS NOT SHOWN."
+        }
+      ],
+      "texts": [
+        {
+          "text": "THREE SOURCES",
+          "facts": [],
+          "cue": "three",
+          "at": [
+            110,
+            440
+          ],
+          "size": 84,
+          "until": "nobody's"
+        },
+        {
+          "text": "THREE LENGTHS",
+          "facts": [],
+          "cue": "lengths",
+          "at": [
+            110,
+            550
+          ],
+          "size": 120,
+          "tone": "accent",
+          "until": "nobody's"
+        },
+        {
+          "text": "DIFFERENT WAYS TO FILL IN THE BODY?",
+          "facts": [],
+          "cue": "missing",
+          "at": [
+            110,
+            882
+          ],
+          "size": 72
+        }
+      ],
+      "cues": {
+        "nobody's": {
+          "word": "nobody's",
+          "nth": 1
+        },
+        "three": {
+          "word": "three",
+          "nth": 1
+        },
+        "lengths": {
+          "word": "lengths",
+          "nth": 1
+        },
+        "missing": {
+          "word": "missing",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "1-04",
+      "kind": "shots",
+      "narration": "Many of the sizes you've heard came from teeth, scaled up mostly using great whites. Those put the biggest megalodons somewhere between about fifty and sixty-five feet. The team behind the eighty-foot number thinks that's too low, and to see why, we have to leave the teeth and look at the spine.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-teeth.mp4",
+          "startAt": 5.5,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION"
+        },
+        {
+          "file": "assets/white-cruise.mp4",
+          "cue": "great",
+          "shade": "bottom",
+          "credit": "Footage: Michael Pritchett, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        },
+        {
+          "file": "assets/shot-teeth.mp4",
+          "cue": "biggest",
+          "startAt": 9,
+          "shade": "left",
+          "note": "RECONSTRUCTION",
+          "zoom": [
+            1,
+            1.2
+          ]
+        },
+        {
+          "file": "assets/shot-ai-swim-flank.mp4",
+          "cue": "team",
+          "shade": "none",
+          "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/shot-xray-close.mp4",
+          "cue": "leave",
+          "startAt": 8.2,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION, NOT TO SCALE. BLUE: INFERRED. SPINE GAPS NOT SHOWN."
+        }
+      ],
+      "texts": [
+        {
+          "text": "BIGGEST MEGALODONS, FROM TEETH",
+          "facts": [],
+          "cue": "biggest",
+          "at": [
+            110,
+            250
+          ],
+          "size": 56,
+          "tone": "quiet",
+          "until": "team"
+        },
+        {
+          "text": "ABOUT 50–65 FT",
+          "facts": [
+            "tooth_low_ft",
+            "tooth_high_ft"
+          ],
+          "cue": "fifty",
+          "at": [
+            110,
+            320
+          ],
+          "size": 120,
+          "tone": "accent",
+          "until": "team"
+        },
+        {
+          "text": "FOLLOW THE SPINE",
+          "facts": [],
+          "cue": "spine",
+          "at": [
+            110,
+            841
+          ],
+          "size": 110,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "great": {
+          "word": "great",
+          "nth": 1
+        },
+        "biggest": {
+          "word": "biggest",
+          "nth": 1
+        },
+        "leave": {
+          "word": "leave",
+          "nth": 1
+        },
+        "fifty": {
+          "word": "fifty",
+          "nth": 1
+        },
+        "spine": {
+          "word": "spine",
+          "nth": 1
+        },
+        "team": {
+          "word": "team",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "1-05",
+      "kind": "shots",
+      "narration": "Groups of vertebrae from a single shark are rare, and the eighty-foot estimate rests on just two of them. Both are incomplete. One is in Brussels. The other came from Denmark, and we'll get to that one, because for years people believed it was gone.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-spine-reveal.mp4",
+          "startAt": 4.5,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION. VERTEBRAE DRAWN THICKER THAN SCALE. GAPS NOT SHOWN."
+        },
+        {
+          "file": "assets/still-brussels.jpg",
+          "cue": "brussels",
+          "credit": "Photo: Benoît Prieur, CC0. The fossil is not in this view.",
+          "grade": "brightness(0.8)",
+          "zoom": [
+            1,
+            1.1
+          ],
+          "shade": "bottom"
+        },
+        {
+          "file": "assets/shot-in-the-rock.mp4",
+          "cue": "denmark",
+          "shade": "left",
+          "note": "RECONSTRUCTION"
+        }
+      ],
+      "texts": [
+        {
+          "text": "80 FT RESTS ON TWO PARTIAL SPINES",
+          "facts": [
+            "danish_estimate_ft"
+          ],
+          "cue": "two",
+          "at": [
+            110,
+            856
+          ],
+          "size": 80,
+          "until": "brussels"
+        },
+        {
+          "text": "BRUSSELS, BELGIUM",
+          "facts": [],
+          "cue": "brussels",
+          "at": [
+            110,
+            856
+          ],
+          "size": 96,
+          "until": "denmark"
+        },
+        {
+          "text": "DENMARK",
+          "facts": [],
+          "cue": "denmark",
+          "at": [
+            110,
+            420
+          ],
+          "size": 120,
+          "tone": "accent"
+        },
+        {
+          "text": "BELIEVED GONE",
+          "facts": [],
+          "cue": "gone",
+          "at": [
+            110,
+            560
+          ],
+          "size": 72,
+          "tone": "quiet"
+        }
+      ],
+      "cues": {
+        "brussels": {
+          "word": "brussels",
+          "nth": 1
+        },
+        "denmark": {
+          "word": "denmark",
+          "nth": 1
+        },
+        "two": {
+          "word": "two",
+          "nth": 1
+        },
+        "gone": {
+          "word": "gone",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "1-06",
+      "kind": "shots",
+      "narration": "Before we build anything, you should know something about both of them. Neither came with a set of teeth. One megalodon tooth did turn up in the same Danish clay pit. The scientist who first described the find thought it might belong to the same shark. The newest study calls that questionable.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-vertebra-pair.mp4",
+          "startAt": 5,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION. FOSSIL VERTEBRAE."
+        },
+        {
+          "file": "assets/shot-ai-clay-tooth.jpg",
+          "cue": "one",
+          "shade": "bottom",
+          "zoom": [
+            1,
+            1.1
+          ],
+          "focus": [
+            70,
+            45
+          ],
+          "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/shot-lone-tooth.mp4",
+          "cue": "scientist",
+          "shade": "left",
+          "note": "RECONSTRUCTION",
+          "startAt": 4.8
+        }
+      ],
+      "texts": [
+        {
+          "text": "NO SET OF TEETH WITH EITHER",
+          "facts": [],
+          "cue": "teeth",
+          "at": [
+            110,
+            880
+          ],
+          "size": 80,
+          "until": "one"
+        },
+        {
+          "text": "ONE TOOTH, SAME PIT",
+          "facts": [],
+          "cue": "pit",
+          "at": [
+            110,
+            880
+          ],
+          "size": 80,
+          "until": "newest"
+        },
+        {
+          "text": "SAME SHARK?",
+          "facts": [],
+          "cue": "calls",
+          "at": [
+            110,
+            400
+          ],
+          "size": 96
+        },
+        {
+          "text": "QUESTIONABLE",
+          "facts": [],
+          "cue": "questionable",
+          "at": [
+            110,
+            520
+          ],
+          "size": 110,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "one": {
+          "word": "one",
+          "nth": 1
+        },
+        "newest": {
+          "word": "newest",
+          "nth": 1
+        },
+        "teeth": {
+          "word": "teeth",
+          "nth": 1
+        },
+        "pit": {
+          "word": "pit",
+          "nth": 1
+        },
+        "calls": {
+          "word": "calls",
+          "nth": 1
+        },
+        "questionable": {
+          "word": "questionable",
+          "nth": 1
+        },
+        "scientist": {
+          "word": "scientist",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "1-07",
+      "kind": "shots",
+      "narration": "Researchers assign them to megalodon because they're enormous, because of how the vertebrae are built, and because megalodon teeth turn up in rocks from the same period in each area.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-lone-vertebra.mp4",
+          "startAt": 6.5,
+          "shade": "left",
+          "note": "RECONSTRUCTION"
+        },
+        {
+          "file": "assets/still-vertebrae.jpg",
+          "credit": "Photo: Jürgen Kriwet, Heike Mewis, Oliver Hampe, CC BY 4.0. Cropped, color adjusted.",
+          "note": "FOSSIL VERTEBRAE OF ANOTHER EXTINCT SHARK",
+          "grade": "sepia(0.45) brightness(0.8)",
+          "focus": [
+            100,
+            0
+          ],
+          "focusTo": [
+            100,
+            12
+          ],
+          "shade": "left",
+          "cue": "built"
+        },
+        {
+          "file": "assets/shot-lone-tooth.mp4",
+          "cue": "teeth",
+          "startAt": 3,
+          "shade": "left",
+          "note": "RECONSTRUCTION",
+          "zoom": [
+            1,
+            1.12
+          ]
+        }
+      ],
+      "texts": [
+        {
+          "text": "WHY MEGALODON?",
+          "facts": [],
+          "at": [
+            110,
+            250
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "HUGE SIZE",
+          "facts": [],
+          "cue": "enormous",
+          "at": [
+            110,
+            370
+          ],
+          "size": 96
+        },
+        {
+          "text": "HOW THEY ARE BUILT",
+          "facts": [],
+          "cue": "built",
+          "at": [
+            110,
+            510
+          ],
+          "size": 84
+        },
+        {
+          "text": "TEETH IN ROCKS OF THE SAME AGE",
+          "facts": [],
+          "cue": "teeth",
+          "at": [
+            110,
+            640
+          ],
+          "size": 56
+        }
+      ],
+      "cues": {
+        "enormous": {
+          "word": "enormous",
+          "nth": 1
+        },
+        "built": {
+          "word": "built",
+          "nth": 1
+        },
+        "teeth": {
+          "word": "teeth",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "1-08",
+      "kind": "lengths",
+      "narration": "That's a strong case, and it's still a case. So on screen, anything solid is fossil. Anything dashed is inference. Right now, almost all of this shark is dashed. To fill it in, scientists had to borrow a body.",
+      "holdSeconds": 0.35,
+      "pxPerFt": 29,
+      "originX": 177,
+      "rulerY": 975,
+      "disclosure": "GAPS IN THE COLUMN ARE SCHEMATIC.",
+      "texts": [
+        {
+          "text": "STRONG CASE. STILL A CASE.",
+          "facts": [],
+          "cue": "strong",
+          "at": [
+            177,
+            120
+          ],
+          "size": 84,
+          "until": "solid"
+        },
+        {
+          "text": "SOLID = FOSSIL",
+          "facts": [],
+          "cue": "solid",
+          "at": [
+            177,
+            120
+          ],
+          "size": 84,
+          "tone": "accent"
+        },
+        {
+          "text": "DASHED = INFERENCE",
+          "facts": [],
+          "cue": "dashed",
+          "at": [
+            177,
+            850
+          ],
+          "size": 84
+        }
+      ],
+      "items": [
+        {
+          "id": "whole",
+          "shape": "shark-slim",
+          "fact": "estimate_2025_ft",
+          "evidence": "inference",
+          "lane": [
+            235,
+            815
+          ],
+          "cue": "dashed",
+          "body": "plain"
+        },
+        {
+          "id": "spine",
+          "shape": "column",
+          "fact": "spine_ft",
+          "offsetFt": 6,
+          "evidence": "fossil",
+          "lane": [
+            516,
+            576
+          ]
+        }
+      ],
+      "cues": {
+        "solid": {
+          "word": "solid",
+          "nth": 1
+        },
+        "dashed": {
+          "word": "dashed",
+          "nth": 1
+        },
+        "strong": {
+          "word": "strong",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "2-01",
+      "kind": "shots",
+      "narration": "The great white was the obvious lender. For a long time, megalodon was even placed in the same genus.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/white-far.mp4",
+          "shade": "bottom",
+          "credit": "Footage: Michael Pritchett, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        },
+        {
+          "file": "assets/white-surface.mp4",
+          "cue": "long",
+          "shade": "bottom",
+          "credit": "Footage: Gremly Media, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        }
+      ],
+      "texts": [
+        {
+          "text": "THE OBVIOUS LENDER",
+          "facts": [],
+          "cue": "obvious",
+          "at": [
+            110,
+            847
+          ],
+          "size": 104
+        }
+      ],
+      "cues": {
+        "long": {
+          "word": "long",
+          "nth": 1
+        },
+        "obvious": {
+          "word": "obvious",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "2-02",
+      "kind": "graph",
+      "narration": "So a team took sixteen great whites and compared two things: the width of the biggest vertebra, and the length of the whole shark. That gives you a line on a graph. Find a vertebra, measure it, read off the length.",
+      "holdSeconds": 0.35,
+      "xMax": 20,
+      "yMax": 40,
+      "dots": [
+        [
+          3.2,
+          6.1
+        ],
+        [
+          3.5,
+          7
+        ],
+        [
+          3.7,
+          6.6
+        ],
+        [
+          3.9,
+          7.8
+        ],
+        [
+          4.1,
+          7.6
+        ],
+        [
+          4.3,
+          8.6
+        ],
+        [
+          4.4,
+          8
+        ],
+        [
+          4.6,
+          9.2
+        ],
+        [
+          4.8,
+          8.9
+        ],
+        [
+          4.9,
+          9.9
+        ],
+        [
+          5.1,
+          9.5
+        ],
+        [
+          5.3,
+          10.6
+        ],
+        [
+          5.5,
+          10.2
+        ],
+        [
+          5.7,
+          11.4
+        ],
+        [
+          5.9,
+          11
+        ],
+        [
+          6.2,
+          11.9
+        ]
+      ],
+      "disclosure": "SCHEMATIC: DOTS ARE NOT THE REAL MEASUREMENTS.",
+      "texts": [
+        {
+          "text": "16 GREAT WHITES",
+          "facts": [
+            "white_count"
+          ],
+          "cue": "compared",
+          "at": [
+            110,
+            330
+          ],
+          "size": 84
+        },
+        {
+          "text": "VERTEBRA WIDTH",
+          "facts": [],
+          "cue": "width",
+          "at": [
+            110,
+            470
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "VS. SHARK LENGTH",
+          "facts": [],
+          "cue": "length",
+          "at": [
+            110,
+            540
+          ],
+          "size": 56,
+          "tone": "quiet"
+        }
+      ],
+      "line": {
+        "xFact": "belgian_width_cm",
+        "yFact": "estimate_1996_ft",
+        "cue": "line",
+        "solidUntilX": 6.2
+      },
+      "dotsCue": "width",
+      "cues": {
+        "sixteen": {
+          "word": "sixteen",
+          "nth": 1
+        },
+        "width": {
+          "word": "width",
+          "nth": 1
+        },
+        "length": {
+          "word": "length",
+          "nth": 1
+        },
+        "line": {
+          "word": "line",
+          "nth": 1
+        },
+        "team": {
+          "word": "team",
+          "nth": 1
+        },
+        "compared": {
+          "word": "compared",
+          "nth": 1
+        }
+      },
+      "clips": [
+        {
+          "file": "assets/white-far.mp4",
+          "cue": "team",
+          "until": "width",
+          "caption": "GREAT WHITE SHARKS",
+          "at": [
+            110,
+            850
+          ],
+          "credit": "Footage: Michael Pritchett, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)"
+        }
+      ]
+    },
+    {
+      "id": "2-03",
+      "kind": "graph",
+      "narration": "The widest vertebra in the Belgian spine is fifteen and a half centimeters across, about six inches. Run it through the great white line and you get nine point two meters. Thirty feet.",
+      "holdSeconds": 0.35,
+      "xMax": 20,
+      "yMax": 40,
+      "dots": [
+        [
+          3.2,
+          6.1
+        ],
+        [
+          3.5,
+          7
+        ],
+        [
+          3.7,
+          6.6
+        ],
+        [
+          3.9,
+          7.8
+        ],
+        [
+          4.1,
+          7.6
+        ],
+        [
+          4.3,
+          8.6
+        ],
+        [
+          4.4,
+          8
+        ],
+        [
+          4.6,
+          9.2
+        ],
+        [
+          4.8,
+          8.9
+        ],
+        [
+          4.9,
+          9.9
+        ],
+        [
+          5.1,
+          9.5
+        ],
+        [
+          5.3,
+          10.6
+        ],
+        [
+          5.5,
+          10.2
+        ],
+        [
+          5.7,
+          11.4
+        ],
+        [
+          5.9,
+          11
+        ],
+        [
+          6.2,
+          11.9
+        ]
+      ],
+      "disclosure": "SCHEMATIC: DOTS ARE NOT THE REAL MEASUREMENTS.",
+      "texts": [
+        {
+          "text": "6 IN WIDE",
+          "facts": [
+            "belgian_width_in"
+          ],
+          "cue": "six",
+          "at": [
+            110,
+            330
+          ],
+          "size": 84
+        },
+        {
+          "text": "30 FT LONG",
+          "facts": [
+            "estimate_1996_ft"
+          ],
+          "cue": "thirty",
+          "at": [
+            110,
+            480
+          ],
+          "size": 120,
+          "tone": "accent"
+        }
+      ],
+      "line": {
+        "xFact": "belgian_width_cm",
+        "yFact": "estimate_1996_ft",
+        "solidUntilX": 6.2
+      },
+      "readout": {
+        "xFact": "belgian_width_cm",
+        "yFact": "estimate_1996_ft",
+        "cue": "run"
+      },
+      "cues": {
+        "six": {
+          "word": "six",
+          "nth": 1
+        },
+        "thirty": {
+          "word": "thirty",
+          "nth": 1
+        },
+        "run": {
+          "word": "run",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "2-04",
+      "kind": "graph",
+      "narration": "But look at the sharks behind that line. They ran from about six feet long to about twelve. The line was being stretched to an animal far bigger than any shark used to draw it.",
+      "holdSeconds": 0.35,
+      "xMax": 20,
+      "yMax": 40,
+      "dots": [
+        [
+          3.2,
+          6.1
+        ],
+        [
+          3.5,
+          7
+        ],
+        [
+          3.7,
+          6.6
+        ],
+        [
+          3.9,
+          7.8
+        ],
+        [
+          4.1,
+          7.6
+        ],
+        [
+          4.3,
+          8.6
+        ],
+        [
+          4.4,
+          8
+        ],
+        [
+          4.6,
+          9.2
+        ],
+        [
+          4.8,
+          8.9
+        ],
+        [
+          4.9,
+          9.9
+        ],
+        [
+          5.1,
+          9.5
+        ],
+        [
+          5.3,
+          10.6
+        ],
+        [
+          5.5,
+          10.2
+        ],
+        [
+          5.7,
+          11.4
+        ],
+        [
+          5.9,
+          11
+        ],
+        [
+          6.2,
+          11.9
+        ]
+      ],
+      "disclosure": "SCHEMATIC: DOTS ARE NOT THE REAL MEASUREMENTS.",
+      "texts": [
+        {
+          "text": "6–12 FT",
+          "facts": [
+            "white_min_ft",
+            "white_max_ft"
+          ],
+          "cue": "twelve",
+          "at": [
+            110,
+            400
+          ],
+          "size": 120
+        },
+        {
+          "text": "THE REST IS STRETCH",
+          "facts": [],
+          "cue": "stretched",
+          "at": [
+            110,
+            580
+          ],
+          "size": 72,
+          "tone": "accent"
+        }
+      ],
+      "line": {
+        "xFact": "belgian_width_cm",
+        "yFact": "estimate_1996_ft",
+        "solidUntilX": 6.2
+      },
+      "band": {
+        "fromFact": "white_min_ft",
+        "toFact": "white_max_ft",
+        "cue": "six"
+      },
+      "cues": {
+        "sharks": {
+          "word": "sharks",
+          "nth": 1
+        },
+        "twelve": {
+          "word": "twelve",
+          "nth": 1
+        },
+        "stretched": {
+          "word": "stretched",
+          "nth": 1
+        },
+        "six": {
+          "word": "six",
+          "nth": 1
+        },
+        "ran": {
+          "word": "ran",
+          "nth": 1
+        }
+      },
+      "clips": [
+        {
+          "file": "assets/white-pair.mp4",
+          "cue": "sharks",
+          "until": "ran",
+          "caption": "REAL SHARKS",
+          "at": [
+            110,
+            850
+          ],
+          "credit": "Footage: Michael Pritchett, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)"
+        }
+      ]
+    },
+    {
+      "id": "2-05",
+      "kind": "shots",
+      "narration": "Then, in 2022, a team led by Jack Cooper took 3D scans of the Belgian vertebrae and rebuilt the column on a computer, leaving room for the ones that were missing. That gave them the length of the spine by itself. No head, and not much of the tail.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-ai-scan-lab.jpg",
+          "shade": "left",
+          "zoom": [
+            1,
+            1.08
+          ],
+          "focus": [
+            65,
+            50
+          ],
+          "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/shot-spine-reveal.mp4",
+          "cue": "column",
+          "shade": "none",
+          "note": "RECONSTRUCTION. VERTEBRAE DRAWN THICKER THAN SCALE. GAPS NOT SHOWN.",
+          "zoom": [
+            1,
+            1.12
+          ]
+        }
+      ],
+      "texts": [
+        {
+          "text": "3D SCANS",
+          "facts": [],
+          "cue": "scans",
+          "at": [
+            110,
+            460
+          ],
+          "size": 84,
+          "until": "column"
+        },
+        {
+          "text": "JUST THE SPINE",
+          "facts": [],
+          "cue": "itself",
+          "at": [
+            110,
+            860
+          ],
+          "size": 110,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "column": {
+          "word": "column",
+          "nth": 1
+        },
+        "scans": {
+          "word": "scans",
+          "nth": 1
+        },
+        "itself": {
+          "word": "itself",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "2-06",
+      "kind": "lengths",
+      "narration": "It was thirty-six feet. The whole shark was supposed to be thirty feet long, and its backbone came out at thirty-six.",
+      "holdSeconds": 1.6,
+      "pxPerFt": 44,
+      "originX": 168,
+      "cues": {
+        "spine": {
+          "word": "thirty-six",
+          "nth": 1
+        },
+        "shark": {
+          "word": "thirty",
+          "nth": 1
+        },
+        "overshoot": {
+          "word": "thirty-six",
+          "nth": 2
+        }
+      },
+      "texts": [
+        {
+          "text": "REBUILT SPINE: 36 FT",
+          "facts": [
+            "spine_ft"
+          ],
+          "cue": "spine",
+          "at": [
+            168,
+            850
+          ]
+        },
+        {
+          "text": "WHOLE SHARK, 1996 ESTIMATE: 30 FT",
+          "facts": [
+            "estimate_1996_ft",
+            "year_1996"
+          ],
+          "cue": "shark",
+          "at": [
+            168,
+            130
+          ]
+        },
+        {
+          "text": "+6 FT",
+          "facts": [
+            "overshoot_ft"
+          ],
+          "cue": "overshoot",
+          "at": [
+            1555,
+            560
+          ],
+          "tone": "accent"
+        }
+      ],
+      "items": [
+        {
+          "id": "shark",
+          "shape": "shark-stout",
+          "fact": "estimate_1996_ft",
+          "evidence": "inference",
+          "lane": [
+            205,
+            715
+          ],
+          "cue": "shark",
+          "body": "plain"
+        },
+        {
+          "id": "spine",
+          "shape": "column",
+          "fact": "spine_ft",
+          "evidence": "fossil",
+          "lane": [
+            735,
+            825
+          ],
+          "cue": "spine"
+        },
+        {
+          "id": "diver",
+          "shape": "diver",
+          "fact": "diver_ft",
+          "offsetFt": 8,
+          "evidence": "reference",
+          "lane": [
+            425,
+            515
+          ],
+          "cue": "shark"
+        }
+      ],
+      "rulerY": 965,
+      "disclosure": "DIVER: 6 FT. GAPS IN THE COLUMN ARE SCHEMATIC.",
+      "marks": [
+        {
+          "fromFact": "estimate_1996_ft",
+          "toFact": "spine_ft",
+          "y": 650,
+          "cue": "overshoot"
+        }
+      ]
+    },
+    {
+      "id": "2-07",
+      "kind": "lengths",
+      "narration": "And nobody knows exactly how many vertebrae were lost, so the real spine could have been longer. So the great white line had given us a shark shorter than its own spine. What we need now is a head and a tail.",
+      "holdSeconds": 0.8,
+      "pxPerFt": 29,
+      "originX": 177,
+      "rulerY": 975,
+      "disclosure": "GAPS IN THE COLUMN ARE SCHEMATIC.",
+      "texts": [
+        {
+          "text": "SOME PIECES ARE STILL MISSING",
+          "facts": [],
+          "cue": "lost",
+          "at": [
+            351,
+            340
+          ],
+          "size": 64,
+          "tone": "quiet",
+          "until": "line"
+        },
+        {
+          "text": "SHARK ESTIMATE: SHORTER THAN ITS SPINE",
+          "facts": [],
+          "cue": "shorter",
+          "at": [
+            351,
+            340
+          ],
+          "size": 64,
+          "until": "need"
+        },
+        {
+          "text": "HEAD?",
+          "facts": [],
+          "cue": "head",
+          "at": [
+            125,
+            508
+          ],
+          "size": 64,
+          "tone": "accent"
+        },
+        {
+          "text": "TAIL?",
+          "facts": [],
+          "cue": "tail",
+          "at": [
+            1430,
+            508
+          ],
+          "size": 64,
+          "tone": "accent"
+        }
+      ],
+      "items": [
+        {
+          "id": "spine",
+          "shape": "column",
+          "fact": "spine_ft",
+          "offsetFt": 6,
+          "evidence": "fossil",
+          "lane": [
+            500,
+            580
+          ]
+        }
+      ],
+      "cues": {
+        "lost": {
+          "word": "lost",
+          "nth": 1
+        },
+        "line": {
+          "word": "line",
+          "nth": 1
+        },
+        "shorter": {
+          "word": "shorter",
+          "nth": 1
+        },
+        "need": {
+          "word": "need",
+          "nth": 1
+        },
+        "head": {
+          "word": "head",
+          "nth": 1
+        },
+        "tail": {
+          "word": "tail",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "3-01",
+      "kind": "shots",
+      "narration": "In 2025, a team led by Kenshu Shimada tried to do this without picking a favorite shark. They gathered body proportions from a hundred and sixty-five species, living and extinct.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/white-approach.mp4",
+          "startAt": 0.7,
+          "shade": "left",
+          "credit": "Footage: Michael Pritchett, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        },
+        {
+          "file": "assets/lemon-close.mp4",
+          "cue": "proportions",
+          "shade": "left",
+          "credit": "Footage: Diver Jackie, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.62) contrast(1.12) brightness(0.9)",
+          "note": "LIVING LEMON SHARK"
+        }
+      ],
+      "texts": [
+        {
+          "text": "NO FAVORITE SHARK",
+          "facts": [],
+          "cue": "favorite",
+          "at": [
+            110,
+            460
+          ],
+          "size": 84,
+          "until": "proportions"
+        },
+        {
+          "text": "165 SPECIES",
+          "facts": [
+            "species_count"
+          ],
+          "cue": "hundred",
+          "at": [
+            110,
+            440
+          ],
+          "size": 120,
+          "tone": "accent"
+        },
+        {
+          "text": "LIVING AND EXTINCT",
+          "facts": [],
+          "cue": "extinct",
+          "at": [
+            110,
+            590
+          ],
+          "size": 56,
+          "tone": "quiet"
+        }
+      ],
+      "cues": {
+        "proportions": {
+          "word": "proportions",
+          "nth": 1
+        },
+        "favorite": {
+          "word": "favorite",
+          "nth": 1
+        },
+        "hundred": {
+          "word": "hundred",
+          "nth": 1
+        },
+        "extinct": {
+          "word": "extinct",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "3-02",
+      "kind": "shots",
+      "narration": "For megalodon, they used the middle values from one branch of that list, the order that includes great whites and basking sharks. They left out goblin sharks and threshers.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/white-turnaway.mp4",
+          "shade": "left",
+          "credit": "Footage: Gremly Media, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        },
+        {
+          "file": "assets/white-pair.mp4",
+          "cue": "list",
+          "shade": "bottom",
+          "credit": "Footage: Michael Pritchett, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        },
+        {
+          "file": "assets/white-surface.mp4",
+          "cue": "great",
+          "shade": "bottom",
+          "credit": "Footage: Gremly Media, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        },
+        {
+          "file": "assets/shot-xray-swim.mp4",
+          "cue": "left",
+          "startAt": 5,
+          "shade": "left",
+          "note": "RECONSTRUCTION, NOT TO SCALE. BLUE: INFERRED. SPINE GAPS NOT SHOWN."
+        }
+      ],
+      "texts": [
+        {
+          "text": "ONE BRANCH",
+          "facts": [],
+          "cue": "branch",
+          "at": [
+            110,
+            460
+          ],
+          "size": 110,
+          "tone": "accent",
+          "until": "includes"
+        },
+        {
+          "text": "LEFT OUT",
+          "facts": [],
+          "cue": "left",
+          "at": [
+            110,
+            390
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "GOBLIN SHARKS",
+          "facts": [],
+          "cue": "goblin",
+          "at": [
+            110,
+            470
+          ],
+          "size": 92
+        },
+        {
+          "text": "THRESHERS",
+          "facts": [],
+          "cue": "threshers",
+          "at": [
+            110,
+            590
+          ],
+          "size": 92
+        }
+      ],
+      "cues": {
+        "list": {
+          "word": "list",
+          "nth": 1
+        },
+        "left": {
+          "word": "left",
+          "nth": 1
+        },
+        "branch": {
+          "word": "branch",
+          "nth": 1
+        },
+        "includes": {
+          "word": "includes",
+          "nth": 1
+        },
+        "goblin": {
+          "word": "goblin",
+          "nth": 1
+        },
+        "threshers": {
+          "word": "threshers",
+          "nth": 1
+        },
+        "great": {
+          "word": "great",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "3-03",
+      "kind": "lengths",
+      "narration": "The arithmetic is short enough to do together. They treat those thirty-six feet as the shark's whole trunk. That's an assumption, because some vertebrae are missing and a few probably belong to the tail. Then add a head, about six feet, and a tail, about twelve. Fifty-four feet.",
+      "holdSeconds": 0.9,
+      "pxPerFt": 29,
+      "originX": 177,
+      "rulerY": 975,
+      "disclosure": "TREATING THE WHOLE COLUMN AS THE TRUNK IS AN ASSUMPTION.",
+      "texts": [
+        {
+          "text": "TRUNK 36 FT",
+          "facts": [
+            "spine_ft"
+          ],
+          "cue": "trunk",
+          "at": [
+            660,
+            850
+          ],
+          "size": 64
+        },
+        {
+          "text": "HEAD 6 FT",
+          "facts": [
+            "head_ft"
+          ],
+          "cue": "six",
+          "at": [
+            177,
+            850
+          ],
+          "size": 64
+        },
+        {
+          "text": "TAIL 12 FT",
+          "facts": [
+            "tail_ft"
+          ],
+          "cue": "twelve",
+          "at": [
+            1330,
+            850
+          ],
+          "size": 64
+        },
+        {
+          "text": "54 FT",
+          "facts": [
+            "estimate_2025_ft"
+          ],
+          "cue": "fifty-four",
+          "at": [
+            177,
+            100
+          ],
+          "size": 130,
+          "tone": "accent"
+        }
+      ],
+      "items": [
+        {
+          "id": "whole",
+          "shape": "shark-slim",
+          "fact": "estimate_2025_ft",
+          "evidence": "inference",
+          "lane": [
+            235,
+            815
+          ],
+          "cue": "add",
+          "body": "plain"
+        },
+        {
+          "id": "spine",
+          "shape": "column",
+          "fact": "spine_ft",
+          "offsetFt": 6,
+          "evidence": "fossil",
+          "lane": [
+            516,
+            576
+          ]
+        }
+      ],
+      "cues": {
+        "trunk": {
+          "word": "trunk",
+          "nth": 1
+        },
+        "six": {
+          "word": "six",
+          "nth": 1
+        },
+        "twelve": {
+          "word": "twelve",
+          "nth": 1
+        },
+        "fifty-four": {
+          "word": "fifty-four",
+          "nth": 1
+        },
+        "add": {
+          "word": "add",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "3-04",
+      "kind": "lengths",
+      "narration": "Cooper's team started from a great white, adjusted for its close relatives, and landed on about fifty-two. So two rival groups are about two feet apart on this shark. But they both started from the same thirty-six feet of spine, so don't count that as two independent answers.",
+      "holdSeconds": 0.35,
+      "pxPerFt": 22,
+      "originX": 168,
+      "rulerY": 978,
+      "texts": [
+        {
+          "text": "52 FT",
+          "facts": [
+            "estimate_2022_ft"
+          ],
+          "cue": "fifty-two",
+          "at": [
+            1420,
+            250
+          ],
+          "size": 110
+        },
+        {
+          "text": "54 FT",
+          "facts": [
+            "estimate_2025_ft"
+          ],
+          "cue": "rival",
+          "at": [
+            1430,
+            700
+          ],
+          "size": 110
+        },
+        {
+          "text": "SAME SPINE",
+          "facts": [],
+          "cue": "same",
+          "at": [
+            1420,
+            500
+          ],
+          "size": 84,
+          "tone": "accent"
+        }
+      ],
+      "items": [
+        {
+          "id": "cooper",
+          "shape": "shark-stout",
+          "fact": "estimate_2022_ft",
+          "evidence": "inference",
+          "lane": [
+            110,
+            555
+          ],
+          "body": "plain",
+          "offsetFt": 1,
+          "cue": "fifty-two"
+        },
+        {
+          "id": "spine-top",
+          "shape": "column",
+          "fact": "spine_ft",
+          "offsetFt": 6,
+          "evidence": "fossil",
+          "lane": [
+            330,
+            375
+          ]
+        },
+        {
+          "id": "shimada",
+          "shape": "shark-slim",
+          "fact": "estimate_2025_ft",
+          "evidence": "inference",
+          "lane": [
+            557,
+            970
+          ],
+          "body": "plain",
+          "cue": "rival"
+        },
+        {
+          "id": "spine-low",
+          "shape": "column",
+          "fact": "spine_ft",
+          "offsetFt": 6,
+          "evidence": "fossil",
+          "lane": [
+            757,
+            802
+          ],
+          "cue": "rival"
+        }
+      ],
+      "cues": {
+        "fifty-two": {
+          "word": "fifty-two",
+          "nth": 1
+        },
+        "rival": {
+          "word": "rival",
+          "nth": 1
+        },
+        "same": {
+          "word": "same",
+          "nth": 1
+        }
+      },
+      "disclosure": "BODY SHAPES ARE INFERENCE. GAPS IN THE COLUMN ARE SCHEMATIC."
+    },
+    {
+      "id": "3-05",
+      "kind": "shots",
+      "narration": "So is fifty-four solid? The 2025 paper is pretty frank about that. The authors call their choice of proportions arbitrary, though not necessarily unreasonable.",
+      "holdSeconds": 0.35,
+      "credit": "Quotes: Shimada et al. 2025, Palaeontologia Electronica.",
+      "shots": [
+        {
+          "file": "assets/shot-xray-close.mp4",
+          "startAt": 2,
+          "shade": "left",
+          "note": "RECONSTRUCTION, NOT TO SCALE. BLUE: INFERRED. SPINE GAPS NOT SHOWN."
+        }
+      ],
+      "texts": [
+        {
+          "text": "THE AUTHORS SAY",
+          "facts": [],
+          "cue": "frank",
+          "at": [
+            110,
+            330
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "“ARBITRARY”",
+          "facts": [],
+          "cue": "arbitrary",
+          "at": [
+            110,
+            410
+          ],
+          "size": 120,
+          "tone": "accent"
+        },
+        {
+          "text": "“NOT NECESSARILY",
+          "facts": [],
+          "cue": "though",
+          "at": [
+            110,
+            580
+          ],
+          "size": 64
+        },
+        {
+          "text": "UNREASONABLE”",
+          "facts": [],
+          "cue": "unreasonable",
+          "at": [
+            110,
+            660
+          ],
+          "size": 64
+        }
+      ],
+      "cues": {
+        "frank": {
+          "word": "frank",
+          "nth": 1
+        },
+        "arbitrary": {
+          "word": "arbitrary",
+          "nth": 1
+        },
+        "though": {
+          "word": "though",
+          "nth": 1
+        },
+        "unreasonable": {
+          "word": "unreasonable",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "3-06",
+      "kind": "lengths",
+      "narration": "You can see how much that choice matters. Make the borrowed head and tail a quarter smaller, and the shark drops to about forty-nine feet. Make them a quarter bigger, and it's about fifty-eight. That's our arithmetic, not the team's. A quarter is just a number we picked, and real sharks vary more than that. But notice what didn't change. The spine is exactly the same in both.",
+      "holdSeconds": 0.35,
+      "pxPerFt": 21,
+      "originX": 168,
+      "rulerY": 978,
+      "disclosure": "OUR ARITHMETIC, NOT THE TEAM'S",
+      "texts": [
+        {
+          "text": "SMALLER HEAD, TAIL",
+          "facts": [],
+          "cue": "smaller",
+          "at": [
+            1430,
+            210
+          ],
+          "size": 46,
+          "tone": "quiet"
+        },
+        {
+          "text": "49 FT",
+          "facts": [
+            "smaller_ft"
+          ],
+          "cue": "forty-nine",
+          "at": [
+            1430,
+            275
+          ],
+          "size": 110
+        },
+        {
+          "text": "BIGGER HEAD, TAIL",
+          "facts": [],
+          "cue": "bigger",
+          "at": [
+            1430,
+            640
+          ],
+          "size": 46,
+          "tone": "quiet"
+        },
+        {
+          "text": "58 FT",
+          "facts": [
+            "bigger_ft"
+          ],
+          "cue": "fifty-eight",
+          "at": [
+            1430,
+            705
+          ],
+          "size": 110
+        },
+        {
+          "text": "SAME SPINE",
+          "facts": [],
+          "cue": "change",
+          "at": [
+            1430,
+            480
+          ],
+          "size": 84,
+          "tone": "accent"
+        }
+      ],
+      "items": [
+        {
+          "id": "short",
+          "shape": "shark-slim",
+          "fact": "smaller_ft",
+          "evidence": "inference",
+          "lane": [
+            120,
+            520
+          ],
+          "body": "plain",
+          "offsetFt": 3,
+          "cue": "smaller"
+        },
+        {
+          "id": "spine-top",
+          "shape": "column",
+          "fact": "spine_ft",
+          "offsetFt": 7.5,
+          "evidence": "fossil",
+          "lane": [
+            311,
+            356
+          ]
+        },
+        {
+          "id": "long",
+          "shape": "shark-slim",
+          "fact": "bigger_ft",
+          "evidence": "inference",
+          "lane": [
+            545,
+            965
+          ],
+          "body": "plain",
+          "cue": "bigger"
+        },
+        {
+          "id": "spine-low",
+          "shape": "column",
+          "fact": "spine_ft",
+          "offsetFt": 7.5,
+          "evidence": "fossil",
+          "lane": [
+            749,
+            794
+          ],
+          "cue": "bigger"
+        }
+      ],
+      "cues": {
+        "smaller": {
+          "word": "smaller",
+          "nth": 1
+        },
+        "forty-nine": {
+          "word": "forty-nine",
+          "nth": 1
+        },
+        "bigger": {
+          "word": "bigger",
+          "nth": 1
+        },
+        "fifty-eight": {
+          "word": "fifty-eight",
+          "nth": 1
+        },
+        "change": {
+          "word": "change",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "3-07",
+      "kind": "shots",
+      "narration": "So that's where fifty-four comes from: real vertebrae, plus a borrowed head and a borrowed tail. Eighty comes from somewhere else. It comes from the other skeleton.",
+      "holdSeconds": 0.8,
+      "shots": [
+        {
+          "file": "assets/shot-xray-swim.mp4",
+          "startAt": 12,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION, NOT TO SCALE. BLUE: INFERRED. SPINE GAPS NOT SHOWN."
+        },
+        {
+          "file": "assets/shot-lone-vertebra.mp4",
+          "cue": "eighty",
+          "startAt": 0,
+          "shade": "left",
+          "note": "RECONSTRUCTION"
+        }
+      ],
+      "texts": [
+        {
+          "text": "REAL SPINE, BORROWED ENDS",
+          "facts": [],
+          "cue": "borrowed",
+          "at": [
+            110,
+            880
+          ],
+          "size": 80,
+          "until": "eighty"
+        },
+        {
+          "text": "ABOUT 80 FT",
+          "facts": [
+            "danish_estimate_ft"
+          ],
+          "cue": "eighty",
+          "at": [
+            110,
+            410
+          ],
+          "size": 120,
+          "tone": "accent"
+        },
+        {
+          "text": "THE OTHER SKELETON",
+          "facts": [],
+          "cue": "other",
+          "at": [
+            110,
+            560
+          ],
+          "size": 72
+        }
+      ],
+      "cues": {
+        "eighty": {
+          "word": "eighty",
+          "nth": 1
+        },
+        "borrowed": {
+          "word": "borrowed",
+          "nth": 1
+        },
+        "other": {
+          "word": "other",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "4-01",
+      "kind": "shots",
+      "narration": "In 1978, in a clay pit in Gram, Denmark, dug to supply a brickworks, about twenty enormous vertebrae came out of the ground. They were lying close together, many of them locked inside hard lumps of stone. They're almost eleven million years old.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-ai-clay-pit.jpg",
+          "shade": "left",
+          "zoom": [
+            1,
+            1.12
+          ],
+          "focus": [
+            65,
+            60
+          ],
+          "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/shot-in-the-rock.mp4",
+          "cue": "lying",
+          "shade": "left",
+          "note": "RECONSTRUCTION"
+        }
+      ],
+      "texts": [
+        {
+          "text": "GRAM, DENMARK",
+          "facts": [],
+          "cue": "gram",
+          "at": [
+            110,
+            330
+          ],
+          "size": 84
+        },
+        {
+          "text": "1978",
+          "facts": [
+            "year_1978"
+          ],
+          "at": [
+            110,
+            430
+          ],
+          "size": 120,
+          "tone": "accent"
+        },
+        {
+          "text": "ABOUT 20 VERTEBRAE",
+          "facts": [
+            "danish_count"
+          ],
+          "cue": "twenty",
+          "at": [
+            110,
+            600
+          ],
+          "size": 64
+        },
+        {
+          "text": "ALMOST 11 MILLION YEARS OLD",
+          "facts": [
+            "age_myr"
+          ],
+          "cue": "eleven",
+          "at": [
+            110,
+            700
+          ],
+          "size": 52,
+          "tone": "quiet"
+        }
+      ],
+      "cues": {
+        "gram": {
+          "word": "gram",
+          "nth": 1
+        },
+        "twenty": {
+          "word": "twenty",
+          "nth": 1
+        },
+        "eleven": {
+          "word": "eleven",
+          "nth": 1
+        },
+        "lying": {
+          "word": "lying",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "4-02",
+      "kind": "shots",
+      "narration": "The scientist who described them, Bendix-Almgreen, reported that the largest was about twenty-three centimeters wide. That's nine inches. Picture a disk nearly the size of a dinner plate, and then remember it's one link in the backbone of a fish. The widest one in Belgium is six inches.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-vertebra-pair.mp4",
+          "shade": "bottom",
+          "note": "RECONSTRUCTION. FOSSIL VERTEBRAE."
+        },
+        {
+          "file": "assets/shot-ai-dinner-plate.jpg",
+          "cue": "picture",
+          "shade": "bottom",
+          "zoom": [
+            1,
+            1.12
+          ],
+          "focus": [
+            55,
+            45
+          ],
+          "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/shot-spine-reveal.mp4",
+          "cue": "link",
+          "startAt": 0,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION. VERTEBRAE DRAWN THICKER THAN SCALE. GAPS NOT SHOWN."
+        },
+        {
+          "file": "assets/shot-vertebra-pair.mp4",
+          "cue": "widest",
+          "startAt": 9,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION. FOSSIL VERTEBRAE."
+        }
+      ],
+      "texts": [
+        {
+          "text": "DENMARK: 9 IN",
+          "facts": [
+            "diameter_in"
+          ],
+          "cue": "nine",
+          "at": [
+            1080,
+            880
+          ],
+          "size": 92,
+          "tone": "accent",
+          "until": "link"
+        },
+        {
+          "text": "BELGIUM: 6 IN",
+          "facts": [
+            "belgian_width_in"
+          ],
+          "cue": "six",
+          "at": [
+            250,
+            880
+          ],
+          "size": 92
+        }
+      ],
+      "cues": {
+        "link": {
+          "word": "link",
+          "nth": 1
+        },
+        "widest": {
+          "word": "widest",
+          "nth": 1
+        },
+        "nine": {
+          "word": "nine",
+          "nth": 1
+        },
+        "six": {
+          "word": "six",
+          "nth": 1
+        },
+        "picture": {
+          "word": "picture",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "4-03",
+      "kind": "shots",
+      "narration": "The Danish vertebrae went to the Geological Museum in Copenhagen. Then, in 1989, in connection with a move between storage facilities, the specimen was severely damaged. After that, it was thought to be lost.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-ai-museum-store.jpg",
+          "shade": "left",
+          "zoom": [
+            1,
+            1.12
+          ],
+          "focus": [
+            65,
+            50
+          ],
+          "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/shot-fragments.mp4",
+          "cue": "in",
+          "shade": "bottom",
+          "note": "RECONSTRUCTION"
+        }
+      ],
+      "texts": [
+        {
+          "text": "COPENHAGEN",
+          "facts": [],
+          "cue": "copenhagen",
+          "at": [
+            110,
+            470
+          ],
+          "size": 104,
+          "until": "in"
+        },
+        {
+          "text": "1989: SEVERELY DAMAGED",
+          "facts": [
+            "year_1989"
+          ],
+          "cue": "severely",
+          "at": [
+            110,
+            870
+          ],
+          "size": 96,
+          "until": "after"
+        },
+        {
+          "text": "THOUGHT TO BE LOST",
+          "facts": [],
+          "cue": "lost",
+          "at": [
+            110,
+            870
+          ],
+          "size": 104,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "in": {
+          "word": "in",
+          "nth": 2
+        },
+        "copenhagen": {
+          "word": "copenhagen",
+          "nth": 1
+        },
+        "severely": {
+          "word": "severely",
+          "nth": 1
+        },
+        "after": {
+          "word": "after",
+          "nth": 1
+        },
+        "lost": {
+          "word": "lost",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "4-04",
+      "kind": "shots",
+      "narration": "What remained were the published photographs, and the number in the paper. So when the 2025 team wanted to know how big megalodon could get, that's what they worked from. The eighty-foot megalodon, the one from the headlines, was resting on old photographs and a number.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-ai-old-photos.jpg",
+          "shade": "left",
+          "zoom": [
+            1,
+            1.1
+          ],
+          "focus": [
+            65,
+            60
+          ],
+          "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/shot-ai-swim-below.mp4",
+          "cue": "eighty-foot",
+          "startAt": 1,
+          "shade": "bottom",
+          "note": "ILLUSTRATION"
+        }
+      ],
+      "texts": [
+        {
+          "text": "WHAT WAS LEFT",
+          "facts": [],
+          "at": [
+            110,
+            330
+          ],
+          "size": 56,
+          "tone": "quiet",
+          "until": "eighty-foot"
+        },
+        {
+          "text": "PHOTOGRAPHS",
+          "facts": [],
+          "cue": "photographs",
+          "at": [
+            110,
+            410
+          ],
+          "size": 96,
+          "until": "eighty-foot"
+        },
+        {
+          "text": "ONE NUMBER",
+          "facts": [],
+          "cue": "number",
+          "at": [
+            110,
+            530
+          ],
+          "size": 96,
+          "until": "eighty-foot"
+        },
+        {
+          "text": "80 FT: OLD PHOTOS AND A NUMBER",
+          "facts": [
+            "danish_estimate_ft"
+          ],
+          "cue": "resting",
+          "at": [
+            110,
+            880
+          ],
+          "size": 80,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "eighty-foot": {
+          "word": "eighty-foot",
+          "nth": 1
+        },
+        "photographs": {
+          "word": "photographs",
+          "nth": 1
+        },
+        "number": {
+          "word": "number",
+          "nth": 1
+        },
+        "resting": {
+          "word": "resting",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "4-05",
+      "kind": "shots",
+      "narration": "Except somebody already had the pieces.",
+      "holdSeconds": 0.7,
+      "shots": [
+        {
+          "file": "assets/shot-lone-fragment.mp4",
+          "startAt": 4,
+          "shade": "none",
+          "note": "RECONSTRUCTION"
+        }
+      ],
+      "texts": [],
+      "cues": {}
+    },
+    {
+      "id": "5-01",
+      "kind": "shots",
+      "narration": "Back in 2017, a collection manager at the Natural History Museum of Denmark had come across some broken fragments and realized what they were.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-lone-fragment.mp4",
+          "startAt": 3,
+          "shade": "left",
+          "note": "RECONSTRUCTION"
+        },
+        {
+          "file": "assets/still-danish-fossil.jpg",
+          "cue": "broken",
+          "credit": "Photo: Shimada et al. 2026, Palaeontologia Electronica, CC BY 4.0. Background removed.",
+          "zoom": [
+            1,
+            1.08
+          ],
+          "shade": "none"
+        }
+      ],
+      "texts": [
+        {
+          "text": "2017",
+          "facts": [
+            "year_2017"
+          ],
+          "at": [
+            110,
+            330
+          ],
+          "size": 120,
+          "tone": "accent"
+        },
+        {
+          "text": "A MUSEUM COLLECTION",
+          "facts": [],
+          "cue": "museum",
+          "at": [
+            110,
+            500
+          ],
+          "size": 64
+        },
+        {
+          "text": "IN DENMARK",
+          "facts": [],
+          "cue": "denmark",
+          "at": [
+            110,
+            580
+          ],
+          "size": 64
+        }
+      ],
+      "cues": {
+        "museum": {
+          "word": "museum",
+          "nth": 1
+        },
+        "denmark": {
+          "word": "denmark",
+          "nth": 1
+        },
+        "broken": {
+          "word": "broken",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "5-02",
+      "kind": "shots",
+      "narration": "The full study came out in 2026, and it also thanks someone who helped save the broken remains back in 1989. Of those twenty or so vertebrae, pieces of at least three survive.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-ai-fossil-tray.jpg",
+          "shade": "bottom",
+          "zoom": [
+            1,
+            1.1
+          ],
+          "focus": [
+            70,
+            55
+          ],
+          "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/shot-fragments.mp4",
+          "startAt": 5,
+          "shade": "bottom",
+          "note": "ILLUSTRATION, NOT THE REAL PIECES",
+          "cue": "twenty"
+        }
+      ],
+      "texts": [
+        {
+          "text": "FULL STUDY: 2026",
+          "facts": [
+            "year_2026"
+          ],
+          "cue": "full",
+          "at": [
+            110,
+            880
+          ],
+          "size": 84,
+          "until": "twenty"
+        },
+        {
+          "text": "ABOUT 20 FOUND",
+          "facts": [
+            "danish_count"
+          ],
+          "cue": "twenty",
+          "at": [
+            110,
+            780
+          ],
+          "size": 72,
+          "tone": "quiet"
+        },
+        {
+          "text": "PIECES OF AT LEAST 3 SURVIVE",
+          "facts": [
+            "danish_left"
+          ],
+          "cue": "least",
+          "at": [
+            110,
+            870
+          ],
+          "size": 92,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "full": {
+          "word": "full",
+          "nth": 1
+        },
+        "twenty": {
+          "word": "twenty",
+          "nth": 1
+        },
+        "least": {
+          "word": "least",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "5-03",
+      "kind": "radius",
+      "narration": "The most important piece is about a third of one face of a vertebra. It runs from near the center out to the edge, so you can measure the radius: a hundred and fifteen millimeters. Assume the vertebra was round, double that, and you get twenty-three centimeters.",
+      "holdSeconds": 1.2,
+      "photo": "assets/shimada2026-vertebra-1.png",
+      "photoSize": [
+        540,
+        425
+      ],
+      "photoCentre": [
+        278,
+        189
+      ],
+      "centre": [
+        1190,
+        484
+      ],
+      "pxPerMm": 3.3,
+      "photoPxPerMm": 1.56,
+      "radiusFact": "radius_mm",
+      "cues": {
+        "radius": {
+          "word": "radius",
+          "nth": 1
+        },
+        "circle": {
+          "word": "round",
+          "nth": 1
+        },
+        "result": {
+          "word": "twenty-three",
+          "nth": 1
+        },
+        "length": {
+          "word": "millimeters",
+          "nth": 1
+        }
+      },
+      "credit": "Photo: Shimada et al. 2026, Palaeontologia Electronica, CC BY 4.0. Background removed; line and circle added.",
+      "texts": [
+        {
+          "text": "ABOUT A THIRD OF ONE FACE",
+          "facts": [],
+          "at": [
+            110,
+            250
+          ],
+          "size": 52,
+          "tone": "quiet"
+        },
+        {
+          "text": "115 MM (4.5 IN)",
+          "facts": [
+            "radius_mm",
+            "radius_in"
+          ],
+          "cue": "length",
+          "at": [
+            110,
+            330
+          ],
+          "size": 84
+        },
+        {
+          "text": "RADIUS, MEASURED",
+          "facts": [],
+          "cue": "length",
+          "at": [
+            110,
+            450
+          ],
+          "size": 52,
+          "tone": "quiet"
+        },
+        {
+          "text": "ASSUMED ROUND",
+          "facts": [],
+          "cue": "circle",
+          "at": [
+            110,
+            570
+          ],
+          "size": 60
+        },
+        {
+          "text": "23 CM (9 IN)",
+          "facts": [
+            "diameter_cm",
+            "diameter_in"
+          ],
+          "cue": "result",
+          "at": [
+            110,
+            660
+          ],
+          "size": 112,
+          "tone": "accent"
+        }
+      ]
+    },
+    {
+      "id": "5-04",
+      "kind": "shots",
+      "narration": "That fits the old number. A second piece came in at no less than twenty-two point four.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-lone-fragment.mp4",
+          "startAt": 7,
+          "shade": "left",
+          "note": "RECONSTRUCTION"
+        }
+      ],
+      "texts": [
+        {
+          "text": "SECOND VERTEBRA, WIDTH",
+          "facts": [],
+          "at": [
+            110,
+            370
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "AT LEAST",
+          "facts": [],
+          "cue": "less",
+          "at": [
+            110,
+            450
+          ],
+          "size": 72
+        },
+        {
+          "text": "22.4 CM (8.8 IN)",
+          "facts": [
+            "second_piece_cm",
+            "second_piece_in"
+          ],
+          "cue": "twenty-two",
+          "at": [
+            110,
+            540
+          ],
+          "size": 96,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "less": {
+          "word": "less",
+          "nth": 1
+        },
+        "twenty-two": {
+          "word": "twenty-two",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "5-05",
+      "kind": "shots",
+      "narration": "There was something else in there, too. Along with the vertebrae were remains of a different animal, a basking shark. There were tiny scales from its skin, and gill rakers, the comb-like filters it uses to strain food from the water.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-in-the-rock.mp4",
+          "startAt": 8.8,
+          "shade": "left",
+          "note": "RECONSTRUCTION"
+        },
+        {
+          "file": "assets/shot-gill-rakers.mp4",
+          "cue": "different",
+          "shade": "bottom",
+          "note": "ILLUSTRATION, NOT TO SCALE"
+        }
+      ],
+      "texts": [
+        {
+          "text": "A DIFFERENT ANIMAL",
+          "facts": [],
+          "cue": "different",
+          "at": [
+            110,
+            410
+          ],
+          "size": 72,
+          "until": "gill"
+        },
+        {
+          "text": "BASKING SHARK",
+          "facts": [],
+          "cue": "basking",
+          "at": [
+            110,
+            500
+          ],
+          "size": 110,
+          "tone": "accent",
+          "until": "gill"
+        },
+        {
+          "text": "GILL RAKERS: FOOD FILTERS",
+          "facts": [],
+          "cue": "comb-like",
+          "at": [
+            110,
+            890
+          ],
+          "size": 80
+        }
+      ],
+      "cues": {
+        "gill": {
+          "word": "gill",
+          "nth": 1
+        },
+        "different": {
+          "word": "different",
+          "nth": 1
+        },
+        "basking": {
+          "word": "basking",
+          "nth": 1
+        },
+        "comb-like": {
+          "word": "comb-like",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "5-06",
+      "kind": "shots",
+      "narration": "The authors think that could be what was left in the megalodon's stomach. It's a hypothesis, and basking shark fossils are fairly common in that clay. But we may be looking at a meal that's almost eleven million years old.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-last-meal.mp4",
+          "shade": "bottom",
+          "note": "ILLUSTRATION. ONLY ABOUT 20 VERTEBRAE WERE FOUND."
+        }
+      ],
+      "texts": [
+        {
+          "text": "LAST MEAL?",
+          "facts": [],
+          "cue": "stomach",
+          "at": [
+            110,
+            760
+          ],
+          "size": 120,
+          "tone": "accent"
+        },
+        {
+          "text": "A HYPOTHESIS",
+          "facts": [],
+          "cue": "hypothesis",
+          "at": [
+            110,
+            900
+          ],
+          "size": 64
+        }
+      ],
+      "cues": {
+        "stomach": {
+          "word": "stomach",
+          "nth": 1
+        },
+        "hypothesis": {
+          "word": "hypothesis",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "5-07",
+      "kind": "shots",
+      "narration": "So the fossil is real, and the old measurement checks out. Now for the harder question. Was the shark eighty feet long?",
+      "holdSeconds": 0.8,
+      "shots": [
+        {
+          "file": "assets/still-danish-fossil.jpg",
+          "credit": "Photo: Shimada et al. 2026, Palaeontologia Electronica, CC BY 4.0. Background removed.",
+          "zoom": [
+            1.08,
+            1
+          ],
+          "shade": "bottom"
+        },
+        {
+          "file": "assets/shot-ai-swim-pass.mp4",
+          "cue": "harder",
+          "startAt": 2,
+          "shade": "bottom",
+          "note": "ILLUSTRATION"
+        }
+      ],
+      "texts": [
+        {
+          "text": "THE FOSSIL IS REAL",
+          "facts": [],
+          "cue": "real",
+          "at": [
+            110,
+            850
+          ],
+          "size": 92,
+          "until": "harder"
+        },
+        {
+          "text": "BUT 80 FT?",
+          "facts": [
+            "danish_estimate_ft"
+          ],
+          "cue": "eighty",
+          "at": [
+            110,
+            849
+          ],
+          "size": 130,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "harder": {
+          "word": "harder",
+          "nth": 1
+        },
+        "real": {
+          "word": "real",
+          "nth": 1
+        },
+        "eighty": {
+          "word": "eighty",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "6-01",
+      "kind": "shots",
+      "narration": "This is the whole calculation. The Danish vertebra is about nine inches wide, the Belgian one about six. By the exact measurements, that's one and a half times wider, near enough.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-vertebra-pair.mp4",
+          "startAt": 6,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION. FOSSIL VERTEBRAE."
+        }
+      ],
+      "texts": [
+        {
+          "text": "6 IN",
+          "facts": [
+            "belgian_width_in"
+          ],
+          "cue": "six",
+          "at": [
+            330,
+            890
+          ],
+          "size": 80
+        },
+        {
+          "text": "9 IN",
+          "facts": [
+            "diameter_in"
+          ],
+          "cue": "nine",
+          "at": [
+            1230,
+            890
+          ],
+          "size": 80
+        },
+        {
+          "text": "1.5 × AS WIDE",
+          "facts": [
+            "width_ratio"
+          ],
+          "cue": "half",
+          "at": [
+            110,
+            130
+          ],
+          "size": 88,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "six": {
+          "word": "six",
+          "nth": 1
+        },
+        "nine": {
+          "word": "nine",
+          "nth": 1
+        },
+        "half": {
+          "word": "half",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "6-02",
+      "kind": "lengths",
+      "narration": "So make the shark one and a half times longer. Fifty-four becomes eighty.",
+      "holdSeconds": 1.2,
+      "pxPerFt": 17,
+      "originX": 200,
+      "cues": {
+        "ratio": {
+          "word": "half",
+          "nth": 1
+        },
+        "grown": {
+          "word": "eighty",
+          "nth": 1
+        },
+        "small": {
+          "word": "fifty-four",
+          "nth": 1
+        }
+      },
+      "texts": [
+        {
+          "text": "54 FT",
+          "facts": [
+            "estimate_2025_ft"
+          ],
+          "at": [
+            1180,
+            200
+          ],
+          "cue": "small"
+        },
+        {
+          "text": "54 × 1.5: ABOUT 80 FT",
+          "facts": [
+            "estimate_2025_ft",
+            "width_ratio",
+            "danish_estimate_ft"
+          ],
+          "cue": "grown",
+          "at": [
+            200,
+            905
+          ],
+          "tone": "accent"
+        },
+        {
+          "text": "1.5 × AS LONG",
+          "facts": [
+            "width_ratio"
+          ],
+          "cue": "ratio",
+          "at": [
+            1180,
+            905
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "belgian",
+          "shape": "shark-slim",
+          "fact": "estimate_2025_ft",
+          "evidence": "inference",
+          "lane": [
+            70,
+            405
+          ],
+          "body": "plain"
+        },
+        {
+          "id": "danish",
+          "shape": "shark-slim",
+          "fromFact": "estimate_2025_ft",
+          "fact": "danish_estimate_ft",
+          "evidence": "faint",
+          "lane": [
+            410,
+            895
+          ],
+          "cue": "grown",
+          "body": "plain"
+        },
+        {
+          "id": "diver",
+          "shape": "diver",
+          "fact": "diver_ft",
+          "offsetFt": 62,
+          "evidence": "reference",
+          "lane": [
+            330,
+            385
+          ]
+        }
+      ],
+      "rulerY": 990,
+      "disclosure": "DIVER: 6 FT. BODY SHAPES ARE INFERENCE."
+    },
+    {
+      "id": "6-03",
+      "kind": "shots",
+      "narration": "That's one multiplication, and it carries a lot. Every uncertainty in the fifty-four gets passed along to the eighty. It assumes we're comparing the widest part of one spine with the widest part of the other. If the Belgian shark had a wider vertebra that never turned up, eighty comes down. And it assumes a megalodon's length kept pace with the width of its backbone as it grew.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-xray-swim.mp4",
+          "startAt": 9,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION, NOT TO SCALE. BLUE: INFERRED. SPINE GAPS NOT SHOWN."
+        },
+        {
+          "file": "assets/shot-vertebra-pair.mp4",
+          "cue": "widest",
+          "startAt": 3,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION. FOSSIL VERTEBRAE."
+        },
+        {
+          "file": "assets/shot-spine-reveal.mp4",
+          "cue": "belgian",
+          "startAt": 9,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION. VERTEBRAE DRAWN THICKER THAN SCALE. GAPS NOT SHOWN."
+        },
+        {
+          "file": "assets/shot-rare-giant.mp4",
+          "cue": "kept",
+          "startAt": 0,
+          "shade": "bottom",
+          "note": "ILLUSTRATION, NOT TO SCALE"
+        }
+      ],
+      "texts": [
+        {
+          "text": "54 FT IS UNCERTAIN",
+          "facts": [
+            "estimate_2025_ft"
+          ],
+          "cue": "uncertainty",
+          "at": [
+            110,
+            880
+          ],
+          "size": 84,
+          "until": "widest"
+        },
+        {
+          "text": "WIDEST AGAINST WIDEST?",
+          "facts": [],
+          "cue": "widest-2",
+          "at": [
+            110,
+            880
+          ],
+          "size": 84,
+          "until": "kept"
+        },
+        {
+          "text": "LENGTH KEEPS PACE WITH WIDTH?",
+          "facts": [],
+          "cue": "width",
+          "at": [
+            110,
+            880
+          ],
+          "size": 84
+        }
+      ],
+      "cues": {
+        "widest": {
+          "word": "widest",
+          "nth": 1
+        },
+        "kept": {
+          "word": "kept",
+          "nth": 1
+        },
+        "uncertainty": {
+          "word": "uncertainty",
+          "nth": 1
+        },
+        "widest-2": {
+          "word": "widest",
+          "nth": 2
+        },
+        "width": {
+          "word": "width",
+          "nth": 1
+        },
+        "belgian": {
+          "word": "belgian",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "6-04",
+      "kind": "shots",
+      "narration": "On that last point, the authors say it themselves: for megalodon, that relationship hasn't been tested against real data.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-rare-giant.mp4",
+          "startAt": 3.7,
+          "shade": "bottom",
+          "note": "ILLUSTRATION, NOT TO SCALE"
+        }
+      ],
+      "texts": [
+        {
+          "text": "NOT TESTED",
+          "facts": [],
+          "cue": "tested",
+          "at": [
+            110,
+            770
+          ],
+          "size": 120,
+          "tone": "accent"
+        },
+        {
+          "text": "IN MEGALODON",
+          "facts": [],
+          "cue": "real",
+          "at": [
+            110,
+            900
+          ],
+          "size": 64
+        }
+      ],
+      "cues": {
+        "tested": {
+          "word": "tested",
+          "nth": 1
+        },
+        "real": {
+          "word": "real",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "6-05",
+      "kind": "lengths",
+      "narration": "You can try it. Say the Belgian shark was fifty feet long. The Danish one drops to seventy-four. Say it was sixty, and now you're at eighty-nine. The fossil hasn't changed by a millimeter.",
+      "holdSeconds": 0.8,
+      "pxPerFt": 15,
+      "originX": 168,
+      "rulerY": 975,
+      "disclosure": "OUR ARITHMETIC, NOT THE TEAM'S",
+      "texts": [
+        {
+          "text": "BELGIAN SHARK",
+          "facts": [],
+          "cue": "belgian",
+          "at": [
+            1140,
+            190
+          ],
+          "size": 52,
+          "tone": "quiet"
+        },
+        {
+          "text": "50 FT",
+          "facts": [
+            "try_50_ft"
+          ],
+          "cue": "fifty",
+          "at": [
+            1140,
+            255
+          ],
+          "size": 104,
+          "until": "sixty"
+        },
+        {
+          "text": "60 FT",
+          "facts": [
+            "try_60_ft"
+          ],
+          "cue": "sixty",
+          "at": [
+            1140,
+            255
+          ],
+          "size": 104,
+          "tone": "accent"
+        },
+        {
+          "text": "DANISH ONE",
+          "facts": [],
+          "cue": "danish",
+          "at": [
+            1550,
+            590
+          ],
+          "size": 52,
+          "tone": "quiet"
+        },
+        {
+          "text": "74 FT",
+          "facts": [
+            "try_74_ft"
+          ],
+          "cue": "seventy-four",
+          "at": [
+            1550,
+            655
+          ],
+          "size": 104,
+          "until": "eighty-nine"
+        },
+        {
+          "text": "89 FT",
+          "facts": [
+            "try_89_ft"
+          ],
+          "cue": "eighty-nine",
+          "at": [
+            1550,
+            655
+          ],
+          "size": 104,
+          "tone": "accent"
+        }
+      ],
+      "items": [
+        {
+          "id": "belgian",
+          "shape": "shark-slim",
+          "fact": "try_60_ft",
+          "evidence": "inference",
+          "lane": [
+            110,
+            440
+          ],
+          "body": "plain",
+          "fromFact": "try_50_ft",
+          "cue": "sixty"
+        },
+        {
+          "id": "danish",
+          "shape": "shark-slim",
+          "fact": "try_89_ft",
+          "evidence": "faint",
+          "lane": [
+            460,
+            940
+          ],
+          "body": "plain",
+          "fromFact": "try_74_ft",
+          "cue": "eighty-nine"
+        }
+      ],
+      "cues": {
+        "belgian": {
+          "word": "belgian",
+          "nth": 1
+        },
+        "fifty": {
+          "word": "fifty",
+          "nth": 1
+        },
+        "sixty": {
+          "word": "sixty",
+          "nth": 1
+        },
+        "danish": {
+          "word": "danish",
+          "nth": 1
+        },
+        "seventy-four": {
+          "word": "seventy-four",
+          "nth": 1
+        },
+        "eighty-nine": {
+          "word": "eighty-nine",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "6-06",
+      "kind": "shots",
+      "narration": "And we've seen this kind of move before. The great white line also turned the width of one vertebra into the length of a shark, and it gave us an animal shorter than its own spine. This time it's megalodon to megalodon, which is safer than borrowing another species. It's still one width standing in for a whole shark.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/white-chase.mp4",
+          "shade": "bottom",
+          "credit": "Footage: Michael Pritchett (drone: Tak Tang), CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        },
+        {
+          "file": "assets/white-face.mp4",
+          "cue": "line",
+          "shade": "bottom",
+          "credit": "Footage: Michael Pritchett, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        },
+        {
+          "file": "assets/shot-vertebra-pair.mp4",
+          "cue": "length",
+          "startAt": 4,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION. FOSSIL VERTEBRAE."
+        },
+        {
+          "file": "assets/shot-ai-shark-shadow.jpg",
+          "cue": "one-2",
+          "shade": "bottom",
+          "zoom": [
+            1,
+            1.06
+          ],
+          "focus": [
+            50,
+            50
+          ],
+          "note": "ILLUSTRATION"
+        }
+      ],
+      "texts": [
+        {
+          "text": "SAME MOVE AS BEFORE",
+          "facts": [],
+          "cue": "before",
+          "at": [
+            110,
+            868
+          ],
+          "size": 84,
+          "until": "length"
+        },
+        {
+          "text": "MEGALODON TO MEGALODON: SAFER",
+          "facts": [],
+          "cue": "safer",
+          "at": [
+            110,
+            878
+          ],
+          "size": 76,
+          "until": "one-2"
+        },
+        {
+          "text": "ONE WIDTH",
+          "facts": [],
+          "cue": "width-2",
+          "at": [
+            110,
+            790
+          ],
+          "size": 76
+        },
+        {
+          "text": "ONE WHOLE SHARK",
+          "facts": [],
+          "cue": "whole",
+          "at": [
+            110,
+            880
+          ],
+          "size": 84,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "line": {
+          "word": "line",
+          "nth": 1
+        },
+        "length": {
+          "word": "length",
+          "nth": 1
+        },
+        "one-2": {
+          "word": "one",
+          "nth": 2
+        },
+        "before": {
+          "word": "before",
+          "nth": 1
+        },
+        "safer": {
+          "word": "safer",
+          "nth": 1
+        },
+        "width-2": {
+          "word": "width",
+          "nth": 2
+        },
+        "whole": {
+          "word": "whole",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "6-07",
+      "kind": "lengths",
+      "narration": "That doesn't make eighty a silly number. The team considers it the most reasonable maximum we have right now. Their growth model even points higher, to around ninety-two feet, but they call that highly tentative.",
+      "holdSeconds": 0.35,
+      "pxPerFt": 14,
+      "originX": 168,
+      "rulerY": 975,
+      "texts": [
+        {
+          "text": "80 FT",
+          "facts": [
+            "danish_estimate_ft"
+          ],
+          "cue": "eighty",
+          "at": [
+            1310,
+            230
+          ],
+          "size": 110
+        },
+        {
+          "text": "TEAM'S MAXIMUM FOR NOW",
+          "facts": [],
+          "cue": "reasonable",
+          "at": [
+            1310,
+            360
+          ],
+          "size": 48,
+          "tone": "quiet"
+        },
+        {
+          "text": "92 FT",
+          "facts": [
+            "growth_ft"
+          ],
+          "cue": "ninety-two",
+          "at": [
+            1480,
+            640
+          ],
+          "size": 110
+        },
+        {
+          "text": "HIGHLY TENTATIVE",
+          "facts": [],
+          "cue": "tentative",
+          "at": [
+            1480,
+            770
+          ],
+          "size": 48,
+          "tone": "accent"
+        }
+      ],
+      "items": [
+        {
+          "id": "danish",
+          "shape": "shark-slim",
+          "fact": "danish_estimate_ft",
+          "evidence": "faint",
+          "lane": [
+            108,
+            496
+          ],
+          "body": "plain",
+          "cue": "eighty"
+        },
+        {
+          "id": "growth",
+          "shape": "shark-slim",
+          "fact": "growth_ft",
+          "evidence": "faint",
+          "lane": [
+            500,
+            945
+          ],
+          "body": "plain",
+          "cue": "ninety-two"
+        }
+      ],
+      "cues": {
+        "eighty": {
+          "word": "eighty",
+          "nth": 1
+        },
+        "reasonable": {
+          "word": "reasonable",
+          "nth": 1
+        },
+        "ninety-two": {
+          "word": "ninety-two",
+          "nth": 1
+        },
+        "tentative": {
+          "word": "tentative",
+          "nth": 1
+        }
+      },
+      "disclosure": "BODY SHAPES ARE INFERENCE."
+    },
+    {
+      "id": "6-08",
+      "kind": "shots",
+      "narration": "They also say this particular shark was probably one of the rarest giants of its kind, so eighty feet wouldn't have been a normal megalodon.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-ai-swim-away.mp4",
+          "shade": "bottom",
+          "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/shot-rare-giant.mp4",
+          "startAt": 3,
+          "shade": "bottom",
+          "note": "ILLUSTRATION, NOT TO SCALE",
+          "cue": "so"
+        }
+      ],
+      "texts": [
+        {
+          "text": "PROBABLY ONE OF THE RAREST GIANTS",
+          "facts": [],
+          "cue": "rarest",
+          "at": [
+            110,
+            880
+          ],
+          "size": 76,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "rarest": {
+          "word": "rarest",
+          "nth": 1
+        },
+        "so": {
+          "word": "so",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "6-09",
+      "kind": "shots",
+      "narration": "And they say that to take the question any further, we need at least one complete or nearly complete skeleton, with its teeth. Then there's the question of what an eighty-foot megalodon would even look like. That's where the argument gets louder.",
+      "holdSeconds": 0.8,
+      "shots": [
+        {
+          "file": "assets/still-cretoxyrhina.jpg",
+          "credit": "Photo: Neil Pezzoni, CC BY 4.0. Cropped, color adjusted.",
+          "grade": "brightness(0.8) contrast(1.1)",
+          "zoom": [
+            1.2,
+            1.05
+          ],
+          "focus": [
+            50,
+            40
+          ],
+          "shade": "bottom",
+          "note": "CRETOXYRHINA, ANOTHER ANCIENT SHARK"
+        },
+        {
+          "file": "assets/shot-stout-to-slim.mp4",
+          "cue": "then",
+          "startAt": 9.5,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION, NOT TO SCALE. BLUE: INFERRED. SPINE GAPS NOT SHOWN."
+        }
+      ],
+      "texts": [
+        {
+          "text": "WANTED: ONE FULL SKELETON",
+          "facts": [],
+          "cue": "skeleton",
+          "at": [
+            110,
+            870
+          ],
+          "size": 96,
+          "tone": "accent",
+          "until": "then"
+        },
+        {
+          "text": "WHAT DID IT LOOK LIKE?",
+          "facts": [],
+          "cue": "look",
+          "at": [
+            110,
+            870
+          ],
+          "size": 96
+        }
+      ],
+      "cues": {
+        "then": {
+          "word": "then",
+          "nth": 1
+        },
+        "skeleton": {
+          "word": "skeleton",
+          "nth": 1
+        },
+        "look": {
+          "word": "look",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "7-01",
+      "kind": "shots",
+      "narration": "Take a great white and scale it up to eighty feet, and you have an extremely heavy fish. The 2025 team argued that a body that stout could cost too much energy to push through the water at that size. So their megalodon is slimmer, with a build somewhat like a lemon shark's.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/white-diver.mp4",
+          "shade": "bottom",
+          "credit": "Footage: Michael Pritchett, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        },
+        {
+          "file": "assets/shot-stout-to-slim.mp4",
+          "shade": "bottom",
+          "note": "RECONSTRUCTION, NOT TO SCALE. BLUE: INFERRED. SPINE GAPS NOT SHOWN.",
+          "cue": "heavy",
+          "startAt": 5.9
+        },
+        {
+          "file": "assets/lemon-shark-side.mp4",
+          "cue": "like",
+          "shade": "bottom",
+          "credit": "Footage: Diver Jackie, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.62) contrast(1.12) brightness(0.9)",
+          "note": "LIVING LEMON SHARK"
+        }
+      ],
+      "texts": [
+        {
+          "text": "TOO COSTLY TO SWIM?",
+          "facts": [],
+          "cue": "stout",
+          "at": [
+            110,
+            880
+          ],
+          "size": 92,
+          "until": "slimmer"
+        },
+        {
+          "text": "SLIMMER",
+          "facts": [],
+          "cue": "slimmer",
+          "at": [
+            110,
+            850
+          ],
+          "size": 120,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "stout": {
+          "word": "stout",
+          "nth": 1
+        },
+        "slimmer": {
+          "word": "slimmer",
+          "nth": 1
+        },
+        "heavy": {
+          "word": "heavy",
+          "nth": 1
+        },
+        "like": {
+          "word": "like",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "7-02",
+      "kind": "shots",
+      "narration": "Jack Cooper praised the new length for the Belgian shark. The slim body is the part Cooper isn't convinced by. And Cooper isn't a neutral referee here, because this is the same Cooper who led the 2022 model, the one built around a great white.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/white-plunge.mp4",
+          "shade": "left",
+          "credit": "Footage: Michael Pritchett, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        },
+        {
+          "file": "assets/white-approach.mp4",
+          "shade": "left",
+          "credit": "Footage: Michael Pritchett, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK",
+          "cue": "belgian",
+          "startAt": 2.8
+        },
+        {
+          "file": "assets/white-aerial.mp4",
+          "cue": "referee",
+          "shade": "left",
+          "credit": "Footage: Michael Pritchett (drone: Tak Tang), CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        },
+        {
+          "file": "assets/white-cruise.mp4",
+          "cue": "built",
+          "shade": "left",
+          "credit": "Footage: Michael Pritchett, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        }
+      ],
+      "texts": [
+        {
+          "text": "JACK COOPER ON THE 2025 STUDY",
+          "facts": [
+            "year_2025"
+          ],
+          "cue": "cooper",
+          "at": [
+            110,
+            300
+          ],
+          "size": 48,
+          "tone": "quiet",
+          "until": "referee"
+        },
+        {
+          "text": "LENGTH: PRAISED",
+          "facts": [],
+          "cue": "length",
+          "at": [
+            110,
+            400
+          ],
+          "size": 88,
+          "until": "referee"
+        },
+        {
+          "text": "SLIM BODY: UNCONVINCED",
+          "facts": [],
+          "cue": "convinced",
+          "at": [
+            110,
+            520
+          ],
+          "size": 72,
+          "tone": "accent",
+          "until": "referee"
+        },
+        {
+          "text": "COOPER LED THE 2022 MODEL",
+          "facts": [
+            "year_2022"
+          ],
+          "cue": "led",
+          "at": [
+            110,
+            480
+          ],
+          "size": 60
+        }
+      ],
+      "cues": {
+        "cooper": {
+          "word": "cooper",
+          "nth": 1
+        },
+        "length": {
+          "word": "length",
+          "nth": 1
+        },
+        "convinced": {
+          "word": "convinced",
+          "nth": 1
+        },
+        "led": {
+          "word": "led",
+          "nth": 1
+        },
+        "referee": {
+          "word": "referee",
+          "nth": 1
+        },
+        "built": {
+          "word": "built",
+          "nth": 1
+        },
+        "belgian": {
+          "word": "belgian",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "7-03",
+      "kind": "shots",
+      "narration": "The objection still deserves a hearing. Cooper points out that the swimming argument is based mostly on whales. A whale has a very different skeleton, and it swims by moving its tail up and down, where a shark goes side to side. The 2025 team did also look at the biggest living sharks, like whale sharks and basking sharks, and got a similar slim shape from those. Cooper's position is that the slim body is possible, but for now it's a working hypothesis.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-whale-pass.mp4",
+          "shade": "bottom",
+          "note": "ILLUSTRATION, NOT TO SCALE"
+        },
+        {
+          "file": "assets/shot-whale-tail.mp4",
+          "cue": "swims",
+          "shade": "bottom",
+          "note": "ILLUSTRATION, NOT TO SCALE"
+        },
+        {
+          "file": "assets/white-cruise.mp4",
+          "cue": "shark",
+          "shade": "bottom",
+          "credit": "Footage: Michael Pritchett, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08) brightness(0.9)",
+          "note": "LIVING GREAT WHITE SHARK"
+        },
+        {
+          "file": "assets/shot-slim-swim.mp4",
+          "cue": "team",
+          "startAt": 0,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION, NOT TO SCALE. BLUE: INFERRED. SPINE GAPS NOT SHOWN."
+        },
+        {
+          "file": "assets/lemon-pack.mp4",
+          "cue": "cooper's",
+          "shade": "bottom",
+          "credit": "Footage: Diver Jackie, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.62) contrast(1.12) brightness(0.9)",
+          "note": "LIVING LEMON SHARK"
+        },
+        {
+          "file": "assets/lemon-divers.mp4",
+          "cue": "now",
+          "shade": "bottom",
+          "credit": "Footage: Diver Jackie, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.62) contrast(1.12) brightness(0.9)",
+          "note": "LIVING LEMON SHARK"
+        }
+      ],
+      "texts": [
+        {
+          "text": "MOSTLY BASED ON WHALES",
+          "facts": [],
+          "cue": "whales",
+          "at": [
+            110,
+            857
+          ],
+          "size": 84,
+          "until": "swims"
+        },
+        {
+          "text": "WHALE: UP AND DOWN",
+          "facts": [],
+          "cue": "up",
+          "at": [
+            110,
+            857
+          ],
+          "size": 92,
+          "until": "shark"
+        },
+        {
+          "text": "SHARK: SIDE TO SIDE",
+          "facts": [],
+          "cue": "side",
+          "at": [
+            110,
+            857
+          ],
+          "size": 92,
+          "until": "team"
+        },
+        {
+          "text": "WHALE AND BASKING SHARKS: SLIM TOO",
+          "facts": [],
+          "cue": "slim",
+          "at": [
+            110,
+            867
+          ],
+          "size": 76,
+          "until": "cooper's"
+        },
+        {
+          "text": "COOPER: A WORKING HYPOTHESIS",
+          "facts": [],
+          "cue": "working",
+          "at": [
+            110,
+            857
+          ],
+          "size": 88,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "swims": {
+          "word": "swims",
+          "nth": 1
+        },
+        "shark": {
+          "word": "shark",
+          "nth": 1
+        },
+        "team": {
+          "word": "team",
+          "nth": 1
+        },
+        "whales": {
+          "word": "whales",
+          "nth": 1
+        },
+        "up": {
+          "word": "up",
+          "nth": 1
+        },
+        "side": {
+          "word": "side",
+          "nth": 1
+        },
+        "slim": {
+          "word": "slim",
+          "nth": 1
+        },
+        "cooper's": {
+          "word": "cooper's",
+          "nth": 1
+        },
+        "working": {
+          "word": "working",
+          "nth": 1
+        },
+        "now": {
+          "word": "now",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "7-05",
+      "kind": "shots",
+      "narration": "The 2025 authors still argue for the slimmer shark. But they admit that, in their own words, \"practically every aspect\" of the body shape they drew \"remains uncertain.\"",
+      "holdSeconds": 0.35,
+      "credit": "Quote: Shimada et al. 2025, Palaeontologia Electronica.",
+      "shots": [
+        {
+          "file": "assets/shot-slim-swim.mp4",
+          "startAt": 2,
+          "shade": "left",
+          "note": "RECONSTRUCTION, NOT TO SCALE. BLUE: INFERRED. SPINE GAPS NOT SHOWN."
+        },
+        {
+          "file": "assets/shot-ai-swim-haze.mp4",
+          "cue": "but",
+          "shade": "left",
+          "note": "ILLUSTRATION"
+        }
+      ],
+      "texts": [
+        {
+          "text": "THE AUTHORS SAY",
+          "facts": [],
+          "cue": "own",
+          "at": [
+            110,
+            330
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "“PRACTICALLY",
+          "facts": [],
+          "cue": "practically",
+          "at": [
+            110,
+            410
+          ],
+          "size": 92
+        },
+        {
+          "text": "EVERY ASPECT”",
+          "facts": [],
+          "cue": "aspect",
+          "at": [
+            110,
+            520
+          ],
+          "size": 92
+        },
+        {
+          "text": "“REMAINS UNCERTAIN”",
+          "facts": [],
+          "cue": "uncertain",
+          "at": [
+            110,
+            650
+          ],
+          "size": 92,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "own": {
+          "word": "own",
+          "nth": 1
+        },
+        "practically": {
+          "word": "practically",
+          "nth": 1
+        },
+        "aspect": {
+          "word": "aspect",
+          "nth": 1
+        },
+        "uncertain": {
+          "word": "uncertain",
+          "nth": 1
+        },
+        "but": {
+          "word": "but",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "7-06",
+      "kind": "lengths",
+      "narration": "So picture two megalodons, the same length. One is built like a great white, the other like a lemon shark. The fossils we have can't tell us for certain which one was real.",
+      "holdSeconds": 1.5,
+      "pxPerFt": 20,
+      "originX": 744,
+      "rulerY": 985,
+      "cues": {
+        "one": {
+          "word": "one",
+          "nth": 1
+        },
+        "other": {
+          "word": "other",
+          "nth": 1
+        },
+        "fossils": {
+          "word": "fossils",
+          "nth": 1
+        },
+        "have": {
+          "word": "have",
+          "nth": 1
+        },
+        "question": {
+          "word": "which",
+          "nth": 1
+        },
+        "certain": {
+          "word": "certain",
+          "nth": 1
+        }
+      },
+      "items": [
+        {
+          "id": "stout",
+          "shape": "shark-stout",
+          "fact": "estimate_2025_ft",
+          "evidence": "inference",
+          "lane": [
+            105,
+            535
+          ],
+          "depth": {
+            "finenessFact": "stout_fineness",
+            "atFraction": 0.4,
+            "cue": "certain"
+          },
+          "body": "plain"
+        },
+        {
+          "id": "slim",
+          "shape": "shark-slim",
+          "fact": "estimate_2025_ft",
+          "evidence": "inference",
+          "lane": [
+            550,
+            935
+          ],
+          "depth": {
+            "finenessFact": "slim_fineness",
+            "atFraction": 0.4,
+            "cue": "certain"
+          },
+          "body": "plain"
+        }
+      ],
+      "disclosure": "BOTH OUTLINES ARE INFERENCE. FIN SHAPES ARE GUESSES.",
+      "texts": [
+        {
+          "text": "GREAT WHITE BUILD",
+          "facts": [],
+          "cue": "fossils",
+          "at": [
+            110,
+            290
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "LEMON SHARK BUILD",
+          "facts": [],
+          "cue": "have",
+          "at": [
+            110,
+            730
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "WHICH ONE WAS REAL?",
+          "facts": [],
+          "cue": "question",
+          "at": [
+            110,
+            490
+          ],
+          "size": 80,
+          "tone": "accent"
+        }
+      ],
+      "clips": [
+        {
+          "file": "assets/great-white-side.mp4",
+          "cue": "one",
+          "until": "other",
+          "caption": "GREAT WHITE",
+          "at": [
+            110,
+            850
+          ],
+          "credit": "Footage: Michael Pritchett, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.85) contrast(1.08)"
+        },
+        {
+          "file": "assets/lemon-close.mp4",
+          "cue": "other",
+          "until": "fossils",
+          "caption": "LEMON SHARK",
+          "at": [
+            110,
+            850
+          ],
+          "credit": "Footage: Diver Jackie, CC BY 3.0. Trimmed, color adjusted.",
+          "grade": "saturate(0.62) contrast(1.12) brightness(0.9)"
+        }
+      ]
+    },
+    {
+      "id": "7-07",
+      "kind": "shots",
+      "narration": "Both sides say a complete skeleton would settle it.",
+      "holdSeconds": 0.9,
+      "shots": [
+        {
+          "file": "assets/shot-in-the-rock.mp4",
+          "startAt": 9,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION"
+        }
+      ],
+      "texts": [
+        {
+          "text": "STILL NEEDED: A COMPLETE SKELETON",
+          "facts": [],
+          "cue": "complete",
+          "at": [
+            110,
+            870
+          ],
+          "size": 88,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "complete": {
+          "word": "complete",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "8-01",
+      "kind": "shots",
+      "narration": "So, how big was megalodon, really? Known: a hundred and forty-one vertebrae from one enormous shark. No teeth were found with them, but megalodon is the best match.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-ai-swim-front.mp4",
+          "startAt": 3,
+          "shade": "bottom",
+          "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/shot-spine-reveal.mp4",
+          "cue": "known",
+          "startAt": 1.2,
+          "shade": "bottom",
+          "note": "RECONSTRUCTION. VERTEBRAE DRAWN THICKER THAN SCALE. GAPS NOT SHOWN.",
+          "zoom": [
+            1,
+            1.12
+          ]
+        }
+      ],
+      "texts": [
+        {
+          "text": "SO, HOW BIG?",
+          "facts": [],
+          "cue": "how",
+          "at": [
+            110,
+            870
+          ],
+          "size": 104,
+          "until": "known"
+        },
+        {
+          "text": "KNOWN",
+          "facts": [],
+          "cue": "known",
+          "at": [
+            110,
+            740
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "141 VERTEBRAE",
+          "facts": [
+            "vertebra_count"
+          ],
+          "cue": "hundred",
+          "at": [
+            110,
+            810
+          ],
+          "size": 120,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "known": {
+          "word": "known",
+          "nth": 1
+        },
+        "how": {
+          "word": "how",
+          "nth": 1
+        },
+        "hundred": {
+          "word": "hundred",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "8-02",
+      "kind": "lengths",
+      "narration": "Reasonable: rebuilt on a computer, that spine runs about thirty-six feet. Add a borrowed head and a borrowed tail, and the two main reconstructions put the whole shark at fifty-two to fifty-four.",
+      "holdSeconds": 1.5,
+      "pxPerFt": 29,
+      "originX": 177,
+      "cues": {
+        "spine": {
+          "word": "spine",
+          "nth": 1
+        },
+        "whole": {
+          "word": "reconstructions",
+          "nth": 1
+        },
+        "range": {
+          "word": "fifty-four",
+          "nth": 1
+        },
+        "head": {
+          "word": "head",
+          "nth": 1
+        },
+        "tail": {
+          "word": "tail",
+          "nth": 1
+        }
+      },
+      "texts": [
+        {
+          "text": "REASONABLE",
+          "facts": [],
+          "at": [
+            177,
+            100
+          ],
+          "size": 64,
+          "tone": "quiet"
+        },
+        {
+          "text": "REBUILT SPINE: 36 FT",
+          "facts": [
+            "spine_ft"
+          ],
+          "cue": "spine",
+          "at": [
+            177,
+            170
+          ],
+          "size": 64
+        },
+        {
+          "text": "BORROWED HEAD",
+          "facts": [],
+          "cue": "head",
+          "at": [
+            177,
+            850
+          ],
+          "size": 48,
+          "tone": "quiet"
+        },
+        {
+          "text": "BORROWED TAIL",
+          "facts": [],
+          "cue": "tail",
+          "at": [
+            1400,
+            850
+          ],
+          "size": 48,
+          "tone": "quiet"
+        },
+        {
+          "text": "52–54 FT",
+          "facts": [
+            "estimate_2022_ft",
+            "estimate_2025_ft"
+          ],
+          "cue": "range",
+          "at": [
+            760,
+            825
+          ],
+          "size": 120,
+          "tone": "accent"
+        }
+      ],
+      "items": [
+        {
+          "id": "whole",
+          "shape": "shark-slim",
+          "fact": "estimate_2025_ft",
+          "evidence": "inference",
+          "lane": [
+            235,
+            815
+          ],
+          "cue": "whole",
+          "body": "plain"
+        },
+        {
+          "id": "spine",
+          "shape": "column",
+          "fact": "spine_ft",
+          "offsetFt": 6,
+          "evidence": "fossil",
+          "lane": [
+            516,
+            576
+          ]
+        },
+        {
+          "id": "diver",
+          "shape": "diver",
+          "fact": "diver_ft",
+          "offsetFt": 30,
+          "evidence": "reference",
+          "lane": [
+            730,
+            795
+          ],
+          "cue": "whole"
+        }
+      ],
+      "rulerY": 975,
+      "disclosure": "DIVER: 6 FT. GAPS IN THE COLUMN ARE SCHEMATIC."
+    },
+    {
+      "id": "8-03",
+      "kind": "lengths",
+      "narration": "For the biggest megalodons, the older tooth estimates ran from about fifty to sixty-five.",
+      "holdSeconds": 0.35,
+      "pxPerFt": 17,
+      "originX": 168,
+      "rulerY": 975,
+      "texts": [
+        {
+          "text": "BIGGEST MEGALODONS, FROM TEETH",
+          "facts": [],
+          "cue": "biggest",
+          "at": [
+            1080,
+            190
+          ],
+          "size": 50,
+          "tone": "quiet"
+        },
+        {
+          "text": "50 FT",
+          "facts": [
+            "tooth_low_ft"
+          ],
+          "cue": "fifty",
+          "at": [
+            1080,
+            260
+          ],
+          "size": 110
+        },
+        {
+          "text": "65 FT",
+          "facts": [
+            "tooth_high_ft"
+          ],
+          "cue": "sixty-five",
+          "at": [
+            1330,
+            650
+          ],
+          "size": 110
+        }
+      ],
+      "items": [
+        {
+          "id": "low",
+          "shape": "shark-stout",
+          "fact": "tooth_low_ft",
+          "evidence": "inference",
+          "lane": [
+            110,
+            460
+          ],
+          "body": "plain"
+        },
+        {
+          "id": "high",
+          "shape": "shark-stout",
+          "fact": "tooth_high_ft",
+          "evidence": "inference",
+          "lane": [
+            480,
+            940
+          ],
+          "body": "plain",
+          "cue": "sixty-five"
+        }
+      ],
+      "cues": {
+        "biggest": {
+          "word": "biggest",
+          "nth": 1
+        },
+        "fifty": {
+          "word": "fifty",
+          "nth": 1
+        },
+        "sixty-five": {
+          "word": "sixty-five",
+          "nth": 1
+        }
+      },
+      "disclosure": "BODY SHAPES ARE INFERENCE."
+    },
+    {
+      "id": "8-04",
+      "kind": "lengths",
+      "narration": "Possible: eighty, for one rare giant. That's one enormous vertebra, one multiplication, and a lot of trust.",
+      "holdSeconds": 0.35,
+      "pxPerFt": 16,
+      "originX": 168,
+      "rulerY": 975,
+      "texts": [
+        {
+          "text": "54 FT",
+          "facts": [
+            "estimate_2025_ft"
+          ],
+          "at": [
+            1080,
+            240
+          ],
+          "size": 72,
+          "tone": "quiet"
+        },
+        {
+          "text": "POSSIBLE",
+          "facts": [],
+          "at": [
+            1490,
+            560
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "80 FT",
+          "facts": [
+            "danish_estimate_ft"
+          ],
+          "cue": "eighty",
+          "at": [
+            1490,
+            630
+          ],
+          "size": 120,
+          "tone": "accent"
+        },
+        {
+          "text": "ONE RARE GIANT",
+          "facts": [],
+          "cue": "rare",
+          "at": [
+            1490,
+            770
+          ],
+          "size": 48
+        }
+      ],
+      "items": [
+        {
+          "id": "best",
+          "shape": "shark-slim",
+          "fact": "estimate_2025_ft",
+          "evidence": "inference",
+          "lane": [
+            110,
+            430
+          ],
+          "body": "plain"
+        },
+        {
+          "id": "giant",
+          "shape": "shark-slim",
+          "fact": "danish_estimate_ft",
+          "evidence": "faint",
+          "lane": [
+            450,
+            940
+          ],
+          "body": "plain",
+          "cue": "eighty"
+        }
+      ],
+      "cues": {
+        "eighty": {
+          "word": "eighty",
+          "nth": 1
+        },
+        "rare": {
+          "word": "rare",
+          "nth": 1
+        }
+      },
+      "disclosure": "BODY SHAPES ARE INFERENCE."
+    },
+    {
+      "id": "8-05",
+      "kind": "shots",
+      "narration": "So if it comes up at dinner, say the best backbone we have points to a shark around fifty-four feet long, and there may have been bigger ones.",
+      "holdSeconds": 0.35,
+      "shots": [
+        {
+          "file": "assets/shot-ai-swim-diver.mp4",
+          "shade": "bottom",
+          "note": "ILLUSTRATION"
+        }
+      ],
+      "texts": [
+        {
+          "text": "WHOLE SHARK, FROM ITS BACKBONE",
+          "facts": [],
+          "cue": "backbone",
+          "at": [
+            640,
+            800
+          ],
+          "size": 50,
+          "tone": "quiet"
+        },
+        {
+          "text": "AROUND 54 FT",
+          "facts": [
+            "estimate_2025_ft"
+          ],
+          "cue": "around",
+          "at": [
+            640,
+            862
+          ],
+          "size": 130,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "backbone": {
+          "word": "backbone",
+          "nth": 1
+        },
+        "around": {
+          "word": "around",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "8-06",
+      "kind": "lengths",
+      "narration": "And go easy on the team from 1996. Thirty feet was their number for this one shark, and they put the biggest megalodons at more than fifty. They measured a real fossil. The trouble, most likely, was the body they borrowed.",
+      "holdSeconds": 0.35,
+      "pxPerFt": 22,
+      "originX": 168,
+      "rulerY": 975,
+      "texts": [
+        {
+          "text": "1996",
+          "facts": [
+            "year_1996"
+          ],
+          "at": [
+            890,
+            130
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "THIS SHARK: 30 FT",
+          "facts": [
+            "estimate_1996_ft"
+          ],
+          "cue": "thirty",
+          "at": [
+            890,
+            200
+          ],
+          "size": 72
+        },
+        {
+          "text": "THE BIGGEST: 50+ FT",
+          "facts": [
+            "species_1996_ft"
+          ],
+          "cue": "fifty",
+          "at": [
+            1310,
+            640
+          ],
+          "size": 64
+        },
+        {
+          "text": "LIKELY TROUBLE: A BORROWED BODY",
+          "facts": [],
+          "cue": "borrowed",
+          "at": [
+            890,
+            330
+          ],
+          "size": 66,
+          "tone": "accent"
+        }
+      ],
+      "items": [
+        {
+          "id": "one",
+          "shape": "shark-stout",
+          "fact": "estimate_1996_ft",
+          "evidence": "inference",
+          "lane": [
+            150,
+            440
+          ],
+          "body": "plain"
+        },
+        {
+          "id": "species",
+          "shape": "shark-stout",
+          "fact": "species_1996_ft",
+          "evidence": "inference",
+          "lane": [
+            455,
+            940
+          ],
+          "body": "plain",
+          "cue": "fifty"
+        },
+        {
+          "id": "diver",
+          "shape": "diver",
+          "fact": "diver_ft",
+          "offsetFt": 54,
+          "evidence": "reference",
+          "lane": [
+            785,
+            875
+          ],
+          "cue": "fifty"
+        }
+      ],
+      "cues": {
+        "thirty": {
+          "word": "thirty",
+          "nth": 1
+        },
+        "fifty": {
+          "word": "fifty",
+          "nth": 1
+        },
+        "borrowed": {
+          "word": "borrowed",
+          "nth": 1
+        }
+      },
+      "disclosure": "DIVER: 6 FT. BODY SHAPES ARE INFERENCE."
+    },
+    {
+      "id": "8-07",
+      "kind": "shots",
+      "narration": "Somewhere out there, there may be a whole one, still in the rock. Until somebody finds it, megalodon is still partly a drawing.",
+      "holdSeconds": 1.2,
+      "shots": [
+        {
+          "file": "assets/shot-ai-dusk-cliff.jpg",
+          "shade": "bottom",
+          "zoom": [
+            1,
+            1.1
+          ],
+          "focus": [
+            70,
+            60
+          ],
+          "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/shot-in-the-rock.mp4",
+          "startAt": 2,
+          "shade": "left",
+          "note": "RECONSTRUCTION",
+          "cue": "until"
+        }
+      ],
+      "texts": [
+        {
+          "text": "STILL PARTLY A DRAWING",
+          "facts": [],
+          "cue": "drawing",
+          "at": [
+            110,
+            480
+          ],
+          "size": 72,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "drawing": {
+          "word": "drawing",
+          "nth": 1
+        },
+        "until": {
+          "word": "until",
+          "nth": 1
+        }
+      }
+    },
+    {
+      "id": "8-08",
+      "kind": "shots",
+      "narration": "Next time, the blue whale. People have actually put a tape measure on those. So why is it so hard to say how big the biggest one was?",
+      "holdSeconds": 4,
+      "shots": [
+        {
+          "file": "assets/shot-whale-pass.mp4",
+          "shade": "bottom",
+          "note": "ILLUSTRATION, NOT TO SCALE"
+        },
+        {
+          "file": "assets/shot-whale-tail.mp4",
+          "cue": "so",
+          "shade": "bottom",
+          "note": "ILLUSTRATION, NOT TO SCALE"
+        }
+      ],
+      "texts": [
+        {
+          "text": "NEXT",
+          "facts": [],
+          "cue": "next",
+          "at": [
+            110,
+            740
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "THE BLUE WHALE",
+          "facts": [],
+          "cue": "blue",
+          "at": [
+            110,
+            810
+          ],
+          "size": 120,
+          "tone": "accent"
+        }
+      ],
+      "cues": {
+        "so": {
+          "word": "so",
+          "nth": 1
+        },
+        "next": {
+          "word": "next",
+          "nth": 1
+        },
+        "blue": {
+          "word": "blue",
+          "nth": 1
+        }
+      }
+    }
+  ]
+}

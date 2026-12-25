@@ -1,0 +1,125 @@
+{
+  "id": "og18",
+  "leadInSeconds": 0.4,
+  "voice": "am_michael",
+  "facts": {
+    "ship_ft": {
+      "value": 87,
+      "unit": "ft",
+      "basis": "measured",
+      "source": "OG18 outline row 3: Essex about 87 ft, primary source still to open"
+    },
+    "typical_male_ft": {
+      "value": 52,
+      "unit": "ft",
+      "basis": "measured",
+      "source": "NOAA species page, OG18 outline row 4"
+    },
+    "chase_claim_ft": {
+      "value": 85,
+      "unit": "ft",
+      "basis": "illustrative",
+      "source": "Owen Chase 1821 estimate, disputed"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scale-test",
+      "kind": "lengths",
+      "narration": "The ship was eighty-seven feet long. A typical adult male sperm whale is fifty-two. Owen Chase said this one was eighty-five.",
+      "holdSeconds": 1.5,
+      "pxPerFt": 15,
+      "originX": 160,
+      "cues": {
+        "ship": {
+          "word": "eighty-seven",
+          "nth": 1
+        },
+        "typical": {
+          "word": "fifty-two",
+          "nth": 1
+        },
+        "claim": {
+          "word": "eighty-five",
+          "nth": 1
+        },
+        "whale": {
+          "word": "whale",
+          "nth": 1
+        }
+      },
+      "texts": [
+        {
+          "text": "SHIP: 87 FT",
+          "facts": [
+            "ship_ft"
+          ],
+          "cue": "ship",
+          "at": [
+            1500,
+            220
+          ]
+        },
+        {
+          "text": "TYPICAL MALE: 52 FT",
+          "facts": [
+            "typical_male_ft"
+          ],
+          "cue": "typical",
+          "at": [
+            1000,
+            430
+          ]
+        },
+        {
+          "text": "CHASE'S CLAIM: 85 FT",
+          "facts": [
+            "chase_claim_ft"
+          ],
+          "cue": "claim",
+          "at": [
+            160,
+            912
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "ship",
+          "shape": "ship",
+          "fact": "ship_ft",
+          "evidence": "reference",
+          "lane": [
+            130,
+            360
+          ],
+          "cue": "ship"
+        },
+        {
+          "id": "typical",
+          "shape": "sperm-whale",
+          "fact": "typical_male_ft",
+          "evidence": "reference",
+          "lane": [
+            368,
+            570
+          ],
+          "cue": "whale"
+        },
+        {
+          "id": "claim",
+          "shape": "sperm-whale",
+          "fact": "chase_claim_ft",
+          "evidence": "faint",
+          "lane": [
+            580,
+            905
+          ],
+          "cue": "claim"
+        }
+      ],
+      "rulerY": 988,
+      "disclosure": "TECHNICAL TEST"
+    }
+  ]
+}

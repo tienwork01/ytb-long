@@ -1,0 +1,1226 @@
+[
+  {
+    "file": "blue-whale-back.mp4",
+    "sha256": "9f8a98c2e05c5e9e51c1c1ad5ac5dcb80c14fc3e0c6fad17264637789c47bd40",
+    "licence": "Public domain",
+    "author": "NOAA Fisheries",
+    "source": "https://videos.fisheries.noaa.gov/detail/video/1105831255001/b-roll:-whales-on-the-pacific-coast",
+    "changes": "Trimmed, enlarged to 1920x1080, sound removed, colour adjusted, captions added"
+  },
+  {
+    "file": "blue-whale-blow.mp4",
+    "sha256": "d71211e312a551a3431527de49a222d4644c062e8faecfbcba44044783ad3785",
+    "licence": "Public domain",
+    "author": "NOAA Fisheries",
+    "source": "https://videos.fisheries.noaa.gov/detail/video/1105831255001/b-roll:-whales-on-the-pacific-coast",
+    "changes": "Trimmed, enlarged to 1920x1080, sound removed, colour adjusted, captions added"
+  },
+  {
+    "file": "blue-whale-far.mp4",
+    "sha256": "57b57ce43f0cbea2a82c55c9277bae85d6ac7672e919e6d71b6c66e6c6f4771c",
+    "licence": "Public domain",
+    "author": "NOAA Fisheries",
+    "source": "https://videos.fisheries.noaa.gov/detail/video/1105831255001/b-roll:-whales-on-the-pacific-coast",
+    "changes": "Trimmed, enlarged to 1920x1080, sound removed, colour adjusted, captions added"
+  },
+  {
+    "file": "blue-whale-first.mp4",
+    "sha256": "f68da7b4dca6b43c2b624de6178d8a1c104af89fb7ed4b5ea35e1daba00e6e7c",
+    "licence": "Public domain",
+    "author": "NOAA Fisheries",
+    "source": "https://videos.fisheries.noaa.gov/detail/video/1105831255001/b-roll:-whales-on-the-pacific-coast",
+    "changes": "Trimmed, enlarged to 1920x1080, sound removed, colour adjusted, captions added"
+  },
+  {
+    "file": "blue-whale-fluke.mp4",
+    "sha256": "19e01d5c8449a5c2bb620e15d9a1c51cf777b19baa34b00c3c1f043d4470a31f",
+    "licence": "Public domain",
+    "author": "NOAA Fisheries",
+    "source": "https://videos.fisheries.noaa.gov/detail/video/1105831255001/b-roll:-whales-on-the-pacific-coast",
+    "changes": "Trimmed, enlarged to 1920x1080, sound removed, colour adjusted, captions added"
+  },
+  {
+    "file": "blue-whale-pair.mp4",
+    "sha256": "46d852ae1ebfd07bf8b8edb1a19ee4d2e239f2617e5bfb812781c95d453c3702",
+    "licence": "Public domain",
+    "author": "NOAA Fisheries",
+    "source": "https://videos.fisheries.noaa.gov/detail/video/1105831255001/b-roll:-whales-on-the-pacific-coast",
+    "changes": "Trimmed, enlarged to 1920x1080, sound removed, colour adjusted, captions added"
+  },
+  {
+    "file": "blue-whale-tail.mp4",
+    "sha256": "7d9e7081517071f051051ec20fcdbde6a0e9914081121313fe053f59e10f273f",
+    "licence": "Public domain",
+    "author": "NOAA Fisheries",
+    "source": "https://videos.fisheries.noaa.gov/detail/video/1105831255001/b-roll:-whales-on-the-pacific-coast",
+    "changes": "Trimmed, enlarged to 1920x1080, sound removed, colour adjusted, captions added"
+  },
+  {
+    "file": "body-ichthyotitan.png",
+    "sha256": "35c2edf7ea88d7d38e107eec9fbfd25355a9e118cc7ec1a60f3a96c270914e31",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Drawn in this project",
+    "changes": "Plain grey fill of the project's own outline, no skin detail shown"
+  },
+  {
+    "file": "body-shark-slim-spine.png",
+    "sha256": "067706f701f1a182d333afa2cedc997809daee4070e1ec1e4e15fb9896977397",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "body-shark-slim.png",
+    "sha256": "b5134380d93093ed24253e5c741f8eb6778814bd8592992267df8554de6c6142",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "body-shark-stout-spine.png",
+    "sha256": "7993140ebfd42dd2829c6218d727be93067f00bd543b8c9652d3d8b58ff38b69",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "body-shark-stout.png",
+    "sha256": "efd1e8f9073b515eb8580fba64df9634f859d2d664de1375a4d516052405918c",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "body-whale-side.png",
+    "sha256": "ee063cc69c6dfc8de2d54d1b7a5102045ba7a092cbfd928606409c8e154c20e2",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Rendered flat from the blue whale model built in this project"
+  },
+  {
+    "file": "body-whale-top.png",
+    "sha256": "24dd9aa6525e1845315015aa0d94f9dbd52d4754f1bcbac966e8751e0d4afbcb",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Rendered flat from the blue whale model built in this project"
+  },
+  {
+    "file": "great-white-side.mp4",
+    "sha256": "3b9123ca02ff3e8509ea02c7576eb53c168bd1e6377fc885a0229896fbe60472",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 127.35-130.25 s, sound removed, re-encoded, color adjusted, caption added"
+  },
+  {
+    "file": "lemon-close.mp4",
+    "sha256": "98af342c1de7e8b2ad1b7dccc125d6b612d389e91087be4868a93b5d613bb51b",
+    "licence": "CC BY 3.0",
+    "author": "Diver Jackie",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemon_sharks_in_the_Bahamas.webm (licence as stated on Wikimedia Commons; original Vimeo page not yet confirmed)",
+    "changes": "Trimmed to 35.2-41.0 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "lemon-divers.mp4",
+    "sha256": "3aee00d2d50028f74fb60fbef6b2758969886e3916c43d114162c16b2e407431",
+    "licence": "CC BY 3.0",
+    "author": "Diver Jackie",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemon_sharks_in_the_Bahamas.webm",
+    "changes": "Trimmed to 113.4-116.6 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "lemon-pack.mp4",
+    "sha256": "45ec9ae3b39fe711ada59af9483034c07d7c4eb827b0a133d863f228f93a9bf7",
+    "licence": "CC BY 3.0",
+    "author": "Diver Jackie",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemon_sharks_in_the_Bahamas.webm",
+    "changes": "Trimmed to 42.2-47.1 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "lemon-shark-side.mp4",
+    "sha256": "9e31b3f74e9088e15ebe605946995fa5d0528d468e4f45b3d57ed2fac8b9776f",
+    "licence": "CC BY 3.0",
+    "author": "Diver Jackie",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemon_sharks_in_the_Bahamas.webm (licence as stated on Wikimedia Commons; original Vimeo page not yet confirmed)",
+    "changes": "Trimmed to 162.3-164.8 s, sound removed, re-encoded, color adjusted, caption added"
+  },
+  {
+    "file": "shimada2026-vertebra-1.png",
+    "sha256": "a7e719787b470d0f80db5b00efd9e3e1adaf67e58d1c25e2a9649c2b703c8cfa",
+    "licence": "CC BY 4.0",
+    "author": "Kenshu Shimada, Mette Elstrup, Henrik Lauridsen, Trine Sørensen, Mikael Siversson",
+    "source": "https://doi.org/10.26879/1674, Figure 2A",
+    "changes": "Cropped to the photo, white background removed, enlarged in the video, radius line and circle added on top"
+  },
+  {
+    "file": "shot-ai-clay-pit.jpg",
+    "sha256": "dfebf58dda4d8668cabf739f197e4c212a3888612ec63a07a1ccb2eebfaeb091",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, slow zoom, captions added"
+  },
+  {
+    "file": "shot-ai-clay-tooth.jpg",
+    "sha256": "b7197a2e087a3514659a0e4a4cf53991e92214e39df3743da2dbdefdfef2c122",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, slow zoom, captions added"
+  },
+  {
+    "file": "shot-ai-dinner-plate.jpg",
+    "sha256": "8e45e5aae11d39e273db636f505690e4ff7b5dfffaad11c7f1f7b2031d46c6b4",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, slow zoom, captions added"
+  },
+  {
+    "file": "shot-ai-dusk-cliff.jpg",
+    "sha256": "756489bf419f86dc1cb3bdfd6cb88eb24fa6a8ae08ae7a102454f5392f764c85",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, slow zoom, captions added"
+  },
+  {
+    "file": "shot-ai-fossil-tray.jpg",
+    "sha256": "e9a87bb50f416dbc5c2678d150703fa57f3142ee5355756792496a4ba2a80bcf",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, slow zoom, captions added"
+  },
+  {
+    "file": "shot-ai-giant-below.jpg",
+    "sha256": "5945ee349772ef80bbfb69219f05f1832df3bc248d61f790c6bc031ed2a90d59",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, slow zoom, captions added"
+  },
+  {
+    "file": "shot-ai-giant-diver.jpg",
+    "sha256": "7ddb2f88ad6c159fab5a627e31d01ba920802ab98d3967439557864e7cfddd82",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, slow zoom, captions added"
+  },
+  {
+    "file": "shot-ai-giant-front.jpg",
+    "sha256": "cc3f4c35765acc9e2079e531b0cf6d942c1754a285c951f5af182eb8a5a1f1a8",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, slow zoom, captions added"
+  },
+  {
+    "file": "shot-ai-museum-store.jpg",
+    "sha256": "66bdf40e63585a4a47ec65d82ec60b3eaa0dc5ae99af3854507231b21c7f88af",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, slow zoom, captions added"
+  },
+  {
+    "file": "shot-ai-old-photos.jpg",
+    "sha256": "8dd9915c6ccbc5f460f8192a5c5523bd0e8d483d10ec28822177e1e8f185016c",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, slow zoom, captions added"
+  },
+  {
+    "file": "shot-ai-scan-lab.jpg",
+    "sha256": "1b178e3cb1868871b1366c5a332d8edf0e6579c56ebbb136b9de0f67cbe584d5",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, slow zoom, captions added"
+  },
+  {
+    "file": "shot-ai-shark-shadow.jpg",
+    "sha256": "74678df72859ffce54561a494511c62fdba0e9a807f09d7a89693027bb59d9b4",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, slow zoom, captions added"
+  },
+  {
+    "file": "shot-ai-swim-away.mp4",
+    "sha256": "ca245f754fc6b3395071ca58831c4c070d09527efc24641de9e35f5e2d0acead",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-ai-swim-below.mp4",
+    "sha256": "6a9ad424a6eebf235bdec20a97e90d7d875f858d101b371fd54c7795c28e0220",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-ai-swim-diver.mp4",
+    "sha256": "6cfff0245425cb682384764d2bdae8e55c8c347afefdb36f2c53240e2dc06013",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-ai-swim-emerge.mp4",
+    "sha256": "2395eaf5d4ab75f59421386940fb72c9838bbc1efdffa2d334548d05231141d0",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-ai-swim-flank.mp4",
+    "sha256": "fbc8ce6ce82da9aa48241728210dbd7d319705e5a1dadd7e7c136d1ea34bd9ce",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-ai-swim-front.mp4",
+    "sha256": "0ede56a15608e4d6c9d4111175cad0d968697453e50609791aaf25b0fb7b7db6",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-ai-swim-haze.mp4",
+    "sha256": "ccf62864d606594d75f30ab206bdfb4880e9c84760d2aad6bdc2dee1bf4d03eb",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-ai-swim-pass.mp4",
+    "sha256": "081ede15fbd2c135f414715a6556403b34da657875c2a68afaa2aad70eca8c97",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-body-fades.mp4",
+    "sha256": "93069d121807ab6f5d04438f386755046b7c252b256385b4855d91ad011e122c",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-fragments.mp4",
+    "sha256": "fee3b4b81426f07779147f841bf776a1be8df5068b5f715df7876a6ce3cfc46c",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-gill-rakers.mp4",
+    "sha256": "dcae42ec9759966cd54386a381694d74551de2567c6e6b27ff6edec6cd3b04c2",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-in-the-rock.mp4",
+    "sha256": "bb66aeae51d02a6cad1f5a7be6731d86349d73791117eea61978f3dc1245f23b",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-last-meal.mp4",
+    "sha256": "9b4361ca04be2b687b77e7bc4444f0e704920df95332fca76f4f749e2029e222",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-lone-fragment.mp4",
+    "sha256": "9d7e0ec589fd4ad3375bf19b71be9b1c1b758a269a5c105e4fb3e6a6d6fa57ed",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-lone-tooth.mp4",
+    "sha256": "a6c79c68d54290402aacad3923fbe5713ad42e77acf6b547e5f15bca27f83b79",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-lone-vertebra.mp4",
+    "sha256": "9410194da841b3dce02e8a91550936913d4ef32dff1b2eba74937239093c5a44",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-og22-aground.jpg",
+    "sha256": "e6e9e4e197fe264d168fcac3811ded0f69a22bc444d112568de68f7174a720a8",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-archive.jpg",
+    "sha256": "57dd5c3310308971296b9dfb6b9079ce4b0d2dee3c758a19c4dffbc90d445bb8",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-baleen-mouth.jpg",
+    "sha256": "9db55abb2f1d6d0c3085165d96ec9bea9acd6679a7f03e2ac58488a35d9d35fc",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-baleen.mp4",
+    "sha256": "52de8e43e8c013d8325aacb5b77dd9d250ed0eaf05a5e37d89b34cccc34866fc",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-og22-beach.jpg",
+    "sha256": "c33da7d47e6b46f4f355ad11399a74a3750f73c37880a65cf6f4a28b2421e951",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-bigger.jpg",
+    "sha256": "9e564550a4e2dd10d6e442fb17b3436ff0de750cd1d84b68baccf10e25037592",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-biplanes.jpg",
+    "sha256": "3e4e569d256ee4beffa3035378f9604cadc1e00c2f3e5ec9f57af37936fb00cc",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-bone-person.jpg",
+    "sha256": "224ca0c2afbb062956e2e155b243dd7950d2c19653e295ad81258f0bb108e42c",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-bone-table.jpg",
+    "sha256": "d901fb66eb6b90979da68eb6cd919b422236867d2946f4c7415f250e704f8d24",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-calendar.jpg",
+    "sha256": "15b856b08f4679200134944b079d71b1d2ec076e93b2d580460d80313d1915bd",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-calf.jpg",
+    "sha256": "62ec74be624dc2e78d48bb718f492c586a2112d620783b5acbd2408a7726497a",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-cars.jpg",
+    "sha256": "de69ffe00e80b6701d70880849bf2534a19f13423c3bc6d03d08f1e849b4809c",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-crane.jpg",
+    "sha256": "cdff5eb491c892ccf2a84c3d04f897a202e90157c7bc221dc11beeb2bc0afb67",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-dive.mp4",
+    "sha256": "aac5de8b4b77424b7e5c570d7bcd89d5cd13e84caac8f47315513bba9110da48",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-og22-diver.jpg",
+    "sha256": "2a4b4dd71f39849f0a63be8979d7e311e42b59969a6f48e7aa4bd46c6acb2f96",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-factory-ship.jpg",
+    "sha256": "d1501c3be579b95b36504f9a6525b28c34298ff7f1a9a2bf32dbfc9165a593d4",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-georgia.jpg",
+    "sha256": "143909f1b53f44164f560dfd476a49cf58d92eb041b66302ea07e436eeff942c",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-gulp.mp4",
+    "sha256": "62b6d384db1b1e823859731280c8dc95b0635639f1353103b0d506b5ac5482ce",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-og22-harbor.jpg",
+    "sha256": "d9ada3ec96266adcc8436eaa2fff07ee652a94742cfa1735f875a70b3ca16fee",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-head-on.jpg",
+    "sha256": "38cab602eb8ddda732f333fc77b59edaac878cf734f5904853631f1f2c18d8b1",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-heart.jpg",
+    "sha256": "3efcc9020ea8eb7884633a69d761a8a9efafd19f9aac09a880ec73abb2dbf763",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-horse.jpg",
+    "sha256": "f95aaaea1c0a010c14c554ce4dc940ade076872fe572ad243d6da3446fc96f10",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-ichthyotitan.jpg",
+    "sha256": "463d1b919377c412b5e944714da8f1e2d6238f4ee9127083bef3c75bb44cbdbb",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-krill-dense.mp4",
+    "sha256": "b28440ae33d676b19c3676ca51f45f1bb5bed7f34d550e447cd096111afb0be8",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-og22-krill-thin.mp4",
+    "sha256": "3027af1fe034fba049c98adddec39105ce3f76b0cb6fee154ae51e9739e8425f",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-og22-late-summer.jpg",
+    "sha256": "e8f1466f56400cd94b0eaaa6fa0db44779df0656d04f38266e4aec161a8ae2ce",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-ledgers.jpg",
+    "sha256": "9ff3a31cec68bcf9dbee7a9ffd813921fdbedfd5752340be903a14048238e0f1",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-long-whale.jpg",
+    "sha256": "b2faf3bc9f26953877846299ea1c2dc52356baf0b39925100845be45c158dbc4",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-mask.jpg",
+    "sha256": "97dba184e0626753b6c7083c1169b9a7497dfc7b3aed499ed429e03f08de8da4",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-near-miss.jpg",
+    "sha256": "a1828db467bf03f2ed91d69304335487def032e76f10557f75a98eb8d3959550",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-perucetus.jpg",
+    "sha256": "563eb9c3080596f743eaf0c16f65692b545d0d4f3e7c5396b55587ee35f2f928",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-radio.jpg",
+    "sha256": "bae5fdc23e47170b0e2d75a9dd3cd60c324a99b429adb75e4f535a27ef3f46b1",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-reel.jpg",
+    "sha256": "776cc5c80515a9776c0dd92d88dadf0ee6e2013a2db9dc49f3d96301e6e2dfd2",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-scale.jpg",
+    "sha256": "499b4bb4f0cfbc58aa0a28fed16be5a89ba7ba1c934a6c4ed7decc14caf74f07",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-season-long.jpg",
+    "sha256": "b2f6362ec01fca0e73d8cc0d79da6c73d2adc88491d56203f3b5fccbd7a0724f",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Drawn in this project",
+    "changes": "Concept drawing of one year, not measured data"
+  },
+  {
+    "file": "shot-og22-season.jpg",
+    "sha256": "b3b916c4fd2818d25517aab2c426133a9a2ec8d2fa4f7d5a74205ad1875bc738",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Drawn in this project",
+    "changes": "Concept drawing of one year, not measured data"
+  },
+  {
+    "file": "shot-og22-seasons.jpg",
+    "sha256": "9a86a0326bd2b49c00069da8cb8ab5e42522dbb771b9258b341ecd93630ef19d",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-slack.jpg",
+    "sha256": "6b6e89818caa042727d1ddecd95c78f8a912cd24c2a7d42129a617d62a1d310e",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-slipway.jpg",
+    "sha256": "b32a937249a9535010a17b4b3f33f1905332cf2c992f041c66d20edeaf73589b",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-sperm-ship.jpg",
+    "sha256": "7597b06208bf15b12e4fec94093cb07a15592bcb53c44ab668e838d8f21544ce",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-stairs.jpg",
+    "sha256": "c33b7c68ebdf5ce49a906e311afeb326c07faaa7dac5e735ac860d4c1f3d45aa",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-study.jpg",
+    "sha256": "d396f92f864a485700559452023ac1998df798744bb13e0dc2357c8cd17b3037",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-sunlit.mp4",
+    "sha256": "7dca26d8e58ff17948045813d2009783e92f8454accabf3c88c41ed5afb4f0ca",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-og22-survey.jpg",
+    "sha256": "c6bccc90eaf13b712b4b692332e0fc018fea6ea09110f5aa1b97ef2fa82e8cd8",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-swarm.jpg",
+    "sha256": "9a7ae6156add8b07a81d287c168c22d3b90f8085ad3765d2da6eff5a961b5eb6",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-tag.mp4",
+    "sha256": "15bd61c0dfbc64356362c918e1d93b9b539ebcb77abe4c89c89982ad8596117c",
+    "licence": "Own work",
+    "author": "Studio, generated with Gemini",
+    "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  {
+    "file": "shot-og22-tail-up.jpg",
+    "sha256": "970f4b94b54e20a424c41d8f36d0370079acaa5e9544af878655c5d845f24865",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-tape-head.jpg",
+    "sha256": "e5a572b235d7c3b039dc297bcf3badf0e3f1b52eb35d2069b4836ab85b506cf5",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "none"
+  },
+  {
+    "file": "shot-og22-tape-long.jpg",
+    "sha256": "408516be4bc056b3845f1f8fbfbbec70ca77b5d15d3612ca7669470a4bcc7462",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "none"
+  },
+  {
+    "file": "shot-og22-tape-short.jpg",
+    "sha256": "f25c93cdec011af853fce2e8f554c29a6fec874bac61d618a0184eb8fbc9e075",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "none"
+  },
+  {
+    "file": "shot-og22-tape-tail.jpg",
+    "sha256": "ecdd9982e6c066396786cad040f18e61f109beb295053ce0b866fb1718383ce6",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "none"
+  },
+  {
+    "file": "shot-og22-tape.jpg",
+    "sha256": "a244e88e5aadf0e2386b3602554e7fa9506fe8a092c0f24b896853ce4bf83f6d",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-taut.jpg",
+    "sha256": "259d0f29bfc319975af4d55d18fe85ca25b30d667b78500b477e1bb72af1adc5",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-three-quarter.jpg",
+    "sha256": "fa4bd3a58d2b331b9a2084789783120aef6c407c5c046ea87a400067ecf43a4a",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-tug.jpg",
+    "sha256": "4cb62755d490fee49c79db66d7a73119a56776b0e3ab33b08fb165c38ce573d3",
+    "licence": "Own work",
+    "author": "Studio, generated with the Codex image tool",
+    "source": "Generated on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-og22-wire.jpg",
+    "sha256": "ccb9d59ba66c7593282baac3229c8b7ecab9ff175e015d2be99f77af8361383c",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Drawn in this project",
+    "changes": "Wire drawing over the project's own whale outline, not output of any study"
+  },
+  {
+    "file": "shot-og22-wreck.jpg",
+    "sha256": "ff4875e4cfd8363df70457536bd2be2701666ab36b50d7f2feb484baf4278b9b",
+    "licence": "Own work",
+    "author": "Studio, generated with ChatGPT",
+    "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+    "changes": "Enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "shot-rare-giant.mp4",
+    "sha256": "c698f8f9168a35be5aadef24b867165236044862e4a0fffcb3d4fd01f82f3e80",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-slim-swim.mp4",
+    "sha256": "36940430ef78a616f33ba8c60f06f10e9d243b14b02988efa110dcfaa6f3fb14",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-spine-reveal.mp4",
+    "sha256": "58d671131d66aae1ac16323fbfcdd489243bf792fe5a66eea519a68238acb36c",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-stout-to-slim.mp4",
+    "sha256": "740757ad930bd4a19ef18a6c3d53d2fa3c780b6c04f694e58cba0074c96fc59e",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-teeth.mp4",
+    "sha256": "eec5f2e3493e22048295bac8b42d78ecb98c7688f7d28f56cbc7c545cd909c7b",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-vertebra-pair.mp4",
+    "sha256": "915424d8b26212100a8ff064a6e9d9c22fd3e26ccf9f02eccad277c2d4658e15",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-whale-pass.mp4",
+    "sha256": "22d2e77219c5cc9a9d9ad9ff78e3b994f756d619b5fd652c71ad7dc0ca2b4c9b",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-whale-tail.mp4",
+    "sha256": "0f5f6d8f591f3340c476d51c1fd7a09f958a2360e641712166e876301e77b43e",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-xray-close.mp4",
+    "sha256": "f0b4a7f2619ca77a31ea7751f5771a2bfcd42e771ebdb699c64d3ad49954c41d",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "shot-xray-swim.mp4",
+    "sha256": "995f5638057f60ba5038b575cb3f1f6ca1b6a273d913ac6e34b865de079546fd",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "still-baleen-edge.jpg",
+    "sha256": "b9e6619a70de87e941ff3e8ab1ca0d56e4e6cf320d40ff5bbf4531b1cc467b6f",
+    "licence": "CC0",
+    "author": "Nitahieb",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_whale_baleen.JPG",
+    "changes": "Cropped to the dark plate, slow zoom, captions added"
+  },
+  {
+    "file": "still-baleen.jpg",
+    "sha256": "e03d70367ce5ba352485c251ed2bce16bf9f816d57919288a51e39f30d2181ee",
+    "licence": "CC0",
+    "author": "Nitahieb",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_whale_baleen.JPG",
+    "changes": "Cropped to the dark plate, slow zoom, captions added"
+  },
+  {
+    "file": "still-brussels.jpg",
+    "sha256": "3c6f28406065331c07634ef4cabc3d04481cbff5c518a52d5928aeb1045cb167",
+    "licence": "CC0 1.0",
+    "author": "Benoît Prieur",
+    "source": "https://commons.wikimedia.org/wiki/File:Vue_de_la_salle_des_dinosaures,_musée_des_sciences_naturelles_de_Belgique.jpg",
+    "changes": "Resized, cropped by the frame, slow zoom, colour adjusted, captions added"
+  },
+  {
+    "file": "still-cretoxyrhina.jpg",
+    "sha256": "093f079cf4dc38aba31bccb435df4d72176fb31e5f655d34df4a05f5efd5b31e",
+    "licence": "CC BY 4.0",
+    "author": "Neil Pezzoni",
+    "source": "https://commons.wikimedia.org/wiki/File:Cretoxyrhina_FHSM_VP-2187.jpg",
+    "changes": "Resized, cropped by the frame, slow zoom, colour adjusted, captions added"
+  },
+  {
+    "file": "still-danish-fossil.jpg",
+    "sha256": "51e2754db859cd781a0c05e797cba006511d5041a07f2c502ff74c31f780de12",
+    "licence": "CC BY 4.0",
+    "author": "Shimada et al. 2026",
+    "source": "https://doi.org/10.26879/1674, Figure 2A",
+    "changes": "Cropped to the photo, white background removed, enlarged, placed on a dark background, slow zoom, captions added"
+  },
+  {
+    "file": "still-drone.jpg",
+    "sha256": "6606bf5daa6129c427f90a5349d9e983539287a8ecb8c5e9c54e08b101262bd1",
+    "licence": "CC BY 4.0",
+    "author": "Rex et al. 2023",
+    "source": "https://commons.wikimedia.org/wiki/File:Figure_S2_Rex_et_al_White_Shark_drone.png",
+    "changes": "Resized, cropped by the frame, slow zoom, colour adjusted, captions added"
+  },
+  {
+    "file": "still-harmer-bone.jpg",
+    "sha256": "603e303d48467a91a4183a17293902782d38fc7fb62432fb6300d2e825606dba",
+    "licence": "Public domain in the U.S. (published 1923)",
+    "author": "Sidney F. Harmer, Proceedings of the Zoological Society of London",
+    "source": "https://archive.org/details/biostor-107230",
+    "changes": "Cropped from the scanned page, slow zoom, captions added"
+  },
+  {
+    "file": "still-harmer-date.jpg",
+    "sha256": "5d7f9ef10aa5edcf9287c3c86fa4ac196d577b0a0b842bad28d8ef77c3b521b2",
+    "licence": "Public domain in the U.S. (published 1923)",
+    "author": "Sidney F. Harmer, Proceedings of the Zoological Society of London",
+    "source": "https://archive.org/details/biostor-107230",
+    "changes": "Cropped from the scanned page, slow zoom, captions added"
+  },
+  {
+    "file": "still-harmer-table.jpg",
+    "sha256": "eea369bb8630beda8e3a3c3b579926565c2e538bed2a5ccd61aa086dbe41f3ae",
+    "licence": "Public domain in the U.S. (published 1923)",
+    "author": "Sidney F. Harmer, Proceedings of the Zoological Society of London",
+    "source": "https://archive.org/details/biostor-107230",
+    "changes": "Cropped from the scanned page, slow zoom, captions added"
+  },
+  {
+    "file": "still-harmer-title.jpg",
+    "sha256": "c189ddcc2e648e1ce98f7410cc363160bbc0848930447e891bc390495b4396b4",
+    "licence": "Public domain in the U.S. (published 1923)",
+    "author": "Sidney F. Harmer, Proceedings of the Zoological Society of London",
+    "source": "https://archive.org/details/biostor-107230",
+    "changes": "Cropped from the scanned page, slow zoom, captions added"
+  },
+  {
+    "file": "still-hope.jpg",
+    "sha256": "ebc9d55a2a3d173744c54f82e0d2e4c3757238dbba08c167ad1141bee17d3466",
+    "licence": "CC0",
+    "author": "Andy Li",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_whale_skeleton_at_the_Central_Hall_of_the_Natural_History_Museum_2026-09-03_(1).jpg",
+    "changes": "Cropped, resized, slow zoom, captions added"
+  },
+  {
+    "file": "still-hunters.jpg",
+    "sha256": "84baf17bfea6c17fe259f754166e09d00a93111e86cbf9fbef110a2fe7380587",
+    "licence": "CC BY 2.0",
+    "author": "Virginia State Parks staff",
+    "source": "https://commons.wikimedia.org/wiki/File:WE_Fossil_hunting_(9777111662).jpg",
+    "changes": "Resized, cropped by the frame, slow zoom, colour adjusted, captions added"
+  },
+  {
+    "file": "still-ichthyotitan.jpg",
+    "sha256": "44b4113540b9db7668c17a1dc4ec70701c3e6854139518a0dcdaf4b3c6ed0118",
+    "licence": "CC BY 4.0",
+    "author": "Lomax et al. 2024",
+    "source": "https://doi.org/10.1371/journal.pone.0300289",
+    "changes": "Panel A cropped and placed on a dark frame, slow zoom, captions added"
+  },
+  {
+    "file": "still-jaw-1909.jpg",
+    "sha256": "9f9fd8995637c16f044695a8f32d6032c1b8c23eb9ea693a1bde5179b296df4b",
+    "licence": "No known copyright restrictions; US publication of 1909",
+    "author": "American Museum of Natural History",
+    "source": "https://commons.wikimedia.org/wiki/File:The_American_Museum_journal_(c1900-(1918))_(18133399986).jpg",
+    "changes": "Resized, cropped by the frame, slow zoom, colour adjusted, captions added"
+  },
+  {
+    "file": "still-lunge-1.jpg",
+    "sha256": "318ecc88242520c68b5473019b5af0d4ddd6dc6d3991ef6e885660f963a3f039",
+    "licence": "CC BY 4.0",
+    "author": "Torres et al. 2020",
+    "source": "https://doi.org/10.7717/peerj.8906",
+    "changes": "Panels of Figure 2 cropped and enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "still-lunge-2.jpg",
+    "sha256": "5c7d10a12016da595280a5dc39d77ab830fb361dc5e5b44da9cf0296ea1cc35a",
+    "licence": "CC BY 4.0",
+    "author": "Torres et al. 2020",
+    "source": "https://doi.org/10.7717/peerj.8906",
+    "changes": "Panels of Figure 2 cropped and enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "still-lunge-3.jpg",
+    "sha256": "d7237c11f0ad4cf1e05e9aeb41dcfb217c40046e47f01773a215b52e01752cb8",
+    "licence": "CC BY 4.0",
+    "author": "Torres et al. 2020",
+    "source": "https://doi.org/10.7717/peerj.8906",
+    "changes": "Panels of Figure 2 cropped and enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "still-lunge-4.jpg",
+    "sha256": "67a0f9f320ec77d44878f73c500043d411c08eb8024a582e7f3c8b22c89a9fcc",
+    "licence": "CC BY 4.0",
+    "author": "Torres et al. 2020",
+    "source": "https://doi.org/10.7717/peerj.8906",
+    "changes": "Panels of Figure 2 cropped and enlarged, slow zoom, captions added"
+  },
+  {
+    "file": "still-vertebrae.jpg",
+    "sha256": "0deaba4e2607d27d77c6ffd5ac3cb29fab8424a5fe9863eceb2a3d4ff10321aa",
+    "licence": "CC BY 4.0",
+    "author": "Jürgen Kriwet, Heike Mewis, Oliver Hampe",
+    "source": "https://commons.wikimedia.org/wiki/File:Carcharomodus_escheri_MNU_071-20_trunk_vertebrae.jpg",
+    "changes": "Resized, cropped by the frame, slow zoom, colour adjusted, captions added"
+  },
+  {
+    "file": "still-whale-air.jpg",
+    "sha256": "a0581b08cbd391c21f9ae126f991dce7d2cb645f272ae2910aaa1e438a26b69f",
+    "licence": "Public domain",
+    "author": "Jess Morten/NOAA",
+    "source": "https://commons.wikimedia.org/wiki/File:CINMS_-_BlueWhales_(30550423643).jpg",
+    "changes": "Cropped, slow zoom, captions added"
+  },
+  {
+    "file": "still-whales-air.jpg",
+    "sha256": "4faf5fda93bf051ff5d0e479994b18f1900aa26c9a3e93af484c5b2dd9075a25",
+    "licence": "Public domain",
+    "author": "Jess Morten/NOAA",
+    "source": "https://commons.wikimedia.org/wiki/File:CINMS_-_BlueWhales_(30550423643).jpg",
+    "changes": "Cropped, slow zoom, captions added"
+  },
+  {
+    "file": "white-aerial.mp4",
+    "sha256": "5f09670a59fa5be9642b43a777af256bd73da4c4b5cfae4aa1250929165f1e93",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett (drone: Tak Tang)",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 37.4-44.9 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-approach.mp4",
+    "sha256": "b8e5b3097b4027c0271ba77eac3a8814a6850270dbd617734abe2e81bf19af3f",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 98.2-107.8 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-bait.mp4",
+    "sha256": "dca135b905b7108758d2531a743f8cf95ebea3f9a1436ba8b3de9214c4d4f5cb",
+    "licence": "CC BY 3.0",
+    "author": "Gremly Media",
+    "source": "https://commons.wikimedia.org/wiki/File:Playing_with_a_great_white_shark.webm",
+    "changes": "Trimmed to 68.5-70.1 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-below.mp4",
+    "sha256": "9a70ac5ec11a47026de170d3567e5479dd5e918427b64533965b388d5749e568",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 135.9-139.5 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-boat.mp4",
+    "sha256": "952163c6045ebdda9937c4e18292999943bdd9097f6bf75836494fd4f01fbb30",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett (drone: Tak Tang)",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 29.5-35.5 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-chase.mp4",
+    "sha256": "c3678b6577ab897525eca018e48d8d0af3eb338b9a02baf0e4c5171cd5d929ab",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett (drone: Tak Tang)",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 55.65-60.55 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-cruise.mp4",
+    "sha256": "856389434741da347e4fce781f38c5303421758b748b96ba4cae04ecc19dbbe4",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 125.6-129.6 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-dive.mp4",
+    "sha256": "b2ee295f355ac19f5035d4e6be8922d7de73406942a72bfb971ada28ad35d18d",
+    "licence": "CC BY 3.0",
+    "author": "Gremly Media",
+    "source": "https://commons.wikimedia.org/wiki/File:Playing_with_a_great_white_shark.webm",
+    "changes": "Trimmed to 71.7-76.3 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-diver.mp4",
+    "sha256": "73dfdeda9ac840562865fa6a4ef380c9f5600a25cdbce07e2fb38ce394885f41",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 89.2-94.6 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-face.mp4",
+    "sha256": "67fbc8c6b3cd6d5bf3c69447bff193f1631da6430455ab11aff3804a5f9a2241",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 161.2-165.1 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-far.mp4",
+    "sha256": "e9cb557f8570110ba786f2e4178c9462897faf00ce71d8626b34a18284121424",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 185-189.8 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-jaws.mp4",
+    "sha256": "0c64e2107f1c0f61402309bd5f994a120803c4b581afaadb9708ad4c0ae50ec3",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 262.2-264.8 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-pair.mp4",
+    "sha256": "32efa48de746d8b121cf485371aa082f008068a45092362b3d42946c09ba174f",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 265.3-268.8 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-plunge.mp4",
+    "sha256": "25caa78720ec4b9c96a4ad718cf8525e763d9842ef494bc40945712397ea9853",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 197.2-201.5 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-rise.mp4",
+    "sha256": "7f1a80054b5795165d0d85bd821898a728046aafd17942a3808d906f82538519",
+    "licence": "CC BY 3.0",
+    "author": "Michael Pritchett",
+    "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm",
+    "changes": "Trimmed to 169.2-172.3 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-surface.mp4",
+    "sha256": "bcd4a1dd2eba7626a25e2f0515c309879f99e687034fb98a8d087edcb8967f99",
+    "licence": "CC BY 3.0",
+    "author": "Gremly Media",
+    "source": "https://commons.wikimedia.org/wiki/File:Playing_with_a_great_white_shark.webm",
+    "changes": "Trimmed to 60.8-65.8 s, sound removed, re-encoded, colour adjusted, captions added"
+  },
+  {
+    "file": "white-turnaway.mp4",
+    "sha256": "900a43c140f59a81e4ac87af61bd3a971fadc04cb4b44295d0ff5eda00279f9d",
+    "licence": "CC BY 3.0",
+    "author": "Gremly Media",
+    "source": "https://commons.wikimedia.org/wiki/File:Playing_with_a_great_white_shark.webm",
+    "changes": "Trimmed to 35.5-40.7 s, sound removed, re-encoded, colour adjusted, captions added"
+  }
+]

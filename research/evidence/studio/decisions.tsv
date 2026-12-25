@@ -1,0 +1,12 @@
+ts	phase	decision	why	evidence	result
+2026-12-22	verify	Codex writes the verifier from CONTRACT.md only	author of the renderer must not grade it	studio/verify/BRIEF.md	6 rounds, 27 tests pass
+2026-12-22	verify	Seed defects into real renders	green unit tests had missed a crash on real video	studio/pipeline/red_test.py	first run 5 of 9 escaped
+2026-12-22	verify	Absent text, item or narration is FAIL, not INCONCLUSIVE	four seeded defects were hidden by INCONCLUSIVE	research/evidence/studio/red_test.txt	8 of 9 caught, 1 known gap
+2026-12-22	render	Fix long static stretch in 8-02 with a new beat	a busier background would only satisfy the meter	research/evidence/studio/og16_verify.txt	picture.freeze passes
+2026-12-23	look	Stop polishing the home-made 3D shark	three blind rounds call it plastic	research/reports/08_xuong_video_co_kiem_chung.md	needs real footage, user decision
+2026-12-23	code	Keep print in studio/pipeline/render.py	command-line progress output	studio/pipeline/render.py	accepted
+2026-12-24	look	Replace repeated 3D shark shots with real footage and the real fossil	two reviews said FIX FIRST	research/evidence/studio/og16_blind_score_cut2.md	blind score 5.0 to 6.1
+2026-12-24	tools	Compare local 3D with ChatGPT and Gemini on one still	user asked; neither plan offered video	HANDOFF.md section 3	ChatGPT 8.8x, Gemini 3.4x, target 9x
+2026-12-24	look	Use three labelled ChatGPT stills at the question, the 80 ft claim and the answer	no lifelike megalodon in cut 2; user approved	research/evidence/studio/og16_blind_score_cut3.md	blind score 5.6 to 6.4
+2026-12-24	look	Merge 8 Gemini clips, 6 more ChatGPT stills and two re-rendered 3D shots into cut 4	user asked to finish episode 1	research/evidence/studio/og16_blind_score_cut4.md	blind score 5.6 to 6.6 (Claude), 7.0 to 7.3 (Codex)
+2026-12-25	look	Build OG22 from licensed footage, paintings, charts and 7 Gemini clips; fix specs after each blind review	user asked for episode 2 using lessons from episode 1	research/evidence/studio/og22_blind_score.md	cut 1 to cut 3: 6.5, 7.0, 7.5 (Claude); 6.0, 6.5 (Codex, cuts 2 and 3); cut 4 7.5 Claude, 6.0 Codex

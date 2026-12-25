@@ -1,0 +1,153 @@
+[
+  {
+    "name": "a1-limit",
+    "plate": "whale-alone",
+    "words": [
+      {
+        "text": "THE LIMIT?",
+        "accent": false
+      }
+    ],
+    "place": {
+      "left": 90,
+      "bottom": 60
+    },
+    "size": 300,
+    "outline": {
+      "scale": 1.42,
+      "shift": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "a2-150ft",
+    "plate": "whale-alone",
+    "words": [
+      {
+        "text": "150 FT?",
+        "accent": false
+      }
+    ],
+    "place": {
+      "left": 90,
+      "bottom": 60
+    },
+    "size": 330,
+    "outline": {
+      "scale": 1.42,
+      "shift": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "b1-too-big",
+    "plate": "mouth-agape",
+    "words": [
+      {
+        "text": "TOO",
+        "accent": false
+      },
+      {
+        "text": "BIG?",
+        "accent": true
+      }
+    ],
+    "place": {
+      "left": 80,
+      "bottom": 60
+    },
+    "size": 330,
+    "outline": null
+  },
+  {
+    "name": "b2-limit",
+    "plate": "mouth-agape",
+    "words": [
+      {
+        "text": "THE",
+        "accent": false
+      },
+      {
+        "text": "LIMIT?",
+        "accent": true
+      }
+    ],
+    "place": {
+      "left": 80,
+      "bottom": 60
+    },
+    "size": 320,
+    "outline": null
+  },
+  {
+    "name": "c-105ft",
+    "plate": "whale-on-crane",
+    "words": [
+      {
+        "text": "105 FT?",
+        "accent": false
+      }
+    ],
+    "place": {
+      "left": 75,
+      "top": 70
+    },
+    "size": 350,
+    "outline": null
+  },
+  {
+    "name": "d1-105ft-art",
+    "plate": "crane-art-v1",
+    "words": [
+      {
+        "text": "105 FT?",
+        "accent": false
+      }
+    ],
+    "place": {
+      "left": 70,
+      "top": 60
+    },
+    "size": 330,
+    "outline": null,
+    "generated": true
+  },
+  {
+    "name": "d3-105ft-art",
+    "plate": "crane-art-v3",
+    "words": [
+      {
+        "text": "105 FT?",
+        "accent": false
+      }
+    ],
+    "place": {
+      "left": 70,
+      "top": 70
+    },
+    "size": 400,
+    "outline": null,
+    "generated": true
+  },
+  {
+    "name": "d4-105ft-art",
+    "plate": "crane-art-v4",
+    "words": [
+      {
+        "text": "105 FT?",
+        "accent": false
+      }
+    ],
+    "place": {
+      "left": 70,
+      "top": 70
+    },
+    "size": 400,
+    "outline": null,
+    "generated": true
+  }
+]

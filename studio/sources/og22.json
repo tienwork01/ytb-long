@@ -1,0 +1,666 @@
+{
+ "origins": {
+  "noaa": {
+   "folder": "../research/sources/og22/media",
+   "licence": "Public domain",
+   "author": "NOAA Fisheries",
+   "source": "https://videos.fisheries.noaa.gov/detail/video/1105831255001/b-roll:-whales-on-the-pacific-coast",
+   "changes": "Trimmed, enlarged to 1920x1080, sound removed, colour adjusted, captions added"
+  },
+  "aerial": {
+   "folder": "../research/sources/og22/media",
+   "licence": "Public domain",
+   "author": "Jess Morten/NOAA",
+   "source": "https://commons.wikimedia.org/wiki/File:CINMS_-_BlueWhales_(30550423643).jpg",
+   "changes": "Cropped, slow zoom, captions added"
+  },
+  "hope": {
+   "folder": "../research/sources/og22/media",
+   "licence": "CC0",
+   "author": "Andy Li",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_whale_skeleton_at_the_Central_Hall_of_the_Natural_History_Museum_2026-09-03_(1).jpg",
+   "changes": "Cropped, resized, slow zoom, captions added"
+  },
+  "baleen": {
+   "folder": "../research/sources/og22/media",
+   "licence": "CC0",
+   "author": "Nitahieb",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_whale_baleen.JPG",
+   "changes": "Cropped to the dark plate, slow zoom, captions added"
+  },
+  "jaw": {
+   "folder": "../research/sources/og22/media",
+   "licence": "CC BY 4.0",
+   "author": "Lomax et al. 2024",
+   "source": "https://doi.org/10.1371/journal.pone.0300289",
+   "changes": "Panel A cropped and placed on a dark frame, slow zoom, captions added"
+  },
+  "lunge": {
+   "folder": "../research/sources/og22/media",
+   "licence": "CC BY 4.0",
+   "author": "Torres et al. 2020",
+   "source": "https://doi.org/10.7717/peerj.8906",
+   "changes": "Panels of Figure 2 cropped and enlarged, slow zoom, captions added"
+  },
+  "harmer": {
+   "folder": "../research/sources/og22/media/harmer-pages",
+   "licence": "Public domain in the U.S. (published 1923)",
+   "author": "Sidney F. Harmer, Proceedings of the Zoological Society of London",
+   "source": "https://archive.org/details/biostor-107230",
+   "changes": "Cropped from the scanned page, slow zoom, captions added"
+  },
+  "gemini": {
+   "folder": "../research/sources/og22/generated",
+   "licence": "Own work",
+   "author": "Studio, generated with Gemini",
+   "source": "Generated in Gemini on 2026-12-24 from a prompt written for this project",
+   "changes": "Enlarged to 1920x1080, 30 frames per second, sound removed, captions added, Gemini mark kept"
+  },
+  "chatgpt": {
+   "folder": "../research/sources/og22/generated",
+   "licence": "Own work",
+   "author": "Studio, generated with ChatGPT",
+   "source": "Generated in ChatGPT on 2026-12-24 from a prompt written for this project",
+   "changes": "Enlarged, slow zoom, captions added"
+  },
+  "codex": {
+   "folder": "../research/sources/og22/generated/extra",
+   "licence": "Own work",
+   "author": "Studio, generated with the Codex image tool",
+   "source": "Generated on 2026-12-24 from a prompt written for this project",
+   "changes": "Enlarged, slow zoom, captions added"
+  }
+ },
+ "files": [
+  {
+   "file": "blue-whale-first.mp4",
+   "from": "noaa-pacific-whales.mp4",
+   "origin": "noaa",
+   "make": "video",
+   "start": 254.3,
+   "seconds": 7,
+   "crop": [
+    0,
+    120,
+    860,
+    484
+   ]
+  },
+  {
+   "file": "blue-whale-blow.mp4",
+   "from": "noaa-pacific-whales.mp4",
+   "origin": "noaa",
+   "make": "video",
+   "start": 265.7,
+   "seconds": 6.4,
+   "crop": [
+    40,
+    90,
+    860,
+    484
+   ]
+  },
+  {
+   "file": "blue-whale-back.mp4",
+   "from": "noaa-pacific-whales.mp4",
+   "origin": "noaa",
+   "make": "video",
+   "start": 276.2,
+   "seconds": 8.4,
+   "crop": [
+    0,
+    150,
+    860,
+    484
+   ]
+  },
+  {
+   "file": "blue-whale-pair.mp4",
+   "from": "noaa-pacific-whales.mp4",
+   "origin": "noaa",
+   "make": "video",
+   "start": 288.2,
+   "seconds": 8.3,
+   "crop": [
+    0,
+    40,
+    1174,
+    660
+   ]
+  },
+  {
+   "file": "blue-whale-fluke.mp4",
+   "from": "noaa-pacific-whales.mp4",
+   "origin": "noaa",
+   "make": "video",
+   "start": 291.6,
+   "seconds": 7.9,
+   "crop": [
+    0,
+    90,
+    860,
+    484
+   ]
+  },
+  {
+   "file": "blue-whale-tail.mp4",
+   "from": "noaa-pacific-whales.mp4",
+   "origin": "noaa",
+   "make": "video",
+   "start": 309.9,
+   "seconds": 5.6,
+   "crop": [
+    270,
+    90,
+    640,
+    360
+   ]
+  },
+  {
+   "file": "shot-og22-gulp.mp4",
+   "from": "v1-gulp-c.mp4",
+   "origin": "gemini",
+   "make": "video",
+   "start": 0,
+   "seconds": 10
+  },
+  {
+   "file": "shot-og22-baleen.mp4",
+   "from": "v2-baleen-c.mp4",
+   "origin": "gemini",
+   "make": "video",
+   "start": 0,
+   "seconds": 10
+  },
+  {
+   "file": "shot-og22-dive.mp4",
+   "from": "v3-dive.mp4",
+   "origin": "gemini",
+   "make": "video",
+   "start": 0,
+   "seconds": 10
+  },
+  {
+   "file": "shot-og22-tag.mp4",
+   "from": "v4-tag.mp4",
+   "origin": "gemini",
+   "make": "video",
+   "start": 0,
+   "seconds": 10
+  },
+  {
+   "file": "shot-og22-krill-dense.mp4",
+   "from": "v5-krill-dense.mp4",
+   "origin": "gemini",
+   "make": "video",
+   "start": 0,
+   "seconds": 10
+  },
+  {
+   "file": "shot-og22-krill-thin.mp4",
+   "from": "v6-krill-thin.mp4",
+   "origin": "gemini",
+   "make": "video",
+   "start": 0,
+   "seconds": 10
+  },
+  {
+   "file": "shot-og22-sunlit.mp4",
+   "from": "v8-sunlit.mp4",
+   "origin": "gemini",
+   "make": "video",
+   "start": 0,
+   "seconds": 10
+  },
+  {
+   "file": "still-whale-air.jpg",
+   "from": "cinms-blue-whale.jpg",
+   "origin": "aerial",
+   "make": "still",
+   "crop": [
+    1350,
+    1700,
+    2400,
+    1350
+   ]
+  },
+  {
+   "file": "still-whales-air.jpg",
+   "from": "cinms-blue-whale.jpg",
+   "origin": "aerial",
+   "make": "still",
+   "crop": [
+    700,
+    700,
+    4000,
+    2250
+   ]
+  },
+  {
+   "file": "still-hope.jpg",
+   "from": "hope-skeleton.jpg",
+   "origin": "hope",
+   "make": "still"
+  },
+  {
+   "file": "still-baleen.jpg",
+   "from": "baleen-plate.jpg",
+   "origin": "baleen",
+   "make": "still",
+   "crop": [
+    1700,
+    915,
+    2280,
+    1100
+   ]
+  },
+  {
+   "file": "still-baleen-edge.jpg",
+   "from": "baleen-plate.jpg",
+   "origin": "baleen",
+   "make": "still",
+   "crop": [
+    2900,
+    930,
+    1080,
+    608
+   ]
+  },
+  {
+   "file": "still-lunge-1.jpg",
+   "from": "torres-2020-fig2.png",
+   "origin": "lunge",
+   "make": "still",
+   "crop": [
+    1470,
+    1290,
+    708,
+    398
+   ]
+  },
+  {
+   "file": "still-lunge-2.jpg",
+   "from": "torres-2020-fig2.png",
+   "origin": "lunge",
+   "make": "still",
+   "crop": [
+    150,
+    1826,
+    700,
+    394
+   ]
+  },
+  {
+   "file": "still-lunge-3.jpg",
+   "from": "torres-2020-fig2.png",
+   "origin": "lunge",
+   "make": "still",
+   "crop": [
+    1025,
+    2905,
+    768,
+    432
+   ]
+  },
+  {
+   "file": "still-ichthyotitan.jpg",
+   "from": "ichthyotitan-holotype.png",
+   "origin": "jaw",
+   "make": "canvas",
+   "crop": [
+    0,
+    0,
+    2107,
+    470
+   ],
+   "place": [
+    60,
+    230,
+    1800
+   ]
+  },
+  {
+   "file": "shot-og22-crane.jpg",
+   "from": "p1-crane-dusk.png",
+   "origin": "chatgpt",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-wreck.jpg",
+   "from": "p2-dawn-mass.png",
+   "origin": "chatgpt",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-tape.jpg",
+   "from": "p3-tape.png",
+   "origin": "chatgpt",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-cars.jpg",
+   "from": "p4-three-cars.png",
+   "origin": "chatgpt",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-taut.jpg",
+   "from": "p5a-cable-taut.png",
+   "origin": "chatgpt",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-slack.jpg",
+   "from": "p5b-cable-slack.png",
+   "origin": "chatgpt",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-beach.jpg",
+   "from": "p6a-beach.png",
+   "origin": "chatgpt",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-mask.jpg",
+   "from": "p6b-gas-mask.png",
+   "origin": "chatgpt",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-georgia.jpg",
+   "from": "p7-south-georgia.png",
+   "origin": "chatgpt",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-harbor.jpg",
+   "from": "p9-harbor-above.png",
+   "origin": "chatgpt",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-seasons.jpg",
+   "from": "p10-krill-seasons.png",
+   "origin": "chatgpt",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-near-miss.jpg",
+   "from": "g2-near-miss.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-tug.jpg",
+   "from": "g3-tug.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-bone-table.jpg",
+   "from": "e3-bone-table.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-calendar.jpg",
+   "from": "e4-calendar.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-factory-ship.jpg",
+   "from": "e5-factory-ship.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-survey.jpg",
+   "from": "e6-krill-map.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-sperm-ship.jpg",
+   "from": "e7-sperm-ship.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-ichthyotitan.jpg",
+   "from": "e8-ichthyotitan.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-perucetus.jpg",
+   "from": "e9-perucetus.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-late-summer.jpg",
+   "from": "e10-late-summer.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "still-lunge-4.jpg",
+   "from": "torres-2020-fig2.png",
+   "origin": "lunge",
+   "make": "canvas",
+   "crop": [
+    1876,
+    2932,
+    440,
+    387
+   ],
+   "place": [
+    693,
+    0,
+    1227
+   ]
+  },
+  {
+   "file": "still-harmer-title.jpg",
+   "from": "page-1.png",
+   "origin": "harmer",
+   "make": "canvas",
+   "crop": [
+    600,
+    430,
+    1582,
+    612
+   ],
+   "place": [
+    160,
+    140,
+    1500
+   ]
+  },
+  {
+   "file": "still-harmer-bone.jpg",
+   "from": "page-2.png",
+   "origin": "harmer",
+   "make": "canvas",
+   "crop": [
+    433,
+    1222,
+    1400,
+    690
+   ],
+   "place": [
+    260,
+    150,
+    1400
+   ]
+  },
+  {
+   "file": "still-harmer-table.jpg",
+   "from": "page-4.png",
+   "origin": "harmer",
+   "make": "canvas",
+   "crop": [
+    364,
+    492,
+    1527,
+    480
+   ],
+   "place": [
+    160,
+    170,
+    1560
+   ]
+  },
+  {
+   "file": "still-harmer-date.jpg",
+   "from": "page-1.png",
+   "origin": "harmer",
+   "make": "canvas",
+   "crop": [
+    600,
+    1066,
+    1582,
+    600
+   ],
+   "place": [
+    160,
+    140,
+    1500
+   ]
+  },
+  {
+   "file": "shot-og22-diver.jpg",
+   "from": "f1-diver.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-heart.jpg",
+   "from": "f2-heart.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-scale.jpg",
+   "from": "f3-scale.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-head-on.jpg",
+   "from": "f4-head-on.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-calf.jpg",
+   "from": "f5-calf.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-radio.jpg",
+   "from": "f6-radio.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-archive.jpg",
+   "from": "f7-archive.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-stairs.jpg",
+   "from": "f8-stairs.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-horse.jpg",
+   "from": "f9-horse.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-ledgers.jpg",
+   "from": "f10-ledgers.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-bigger.jpg",
+   "from": "f11-bigger.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-swarm.jpg",
+   "from": "f12-swarm.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-tail-up.jpg",
+   "from": "f13-tail.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-aground.jpg",
+   "from": "g1-aground.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-reel.jpg",
+   "from": "g4-tape.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-slipway.jpg",
+   "from": "g5-slipway.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-study.jpg",
+   "from": "g6-study.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-bone-person.jpg",
+   "from": "g7-bone-person.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-baleen-mouth.jpg",
+   "from": "g8-baleen-mouth.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-three-quarter.jpg",
+   "from": "g9-three-quarter.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-long-whale.jpg",
+   "from": "g10-long-whale.png",
+   "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-biplanes.jpg",
+   "from": "e2-tug.png",
+   "origin": "codex",
+   "make": "still"
+  }
+ ]
+}

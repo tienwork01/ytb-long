@@ -1,0 +1,204 @@
+{
+  "origins": {
+    "great-white-cage-pritchett.webm": {
+      "licence": "CC BY 3.0",
+      "author": "Michael Pritchett",
+      "source": "https://commons.wikimedia.org/wiki/File:Cage_diving_with_great_white_sharks.webm"
+    },
+    "great-white-gremly.webm": {
+      "licence": "CC BY 3.0",
+      "author": "Gremly Media",
+      "source": "https://commons.wikimedia.org/wiki/File:Playing_with_a_great_white_shark.webm"
+    },
+    "lemon-bahamas-jackie.webm": {
+      "licence": "CC BY 3.0",
+      "author": "Diver Jackie",
+      "source": "https://commons.wikimedia.org/wiki/File:Lemon_sharks_in_the_Bahamas.webm"
+    },
+    "brussels-hall.jpg": {
+      "licence": "CC0 1.0",
+      "author": "Benoît Prieur",
+      "source": "https://commons.wikimedia.org/wiki/File:Vue_de_la_salle_des_dinosaures,_musée_des_sciences_naturelles_de_Belgique.jpg"
+    },
+    "cretoxyrhina-skeleton.jpg": {
+      "licence": "CC BY 4.0",
+      "author": "Neil Pezzoni",
+      "source": "https://commons.wikimedia.org/wiki/File:Cretoxyrhina_FHSM_VP-2187.jpg"
+    },
+    "jaw-1909.jpg": {
+      "licence": "No known copyright restrictions; US publication of 1909",
+      "author": "American Museum of Natural History",
+      "source": "https://commons.wikimedia.org/wiki/File:The_American_Museum_journal_(c1900-(1918))_(18133399986).jpg"
+    },
+    "fossil-hunters.jpg": {
+      "licence": "CC BY 2.0",
+      "author": "Virginia State Parks staff",
+      "source": "https://commons.wikimedia.org/wiki/File:WE_Fossil_hunting_(9777111662).jpg"
+    },
+    "carcharomodus-vertebrae.jpg": {
+      "licence": "CC BY 4.0",
+      "author": "Jürgen Kriwet, Heike Mewis, Oliver Hampe",
+      "source": "https://commons.wikimedia.org/wiki/File:Carcharomodus_escheri_MNU_071-20_trunk_vertebrae.jpg"
+    },
+    "great-white-drone-rex2023.png": {
+      "licence": "CC BY 4.0",
+      "author": "Rex et al. 2023",
+      "source": "https://commons.wikimedia.org/wiki/File:Figure_S2_Rex_et_al_White_Shark_drone.png"
+    }
+  },
+  "cuts": [
+    {
+      "file": "white-approach.mp4",
+      "from": "great-white-cage-pritchett.webm",
+      "start": 98.2,
+      "seconds": 9.6
+    },
+    {
+      "file": "white-aerial.mp4",
+      "from": "great-white-cage-pritchett.webm",
+      "start": 37.4,
+      "seconds": 7.5,
+      "credit": {
+        "author": "Michael Pritchett (drone: Tak Tang)"
+      }
+    },
+    {
+      "file": "white-cruise.mp4",
+      "from": "great-white-cage-pritchett.webm",
+      "start": 125.6,
+      "seconds": 4
+    },
+    {
+      "file": "white-far.mp4",
+      "from": "great-white-cage-pritchett.webm",
+      "start": 185,
+      "seconds": 4.8
+    },
+    {
+      "file": "white-chase.mp4",
+      "from": "great-white-cage-pritchett.webm",
+      "start": 55.65,
+      "seconds": 4.9,
+      "credit": {
+        "author": "Michael Pritchett (drone: Tak Tang)"
+      }
+    },
+    {
+      "file": "white-boat.mp4",
+      "from": "great-white-cage-pritchett.webm",
+      "start": 29.5,
+      "seconds": 6,
+      "credit": {
+        "author": "Michael Pritchett (drone: Tak Tang)"
+      }
+    },
+    {
+      "file": "white-below.mp4",
+      "from": "great-white-cage-pritchett.webm",
+      "start": 135.9,
+      "seconds": 3.6
+    },
+    {
+      "file": "white-surface.mp4",
+      "from": "great-white-gremly.webm",
+      "start": 60.8,
+      "seconds": 5
+    },
+    {
+      "file": "white-dive.mp4",
+      "from": "great-white-gremly.webm",
+      "start": 71.7,
+      "seconds": 4.6
+    },
+    {
+      "file": "white-turnaway.mp4",
+      "from": "great-white-gremly.webm",
+      "start": 35.5,
+      "seconds": 5.2
+    },
+    {
+      "file": "white-bait.mp4",
+      "from": "great-white-gremly.webm",
+      "start": 68.5,
+      "seconds": 1.6
+    },
+    {
+      "file": "lemon-close.mp4",
+      "from": "lemon-bahamas-jackie.webm",
+      "start": 35.2,
+      "seconds": 5.8
+    },
+    {
+      "file": "still-brussels.jpg",
+      "from": "brussels-hall.jpg"
+    },
+    {
+      "file": "still-cretoxyrhina.jpg",
+      "from": "cretoxyrhina-skeleton.jpg"
+    },
+    {
+      "file": "still-jaw-1909.jpg",
+      "from": "jaw-1909.jpg"
+    },
+    {
+      "file": "still-hunters.jpg",
+      "from": "fossil-hunters.jpg"
+    },
+    {
+      "file": "still-vertebrae.jpg",
+      "from": "carcharomodus-vertebrae.jpg"
+    },
+    {
+      "file": "still-drone.jpg",
+      "from": "great-white-drone-rex2023.png"
+    },
+    {
+      "file": "white-diver.mp4",
+      "from": "great-white-cage-pritchett.webm",
+      "start": 89.2,
+      "seconds": 5.4
+    },
+    {
+      "file": "white-face.mp4",
+      "from": "great-white-cage-pritchett.webm",
+      "start": 161.2,
+      "seconds": 3.9
+    },
+    {
+      "file": "white-rise.mp4",
+      "from": "great-white-cage-pritchett.webm",
+      "start": 169.2,
+      "seconds": 3.1
+    },
+    {
+      "file": "white-jaws.mp4",
+      "from": "great-white-cage-pritchett.webm",
+      "start": 262.2,
+      "seconds": 2.6
+    },
+    {
+      "file": "white-pair.mp4",
+      "from": "great-white-cage-pritchett.webm",
+      "start": 265.3,
+      "seconds": 3.5
+    },
+    {
+      "file": "white-plunge.mp4",
+      "from": "great-white-cage-pritchett.webm",
+      "start": 197.2,
+      "seconds": 4.3
+    },
+    {
+      "file": "lemon-pack.mp4",
+      "from": "lemon-bahamas-jackie.webm",
+      "start": 42.2,
+      "seconds": 4.9
+    },
+    {
+      "file": "lemon-divers.mp4",
+      "from": "lemon-bahamas-jackie.webm",
+      "start": 113.4,
+      "seconds": 3.2
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+CAUGHT	scale off by 3 percent	exit=1	scale.shark, scale.spine, scale.diver, scale.diver.origin, lane.diver, scale.shark.settled, scale.spine.settled, scale.diver.settled	62s
+CAUGHT	guess drawn as solid	exit=1	scale.shark, scale.shark.origin, scale.diver, scale.diver.origin, lane.diver, style.shark, style.shark.dashes, scale.shark.settled, scale.diver.settled, sync.shark	107s
+CAUGHT	picture 0.6 s behind voice	exit=1	text.0.height, text.0.contrast, text.0.read, text.1.height, text.1.contrast, text.1.read, text.2.height, text.2.contrast, text.2.read, text.0.cue, text.0.opaque, text.1.cue, text.1.opaque, text.2.cue, text.2.opaque, scale.spine.settled, scale.diver.settled, sync.shark, sync.spine, sync.diver	84s
+CAUGHT	text on top of the spine	exit=1	text.0.height, text.0.contrast, text.0.read, text.0.cue, text.0.opaque	118s
+CAUGHT	no narration	exit=1	audio.narration, audio.loudness	79s
+CAUGHT	ending cut by 0.5 s	exit=1	container.frame_count	111s
+CAUGHT	radius off by 3 percent	exit=1	safe_margin, radius, radius.dashes, radius.line, radius.complete	328s
+CAUGHT	label missing	exit=1	text.0.height, text.0.contrast, text.0.read, text.0.cue, text.0.opaque	89s
+CAUGHT	footage credit missing	exit=1	clip.0.credit.read	103s
+CAUGHT	wrong number on screen	exit=1	text.0.read	62s
+CAUGHT	wrong number in small print	exit=1	text.disclosure.read	64s
+CAUGHT	wrong footage	exit=1	shot.0.match, shot.0.cue	114s
+CAUGHT	shot credit missing	exit=1	shot.1.credit.read	100s
+CAUGHT	reconstruction not labelled	exit=1	shot.0.note.read	70s
+CAUGHT	graph line off by 6 percent	exit=1	graph.line.slope, graph.line.end	58s
+
+[exited with code 0]

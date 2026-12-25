@@ -1,0 +1,63 @@
+PASS data.words: measured='the ship was eighty-seven feet long a typical adult male sperm whale is fifty-two owen chase said this one was eighty-five' expected='the ship was eighty-seven feet long a typical adult male sperm whale is fifty-two owen chase said this one was eighty-five' tolerance=0
+PASS data.text.0: measured=[87.0] expected=[87.0] tolerance=0
+PASS data.text.1: measured=[52.0] expected=[52.0] tolerance=0
+PASS data.text.2: measured=[85.0] expected=[85.0] tolerance=0
+PASS data.fact.ship_ft: measured=['OG18 outline row 3: Essex about 87 ft, primary source still to open', 'measured'] expected='source and valid basis' tolerance=0
+PASS data.fact.typical_male_ft: measured=['NOAA species page, OG18 outline row 4', 'measured'] expected='source and valid basis' tolerance=0
+PASS data.fact.chase_claim_ft: measured=['Owen Chase 1821 estimate, disputed', 'illustrative'] expected='source and valid basis' tolerance=0
+PASS data.fresh.scale-test: measured={'scene': True, 'facts': True, 'words': True, 'mp4_newer': True} expected='matching scene, facts and words; MP4 at least as new as props' tolerance=0
+PASS audio.wav: measured=[24000, 1] expected=[24000, 1] tolerance=0
+PASS audio.loudness: measured=-14.791418114261814 expected='-18 to -14 LUFS' tolerance=0
+PASS audio.true_peak: measured=np.float64(-2.263551307046501) expected='<= -1 dBTP' tolerance=0
+PASS audio.hold: measured=-240.0 expected='< -45 dBFS' tolerance=0
+PASS audio.narration: measured=-18.41453384386622 expected='> -45 dBFS' tolerance=0
+PASS container.resolution: measured=[1920, 1080] expected=[1920, 1080] tolerance=0
+PASS container.fps: measured=30.0 expected=30 tolerance=0
+PASS container.video_codec: measured=['h264', 'yuv420p'] expected=['h264', 'yuv420p'] tolerance=0
+PASS container.audio_codec: measured=['aac', 48000] expected=['aac', 48000] tolerance=0
+PASS container.frame_count: measured=334 expected=334 tolerance=1
+PASS picture.content: measured=[] expected=[] tolerance=0
+PASS picture.jump: measured=[] expected=[] tolerance=0
+PASS picture.freeze: measured=2.7333333333333334 expected='<= 3.0 s' tolerance=0.03333333333333333
+PASS container.decode: measured=334 expected='>= 1 complete frame' tolerance=0
+PASS safe_margin: measured=0 expected=0 tolerance=0
+PASS text.0.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.0.contrast: measured=7.3651059334995805 expected='>= 4.5:1' tolerance=0
+PASS text.0.overlap: measured=0 expected=0 tolerance=0
+PASS text.1.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.1.contrast: measured=8.201021069188823 expected='>= 4.5:1' tolerance=0
+PASS text.1.overlap: measured=0 expected=0 tolerance=0
+PASS text.2.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.2.contrast: measured=7.502320027366041 expected='>= 4.5:1' tolerance=0
+PASS text.2.overlap: measured=0 expected=0 tolerance=0
+PASS text.0.read: measured='SHIP: 87 FT' expected='SHIP: 87 FT' tolerance=0
+PASS text.1.read: measured='TYPICAL MALE: 52 FT' expected='TYPICAL MALE: 52 FT' tolerance=0
+PASS text.2.read: measured="CHASE'S CLAIM: 85 FT" expected="CHASE'S CLAIM: 85 FT" tolerance=0
+PASS text.disclosure.read: measured='TECHNICAL TEST' expected='TECHNICAL TEST' tolerance='digits exact; letters <= 5% edits'
+PASS text.0.cue: measured=1.4 expected=1.3375 tolerance=[-0.1, 0.25]
+PASS text.0.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS text.1.cue: measured=5.466666666666667 expected=5.3875 tolerance=[-0.1, 0.25]
+PASS text.1.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS text.2.cue: measured=8.3 expected=8.2125 tolerance=[-0.1, 0.25]
+PASS text.2.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS scale.ship: measured=1303 expected=1305.0 tolerance=19.575
+PASS scale.ship.origin: measured=161 expected=160.0 tolerance=19.575
+PASS lane.ship: measured=[134, 356] expected=[130, 360] tolerance=0
+PASS scale.typical: measured=780 expected=780.0 tolerance=11.7
+PASS scale.typical.origin: measured=160 expected=160.0 tolerance=11.7
+PASS lane.typical: measured=[371, 567] expected=[368, 570] tolerance=0
+PASS scale.claim: measured=1275 expected=1275.0 tolerance=19.125
+PASS scale.claim.origin: measured=160 expected=160.0 tolerance=19.125
+PASS lane.claim: measured=[582, 905] expected=[580, 905] tolerance=0
+PASS style.ship: measured=0.5164 expected='filled' tolerance='fill fraction 0.35/0.20'
+PASS style.typical: measured=0.5614 expected='filled' tolerance='fill fraction 0.35/0.20'
+PASS style.claim: measured=0.0209 expected='outline' tolerance='fill fraction 0.35/0.20'
+PASS style.claim.dashes: measured=95 expected='>= 6 strokes' tolerance=0
+PASS style.faint_dimness: measured=0.543520031020031 expected='<0.65' tolerance=0
+PASS scale.ship.settled: measured=1303 expected=1305.0 tolerance=19.575
+PASS scale.typical.settled: measured=780 expected=780.0 tolerance=11.7
+PASS scale.claim.settled: measured=1275 expected=1275.0 tolerance=19.125
+PASS sync.ship: measured=1.3666666666666667 expected=1.3375 tolerance=[-0.1, 0.25]
+PASS sync.typical: measured=4.866666666666666 expected=4.8500000000000005 tolerance=[-0.1, 0.25]
+PASS sync.claim: measured=8.233333333333333 expected=8.2125 tolerance=[-0.1, 0.25]
+PASS rights.shimada2026-vertebra-1.png: measured={'entries': 1, 'sha256': 'a7e719787b470d0f80db5b00efd9e3e1adaf67e58d1c25e2a9649c2b703c8cfa'} expected='one complete entry with matching sha256' tolerance=0

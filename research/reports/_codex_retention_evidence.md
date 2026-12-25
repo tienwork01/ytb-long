@@ -1,0 +1,54 @@
+# Bằng chứng cho phim tài liệu YouTube về động vật biển khổng lồ
+
+**Phạm vi:** Tôi không tìm thấy nghiên cứu trực tiếp kiểm nghiệm phim tài liệu YouTube dài **10–40 phút**, về **động vật biển khổng lồ**, với **khán giả Mỹ**. Vì vậy, các kết quả dưới đây là bằng chứng gần nhất; cấu trúc tập phim ở cuối là đề xuất để thử nghiệm, không phải công thức đã được chứng minh.
+
+## 1. YouTube chính thức nói gì?
+
+- **Giữ chân người xem:** Báo cáo *Audience retention* cho thấy đoạn giữ người xem ổn định, đoạn được xem lại và đoạn bị bỏ qua hoặc thoát. Có thể so với video cùng độ dài và các video gần đây của kênh. Một điểm tăng vọt cũng có thể là dấu hiệu người xem **chưa hiểu** và phải xem lại. Chỉ số *intro* là tỷ lệ còn xem sau **30 giây**; YouTube khuyên kiểm tra xem mở đầu có đáp ứng kỳ vọng do tiêu đề và ảnh bìa tạo ra không. [YouTube Help – Audience retention](https://support.google.com/youtube/answer/9314415?hl=en)
+
+- **CTR và lời hứa của tiêu đề:** YouTube nói CTR từ lượt hiển thị của **một nửa số kênh và video** nằm trong khoảng **2–10%**. Đây không phải chuẩn riêng cho phim tài liệu: CTR thay đổi theo nguồn truy cập, đối tượng và mức độ mở rộng phân phối. YouTube cũng cảnh báo tiêu đề hoặc ảnh bìa gây tò mò nhưng không được video đáp ứng có thể cho CTR cao mà thời lượng xem trung bình thấp. [YouTube Help – CTR FAQs](https://support.google.com/youtube/answer/7628154?hl=en)
+
+- **Test & Compare:** Trong Studio, nhà sáng tạo đủ điều kiện có thể thử đồng thời tối đa **ba** tiêu đề, ảnh bìa hoặc tổ hợp của chúng. YouTube chọn phương án có **thời gian xem cao nhất**, không đơn thuần là CTR cao nhất; phép thử có thể kéo dài tới hai tuần. [YouTube Help – A/B test](https://support.google.com/youtube/answer/16391400?hl=en)
+
+- **Sự hài lòng:** YouTube mô tả hệ thống đề xuất dùng nhiều tín hiệu, gồm nhấp, thời gian xem, khảo sát mức hài lòng, chia sẻ, thích và không thích. Họ không công bố một công thức cố định. Điều này củng cố việc đánh giá *lời hứa có được thực hiện hay không* sau cú nhấp. [YouTube Blog – Recommendation system](https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/)
+
+- **Xem trên TV:** YouTube gọi TV là bề mặt tăng trưởng nhanh nhất của mình và đang phát triển ảnh bìa độ phân giải cao cùng cách khám phá nội dung trên màn hình lớn. **Suy luận thiết kế:** với phim thiên nhiên, hãy kiểm tra ảnh bìa và chữ trên màn hình ở kích thước TV thực tế; nguồn này không chứng minh TV làm video dài giữ chân tốt hơn. [YouTube Blog – TV features](https://blog.youtube/news-and-events/new-features-to-help-creators/)
+
+- **Quảng cáo giữa video:** Video bật kiếm tiền dài **từ 8 phút** có thể đặt *mid-roll*. YouTube nói điểm ngắt tự nhiên như khoảng dừng âm thanh hoặc chuyển cảnh có khả năng phát quảng cáo cao hơn; vị trí đặt không bảo đảm quảng cáo sẽ xuất hiện. Mốc 8 phút là điều kiện quảng cáo, **không phải** độ dài tối ưu của tập phim. [YouTube Help – Mid-rolls](https://support.google.com/youtube/answer/6175006?hl=en-on)
+
+- **Chương và âm thanh nhiều ngôn ngữ:** Chương giúp điều hướng, xem lại; chương thủ công bắt đầu tại **00:00**, có ít nhất **ba** mốc và mỗi chương dài tối thiểu **10 giây**. YouTube cho phép thêm bản âm thanh theo ngôn ngữ và theo dõi thời gian xem theo ngôn ngữ; họ báo cáo hơn **25%** thời gian xem của nhóm nhà sáng tạo dùng tính năng này đến từ lượt xem bằng ngôn ngữ không phải ngôn ngữ gốc. Đó là số liệu về *tầm với*, không phải bằng chứng tăng giữ chân khán giả Mỹ. [YouTube Help – Chapters](https://support.google.com/youtube/answer/9884579?roistat_visit=2540962), [YouTube Help – Multi-language audio](https://support.google.com/youtube/answer/13338784?hl=en-GB)
+
+## 2. Nghiên cứu độc lập
+
+- **Khoảng trống tò mò cần vừa đủ thông tin.** Một phân tích gộp **8.977 thử nghiệm tiêu đề bài báo** nhận thấy tiêu đề quá mơ hồ có thể hưởng lợi khi cụ thể hơn, còn tiêu đề quá đầy đủ có thể hưởng lợi khi bớt tiết lộ. Đây là bằng chứng về **bài báo**, chưa phải thử nghiệm tiêu đề YouTube. Với tập phim này, “Cá voi xanh ăn đủ bằng cách nào?” là một *giả thuyết tiêu đề* cụ thể hơn “Bí mật đại dương khiến bạn kinh ngạc”. [Scientific Reports – Headline concreteness](https://www.nature.com/articles/s41598-024-81575-9.pdf)
+
+- **Kể chuyện có triển vọng, nhưng không luôn thắng thuyết minh.** Nghiên cứu **781 người trưởng thành Mỹ** xem một trong bốn phim khoa học ngắn thấy mức nhập tâm vào câu chuyện liên hệ tích cực với nhớ kiến thức và hứng thú; nghiên cứu này **không so sánh trực tiếp** cùng một phim ở hai cách kể. Thí nghiệm riêng về axit hóa đại dương với **183 người** so sánh video có hình ảnh và nội dung tương đương: lối kể chuyện và lối thuyết minh cho kết quả nâng nhận thức, động lực **tương đương**, dù có vài dấu hiệu kể chuyện giúp động lực. [*Science Communication* – Science film](https://journals.sagepub.com/doi/full/10.1177/10755470241269885), [*Aquatic Conservation* – Ocean videos](https://onlinelibrary.wiley.com/doi/abs/10.1002/aqc.3484)
+
+- **Không có một độ dài thắng tuyệt đối.** Phân tích dữ liệu Studio của **210 video khoa học** từ một kênh của American Chemical Society thấy video dài hơn được xem nhiều **phút** hơn nhưng thường có **tỷ lệ hoàn thành** và lượt xem thấp hơn. Đây là tương quan của một kênh, không phải thử nghiệm nhân quả hay kết luận riêng cho phim 10–40 phút. [*PLOS ONE* – Science videos](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0267697)
+
+- **Ảnh bìa:** Nghiên cứu quan sát **471 video Hàn Quốc**, thuộc nhiều thể loại, liên hệ độ tương phản và độ bão hòa cao hơn với hiệu suất lượt xem ban đầu tốt hơn; mật độ chữ cao liên hệ với hiệu suất thấp hơn. Nghiên cứu dùng **lượt xem trên số người đăng ký làm chỉ số thay thế**, không đo CTR thật, và không chứng minh thêm mặt người sẽ giúp ảnh cá voi cho khán giả Mỹ. Hướng thực dụng là thử ảnh có **một con vật dễ nhận ra, tỷ lệ kích thước rõ, ít chữ**, rồi kiểm tra bằng A/B của YouTube. [Nghiên cứu ảnh bìa, PDF](https://koreascience.kr/article/JAKO202628532418276.pdf), [YouTube Help – A/B test](https://support.google.com/youtube/answer/16391400?hl=en)
+
+## 3. Kinh nghiệm nhà sáng tạo — **ý kiến thực hành**
+
+- **Kurzgesagt** nói họ xây kịch bản từ nghiên cứu và chuyên gia, sau đó sửa nhiều bản nháp để cân bằng sự kiện với câu chuyện cuốn hút. Đây là mô tả quy trình của họ, không phải phép thử giữ chân. [Kurzgesagt – Quy trình](https://kurzgesagt.org/what-we-do?visit=videos)
+- **Derek Muller (Veritasium)** nói mục tiêu của tiêu đề và ảnh bìa là giúp người xem hiểu video thực sự nói về gì; ông cũng liên hệ thành công một video với cả tỷ lệ nhấp lẫn việc người xem ở lại. Đây là tự đánh giá của nhà sáng tạo. [Phỏng vấn Derek Muller](https://www.wired.com/video/watch/autocomplete-interviews-veritasiums-derek-muller-answers-the-webs-most-searched-questions)
+- **Joe Hanson (Be Smart)** khuyên dẫn người xem đi qua quá trình đặt câu hỏi và khám phá, kể cả khi người dẫn đã biết đáp án. Đây là lời khuyên nghề nghiệp, phù hợp với một cuộc điều tra về cá voi nhưng chưa được kiểm nghiệm cho tập phim đề xuất. [YouTube Blog – Joe Hanson](https://blog.youtube/creator-and-artist-stories/creator-voices-joe-hanson/)
+
+## 4. Đề cương tập *Ocean Giants* dài 16 phút
+
+**Câu hỏi trung tâm:** “Một con cá voi xanh khổng lồ kiếm đủ thức ăn bằng cách nào?” Đây là **giả thuyết biên tập**: câu hỏi nêu rõ đối tượng và điều khán giả sẽ được giải đáp, theo bằng chứng về độ cụ thể của tiêu đề. [Nghiên cứu tiêu đề](https://www.nature.com/articles/s41598-024-81575-9.pdf)
+
+| Thời điểm | Nội dung và căn cứ |
+|---|---|
+| **00:00–00:30** | Cho thấy ngay cá voi và đàn mồi, nêu câu hỏi về cách kiếm đủ thức ăn. **Giả thuyết dựng phim**; đo tỷ lệ còn xem ở giây 30 và đối chiếu lời hứa trên ảnh bìa. [YouTube Help – Intro](https://support.google.com/youtube/answer/9314415?hl=en) |
+| **00:30–02:30** | Thiết lập quy mô và khó khăn tìm thức ăn bằng hình ảnh, số liệu có nguồn; giới thiệu một cuộc theo dõi hoặc nhóm nghiên cứu làm tuyến truyện. **Giả thuyết** dựa trên liên hệ giữa nhập tâm và hứng thú trong phim khoa học. [Nghiên cứu phim khoa học](https://journals.sagepub.com/doi/full/10.1177/10755470241269885) |
+| **02:30–06:00** | Lần theo dấu vết: cá voi tìm đàn mồi ở đâu, nhà khoa học biết điều đó bằng cách nào. Xen giải thích ngắn đúng lúc câu hỏi phát sinh. **Giả thuyết** từ kinh nghiệm Joe Hanson; không giả định kể chuyện luôn hiệu quả hơn thuyết minh. [Joe Hanson](https://blog.youtube/creator-and-artist-stories/creator-voices-joe-hanson/), [thí nghiệm về đại dương](https://onlinelibrary.wiley.com/doi/abs/10.1002/aqc.3484) |
+| **06:00–10:00** | Cho thấy hành động kiếm ăn và giải đáp phần đầu của câu hỏi; mở câu hỏi tiếp theo về chi phí năng lượng. Sau một kết luận cảnh rõ ràng, **có thể thử** điểm ngắt quảng cáo tự nhiên nếu video bật kiếm tiền. [YouTube Help – Retention](https://support.google.com/youtube/answer/9314415?hl=en), [Mid-rolls](https://support.google.com/youtube/answer/6175006?hl=en-on) |
+| **10:00–14:30** | Kiểm chứng lời giải bằng quan sát và giới hạn của bằng chứng; giữ hình con vật, bản đồ và nhãn chữ dễ đọc trên TV. **Giả thuyết trình bày** từ định hướng màn hình lớn của YouTube. [YouTube Blog – TV](https://blog.youtube/news-and-events/new-features-to-help-creators/) |
+| **14:30–16:00** | Trả lời trọn câu hỏi, nêu điều còn chưa biết; thêm chương cho người muốn xem lại từng phần. Sau đăng, xem các điểm thoát và xem lại để quyết định lần dựng tiếp theo. [YouTube Help – Chapters](https://support.google.com/youtube/answer/9884579?roistat_visit=2540962), [Retention](https://support.google.com/youtube/answer/9314415?hl=en) |
+
+## 5. Những khẳng định **chưa xác minh được**
+
+Tôi không tìm được bằng chứng trong các nguồn đã mở cho các quy tắc: “cứ **3–5 giây** phải đổi cảnh”, “**70% ở giây 30** là chuẩn YouTube”, “phim **20 phút** luôn được thuật toán ưu tiên”, “cứ mỗi **8 phút** phải chèn quảng cáo”, “thêm chương chắc chắn tăng giữ chân”, hoặc “ảnh bìa có mặt người chắc chắn thắng ảnh động vật”. Các nguồn chính thức chỉ đưa ra **cách đo, điều kiện tính năng và phép thử**, còn nghiên cứu về độ dài và ảnh bìa có giới hạn nêu trên. [YouTube Help – Retention](https://support.google.com/youtube/answer/9314415?hl=en), [Mid-rolls](https://support.google.com/youtube/answer/6175006?hl=en-on), [nghiên cứu độ dài](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0267697), [nghiên cứu ảnh bìa](https://koreascience.kr/article/JAKO202628532418276.pdf)
+
+**Tình trạng truy cập:** Tôi mở được các trang hoặc PDF dẫn trong bài. Bản HTML của nghiên cứu [*Scientific Reports*](https://www.nature.com/articles/s41598-024-81575-9) không mở được qua công cụ; tôi đã dùng [PDF của chính nhà xuất bản](https://www.nature.com/articles/s41598-024-81575-9.pdf).

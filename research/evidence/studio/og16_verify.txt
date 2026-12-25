@@ -1,0 +1,360 @@
+PASS data.words: measured='it was thirty-six feet the whole shark was supposed to be thirty feet long and its backbone came out at thirty-six' expected='it was thirty-six feet the whole shark was supposed to be thirty feet long and its backbone came out at thirty-six' tolerance=0
+PASS data.text.0: measured=[36.0] expected=[36.0] tolerance=0
+PASS data.text.1: measured=[1996.0, 30.0] expected=[30.0, 1996.0] tolerance=0
+PASS data.text.2: measured=[6.0] expected=[6.0] tolerance=0
+PASS data.fact.spine_ft: measured=['S4: column rebuilt on a computer, 11.1 m', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_1996_ft: measured=['S5 via S1: 9.2 m total length', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.year_1996: measured=['S5: publication year', 'measured'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_2025_ft: measured=['S1: 16.4 m total length', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_2024_ft: measured=['Script v2 lock table: lower of the two main reconstructions', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.danish_estimate_ft: measured=['S1: 24.3 m, one rare individual', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.width_ratio: measured=['S1 and S2: 23 cm / 15.5 cm', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.radius_mm: measured=['S2: Vertebra I radius', 'measured'] expected='source and valid basis' tolerance=0
+PASS data.fact.doubling: measured=['Diameter is twice the radius', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.diameter_cm: measured=['S2: assumes a round vertebra', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.stout_fineness: measured=['Drawing choice for a great-white-like body, not a published value', 'illustrative'] expected='source and valid basis' tolerance=0
+PASS data.fact.slim_fineness: measured=['S1 Figure 5C: highly tentative reconstruction', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.overshoot_ft: measured=['36 minus 30', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.diver_ft: measured=['Drawing choice: a tall adult without swim fins', 'illustrative'] expected='source and valid basis' tolerance=0
+PASS data.fact.diameter_in: measured=['23 cm / 2.54 = 9.06 in', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fresh.2-06: measured={'scene': True, 'facts': True, 'words': True, 'mp4_newer': True} expected='matching scene, facts and words; MP4 at least as new as props' tolerance=0
+PASS audio.wav: measured=[24000, 1] expected=[24000, 1] tolerance=0
+PASS audio.loudness: measured=-15.723816131997891 expected='-18 to -14 LUFS' tolerance=0
+PASS audio.true_peak: measured=np.float64(-3.4134571730686716) expected='<= -1 dBTP' tolerance=0
+PASS audio.hold: measured=-240.0 expected='< -45 dBFS' tolerance=0
+PASS audio.narration: measured=-19.114047209915245 expected='> -45 dBFS' tolerance=0
+PASS container.resolution: measured=[1920, 1080] expected=[1920, 1080] tolerance=0
+PASS container.fps: measured=30.0 expected=30 tolerance=0
+PASS container.video_codec: measured=['h264', 'yuv420p'] expected=['h264', 'yuv420p'] tolerance=0
+PASS container.audio_codec: measured=['aac', 48000] expected=['aac', 48000] tolerance=0
+PASS container.frame_count: measured=324 expected=324 tolerance=1
+PASS picture.content: measured=[] expected=[] tolerance=0
+PASS picture.jump: measured=[] expected=[] tolerance=0
+PASS picture.freeze: measured=2.6333333333333333 expected='<= 3.5 s' tolerance=0.03333333333333333
+PASS container.decode: measured=324 expected='>= 1 complete frame' tolerance=0
+PASS safe_margin: measured=0 expected=0 tolerance=0
+PASS text.0.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.0.contrast: measured=7.275550907853387 expected='>= 4.5:1' tolerance=0
+PASS text.0.overlap: measured=0 expected=0 tolerance=0
+PASS text.1.height: measured=48 expected='>= 40 px' tolerance=0
+PASS text.1.contrast: measured=8.069928055326214 expected='>= 4.5:1' tolerance=0
+PASS text.1.overlap: measured=0 expected=0 tolerance=0
+PASS text.2.height: measured=76 expected='>= 40 px' tolerance=0
+PASS text.2.contrast: measured=15.253813804546983 expected='>= 4.5:1' tolerance=0
+PASS text.2.overlap: measured=0 expected=0 tolerance=0
+PASS text.0.read: measured='SPINE ALONE: 36 FT' expected='SPINE ALONE: 36 FT' tolerance=0
+PASS text.1.read: measured='WHOLE SHARK, 1996 ESTIMATE: 30 FT' expected='WHOLE SHARK, 1996 ESTIMATE: 30 FT' tolerance=0
+PASS text.2.read: measured='+6 FT' expected='+6 FT' tolerance=0
+PASS text.disclosure.read: measured='DIVER: 6 FT. GAPS IN THE COLUMN ARE SCHEMATIC.' expected='DIVER: 6 FT. GAPS IN THE COLUMN ARE SCHEMATIC.' tolerance='digits exact; letters <= 5% edits'
+PASS text.0.cue: measured=1.2 expected=1.125 tolerance=[-0.1, 0.25]
+PASS text.0.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS text.1.cue: measured=4.5 expected=4.4125000000000005 tolerance=[-0.1, 0.25]
+PASS text.1.opaque: measured=247.33333333333334 expected='>= 230' tolerance=0
+PASS text.2.cue: measured=7.533333333333333 expected=7.4625 tolerance=[-0.1, 0.25]
+PASS text.2.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS scale.shark: measured=1320 expected=1320.0 tolerance=19.8
+PASS scale.shark.origin: measured=168 expected=168.0 tolerance=19.8
+PASS lane.shark: measured=[210, 713] expected=[205, 715] tolerance=0
+PASS scale.spine: measured=1584 expected=1584.0 tolerance=23.759999999999998
+PASS scale.spine.origin: measured=168 expected=168.0 tolerance=23.759999999999998
+PASS lane.spine: measured=[735, 825] expected=[735, 825] tolerance=0
+PASS scale.diver: measured=264 expected=264.0 tolerance=3.96
+PASS scale.diver.origin: measured=520 expected=520.0 tolerance=3.96
+PASS lane.diver: measured=[434, 506] expected=[425, 515] tolerance=0
+PASS style.shark: measured=0.017 expected='outline' tolerance='fill fraction 0.35/0.20'
+PASS style.shark.dashes: measured=122 expected='>= 6 strokes' tolerance=0
+PASS style.spine: measured=0.5402 expected='filled' tolerance='fill fraction 0.35/0.20'
+PASS style.diver: measured=0.3734 expected='filled' tolerance='fill fraction 0.35/0.20'
+PASS scale.shark.settled: measured=1320 expected=1320.0 tolerance=19.8
+PASS scale.spine.settled: measured=1584 expected=1584.0 tolerance=23.759999999999998
+PASS scale.diver.settled: measured=264 expected=264.0 tolerance=3.96
+PASS sync.shark: measured=4.433333333333334 expected=4.4125000000000005 tolerance=[-0.1, 0.25]
+PASS sync.spine: measured=1.1333333333333333 expected=1.125 tolerance=[-0.1, 0.25]
+PASS sync.diver: measured=4.433333333333334 expected=4.4125000000000005 tolerance=[-0.1, 0.25]
+PASS data.words: measured='so make the shark one and a half times longer fifty-four becomes eighty' expected='so make the shark one and a half times longer fifty-four becomes eighty' tolerance=0
+PASS data.text.0: measured=[54.0] expected=[54.0] tolerance=0
+PASS data.text.1: measured=[54.0, 1.5, 80.0] expected=[54.0, 1.5, 80.0] tolerance=0
+PASS data.text.2: measured=[1.5] expected=[1.5] tolerance=0
+PASS data.fact.spine_ft: measured=['S4: column rebuilt on a computer, 11.1 m', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_1996_ft: measured=['S5 via S1: 9.2 m total length', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.year_1996: measured=['S5: publication year', 'measured'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_2025_ft: measured=['S1: 16.4 m total length', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_2024_ft: measured=['Script v2 lock table: lower of the two main reconstructions', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.danish_estimate_ft: measured=['S1: 24.3 m, one rare individual', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.width_ratio: measured=['S1 and S2: 23 cm / 15.5 cm', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.radius_mm: measured=['S2: Vertebra I radius', 'measured'] expected='source and valid basis' tolerance=0
+PASS data.fact.doubling: measured=['Diameter is twice the radius', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.diameter_cm: measured=['S2: assumes a round vertebra', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.stout_fineness: measured=['Drawing choice for a great-white-like body, not a published value', 'illustrative'] expected='source and valid basis' tolerance=0
+PASS data.fact.slim_fineness: measured=['S1 Figure 5C: highly tentative reconstruction', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.overshoot_ft: measured=['36 minus 30', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.diver_ft: measured=['Drawing choice: a tall adult without swim fins', 'illustrative'] expected='source and valid basis' tolerance=0
+PASS data.fact.diameter_in: measured=['23 cm / 2.54 = 9.06 in', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fresh.6-02: measured={'scene': True, 'facts': True, 'words': True, 'mp4_newer': True} expected='matching scene, facts and words; MP4 at least as new as props' tolerance=0
+PASS audio.wav: measured=[24000, 1] expected=[24000, 1] tolerance=0
+PASS audio.loudness: measured=-14.91792317382196 expected='-18 to -14 LUFS' tolerance=0
+PASS audio.true_peak: measured=np.float64(-3.014430355193017) expected='<= -1 dBTP' tolerance=0
+PASS audio.hold: measured=-240.0 expected='< -45 dBFS' tolerance=0
+PASS audio.narration: measured=-18.731870384472778 expected='> -45 dBFS' tolerance=0
+PASS container.resolution: measured=[1920, 1080] expected=[1920, 1080] tolerance=0
+PASS container.fps: measured=30.0 expected=30 tolerance=0
+PASS container.video_codec: measured=['h264', 'yuv420p'] expected=['h264', 'yuv420p'] tolerance=0
+PASS container.audio_codec: measured=['aac', 48000] expected=['aac', 48000] tolerance=0
+PASS container.frame_count: measured=213 expected=213 tolerance=1
+PASS picture.content: measured=[] expected=[] tolerance=0
+PASS picture.jump: measured=[] expected=[] tolerance=0
+PASS picture.freeze: measured=1.9333333333333333 expected='<= 3.0 s' tolerance=0.03333333333333333
+PASS container.decode: measured=213 expected='>= 1 complete frame' tolerance=0
+PASS safe_margin: measured=0 expected=0 tolerance=0
+PASS text.0.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.0.contrast: measured=9.154688556111122 expected='>= 4.5:1' tolerance=0
+PASS text.0.overlap: measured=0 expected=0 tolerance=0
+PASS text.1.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.1.contrast: measured=14.639496565295655 expected='>= 4.5:1' tolerance=0
+PASS text.1.overlap: measured=0 expected=0 tolerance=0
+PASS text.2.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.2.contrast: measured=8.32140566672149 expected='>= 4.5:1' tolerance=0
+PASS text.2.overlap: measured=0 expected=0 tolerance=0
+PASS text.0.read: measured='54 FT' expected='54 FT' tolerance=0
+PASS text.1.read: measured='54 x 1.5 ~ 80 FT' expected='54 × 1.5 ≈ 80 FT' tolerance=0
+PASS text.2.read: measured='1.5 x LONGER' expected='1.5 × LONGER' tolerance=0
+PASS text.disclosure.read: measured='DIVER: 6 FT' expected='DIVER: 6 FT' tolerance='digits exact; letters <= 5% edits'
+PASS text.0.cue: measured=3.533333333333333 expected=3.4499999999999997 tolerance=[-0.1, 0.25]
+PASS text.0.opaque: measured=247.33333333333334 expected='>= 230' tolerance=0
+PASS text.1.cue: measured=4.633333333333334 expected=4.5625 tolerance=[-0.1, 0.25]
+PASS text.1.opaque: measured=247.33333333333334 expected='>= 230' tolerance=0
+PASS text.2.cue: measured=2.033333333333333 expected=1.9500000000000002 tolerance=[-0.1, 0.25]
+PASS text.2.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS scale.belgian: measured=918 expected=918.0 tolerance=13.77
+PASS scale.belgian.origin: measured=200 expected=200.0 tolerance=13.77
+PASS lane.belgian: measured=[82, 397] expected=[70, 405] tolerance=0
+PASS scale.danish: measured=1360 expected=1360.0 tolerance=20.4
+PASS scale.danish.origin: measured=200 expected=200.0 tolerance=20.4
+PASS lane.danish: measured=[420, 889] expected=[410, 895] tolerance=0
+PASS scale.diver: measured=102 expected=102.0 tolerance=1.53
+PASS scale.diver.origin: measured=1254 expected=1254.0 tolerance=2
+PASS lane.diver: measured=[344, 371] expected=[330, 385] tolerance=0
+PASS style.belgian: measured=0.0157 expected='outline' tolerance='fill fraction 0.35/0.20'
+PASS style.belgian.dashes: measured=90 expected='>= 6 strokes' tolerance=0
+PASS style.danish: measured=0.0185 expected='outline' tolerance='fill fraction 0.35/0.20'
+PASS style.danish.dashes: measured=126 expected='>= 6 strokes' tolerance=0
+PASS style.diver: measured=0.4062 expected='filled' tolerance='fill fraction 0.35/0.20'
+PASS style.faint_dimness: measured=0.5529703502885519 expected='<0.65' tolerance=0
+PASS scale.danish.settled: measured=1360 expected=1360.0 tolerance=20.4
+PASS scale.danish.before: measured=918 expected=918.0 tolerance=13.77
+PASS scale.danish.before.origin: measured=200 expected=200.0 tolerance=13.77
+PASS lane.danish: measured=[495, 813] expected=[410, 895] tolerance=0
+PASS sync.danish: measured=4.7 expected=4.5625 tolerance=[-0.1, 0.25]
+PASS data.words: measured='reasonable rebuilt on a computer that spine runs about thirty-six feet add a borrowed head and a borrowed tail and the two main reconstructions put the whole shark at fifty-two to fifty-four' expected='reasonable rebuilt on a computer that spine runs about thirty-six feet add a borrowed head and a borrowed tail and the two main reconstructions put the whole shark at fifty-two to fifty-four' tolerance=0
+PASS data.text.0: measured=[36.0] expected=[36.0] tolerance=0
+PASS data.text.1: measured=[52.0, 54.0] expected=[52.0, 54.0] tolerance=0
+PASS data.text.2: measured=[] expected=[] tolerance=0
+PASS data.text.3: measured=[] expected=[] tolerance=0
+PASS data.text.4: measured=[] expected=[] tolerance=0
+PASS data.text.5: measured=[] expected=[] tolerance=0
+PASS data.fact.spine_ft: measured=['S4: column rebuilt on a computer, 11.1 m', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_1996_ft: measured=['S5 via S1: 9.2 m total length', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.year_1996: measured=['S5: publication year', 'measured'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_2025_ft: measured=['S1: 16.4 m total length', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_2024_ft: measured=['Script v2 lock table: lower of the two main reconstructions', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.danish_estimate_ft: measured=['S1: 24.3 m, one rare individual', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.width_ratio: measured=['S1 and S2: 23 cm / 15.5 cm', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.radius_mm: measured=['S2: Vertebra I radius', 'measured'] expected='source and valid basis' tolerance=0
+PASS data.fact.doubling: measured=['Diameter is twice the radius', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.diameter_cm: measured=['S2: assumes a round vertebra', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.stout_fineness: measured=['Drawing choice for a great-white-like body, not a published value', 'illustrative'] expected='source and valid basis' tolerance=0
+PASS data.fact.slim_fineness: measured=['S1 Figure 5C: highly tentative reconstruction', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.overshoot_ft: measured=['36 minus 30', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.diver_ft: measured=['Drawing choice: a tall adult without swim fins', 'illustrative'] expected='source and valid basis' tolerance=0
+PASS data.fact.diameter_in: measured=['23 cm / 2.54 = 9.06 in', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fresh.8-02: measured={'scene': True, 'facts': True, 'words': True, 'mp4_newer': True} expected='matching scene, facts and words; MP4 at least as new as props' tolerance=0
+PASS audio.wav: measured=[24000, 1] expected=[24000, 1] tolerance=0
+PASS audio.loudness: measured=-14.910290334074638 expected='-18 to -14 LUFS' tolerance=0
+PASS audio.true_peak: measured=np.float64(-2.0822969539300953) expected='<= -1 dBTP' tolerance=0
+PASS audio.hold: measured=-240.0 expected='< -45 dBFS' tolerance=0
+PASS audio.narration: measured=-18.151039798880383 expected='> -45 dBFS' tolerance=0
+PASS container.resolution: measured=[1920, 1080] expected=[1920, 1080] tolerance=0
+PASS container.fps: measured=30.0 expected=30 tolerance=0
+PASS container.video_codec: measured=['h264', 'yuv420p'] expected=['h264', 'yuv420p'] tolerance=0
+PASS container.audio_codec: measured=['aac', 48000] expected=['aac', 48000] tolerance=0
+PASS container.frame_count: measured=464 expected=464 tolerance=1
+PASS picture.content: measured=[] expected=[] tolerance=0
+PASS picture.jump: measured=[] expected=[] tolerance=0
+PASS picture.freeze: measured=2.7 expected='<= 3.0 s' tolerance=0.03333333333333333
+PASS container.decode: measured=464 expected='>= 1 complete frame' tolerance=0
+PASS safe_margin: measured=0 expected=0 tolerance=0
+PASS text.0.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.0.contrast: measured=6.407785648722571 expected='>= 4.5:1' tolerance=0
+PASS text.0.overlap: measured=0 expected=0 tolerance=0
+PASS text.1.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.1.contrast: measured=11.511119275453037 expected='>= 4.5:1' tolerance=0
+PASS text.1.overlap: measured=0 expected=0 tolerance=0
+PASS text.2.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.2.contrast: measured=5.43611418003619 expected='>= 4.5:1' tolerance=0
+PASS text.2.overlap: measured=0 expected=0 tolerance=0
+PASS text.3.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.3.contrast: measured=5.744575902846852 expected='>= 4.5:1' tolerance=0
+PASS text.3.overlap: measured=0 expected=0 tolerance=0
+PASS text.4.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.4.contrast: measured=5.403328468638375 expected='>= 4.5:1' tolerance=0
+PASS text.4.overlap: measured=0 expected=0 tolerance=0
+PASS text.5.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.5.contrast: measured=6.801636278473415 expected='>= 4.5:1' tolerance=0
+PASS text.5.overlap: measured=0 expected=0 tolerance=0
+PASS text.0.read: measured='SPINE: 36 FT' expected='SPINE: 36 FT' tolerance=0
+PASS text.1.read: measured='52-54 FT' expected='52–54 FT' tolerance=0
+PASS text.2.read: measured='REBUILT BY COMPUTER' expected='REBUILT BY COMPUTER' tolerance=0
+PASS text.3.read: measured='BORROWED HEAD' expected='BORROWED HEAD' tolerance=0
+PASS text.4.read: measured='BORROWED TAIL' expected='BORROWED TAIL' tolerance=0
+PASS text.5.read: measured='TWO RECONSTRUCTIONS:' expected='TWO RECONSTRUCTIONS:' tolerance=0
+PASS text.disclosure.read: measured='DIVER: 6 FT. GAPS IN THE COLUMN ARE SCHEMATIC.' expected='DIVER: 6 FT. GAPS IN THE COLUMN ARE SCHEMATIC.' tolerance='digits exact; letters <= 5% edits'
+PASS text.0.cue: measured=3.5 expected=3.4125 tolerance=[-0.1, 0.25]
+PASS text.0.opaque: measured=245.33333333333334 expected='>= 230' tolerance=0
+PASS text.1.cue: measured=12.666666666666666 expected=12.5875 tolerance=[-0.1, 0.25]
+PASS text.1.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS text.2.cue: measured=1.8666666666666667 expected=1.7875 tolerance=[-0.1, 0.25]
+PASS text.2.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS text.3.cue: measured=7.133333333333334 expected=7.0625 tolerance=[-0.1, 0.25]
+PASS text.3.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS text.4.cue: measured=8.2 expected=8.1375 tolerance=[-0.1, 0.25]
+PASS text.4.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS text.5.cue: measured=9.833333333333334 expected=9.75 tolerance=[-0.1, 0.25]
+PASS text.5.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS scale.whole: measured=1566 expected=1566.0 tolerance=23.49
+PASS scale.whole.origin: measured=177 expected=177.0 tolerance=23.49
+PASS lane.whole: measured=[258, 796] expected=[235, 815] tolerance=0
+PASS scale.spine: measured=1042 expected=1044.0 tolerance=15.66
+PASS scale.spine.origin: measured=352 expected=351.0 tolerance=15.66
+PASS lane.spine: measured=[515, 575] expected=[515, 575] tolerance=0
+PASS scale.diver: measured=174 expected=174.0 tolerance=2.61
+PASS scale.diver.origin: measured=1047 expected=1047.0 tolerance=2.61
+PASS lane.diver: measured=[739, 786] expected=[730, 795] tolerance=0
+PASS style.whole: measured=0.0161 expected='outline' tolerance='fill fraction 0.35/0.20'
+PASS style.whole.dashes: measured=167 expected='>= 6 strokes' tolerance=0
+PASS style.spine: measured=0.5253 expected='filled' tolerance='fill fraction 0.35/0.20'
+PASS style.diver: measured=0.3841 expected='filled' tolerance='fill fraction 0.35/0.20'
+PASS scale.whole.settled: measured=1566 expected=1566.0 tolerance=23.49
+PASS scale.spine.settled: measured=1042 expected=1044.0 tolerance=15.66
+PASS scale.diver.settled: measured=174 expected=174.0 tolerance=2.61
+PASS sync.whole: measured=9.766666666666667 expected=9.75 tolerance=[-0.1, 0.25]
+PASS sync.spine: measured=3.433333333333333 expected=3.4125 tolerance=[-0.1, 0.25]
+PASS sync.diver: measured=9.766666666666667 expected=9.75 tolerance=[-0.1, 0.25]
+PASS data.words: measured='the most important piece is about a third of one face of a vertebra it runs from near the center out to the edge so you can measure the radius a hundred and fifteen millimeters assume the vertebra was round double that and you get twenty-three centimeters' expected='the most important piece is about a third of one face of a vertebra it runs from near the center out to the edge so you can measure the radius a hundred and fifteen millimeters assume the vertebra was round double that and you get twenty-three centimeters' tolerance=0
+PASS data.text.0: measured=[115.0] expected=[115.0] tolerance=0
+PASS data.text.1: measured=[2.0, 23.0, 9.0] expected=[2.0, 23.0, 9.0] tolerance=0
+PASS data.text.2: measured=[] expected=[] tolerance=0
+PASS data.text.3: measured=[] expected=[] tolerance=0
+PASS data.fact.spine_ft: measured=['S4: column rebuilt on a computer, 11.1 m', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_1996_ft: measured=['S5 via S1: 9.2 m total length', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.year_1996: measured=['S5: publication year', 'measured'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_2025_ft: measured=['S1: 16.4 m total length', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_2024_ft: measured=['Script v2 lock table: lower of the two main reconstructions', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.danish_estimate_ft: measured=['S1: 24.3 m, one rare individual', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.width_ratio: measured=['S1 and S2: 23 cm / 15.5 cm', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.radius_mm: measured=['S2: Vertebra I radius', 'measured'] expected='source and valid basis' tolerance=0
+PASS data.fact.doubling: measured=['Diameter is twice the radius', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.diameter_cm: measured=['S2: assumes a round vertebra', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.stout_fineness: measured=['Drawing choice for a great-white-like body, not a published value', 'illustrative'] expected='source and valid basis' tolerance=0
+PASS data.fact.slim_fineness: measured=['S1 Figure 5C: highly tentative reconstruction', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.overshoot_ft: measured=['36 minus 30', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.diver_ft: measured=['Drawing choice: a tall adult without swim fins', 'illustrative'] expected='source and valid basis' tolerance=0
+PASS data.fact.diameter_in: measured=['23 cm / 2.54 = 9.06 in', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fresh.5-03: measured={'scene': True, 'facts': True, 'words': True, 'mp4_newer': True} expected='matching scene, facts and words; MP4 at least as new as props' tolerance=0
+PASS audio.wav: measured=[24000, 1] expected=[24000, 1] tolerance=0
+PASS audio.loudness: measured=-15.29670760839719 expected='-18 to -14 LUFS' tolerance=0
+PASS audio.true_peak: measured=np.float64(-2.883576460090214) expected='<= -1 dBTP' tolerance=0
+PASS audio.hold: measured=-240.0 expected='< -45 dBFS' tolerance=0
+PASS audio.narration: measured=-18.353003645008393 expected='> -45 dBFS' tolerance=0
+PASS container.resolution: measured=[1920, 1080] expected=[1920, 1080] tolerance=0
+PASS container.fps: measured=30.0 expected=30 tolerance=0
+PASS container.video_codec: measured=['h264', 'yuv420p'] expected=['h264', 'yuv420p'] tolerance=0
+PASS container.audio_codec: measured=['aac', 48000] expected=['aac', 48000] tolerance=0
+PASS container.frame_count: measured=580 expected=580 tolerance=1
+PASS picture.content: measured=[] expected=[] tolerance=0
+PASS picture.jump: measured=[] expected=[] tolerance=0
+PASS picture.freeze: measured=2.6333333333333333 expected='<= 3.0 s' tolerance=0.03333333333333333
+PASS container.decode: measured=580 expected='>= 1 complete frame' tolerance=0
+PASS safe_margin: measured=0 expected=0 tolerance=0
+PASS text.0.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.0.contrast: measured=5.61289822357508 expected='>= 4.5:1' tolerance=0
+PASS text.1.height: measured=50 expected='>= 40 px' tolerance=0
+PASS text.1.contrast: measured=13.818529323332232 expected='>= 4.5:1' tolerance=0
+PASS text.2.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.2.contrast: measured=6.330046265100061 expected='>= 4.5:1' tolerance=0
+PASS text.3.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.3.contrast: measured=6.593806328943596 expected='>= 4.5:1' tolerance=0
+PASS text.0.read: measured='RADIUS: 115 MM' expected='RADIUS: 115 MM' tolerance=0
+PASS text.1.read: measured='x 2=23 CM (9 IN)' expected='× 2 = 23 CM (9 IN)' tolerance=0
+PASS text.2.read: measured='IF IT WAS ROUND' expected='IF IT WAS ROUND' tolerance=0
+PASS text.3.read: measured='PIECE OF ONE VERTEBRA' expected='PIECE OF ONE VERTEBRA' tolerance=0
+PASS text.credit.read: measured='Photo: Shimada et al. 2026, Palaeontologia\nElectronica, CC BY 4.0. Background removed;\nline and circle added.' expected='Photo: Shimada et al. 2026, Palaeontologia Electronica, CC BY 4.0. Background removed; line and circle added.' tolerance='digits exact; letters <= 5% edits'
+PASS text.0.cue: measured=11.266666666666667 expected=11.175 tolerance=[-0.1, 0.25]
+PASS text.0.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS text.1.cue: measured=15.9 expected=15.8125 tolerance=[-0.1, 0.25]
+PASS text.1.opaque: measured=247.33333333333334 expected='>= 230' tolerance=0
+PASS text.2.cue: measured=13.833333333333334 expected=13.7375 tolerance=[-0.1, 0.25]
+PASS text.2.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS text.3.cue: measured=0.0 expected=0 tolerance=[-0.1, 0.25]
+PASS text.3.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS radius: measured=379.4733192202055 expected=379.5 tolerance=5.6925
+PASS radius.centre: measured=[1190.5, 517.5] expected=[1190, 518] tolerance=5.6925
+PASS radius.dashes: measured=144 expected='>= 6 transitions' tolerance=0
+PASS radius.line: measured=379.71699988280744 expected=379.5 tolerance=5.6925
+PASS sync.radius: measured=8.966666666666667 expected=8.9375 tolerance=[-0.1, 0.25]
+PASS sync.circle: measured=13.766666666666667 expected=13.7375 tolerance=[-0.1, 0.25]
+PASS radius.complete: measured=14.766666666666667 expected=15.537500000000001 tolerance=0.03333333333333333
+PASS data.words: measured="so picture two megalodons the same length one is built like a great white the other like a lemon shark the fossils we have can't tell us for certain which one was real" expected="so picture two megalodons the same length one is built like a great white the other like a lemon shark the fossils we have can't tell us for certain which one was real" tolerance=0
+PASS data.text.0: measured=[] expected=[] tolerance=0
+PASS data.text.1: measured=[] expected=[] tolerance=0
+PASS data.text.2: measured=[] expected=[] tolerance=0
+PASS data.fact.spine_ft: measured=['S4: column rebuilt on a computer, 11.1 m', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_1996_ft: measured=['S5 via S1: 9.2 m total length', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.year_1996: measured=['S5: publication year', 'measured'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_2025_ft: measured=['S1: 16.4 m total length', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.estimate_2024_ft: measured=['Script v2 lock table: lower of the two main reconstructions', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.danish_estimate_ft: measured=['S1: 24.3 m, one rare individual', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.width_ratio: measured=['S1 and S2: 23 cm / 15.5 cm', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.radius_mm: measured=['S2: Vertebra I radius', 'measured'] expected='source and valid basis' tolerance=0
+PASS data.fact.doubling: measured=['Diameter is twice the radius', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.diameter_cm: measured=['S2: assumes a round vertebra', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.stout_fineness: measured=['Drawing choice for a great-white-like body, not a published value', 'illustrative'] expected='source and valid basis' tolerance=0
+PASS data.fact.slim_fineness: measured=['S1 Figure 5C: highly tentative reconstruction', 'inference'] expected='source and valid basis' tolerance=0
+PASS data.fact.overshoot_ft: measured=['36 minus 30', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fact.diver_ft: measured=['Drawing choice: a tall adult without swim fins', 'illustrative'] expected='source and valid basis' tolerance=0
+PASS data.fact.diameter_in: measured=['23 cm / 2.54 = 9.06 in', 'arithmetic'] expected='source and valid basis' tolerance=0
+PASS data.fresh.7-06: measured={'scene': True, 'facts': True, 'words': True, 'mp4_newer': True} expected='matching scene, facts and words; MP4 at least as new as props' tolerance=0
+PASS film.stout: measured=4.477611940298507 expected=4.5 tolerance=0.18
+PASS film.slim: measured=6.0606060606060606 expected=6.08 tolerance=0.2432
+PASS film.equal_length: measured=0.0 expected=0 tolerance=0.01
+PASS audio.wav: measured=[24000, 1] expected=[24000, 1] tolerance=0
+PASS audio.loudness: measured=-14.915682437521808 expected='-18 to -14 LUFS' tolerance=0
+PASS audio.true_peak: measured=np.float64(-2.457596961535569) expected='<= -1 dBTP' tolerance=0
+PASS audio.hold: measured=-240.0 expected='< -45 dBFS' tolerance=0
+PASS audio.narration: measured=-18.46924144861669 expected='> -45 dBFS' tolerance=0
+PASS container.resolution: measured=[1920, 1080] expected=[1920, 1080] tolerance=0
+PASS container.fps: measured=30.0 expected=30 tolerance=0
+PASS container.video_codec: measured=['h264', 'yuv420p'] expected=['h264', 'yuv420p'] tolerance=0
+PASS container.audio_codec: measured=['aac', 48000] expected=['aac', 48000] tolerance=0
+PASS container.frame_count: measured=411 expected=411 tolerance=1
+PASS picture.content: measured=[] expected=[] tolerance=0
+PASS picture.jump: measured=[] expected=[] tolerance=0
+PASS picture.freeze: measured=2.566666666666667 expected='<= 3.0 s' tolerance=0.03333333333333333
+PASS container.decode: measured=411 expected='>= 1 complete frame' tolerance=0
+PASS safe_margin: measured=0 expected=0 tolerance=0
+PASS text.0.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.0.contrast: measured=6.199558710368436 expected='>= 4.5:1' tolerance=0
+PASS text.1.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.1.contrast: measured=6.465694515960293 expected='>= 4.5:1' tolerance=0
+PASS text.2.height: measured=42 expected='>= 40 px' tolerance=0
+PASS text.2.contrast: measured=5.209507735993966 expected='>= 4.5:1' tolerance=0
+PASS text.0.read: measured='BUILT LIKE A GREAT WHITE' expected='BUILT LIKE A GREAT WHITE' tolerance=0
+PASS text.1.read: measured='BUILT LIKE A LEMON SHARK' expected='BUILT LIKE A LEMON SHARK' tolerance=0
+PASS text.2.read: measured='WHICH ONE WAS REAL?' expected='WHICH ONE WAS REAL?' tolerance=0
+PASS text.disclosure.read: measured='RECONSTRUCTION. FIN SHAPES ARE GUESSES.' expected='RECONSTRUCTION. FIN SHAPES ARE GUESSES.' tolerance='digits exact; letters <= 5% edits'
+PASS text.0.cue: measured=5.133333333333334 expected=5.0625 tolerance=[-0.1, 0.25]
+PASS text.0.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS text.1.cue: measured=6.9 expected=6.8125 tolerance=[-0.1, 0.25]
+PASS text.1.opaque: measured=247.33333333333334 expected='>= 230' tolerance=0
+PASS text.2.cue: measured=10.566666666666666 expected=10.5 tolerance=[-0.1, 0.25]
+PASS text.2.opaque: measured=247.66666666666666 expected='>= 230' tolerance=0
+PASS rights.shimada2026-vertebra-1.png: measured={'entries': 1, 'sha256': 'a7e719787b470d0f80db5b00efd9e3e1adaf67e58d1c25e2a9649c2b703c8cfa'} expected='one complete entry with matching sha256' tolerance=0

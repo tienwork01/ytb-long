@@ -1,0 +1,6069 @@
+{
+ "id": "og22",
+ "leadInSeconds": 0.4,
+ "voice": "am_michael",
+ "facts": {
+  "big_ft": {
+   "value": 90,
+   "unit": "ft",
+   "basis": "measured",
+   "source": "C1: McClain 2015, 95% of measured blue whales under 27.1 m; 90 ft is a large one"
+  },
+  "step_100": {
+   "value": 100,
+   "unit": "ft",
+   "basis": "illustrative",
+   "source": "Imagined size"
+  },
+  "step_110": {
+   "value": 110,
+   "unit": "ft",
+   "basis": "illustrative",
+   "source": "Imagined size"
+  },
+  "step_150": {
+   "value": 150,
+   "unit": "ft",
+   "basis": "illustrative",
+   "source": "Imagined size"
+  },
+  "y1921": {
+   "value": 1921,
+   "unit": "year",
+   "basis": "measured",
+   "source": "C2: The Panama Canal Review, 3 Aug 1962, p. 17"
+  },
+  "canal_ft": {
+   "value": 104.97,
+   "unit": "ft",
+   "basis": "measured",
+   "source": "C2: The Panama Canal Review, 3 Aug 1962, p. 17"
+  },
+  "canal_round_ft": {
+   "value": 105,
+   "unit": "ft",
+   "basis": "arithmetic",
+   "source": "104.97 ft rounded"
+  },
+  "crane_tons": {
+   "value": 75,
+   "unit": "ton",
+   "basis": "measured",
+   "source": "C2: The Panama Canal Review, 3 Aug 1962, p. 17"
+  },
+  "wreck_ft": {
+   "value": 120,
+   "unit": "ft",
+   "basis": "measured",
+   "source": "C4: C2: The Panama Canal Review, 3 Aug 1962, p. 17, captain of the Cedar Branch"
+  },
+  "y1962": {
+   "value": 1962,
+   "unit": "year",
+   "basis": "measured",
+   "source": "C2: The Panama Canal Review, 3 Aug 1962, p. 17"
+  },
+  "cars": {
+   "value": 3,
+   "unit": "cars",
+   "basis": "measured",
+   "source": "C2: The Panama Canal Review, 3 Aug 1962, p. 17"
+  },
+  "miles": {
+   "value": 10,
+   "unit": "miles",
+   "basis": "measured",
+   "source": "C2: The Panama Canal Review, 3 Aug 1962, p. 17"
+  },
+  "y1923": {
+   "value": 1923,
+   "unit": "year",
+   "basis": "measured",
+   "source": "Harmer 1923, Proc. Zool. Soc. London, pp. 1085-1089"
+  },
+  "harmer_ft": {
+   "value": 98,
+   "unit": "ft",
+   "basis": "measured",
+   "source": "Harmer 1923, Proc. Zool. Soc. London, pp. 1085-1089"
+  },
+  "gap_ft": {
+   "value": 7,
+   "unit": "ft",
+   "basis": "arithmetic",
+   "source": "104.97 - 98"
+  },
+  "axis_ft": {
+   "value": 4,
+   "unit": "ft",
+   "basis": "measured",
+   "source": "Harmer 1923, Proc. Zool. Soc. London, pp. 1085-1089: 4 ft 7 1/4 in"
+  },
+  "axis_in": {
+   "value": 7,
+   "unit": "in",
+   "basis": "measured",
+   "source": "Harmer 1923, Proc. Zool. Soc. London, pp. 1085-1089: 4 ft 7 1/4 in"
+  },
+  "nj_ft": {
+   "value": 66,
+   "unit": "ft",
+   "basis": "measured",
+   "source": "Harmer 1923, Proc. Zool. Soc. London, pp. 1085-1089: 66 ft 2 in"
+  },
+  "copies": {
+   "value": 22,
+   "unit": "count",
+   "basis": "measured",
+   "source": "Harmer 1923, Proc. Zool. Soc. London, pp. 1085-1089: ratio 22"
+  },
+  "bone_ft": {
+   "value": 101,
+   "unit": "ft",
+   "basis": "inference",
+   "source": "Harmer 1923, Proc. Zool. Soc. London, pp. 1085-1089: 101 ft 3 1/2 in"
+  },
+  "irish_ft": {
+   "value": 82,
+   "unit": "ft",
+   "basis": "measured",
+   "source": "Harmer 1923, Proc. Zool. Soc. London, pp. 1085-1089"
+  },
+  "irish_off_in": {
+   "value": 5,
+   "unit": "in",
+   "basis": "arithmetic",
+   "source": "Harmer 1923, Proc. Zool. Soc. London, pp. 1085-1089: 82 ft 0 in against 81 ft 7 in"
+  },
+  "one": {
+   "value": 1,
+   "unit": "count",
+   "basis": "measured",
+   "source": "Harmer 1923, Proc. Zool. Soc. London, pp. 1085-1089"
+  },
+  "records": {
+   "value": 88,
+   "unit": "count",
+   "basis": "measured",
+   "source": "C10: McClain 2015, doi 10.7717/peerj.715"
+  },
+  "record_floor_ft": {
+   "value": 98,
+   "unit": "ft",
+   "basis": "arithmetic",
+   "source": "C10: McClain 2015, doi 10.7717/peerj.715: 30 m"
+  },
+  "longest_ft": {
+   "value": 108,
+   "unit": "ft",
+   "basis": "measured",
+   "source": "C10: McClain 2015, doi 10.7717/peerj.715: 33.0 m"
+  },
+  "y1916": {
+   "value": 1916,
+   "unit": "year",
+   "basis": "measured",
+   "source": "C10: McClain 2015, doi 10.7717/peerj.715"
+  },
+  "y1949": {
+   "value": 1949,
+   "unit": "year",
+   "basis": "measured",
+   "source": "C10: McClain 2015, doi 10.7717/peerj.715"
+  },
+  "y1925": {
+   "value": 1925,
+   "unit": "year",
+   "basis": "measured",
+   "source": "C11: Mackintosh & Wheeler 1929, Discovery Reports I"
+  },
+  "whales": {
+   "value": 785,
+   "unit": "count",
+   "basis": "measured",
+   "source": "C11: Mackintosh & Wheeler 1929, Discovery Reports I: 538 + 247"
+  },
+  "disc_ft": {
+   "value": 93.5,
+   "unit": "ft",
+   "basis": "measured",
+   "source": "C11: Mackintosh & Wheeler 1929, Discovery Reports I: No. 667, 93 ft 6 in"
+  },
+  "disc_whole_ft": {
+   "value": 93,
+   "unit": "ft",
+   "basis": "measured",
+   "source": "C11: Mackintosh & Wheeler 1929, Discovery Reports I: 93 ft 6 in"
+  },
+  "disc_in": {
+   "value": 6,
+   "unit": "in",
+   "basis": "measured",
+   "source": "C11: Mackintosh & Wheeler 1929, Discovery Reports I: 93 ft 6 in"
+  },
+  "hundred_ft": {
+   "value": 100,
+   "unit": "ft",
+   "basis": "measured",
+   "source": "C11: Mackintosh & Wheeler 1929, Discovery Reports I"
+  },
+  "five": {
+   "value": 5,
+   "unit": "count",
+   "basis": "measured",
+   "source": "C13: C11: Mackintosh & Wheeler 1929, Discovery Reports I, on Risting 1928"
+  },
+  "y2025": {
+   "value": 2025,
+   "unit": "year",
+   "basis": "measured",
+   "source": "C15: Paul & Larramendi 2025, doi 10.26879/1435"
+  },
+  "ich_my": {
+   "value": 200,
+   "unit": "million years",
+   "basis": "measured",
+   "source": "C16: Lomax 2024, doi 10.1371/journal.pone.0300289"
+  },
+  "ich_ft": {
+   "value": 82,
+   "unit": "ft",
+   "basis": "inference",
+   "source": "C16: Lomax 2024, about 25 m"
+  },
+  "peru_low": {
+   "value": 94,
+   "unit": "US tons",
+   "basis": "inference",
+   "source": "C17/C18: Motani & Pyenson 2024, doi 10.7717/peerj.16978: 85 t"
+  },
+  "peru_high": {
+   "value": 375,
+   "unit": "US tons",
+   "basis": "inference",
+   "source": "C17/C18: Motani & Pyenson 2024, doi 10.7717/peerj.16978: 340 t"
+  },
+  "peru_new_low": {
+   "value": 66,
+   "unit": "US tons",
+   "basis": "inference",
+   "source": "C17/C18: Motani & Pyenson 2024, doi 10.7717/peerj.16978: 60 t"
+  },
+  "peru_new_high": {
+   "value": 77,
+   "unit": "US tons",
+   "basis": "inference",
+   "source": "C17/C18: Motani & Pyenson 2024, doi 10.7717/peerj.16978: 70 t"
+  },
+  "peru_about": {
+   "value": 70,
+   "unit": "US tons",
+   "basis": "inference",
+   "source": "C17/C18: Motani & Pyenson 2024, doi 10.7717/peerj.16978"
+  },
+  "peru_ft": {
+   "value": 56,
+   "unit": "ft",
+   "basis": "inference",
+   "source": "C17/C18: Motani & Pyenson 2024, doi 10.7717/peerj.16978: 17 m"
+  },
+  "weighed_tons": {
+   "value": 150,
+   "unit": "US tons",
+   "basis": "measured",
+   "source": "C17/C18: Motani & Pyenson 2024, doi 10.7717/peerj.16978: 136.4 t, weighed in pieces"
+  },
+  "weighed_ft": {
+   "value": 89,
+   "unit": "ft",
+   "basis": "measured",
+   "source": "C17/C18: Motani & Pyenson 2024, doi 10.7717/peerj.16978: 27.1 m"
+  },
+  "y2023": {
+   "value": 2023,
+   "unit": "year",
+   "basis": "measured",
+   "source": "C17/C18: Motani & Pyenson 2024, doi 10.7717/peerj.16978"
+  },
+  "y2024": {
+   "value": 2024,
+   "unit": "year",
+   "basis": "measured",
+   "source": "C17/C18: Motani & Pyenson 2024, doi 10.7717/peerj.16978"
+  },
+  "body_low": {
+   "value": 100,
+   "unit": "%",
+   "basis": "measured",
+   "source": "C19: Goldbogen 2019, doi 10.1126/science.aax9044"
+  },
+  "body_high": {
+   "value": 160,
+   "unit": "%",
+   "basis": "measured",
+   "source": "C19: Goldbogen 2019"
+  },
+  "y2012": {
+   "value": 2012,
+   "unit": "year",
+   "basis": "measured",
+   "source": "C21: Potvin 2012, doi 10.1371/journal.pone.0044854"
+  },
+  "aerobic": {
+   "value": 100,
+   "unit": "%",
+   "basis": "inference",
+   "source": "C21: Potvin 2012, doi 10.1371/journal.pone.0044854: benchmark from land mammals"
+  },
+  "need_89": {
+   "value": 120,
+   "unit": "%",
+   "basis": "inference",
+   "source": "C21: Potvin 2012, doi 10.1371/journal.pone.0044854: about 20% over"
+  },
+  "need_108": {
+   "value": 180,
+   "unit": "%",
+   "basis": "inference",
+   "source": "C21: Potvin 2012, doi 10.1371/journal.pone.0044854: more than 80% over"
+  },
+  "over_89": {
+   "value": 20,
+   "unit": "%",
+   "basis": "inference",
+   "source": "C21: Potvin 2012, doi 10.1371/journal.pone.0044854"
+  },
+  "over_108": {
+   "value": 80,
+   "unit": "%",
+   "basis": "inference",
+   "source": "C21: Potvin 2012, doi 10.1371/journal.pone.0044854"
+  },
+  "model_89": {
+   "value": 89,
+   "unit": "ft",
+   "basis": "inference",
+   "source": "C21: Potvin 2012, doi 10.1371/journal.pone.0044854: 27 m"
+  },
+  "model_108": {
+   "value": 108,
+   "unit": "ft",
+   "basis": "inference",
+   "source": "C21: Potvin 2012, doi 10.1371/journal.pone.0044854: 33 m"
+  },
+  "big_115": {
+   "value": 115,
+   "unit": "ft",
+   "basis": "illustrative",
+   "source": "C27: size named by Nicholas Pyenson, ABC7/AP"
+  },
+  "gulp_x": {
+   "value": 2.5,
+   "unit": "ratio",
+   "basis": "arithmetic",
+   "source": "I4: (115/89)^3.57, exponent from Kahane-Rapport 2020"
+  },
+  "strain_x": {
+   "value": 1.6,
+   "unit": "ratio",
+   "basis": "arithmetic",
+   "source": "I4: (115/89)^1.82, exponent from Kahane-Rapport 2020"
+  },
+  "y2019": {
+   "value": 2019,
+   "unit": "year",
+   "basis": "measured",
+   "source": "C23: Goldbogen 2019, doi 10.1073/pnas.1914273116"
+  },
+  "bpm": {
+   "value": 2,
+   "unit": "beats/min",
+   "basis": "measured",
+   "source": "C23: Goldbogen 2019, PNAS"
+  },
+  "beat_gap": {
+   "value": 30,
+   "unit": "s",
+   "basis": "arithmetic",
+   "source": "60 / 2"
+  },
+  "shown_gap": {
+   "value": 5,
+   "unit": "s",
+   "basis": "illustrative",
+   "source": "Shown in 5 seconds"
+  },
+  "survivor_ft": {
+   "value": 85,
+   "unit": "ft",
+   "basis": "measured",
+   "source": "Owen Chase 1821, survivor of the Essex"
+  },
+  "diver_ft": {
+   "value": 6,
+   "unit": "ft",
+   "basis": "illustrative",
+   "source": "Diver drawn 6 ft long"
+  },
+  "y1922": {
+   "value": 1922,
+   "unit": "year",
+   "basis": "measured",
+   "source": "Harmer 1923, Proc. Zool. Soc. London, pp. 1085-1089"
+  },
+  "short_ft": {
+   "value": 6.5,
+   "unit": "ft",
+   "basis": "arithmetic",
+   "source": "100 - 93.5"
+  }
+ },
+ "scenes": [
+  {
+   "id": "0-01",
+   "kind": "shots",
+   "narration": "Take the biggest animal we know of, the blue whale. A big one is about ninety feet long.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "blue#1": {
+     "word": "blue",
+     "nth": 1
+    },
+    "ninety#1": {
+     "word": "ninety",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/still-whale-air.jpg",
+     "credit": "Photo: Jess Morten/NOAA, Public domain",
+     "note": "LIVING BLUE WHALE, CALIFORNIA",
+     "zoom": [
+      1,
+      1.1
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "THE BLUE WHALE",
+     "facts": [],
+     "cue": "blue#1",
+     "at": [
+      110,
+      750
+     ],
+     "size": 110
+    },
+    {
+     "text": "A BIG ONE: ABOUT 90 FT",
+     "facts": [
+      "big_ft"
+     ],
+     "cue": "ninety#1",
+     "at": [
+      110,
+      875
+     ],
+     "size": 96,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "0-02",
+   "kind": "lengths",
+   "narration": "Now make it bigger. A hundred feet. A hundred and ten. A hundred and fifty.",
+   "holdSeconds": 1.8,
+   "cues": {
+    "ten#1": {
+     "word": "ten",
+     "nth": 1
+    },
+    "fifty#1": {
+     "word": "fifty",
+     "nth": 1
+    },
+    "hundred#1": {
+     "word": "hundred",
+     "nth": 1
+    }
+   },
+   "pxPerFt": 11.166666666666666,
+   "originX": 130,
+   "rulerY": 975,
+   "disclosure": "IMAGINED SIZES. DIVER: 6 FT.",
+   "items": [
+    {
+     "id": "imagined",
+     "shape": "whale-side",
+     "fromFact": "big_ft",
+     "fact": "step_100",
+     "growth": [
+      {
+       "fact": "step_110",
+       "cue": "ten#1"
+      },
+      {
+       "fact": "step_150",
+       "cue": "fifty#1"
+      }
+     ],
+     "cue": "hundred#1",
+     "evidence": "inference",
+     "body": "plain",
+     "lane": [
+      340,
+      670
+     ]
+    },
+    {
+     "id": "real",
+     "shape": "whale-side",
+     "fact": "big_ft",
+     "evidence": "measured",
+     "body": "plain",
+     "lane": [
+      100,
+      310
+     ]
+    },
+    {
+     "id": "diver",
+     "shape": "diver",
+     "fact": "diver_ft",
+     "evidence": "reference",
+     "lane": [
+      740,
+      800
+     ],
+     "offsetFt": 132
+    }
+   ],
+   "texts": [
+    {
+     "text": "BIG BLUE WHALE: 90 FT",
+     "facts": [
+      "big_ft"
+     ],
+     "at": [
+      1180,
+      180
+     ],
+     "size": 60,
+     "tone": "quiet"
+    },
+    {
+     "text": "100 FT",
+     "facts": [
+      "step_100"
+     ],
+     "cue": "hundred#1",
+     "at": [
+      130,
+      700
+     ],
+     "size": 190,
+     "tone": "plain",
+     "until": "ten#1"
+    },
+    {
+     "text": "110 FT",
+     "facts": [
+      "step_110"
+     ],
+     "cue": "ten#1",
+     "at": [
+      130,
+      700
+     ],
+     "size": 190,
+     "tone": "plain",
+     "until": "fifty#1"
+    },
+    {
+     "text": "150 FT?",
+     "facts": [
+      "step_150"
+     ],
+     "cue": "fifty#1",
+     "at": [
+      130,
+      700
+     ],
+     "size": 190,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "0-03",
+   "kind": "shots",
+   "narration": "At some point, something has to give. But what? The heart? The lungs? The mouth?",
+   "holdSeconds": 0.35,
+   "cues": {
+    "heart#1": {
+     "word": "heart",
+     "nth": 1
+    },
+    "lungs#1": {
+     "word": "lungs",
+     "nth": 1
+    },
+    "mouth#1": {
+     "word": "mouth",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-sunlit.mp4",
+     "note": "ILLUSTRATION",
+     "startAt": 0,
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "HEART?",
+     "facts": [],
+     "cue": "heart#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 120
+    },
+    {
+     "text": "LUNGS?",
+     "facts": [],
+     "cue": "lungs#1",
+     "at": [
+      580,
+      830
+     ],
+     "size": 120
+    },
+    {
+     "text": "MOUTH?",
+     "facts": [],
+     "cue": "mouth#1",
+     "at": [
+      1050,
+      830
+     ],
+     "size": 120
+    }
+   ]
+  },
+  {
+   "id": "0-04",
+   "kind": "shots",
+   "narration": "In 1921, a whale turned up at the Panama Canal that an official measured at a hundred and five feet. A seventy-five-ton crane couldn't lift it.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "official#1": {
+     "word": "official",
+     "nth": 1
+    },
+    "seventy-five-ton#1": {
+     "word": "seventy-five-ton",
+     "nth": 1
+    },
+    "1921#1": {
+     "word": "1921",
+     "nth": 1
+    },
+    "hundred#1": {
+     "word": "hundred",
+     "nth": 1
+    },
+    "couldn't#1": {
+     "word": "couldn't",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-crane.jpg",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1,
+      1.14
+     ],
+     "shade": "bottom",
+     "grade": "brightness(1.3)"
+    },
+    {
+     "file": "assets/shot-og22-crane.jpg",
+     "cue": "official#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1.8,
+      2
+     ],
+     "focus": [
+      75,
+      65
+     ],
+     "grade": "brightness(1.3)",
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-taut.jpg",
+     "cue": "seventy-five-ton#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom",
+     "focus": [
+      70,
+      30
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "PANAMA CANAL, 1921",
+     "facts": [
+      "y1921"
+     ],
+     "cue": "1921#1",
+     "at": [
+      110,
+      770
+     ],
+     "size": 96,
+     "until": "seventy-five-ton#1"
+    },
+    {
+     "text": "105 FT, SAID AN OFFICIAL",
+     "facts": [
+      "canal_round_ft"
+     ],
+     "cue": "hundred#1",
+     "at": [
+      110,
+      880
+     ],
+     "size": 84,
+     "tone": "accent",
+     "until": "seventy-five-ton#1"
+    },
+    {
+     "text": "75-TON CRANE",
+     "facts": [
+      "crane_tons"
+     ],
+     "cue": "seventy-five-ton#1",
+     "at": [
+      110,
+      770
+     ],
+     "size": 120
+    },
+    {
+     "text": "COULDN'T LIFT IT",
+     "facts": [],
+     "cue": "couldn't#1",
+     "at": [
+      110,
+      900
+     ],
+     "size": 84,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "0-05",
+   "kind": "shots",
+   "narration": "So was that the limit? Or could something get bigger still? One possible answer isn't really about the whale's body. It's about the calendar.",
+   "holdSeconds": 1.6,
+   "cues": {
+    "possible#1": {
+     "word": "possible",
+     "nth": 1
+    },
+    "could#1": {
+     "word": "could",
+     "nth": 1
+    },
+    "isn't#1": {
+     "word": "isn't",
+     "nth": 1
+    },
+    "calendar#1": {
+     "word": "calendar",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-bigger.jpg",
+     "note": "ILLUSTRATION. THE BIGGER ONE IS IMAGINED.",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom",
+     "grade": "brightness(1.3)"
+    },
+    {
+     "file": "assets/shot-og22-calendar.jpg",
+     "cue": "possible#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1,
+      1.12
+     ],
+     "shade": "bottom",
+     "focus": [
+      70,
+      40
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "COULD ANYTHING GET BIGGER?",
+     "facts": [],
+     "cue": "could#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110,
+     "until": "possible#1"
+    },
+    {
+     "text": "NOT THE BODY?",
+     "facts": [],
+     "cue": "isn't#1",
+     "at": [
+      110,
+      760
+     ],
+     "size": 84,
+     "tone": "quiet"
+    },
+    {
+     "text": "THE CALENDAR",
+     "facts": [],
+     "cue": "calendar#1",
+     "at": [
+      110,
+      860
+     ],
+     "size": 130,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "1-01",
+   "kind": "shots",
+   "narration": "It started with what looked like a shipwreck. One morning that November, a captain radioed the canal to report something in the water offshore, about a hundred and twenty feet long. In the dim light, he took it for an abandoned ship.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "captain#1": {
+     "word": "captain",
+     "nth": 1
+    },
+    "something#1": {
+     "word": "something",
+     "nth": 1
+    },
+    "november#1": {
+     "word": "november",
+     "nth": 1
+    },
+    "hundred#1": {
+     "word": "hundred",
+     "nth": 1
+    },
+    "abandoned#1": {
+     "word": "abandoned",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-wreck.jpg",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom",
+     "grade": "brightness(1.4)"
+    },
+    {
+     "file": "assets/shot-og22-radio.jpg",
+     "cue": "captain#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-wreck.jpg",
+     "cue": "something#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1.9,
+      2.2
+     ],
+     "shade": "bottom",
+     "focus": [
+      47,
+      49
+     ],
+     "grade": "brightness(1.4)"
+    }
+   ],
+   "texts": [
+    {
+     "text": "NOVEMBER 1921",
+     "facts": [
+      "y1921"
+     ],
+     "cue": "november#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96,
+     "until": "captain#1"
+    },
+    {
+     "text": "CAPTAIN'S ESTIMATE: 120 FT",
+     "facts": [
+      "wreck_ft"
+     ],
+     "cue": "hundred#1",
+     "at": [
+      110,
+      770
+     ],
+     "size": 96,
+     "tone": "accent"
+    },
+    {
+     "text": "AN ABANDONED SHIP?",
+     "facts": [],
+     "cue": "abandoned#1",
+     "at": [
+      110,
+      890
+     ],
+     "size": 84
+    }
+   ]
+  },
+  {
+   "id": "1-02",
+   "kind": "shots",
+   "narration": "The canal's own magazine told the rest of the story, forty-one years later. The wreck swam into the harbor. It nearly hit a steamship. Then it ran aground, and people came from both sides of Panama to stare at it.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "wreck#1": {
+     "word": "wreck",
+     "nth": 1
+    },
+    "aground#1": {
+     "word": "aground",
+     "nth": 1
+    },
+    "canal's#1": {
+     "word": "canal's",
+     "nth": 1
+    },
+    "nearly#1": {
+     "word": "nearly",
+     "nth": 1
+    },
+    "people#1": {
+     "word": "people",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-archive.jpg",
+     "note": "ILLUSTRATION. NOT THE REAL PAGE.",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-near-miss.jpg",
+     "cue": "wreck#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1.08,
+      1.22
+     ],
+     "shade": "bottom",
+     "focus": [
+      60,
+      48
+     ]
+    },
+    {
+     "file": "assets/shot-og22-aground.jpg",
+     "cue": "aground#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "THE PANAMA CANAL REVIEW, 1962",
+     "facts": [
+      "y1962"
+     ],
+     "cue": "canal's#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 84,
+     "until": "wreck#1"
+    },
+    {
+     "text": "IT NEARLY HIT A STEAMSHIP",
+     "facts": [],
+     "cue": "nearly#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96,
+     "until": "aground#1"
+    },
+    {
+     "text": "THE CROWDS CAME",
+     "facts": [],
+     "cue": "people#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96
+    }
+   ]
+  },
+  {
+   "id": "1-05",
+   "kind": "shots",
+   "narration": "The canal had a man whose job was measuring ships. So he measured the whale. A hundred and four point nine seven feet.",
+   "holdSeconds": 0.7,
+   "cues": {
+    "hundred#1": {
+     "word": "hundred",
+     "nth": 1
+    },
+    "four#1": {
+     "word": "four",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-reel.jpg",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "104.97 FT",
+     "facts": [
+      "canal_ft"
+     ],
+     "cue": "hundred#1",
+     "at": [
+      110,
+      740
+     ],
+     "size": 150,
+     "tone": "accent"
+    },
+    {
+     "text": "CANAL OFFICIAL",
+     "facts": [],
+     "cue": "four#1",
+     "at": [
+      110,
+      900
+     ],
+     "size": 72
+    }
+   ]
+  },
+  {
+   "id": "1-06",
+   "kind": "shots",
+   "narration": "It was killed with machine-gun fire and towed to a pier, where three railroad cars were waiting to haul it away. They tried all day to lift it. It never made it onto the cars.",
+   "holdSeconds": 1.2,
+   "cues": {
+    "tried#1": {
+     "word": "tried",
+     "nth": 1
+    },
+    "never#1": {
+     "word": "never",
+     "nth": 1
+    },
+    "three#1": {
+     "word": "three",
+     "nth": 1
+    },
+    "all#1": {
+     "word": "all",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-cars.jpg",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-taut.jpg",
+     "cue": "tried#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-slack.jpg",
+     "cue": "never#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1.05,
+      1.15
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "3 RAILROAD CARS, WAITING",
+     "facts": [
+      "cars"
+     ],
+     "cue": "three#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96,
+     "until": "tried#1"
+    },
+    {
+     "text": "ALL DAY",
+     "facts": [],
+     "cue": "all#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 120,
+     "until": "never#1"
+    },
+    {
+     "text": "STILL 3 EMPTY CARS",
+     "facts": [
+      "cars"
+     ],
+     "cue": "never#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "1-08",
+   "kind": "shots",
+   "narration": "So a tug dragged the body out to sea, and two seaplanes were ordered to bomb it. A few days later, it was back, lying on a beach ten miles up the coast. The crew sent to get it was given gas masks.",
+   "holdSeconds": 1.1,
+   "cues": {
+    "two#1": {
+     "word": "two",
+     "nth": 1
+    },
+    "later#1": {
+     "word": "later",
+     "nth": 1
+    },
+    "crew#1": {
+     "word": "crew",
+     "nth": 1
+    },
+    "ordered#1": {
+     "word": "ordered",
+     "nth": 1
+    },
+    "back#1": {
+     "word": "back",
+     "nth": 1
+    },
+    "gas#1": {
+     "word": "gas",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-tug.jpg",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1.75,
+      1.85
+     ],
+     "focus": [
+      70,
+      0
+     ],
+     "shade": "none",
+     "grade": "brightness(1.35)"
+    },
+    {
+     "file": "assets/shot-og22-biplanes.jpg",
+     "cue": "two#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      2,
+      2.2
+     ],
+     "focus": [
+      100,
+      90
+     ],
+     "grade": "brightness(1.15)",
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-beach.jpg",
+     "cue": "later#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom",
+     "focus": [
+      65,
+      50
+     ]
+    },
+    {
+     "file": "assets/shot-og22-mask.jpg",
+     "cue": "crew#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom",
+     "focus": [
+      65,
+      50
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "ORDERED TO BOMB IT",
+     "facts": [],
+     "cue": "ordered#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110,
+     "until": "later#1"
+    },
+    {
+     "text": "BACK. 10 MILES UP THE COAST",
+     "facts": [
+      "miles"
+     ],
+     "cue": "back#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96,
+     "until": "crew#1"
+    },
+    {
+     "text": "GAS MASKS",
+     "facts": [],
+     "cue": "gas#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 120,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "1-10",
+   "kind": "shots",
+   "narration": "Now, a scientific paper from 1923 tells what looks like the same story. The machine guns are there. So is the crane. But in that version, the whale is said to have measured ninety-eight feet. The two accounts don't even agree on the month.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "machine#1": {
+     "word": "machine",
+     "nth": 1
+    },
+    "scientific#1": {
+     "word": "scientific",
+     "nth": 1
+    },
+    "ninety-eight#1": {
+     "word": "ninety-eight",
+     "nth": 1
+    },
+    "month#1": {
+     "word": "month",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/still-harmer-title.jpg",
+     "credit": "Sidney F. Harmer, Proceedings of the Zoological Society of London, 1923. Public domain in the U.S. (published 1923)",
+     "note": "THE REAL PAGE, 1923",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "shade": "none",
+     "grade": "brightness(0.86)"
+    },
+    {
+     "file": "assets/still-harmer-date.jpg",
+     "cue": "machine#1",
+     "credit": "Sidney F. Harmer, Proceedings of the Zoological Society of London, 1923. Public domain in the U.S. (published 1923)",
+     "note": "THE REAL PAGE, 1923",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "shade": "none",
+     "grade": "brightness(0.86)"
+    }
+   ],
+   "texts": [
+    {
+     "text": "A SCIENTIFIC PAPER, 1923",
+     "facts": [
+      "y1923"
+     ],
+     "cue": "scientific#1",
+     "at": [
+      160,
+      800
+     ],
+     "size": 110,
+     "until": "machine#1"
+    },
+    {
+     "text": "98 FT, AS TOLD TO HARMER",
+     "facts": [
+      "harmer_ft"
+     ],
+     "cue": "ninety-eight#1",
+     "at": [
+      160,
+      775
+     ],
+     "size": 100,
+     "tone": "accent"
+    },
+    {
+     "text": "JANUARY 1922? OR NOVEMBER 1921?",
+     "facts": [
+      "y1922",
+      "y1921"
+     ],
+     "cue": "month#1",
+     "at": [
+      160,
+      885
+     ],
+     "size": 72
+    }
+   ]
+  },
+  {
+   "id": "1-11",
+   "kind": "lengths",
+   "narration": "That's a seven-foot gap, on an animal that sat in a harbor with a crowd around it.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "seven-foot#1": {
+     "word": "seven-foot",
+     "nth": 1
+    },
+    "gap#1": {
+     "word": "gap",
+     "nth": 1
+    }
+   },
+   "pxPerFt": 15.6,
+   "originX": 130,
+   "rulerY": 985,
+   "items": [
+    {
+     "id": "canal",
+     "shape": "whale-side",
+     "fact": "canal_ft",
+     "evidence": "measured",
+     "body": "plain",
+     "lane": [
+      105,
+      375
+     ]
+    },
+    {
+     "id": "paper",
+     "shape": "whale-side",
+     "fact": "harmer_ft",
+     "evidence": "measured",
+     "body": "plain",
+     "lane": [
+      470,
+      730
+     ]
+    }
+   ],
+   "marks": [
+    {
+     "fromFact": "harmer_ft",
+     "toFact": "canal_ft",
+     "y": 425,
+     "cue": "seven-foot#1"
+    }
+   ],
+   "texts": [
+    {
+     "text": "104.97 FT, CANAL OFFICIAL",
+     "facts": [
+      "canal_ft"
+     ],
+     "at": [
+      130,
+      384
+     ],
+     "size": 60
+    },
+    {
+     "text": "98 FT, REPORTED BY HARMER",
+     "facts": [
+      "harmer_ft"
+     ],
+     "at": [
+      130,
+      780
+     ],
+     "size": 60
+    },
+    {
+     "text": "7 FT GAP. SAME WHALE?",
+     "facts": [
+      "gap_ft"
+     ],
+     "cue": "gap#1",
+     "at": [
+      130,
+      868
+     ],
+     "size": 84,
+     "tone": "accent"
+    },
+    {
+     "text": "7 FT",
+     "facts": [
+      "gap_ft"
+     ],
+     "cue": "seven-foot#1",
+     "at": [
+      1535,
+      396
+     ],
+     "size": 60,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "1-12",
+   "kind": "shots",
+   "narration": "If we want to know what could stop a bigger whale, we first have to know how big they really get. And in this case, one clue survived.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "one#1": {
+     "word": "one",
+     "nth": 1
+    },
+    "big#1": {
+     "word": "big",
+     "nth": 1
+    },
+    "clue#1": {
+     "word": "clue",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/still-whales-air.jpg",
+     "credit": "Photo: Jess Morten/NOAA, Public domain",
+     "note": "TWO LIVING BLUE WHALES, CALIFORNIA",
+     "zoom": [
+      1.35,
+      1.05
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-bone-table.jpg",
+     "cue": "one#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1,
+      1.12
+     ],
+     "shade": "bottom",
+     "focus": [
+      60,
+      55
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "HOW BIG DO THEY REALLY GET?",
+     "facts": [],
+     "cue": "big#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96,
+     "until": "one#1"
+    },
+    {
+     "text": "ONE CLUE SURVIVED",
+     "facts": [],
+     "cue": "clue#1",
+     "at": [
+      110,
+      840
+     ],
+     "size": 110,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "2-01",
+   "kind": "shots",
+   "narration": "Some of the whale's neck bones ended up in London, with a zoologist named Sidney Harmer. One of them, the second bone in the neck, was a little over four feet seven inches wide. One bone. Wider than some people are tall.",
+   "holdSeconds": 1,
+   "cues": {
+    "one#1": {
+     "word": "one",
+     "nth": 1
+    },
+    "one#2": {
+     "word": "one",
+     "nth": 2
+    },
+    "london#1": {
+     "word": "london",
+     "nth": 1
+    },
+    "feet#1": {
+     "word": "feet",
+     "nth": 1
+    },
+    "wider#1": {
+     "word": "wider",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-bone-table.jpg",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1.12,
+      1.3
+     ],
+     "shade": "bottom",
+     "focus": [
+      60,
+      50
+     ]
+    },
+    {
+     "file": "assets/still-harmer-bone.jpg",
+     "cue": "one#1",
+     "credit": "Sidney F. Harmer, Proceedings of the Zoological Society of London, 1923. Public domain in the U.S. (published 1923)",
+     "note": "THE ACTUAL PANAMA BONE, PRINTED IN 1923",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "shade": "none",
+     "grade": "brightness(0.86)"
+    },
+    {
+     "file": "assets/shot-og22-bone-person.jpg",
+     "cue": "one#2",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1.3,
+      1.42
+     ],
+     "shade": "bottom",
+     "focus": [
+      88,
+      72
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "LONDON",
+     "facts": [],
+     "cue": "london#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110,
+     "until": "one#1"
+    },
+    {
+     "text": "4 FT 7 IN WIDE",
+     "facts": [
+      "axis_ft",
+      "axis_in"
+     ],
+     "cue": "feet#1",
+     "at": [
+      260,
+      868
+     ],
+     "size": 100,
+     "tone": "accent",
+     "until": "one#2"
+    },
+    {
+     "text": "WIDER THAN SOME PEOPLE ARE TALL",
+     "facts": [],
+     "cue": "wider#1",
+     "at": [
+      110,
+      840
+     ],
+     "size": 84
+    }
+   ]
+  },
+  {
+   "id": "2-03",
+   "kind": "shots",
+   "narration": "Harmer wanted to know if ninety-eight feet was believable. So he looked for a whale where he had both numbers, the bone and the body. He found one that had stranded in New Jersey. It was sixty-six feet long.",
+   "holdSeconds": 1.1,
+   "cues": {
+    "found#1": {
+     "word": "found",
+     "nth": 1
+    },
+    "ninety-eight#1": {
+     "word": "ninety-eight",
+     "nth": 1
+    },
+    "sixty-six#1": {
+     "word": "sixty-six",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/still-harmer-bone.jpg",
+     "credit": "Sidney F. Harmer, Proceedings of the Zoological Society of London, 1923. Public domain in the U.S. (published 1923)",
+     "note": "THE ACTUAL PANAMA BONE, PRINTED IN 1923",
+     "zoom": [
+      1.03,
+      1
+     ],
+     "shade": "none",
+     "grade": "brightness(0.86)"
+    },
+    {
+     "file": "assets/still-harmer-table.jpg",
+     "cue": "found#1",
+     "credit": "Sidney F. Harmer, Proceedings of the Zoological Society of London, 1923. Public domain in the U.S. (published 1923)",
+     "note": "THE REAL TABLE, 1923",
+     "zoom": [
+      1,
+      1.04
+     ],
+     "shade": "none",
+     "grade": "brightness(0.86)"
+    }
+   ],
+   "texts": [
+    {
+     "text": "WAS 98 FT BELIEVABLE?",
+     "facts": [
+      "harmer_ft"
+     ],
+     "cue": "ninety-eight#1",
+     "at": [
+      260,
+      868
+     ],
+     "size": 100,
+     "until": "found#1"
+    },
+    {
+     "text": "NEW JERSEY: 66 FT",
+     "facts": [
+      "nj_ft"
+     ],
+     "cue": "sixty-six#1",
+     "at": [
+      160,
+      800
+     ],
+     "size": 120,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "2-03b",
+   "kind": "lengths",
+   "narration": "Line up twenty-two copies of its neck bone, side by side, and you'd have the whole whale.",
+   "holdSeconds": 1.4,
+   "cues": {
+    "line#1": {
+     "word": "line",
+     "nth": 1
+    },
+    "whole#1": {
+     "word": "whole",
+     "nth": 1
+    }
+   },
+   "pxPerFt": 25,
+   "originX": 135,
+   "rulerY": 945,
+   "items": [
+    {
+     "id": "jersey",
+     "shape": "whale-side",
+     "fact": "nj_ft",
+     "evidence": "measured",
+     "body": "plain",
+     "lane": [
+      190,
+      460
+     ]
+    },
+    {
+     "id": "bones",
+     "shape": "bone-row",
+     "fact": "nj_ft",
+     "count": 22,
+     "evidence": "fossil",
+     "lane": [
+      540,
+      600
+     ],
+     "cue": "line#1",
+     "drawSeconds": 3
+    }
+   ],
+   "texts": [
+    {
+     "text": "NEW JERSEY WHALE: 66 FT",
+     "facts": [
+      "nj_ft"
+     ],
+     "at": [
+      135,
+      100
+     ],
+     "size": 60,
+     "tone": "quiet"
+    },
+    {
+     "text": "22 COPIES OF ONE BONE",
+     "facts": [
+      "copies",
+      "one"
+     ],
+     "cue": "whole#1",
+     "at": [
+      135,
+      680
+     ],
+     "size": 110,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "2-04",
+   "kind": "lengths",
+   "narration": "Do the same with the Panama bone, and you get about a hundred and one feet.",
+   "holdSeconds": 1.1,
+   "cues": {
+    "get#1": {
+     "word": "get",
+     "nth": 1
+    },
+    "hundred#1": {
+     "word": "hundred",
+     "nth": 1
+    }
+   },
+   "pxPerFt": 16.5,
+   "originX": 135,
+   "rulerY": 945,
+   "disclosure": "WIDTH FROM ONE REAL BONE. THE REST IS HARMER'S ESTIMATE.",
+   "items": [
+    {
+     "id": "bones",
+     "shape": "bone-row",
+     "fact": "bone_ft",
+     "count": 22,
+     "evidence": "fossil",
+     "lane": [
+      570,
+      630
+     ],
+     "drawSeconds": 2.2
+    },
+    {
+     "id": "whale",
+     "shape": "whale-side",
+     "fact": "bone_ft",
+     "evidence": "inference",
+     "body": "plain",
+     "lane": [
+      210,
+      490
+     ],
+     "cue": "get#1"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ABOUT 101 FT",
+     "facts": [
+      "bone_ft"
+     ],
+     "cue": "hundred#1",
+     "at": [
+      135,
+      700
+     ],
+     "size": 130,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "2-05",
+   "kind": "shots",
+   "narration": "Then he tried the trick on another whale, one from Ireland that was on record at eighty-two feet. It came out just five inches off.",
+   "holdSeconds": 1.4,
+   "cues": {
+    "came#1": {
+     "word": "came",
+     "nth": 1
+    },
+    "record#1": {
+     "word": "record",
+     "nth": 1
+    },
+    "five#1": {
+     "word": "five",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/still-hope.jpg",
+     "credit": "Photo: Andy Li, CC0",
+     "note": "THE SAME IRISH WHALE, NOW IN LONDON",
+     "zoom": [
+      1,
+      1.12
+     ],
+     "focus": [
+      60,
+      45
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/still-harmer-table.jpg",
+     "cue": "came#1",
+     "credit": "Sidney F. Harmer, Proceedings of the Zoological Society of London, 1923. Public domain in the U.S. (published 1923)",
+     "note": "THE REAL TABLE, 1923",
+     "zoom": [
+      1.04,
+      1
+     ],
+     "shade": "none",
+     "grade": "brightness(0.86)"
+    }
+   ],
+   "texts": [
+    {
+     "text": "WEXFORD, IRELAND: 82 FT",
+     "facts": [
+      "irish_ft"
+     ],
+     "cue": "record#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96,
+     "until": "came#1"
+    },
+    {
+     "text": "BONE ESTIMATE: 5 INCHES OFF",
+     "facts": [
+      "irish_off_in"
+     ],
+     "cue": "five#1",
+     "at": [
+      160,
+      800
+     ],
+     "size": 104,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "2-06",
+   "kind": "shots",
+   "narration": "So Harmer took his hundred and one as good support for ninety-eight. It's a clever piece of work. But it's still one bone, and a ratio borrowed from a much smaller whale. And as Harmer pointed out, proportions vary from whale to whale.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "still#1": {
+     "word": "still",
+     "nth": 1
+    },
+    "harmer#2": {
+     "word": "harmer",
+     "nth": 2
+    },
+    "support#1": {
+     "word": "support",
+     "nth": 1
+    },
+    "ratio#1": {
+     "word": "ratio",
+     "nth": 1
+    },
+    "proportions#1": {
+     "word": "proportions",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/still-harmer-title.jpg",
+     "credit": "Sidney F. Harmer, Proceedings of the Zoological Society of London, 1923. Public domain in the U.S. (published 1923)",
+     "note": "THE REAL PAGE, 1923",
+     "zoom": [
+      1.03,
+      1
+     ],
+     "shade": "none",
+     "grade": "brightness(0.86)"
+    },
+    {
+     "file": "assets/shot-og22-bone-table.jpg",
+     "cue": "still#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1.9,
+      1.7
+     ],
+     "focus": [
+      60,
+      40
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/still-whales-air.jpg",
+     "cue": "harmer#2",
+     "credit": "Photo: Jess Morten/NOAA, Public domain",
+     "note": "TWO LIVING BLUE WHALES, CALIFORNIA",
+     "zoom": [
+      1,
+      1.1
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "SUPPORT FOR 98 FT",
+     "facts": [
+      "harmer_ft"
+     ],
+     "cue": "support#1",
+     "at": [
+      160,
+      800
+     ],
+     "size": 120,
+     "until": "still#1"
+    },
+    {
+     "text": "ONE BONE. ONE BORROWED RATIO.",
+     "facts": [],
+     "cue": "ratio#1",
+     "at": [
+      110,
+      850
+     ],
+     "size": 84,
+     "tone": "accent",
+     "until": "harmer#2"
+    },
+    {
+     "text": "PROPORTIONS VARY",
+     "facts": [],
+     "cue": "proportions#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "id": "2-07",
+   "kind": "lengths",
+   "narration": "So now we have three numbers for one animal. Ninety-eight. A hundred and one. A hundred and five.",
+   "holdSeconds": 1.2,
+   "cues": {
+    "ninety-eight#1": {
+     "word": "ninety-eight",
+     "nth": 1
+    },
+    "hundred#1": {
+     "word": "hundred",
+     "nth": 1
+    },
+    "hundred#2": {
+     "word": "hundred",
+     "nth": 2
+    }
+   },
+   "pxPerFt": 11,
+   "originX": 130,
+   "rulerY": 985,
+   "items": [
+    {
+     "id": "paper",
+     "shape": "whale-side",
+     "fact": "harmer_ft",
+     "evidence": "measured",
+     "body": "plain",
+     "lane": [
+      110,
+      330
+     ]
+    },
+    {
+     "id": "bone",
+     "shape": "whale-side",
+     "fact": "bone_ft",
+     "evidence": "inference",
+     "body": "plain",
+     "lane": [
+      380,
+      600
+     ]
+    },
+    {
+     "id": "canal",
+     "shape": "whale-side",
+     "fact": "canal_ft",
+     "evidence": "measured",
+     "body": "plain",
+     "lane": [
+      650,
+      880
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "98 FT",
+     "facts": [
+      "harmer_ft"
+     ],
+     "cue": "ninety-eight#1",
+     "at": [
+      1340,
+      125
+     ],
+     "size": 100
+    },
+    {
+     "text": "REPORTED BY HARMER",
+     "facts": [],
+     "at": [
+      1340,
+      257
+     ],
+     "size": 48,
+     "tone": "quiet"
+    },
+    {
+     "text": "101 FT",
+     "facts": [
+      "bone_ft"
+     ],
+     "cue": "hundred#1",
+     "at": [
+      1340,
+      395
+     ],
+     "size": 100
+    },
+    {
+     "text": "HARMER'S BONE ESTIMATE",
+     "facts": [],
+     "at": [
+      1340,
+      527
+     ],
+     "size": 48,
+     "tone": "quiet"
+    },
+    {
+     "text": "104.97 FT",
+     "facts": [
+      "canal_ft"
+     ],
+     "cue": "hundred#2",
+     "at": [
+      1340,
+      650
+     ],
+     "size": 100
+    },
+    {
+     "text": "CANAL OFFICIAL",
+     "facts": [],
+     "at": [
+      1340,
+      782
+     ],
+     "size": 48,
+     "tone": "quiet"
+    }
+   ]
+  },
+  {
+   "id": "2-08",
+   "kind": "tally",
+   "narration": "And it wasn't the only giant on paper. One set of whaling records, from 1916 to 1949, lists eighty-eight blue whales at more than about ninety-eight feet. The longest is about a hundred and eight.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "giant#1": {
+     "word": "giant",
+     "nth": 1
+    },
+    "wasn't#1": {
+     "word": "wasn't",
+     "nth": 1
+    },
+    "more#1": {
+     "word": "more",
+     "nth": 1
+    },
+    "longest#1": {
+     "word": "longest",
+     "nth": 1
+    }
+   },
+   "disclosure": "1 CIRCLE = 1 LISTED WHALE, 1916 TO 1949",
+   "groups": [
+    {
+     "id": "records",
+     "fact": "records",
+     "area": [
+      110,
+      300,
+      1700,
+      310
+     ],
+     "columns": 22,
+     "cue": "giant#1",
+     "evidence": "inference",
+     "drawSeconds": 6.8
+    }
+   ],
+   "texts": [
+    {
+     "text": "NOT THE ONLY GIANT ON PAPER",
+     "facts": [],
+     "cue": "wasn't#1",
+     "at": [
+      110,
+      150
+     ],
+     "size": 84,
+     "tone": "quiet"
+    },
+    {
+     "text": "88 BLUE WHALES LISTED ABOVE 98 FT",
+     "facts": [
+      "records",
+      "record_floor_ft"
+     ],
+     "cue": "more#1",
+     "at": [
+      110,
+      680
+     ],
+     "size": 96
+    },
+    {
+     "text": "LONGEST LISTED: ABOUT 108 FT",
+     "facts": [
+      "longest_ft"
+     ],
+     "cue": "longest#1",
+     "at": [
+      110,
+      810
+     ],
+     "size": 100,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "2-09",
+   "kind": "shots",
+   "narration": "Those numbers came from an industry that was busy cutting whales up. What happens when the person holding the tape is a scientist?",
+   "holdSeconds": 0.35,
+   "cues": {
+    "happens#1": {
+     "word": "happens",
+     "nth": 1
+    },
+    "industry#1": {
+     "word": "industry",
+     "nth": 1
+    },
+    "person#1": {
+     "word": "person",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-slipway.jpg",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-ledgers.jpg",
+     "cue": "happens#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "AN INDUSTRY IN A HURRY",
+     "facts": [],
+     "cue": "industry#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96,
+     "until": "happens#1"
+    },
+    {
+     "text": "WHO IS HOLDING THE TAPE?",
+     "facts": [],
+     "cue": "person#1",
+     "at": [
+      110,
+      840
+     ],
+     "size": 100,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "3-01",
+   "kind": "shots",
+   "narration": "In 1925, a team of British scientists set up at a whaling station on South Georgia, near Antarctica.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "south#1": {
+     "word": "south",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-georgia.jpg",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1.4,
+      1
+     ],
+     "shade": "bottom",
+     "focus": [
+      40,
+      30
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "SOUTH GEORGIA, 1925",
+     "facts": [
+      "y1925"
+     ],
+     "cue": "south#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "id": "3-01b",
+   "kind": "tally",
+   "narration": "Over the next two years, there and in South Africa, they examined seven hundred and eighty-five blue whales.",
+   "holdSeconds": 0.6,
+   "cues": {
+    "seven#1": {
+     "word": "seven",
+     "nth": 1
+    },
+    "eighty-five#1": {
+     "word": "eighty-five",
+     "nth": 1
+    }
+   },
+   "groups": [
+    {
+     "id": "whales",
+     "fact": "whales",
+     "area": [
+      112,
+      130,
+      1696,
+      544
+     ],
+     "columns": 50,
+     "evidence": "reference",
+     "drawSeconds": 6
+    }
+   ],
+   "texts": [
+    {
+     "text": "785 BLUE WHALES",
+     "facts": [
+      "whales"
+     ],
+     "cue": "seven#1",
+     "at": [
+      112,
+      740
+     ],
+     "size": 150,
+     "tone": "accent"
+    },
+    {
+     "text": "EXAMINED BY SCIENTISTS",
+     "facts": [],
+     "cue": "eighty-five#1",
+     "at": [
+      112,
+      900
+     ],
+     "size": 72,
+     "tone": "quiet"
+    }
+   ],
+   "disclosure": "1 DOT = 1 WHALE"
+  },
+  {
+   "id": "3-02",
+   "kind": "lengths",
+   "narration": "The longest one was ninety-three feet, six inches. Not one of them reached a hundred.",
+   "holdSeconds": 2.4,
+   "cues": {
+    "not#1": {
+     "word": "not",
+     "nth": 1
+    },
+    "ninety-three#1": {
+     "word": "ninety-three",
+     "nth": 1
+    },
+    "hundred#1": {
+     "word": "hundred",
+     "nth": 1
+    }
+   },
+   "pxPerFt": 16.5,
+   "originX": 130,
+   "rulerY": 950,
+   "items": [
+    {
+     "id": "longest",
+     "shape": "whale-side",
+     "fact": "disc_ft",
+     "evidence": "measured",
+     "body": "plain",
+     "lane": [
+      230,
+      510
+     ]
+    }
+   ],
+   "marks": [
+    {
+     "fromFact": "disc_ft",
+     "toFact": "hundred_ft",
+     "y": 600,
+     "cue": "not#1"
+    }
+   ],
+   "texts": [
+    {
+     "text": "93 FT 6 IN",
+     "facts": [
+      "disc_whole_ft",
+      "disc_in"
+     ],
+     "cue": "ninety-three#1",
+     "at": [
+      130,
+      640
+     ],
+     "size": 150,
+     "tone": "accent"
+    },
+    {
+     "text": "NOT ONE REACHED 100 FT",
+     "facts": [
+      "hundred_ft"
+     ],
+     "cue": "hundred#1",
+     "at": [
+      130,
+      810
+     ],
+     "size": 84
+    },
+    {
+     "text": "6.5 FT SHORT",
+     "facts": [
+      "short_ft"
+     ],
+     "cue": "not#1",
+     "at": [
+      1545,
+      640
+     ],
+     "size": 52,
+     "tone": "quiet"
+    }
+   ],
+   "disclosure": "IN THIS SAMPLE OF 785 WHALES"
+  },
+  {
+   "id": "3-03",
+   "kind": "tally",
+   "narration": "And when the team looked at a big set of Norwegian whaling statistics, they found five whales listed at a hundred feet or more. They said the measurements appeared to be unreliable.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "looked#1": {
+     "word": "looked",
+     "nth": 1
+    },
+    "hundred#1": {
+     "word": "hundred",
+     "nth": 1
+    },
+    "unreliable#1": {
+     "word": "unreliable",
+     "nth": 1
+    }
+   },
+   "groups": [
+    {
+     "id": "five",
+     "fact": "five",
+     "area": [
+      360,
+      300,
+      1200,
+      240
+     ],
+     "columns": 5,
+     "cue": "looked#1",
+     "evidence": "inference",
+     "drawSeconds": 1.6
+    }
+   ],
+   "texts": [
+    {
+     "text": "NORWEGIAN WHALING STATISTICS",
+     "facts": [],
+     "at": [
+      110,
+      140
+     ],
+     "size": 84,
+     "tone": "quiet"
+    },
+    {
+     "text": "5 LISTED AT 100 FT OR MORE",
+     "facts": [
+      "five",
+      "hundred_ft"
+     ],
+     "cue": "hundred#1",
+     "at": [
+      110,
+      640
+     ],
+     "size": 110
+    },
+    {
+     "text": "APPEARED UNRELIABLE",
+     "facts": [],
+     "cue": "unreliable#1",
+     "at": [
+      110,
+      790
+     ],
+     "size": 120,
+     "tone": "accent"
+    }
+   ],
+   "disclosure": "1 CIRCLE = 1 LISTED WHALE"
+  },
+  {
+   "id": "3-04",
+   "kind": "shots",
+   "narration": "So that's it. The hundred-foot whale is a fish story. Except the scientists didn't say that. Because of where they put the tape.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "except#1": {
+     "word": "except",
+     "nth": 1
+    },
+    "fish#1": {
+     "word": "fish",
+     "nth": 1
+    },
+    "where#1": {
+     "word": "where",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-tail-up.jpg",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-georgia.jpg",
+     "cue": "except#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1.45,
+      1.6
+     ],
+     "shade": "bottom",
+     "focus": [
+      55,
+      62
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "A FISH STORY?",
+     "facts": [],
+     "cue": "fish#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 130,
+     "until": "except#1"
+    },
+    {
+     "text": "WHERE DID THEY PUT THE TAPE?",
+     "facts": [],
+     "cue": "where#1",
+     "at": [
+      110,
+      840
+     ],
+     "size": 96,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "3-05",
+   "kind": "shots",
+   "narration": "They measured from the tip of the snout to the notch in the middle of the tail. But a blue whale's lower jaw sticks out past its snout. And the tips of its tail reach back past the notch. Their tape skipped both ends.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "lower#1": {
+     "word": "lower",
+     "nth": 1
+    },
+    "tips#1": {
+     "word": "tips",
+     "nth": 1
+    },
+    "tape#1": {
+     "word": "tape",
+     "nth": 1
+    },
+    "notch#1": {
+     "word": "notch",
+     "nth": 1
+    },
+    "jaw#1": {
+     "word": "jaw",
+     "nth": 1
+    },
+    "tail#2": {
+     "word": "tail",
+     "nth": 2
+    },
+    "skipped#1": {
+     "word": "skipped",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-tape-short.jpg",
+     "note": "ILLUSTRATION. NOT TO SCALE.",
+     "shade": "none",
+     "zoom": [
+      1,
+      1.035
+     ]
+    },
+    {
+     "file": "assets/shot-og22-tape-head.jpg",
+     "cue": "lower#1",
+     "note": "ILLUSTRATION. NOT TO SCALE.",
+     "shade": "none",
+     "zoom": [
+      1,
+      1.06
+     ],
+     "focus": [
+      10,
+      45
+     ]
+    },
+    {
+     "file": "assets/shot-og22-tape-tail.jpg",
+     "cue": "tips#1",
+     "note": "ILLUSTRATION. NOT TO SCALE.",
+     "shade": "none",
+     "zoom": [
+      1,
+      1.06
+     ],
+     "focus": [
+      90,
+      50
+     ]
+    },
+    {
+     "file": "assets/shot-og22-tape-short.jpg",
+     "cue": "tape#1",
+     "note": "ILLUSTRATION. NOT TO SCALE.",
+     "shade": "none",
+     "zoom": [
+      1,
+      1.035
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "SNOUT TO NOTCH",
+     "facts": [],
+     "cue": "notch#1",
+     "at": [
+      110,
+      810
+     ],
+     "size": 120,
+     "until": "lower#1"
+    },
+    {
+     "text": "THE JAW STICKS OUT",
+     "facts": [],
+     "cue": "jaw#1",
+     "at": [
+      110,
+      900
+     ],
+     "size": 96,
+     "until": "tips#1"
+    },
+    {
+     "text": "SO DO THE TAIL TIPS",
+     "facts": [],
+     "cue": "tail#2",
+     "at": [
+      110,
+      180
+     ],
+     "size": 84,
+     "until": "tape#1"
+    },
+    {
+     "text": "BOTH ENDS SKIPPED",
+     "facts": [],
+     "cue": "skipped#1",
+     "at": [
+      110,
+      810
+     ],
+     "size": 120,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "3-06",
+   "kind": "shots",
+   "narration": "Count those, they wrote, and a hundred feet is \"not at all an improbable length.\" The whale doesn't get any bigger. You just moved the tape. And we don't know exactly where anybody put the tape in Panama.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "those#1": {
+     "word": "those",
+     "nth": 1
+    },
+    "know#1": {
+     "word": "know",
+     "nth": 1
+    },
+    "not#1": {
+     "word": "not",
+     "nth": 1
+    },
+    "whale#1": {
+     "word": "whale",
+     "nth": 1
+    },
+    "where#1": {
+     "word": "where",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-tape-tail.jpg",
+     "note": "ILLUSTRATION. NOT TO SCALE.",
+     "shade": "none",
+     "zoom": [
+      1,
+      1.06
+     ],
+     "focus": [
+      90,
+      50
+     ]
+    },
+    {
+     "file": "assets/shot-og22-tape-long.jpg",
+     "cue": "those#1",
+     "note": "ILLUSTRATION. NOT TO SCALE.",
+     "shade": "none",
+     "zoom": [
+      1,
+      1.035
+     ],
+     "focus": [
+      50,
+      50
+     ]
+    },
+    {
+     "file": "assets/shot-og22-harbor.jpg",
+     "cue": "know#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1.1,
+      1.25
+     ],
+     "shade": "bottom",
+     "focus": [
+      60,
+      60
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "\"NOT AT ALL AN IMPROBABLE LENGTH\"",
+     "facts": [],
+     "cue": "not#1",
+     "at": [
+      110,
+      810
+     ],
+     "size": 96,
+     "until": "whale#1"
+    },
+    {
+     "text": "SAME WHALE. NEW TAPE.",
+     "facts": [],
+     "cue": "whale#1",
+     "at": [
+      110,
+      810
+     ],
+     "size": 130,
+     "tone": "accent",
+     "until": "know#1"
+    },
+    {
+     "text": "WHERE WAS THE TAPE?",
+     "facts": [],
+     "cue": "where#1",
+     "at": [
+      110,
+      840
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "id": "3-09",
+   "kind": "shots",
+   "narration": "Now, they only saw a fraction of the blue whales that were killed, so they could have missed the very biggest. But a 2025 study cites a whale researcher, Trevor Branch, who noticed something. When biologists went out with the whaling fleets, whales over about a hundred feet disappeared from the records.",
+   "holdSeconds": 1.2,
+   "cues": {
+    "could#1": {
+     "word": "could",
+     "nth": 1
+    },
+    "2025#1": {
+     "word": "2025",
+     "nth": 1
+    },
+    "biologists#1": {
+     "word": "biologists",
+     "nth": 1
+    },
+    "fraction#1": {
+     "word": "fraction",
+     "nth": 1
+    },
+    "cites#1": {
+     "word": "cites",
+     "nth": 1
+    },
+    "disappeared#1": {
+     "word": "disappeared",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/blue-whale-fluke.mp4",
+     "note": "LIVING BLUE WHALE, CALIFORNIA",
+     "credit": "Footage: NOAA Fisheries, Public domain",
+     "startAt": 2.8,
+     "grade": "contrast(1.12) saturate(1.1)",
+     "zoom": [
+      1.3,
+      1.35
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-slipway.jpg",
+     "cue": "could#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1.5,
+      1.3
+     ],
+     "focus": [
+      60,
+      60
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-study.jpg",
+     "cue": "2025#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-factory-ship.jpg",
+     "cue": "biologists#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1.3,
+      1.65
+     ],
+     "shade": "bottom",
+     "focus": [
+      78,
+      72
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "SCIENTISTS SAW ONLY A FRACTION",
+     "facts": [],
+     "cue": "fraction#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 88,
+     "until": "2025#1"
+    },
+    {
+     "text": "2025 STUDY, CITING TREVOR BRANCH",
+     "facts": [
+      "y2025"
+     ],
+     "cue": "cites#1",
+     "at": [
+      110,
+      770
+     ],
+     "size": 84,
+     "until": "biologists#1"
+    },
+    {
+     "text": "BIOLOGISTS ON BOARD",
+     "facts": [],
+     "cue": "biologists#1",
+     "at": [
+      110,
+      770
+     ],
+     "size": 96
+    },
+    {
+     "text": "OVER 100 FT: GONE FROM THE RECORDS",
+     "facts": [
+      "hundred_ft"
+     ],
+     "cue": "disappeared#1",
+     "at": [
+      110,
+      890
+     ],
+     "size": 84,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "3-11",
+   "kind": "shots",
+   "narration": "So around a hundred feet, the evidence gets shaky. Maybe a few whales passed it. We just can't point to one and be sure. Has anything else ever been bigger?",
+   "holdSeconds": 0.35,
+   "cues": {
+    "maybe#1": {
+     "word": "maybe",
+     "nth": 1
+    },
+    "shaky#1": {
+     "word": "shaky",
+     "nth": 1
+    },
+    "has#1": {
+     "word": "has",
+     "nth": 1
+    },
+    "anything#1": {
+     "word": "anything",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/blue-whale-tail.mp4",
+     "note": "LIVING BLUE WHALE, CALIFORNIA",
+     "credit": "Footage: NOAA Fisheries, Public domain",
+     "startAt": 0.2,
+     "grade": "contrast(1.12) saturate(1.1)",
+     "zoom": [
+      1.5,
+      1.6
+     ],
+     "shade": "bottom",
+     "focus": [
+      50,
+      100
+     ]
+    },
+    {
+     "file": "assets/shot-og22-three-quarter.jpg",
+     "cue": "maybe#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "AROUND 100 FT: SHAKY",
+     "facts": [
+      "hundred_ft"
+     ],
+     "cue": "shaky#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110,
+     "tone": "accent",
+     "until": "has#1"
+    },
+    {
+     "text": "ANYTHING ELSE BIGGER?",
+     "facts": [],
+     "cue": "anything#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "id": "4-01",
+   "kind": "shots",
+   "narration": "People have nominated a few. There's Ichthyotitan, a marine reptile that lived about two hundred million years ago. We know it from pieces of jawbone.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "know#1": {
+     "word": "know",
+     "nth": 1
+    },
+    "ichthyotitan#1": {
+     "word": "ichthyotitan",
+     "nth": 1
+    },
+    "million#1": {
+     "word": "million",
+     "nth": 1
+    },
+    "pieces#1": {
+     "word": "pieces",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-ichthyotitan.jpg",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/still-ichthyotitan.jpg",
+     "cue": "know#1",
+     "credit": "Lomax et al. 2024, CC BY 4.0. Cropped.",
+     "note": "REAL JAW PIECES. THE OUTLINE BETWEEN THEM IS ESTIMATED.",
+     "zoom": [
+      1,
+      1.02
+     ],
+     "shade": "none",
+     "grade": "brightness(0.9)",
+     "focus": [
+      50,
+      40
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "ICHTHYOTITAN",
+     "facts": [],
+     "cue": "ichthyotitan#1",
+     "at": [
+      110,
+      770
+     ],
+     "size": 120,
+     "until": "know#1"
+    },
+    {
+     "text": "200 MILLION YEARS AGO",
+     "facts": [
+      "ich_my"
+     ],
+     "cue": "million#1",
+     "at": [
+      110,
+      890
+     ],
+     "size": 72,
+     "tone": "accent",
+     "until": "know#1"
+    },
+    {
+     "text": "PIECES OF JAWBONE",
+     "facts": [],
+     "cue": "pieces#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96
+    }
+   ]
+  },
+  {
+   "id": "4-03",
+   "kind": "lengths",
+   "narration": "Scale those up, and you get an animal around eighty-two feet long. Which should sound familiar. It's the Panama trick again, a whole body built out from one part.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "get#1": {
+     "word": "get",
+     "nth": 1
+    },
+    "eighty-two#1": {
+     "word": "eighty-two",
+     "nth": 1
+    },
+    "trick#1": {
+     "word": "trick",
+     "nth": 1
+    }
+   },
+   "pxPerFt": 15,
+   "originX": 135,
+   "rulerY": 975,
+   "disclosure": "OUTLINE IS INFERENCE. DIVER: 6 FT.",
+   "items": [
+    {
+     "id": "ichthyotitan",
+     "shape": "ichthyotitan",
+     "fact": "ich_ft",
+     "evidence": "inference",
+     "lane": [
+      185,
+      545
+     ],
+     "cue": "get#1",
+     "body": "plain"
+    },
+    {
+     "id": "blue",
+     "shape": "whale-side",
+     "fact": "big_ft",
+     "evidence": "measured",
+     "body": "plain",
+     "lane": [
+      665,
+      945
+     ]
+    },
+    {
+     "id": "diver",
+     "shape": "diver",
+     "fact": "diver_ft",
+     "offsetFt": 74,
+     "evidence": "reference",
+     "lane": [
+      582,
+      652
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "ICHTHYOTITAN: ABOUT 82 FT",
+     "facts": [
+      "ich_ft"
+     ],
+     "cue": "eighty-two#1",
+     "at": [
+      135,
+      105
+     ],
+     "size": 66,
+     "tone": "accent"
+    },
+    {
+     "text": "BIG BLUE WHALE: 90 FT",
+     "facts": [
+      "big_ft"
+     ],
+     "at": [
+      135,
+      575
+     ],
+     "size": 60,
+     "tone": "quiet"
+    },
+    {
+     "text": "THE PANAMA",
+     "facts": [],
+     "cue": "trick#1",
+     "at": [
+      1395,
+      300
+     ],
+     "size": 84
+    },
+    {
+     "text": "TRICK, AGAIN",
+     "facts": [],
+     "cue": "trick#1",
+     "at": [
+      1395,
+      395
+     ],
+     "size": 84
+    }
+   ]
+  },
+  {
+   "id": "4-04",
+   "kind": "shots",
+   "narration": "Then there's Perucetus, an ancient whale from Peru with incredibly heavy bones.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "perucetus#1": {
+     "word": "perucetus",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-perucetus.jpg",
+     "note": "RECONSTRUCTION. HEAD SHAPE IS GUESSWORK.",
+     "zoom": [
+      1,
+      1.03
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "PERUCETUS",
+     "facts": [],
+     "cue": "perucetus#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": "4-04b",
+   "kind": "bars",
+   "narration": "In 2023, its discoverers said it might have weighed as much as three hundred and seventy-five tons. That would have knocked the blue whale off the top of the list.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "said#1": {
+     "word": "said",
+     "nth": 1
+    },
+    "three#1": {
+     "word": "three",
+     "nth": 1
+    }
+   },
+   "plot": [
+    110,
+    1790
+   ],
+   "max": 400,
+   "disclosure": "US TONS. DASHED BOX: ESTIMATED RANGE.",
+   "bars": [
+    {
+     "id": "peru",
+     "fact": "peru_low",
+     "toFact": "peru_high",
+     "evidence": "inference",
+     "lane": [
+      200,
+      320
+     ],
+     "cue": "said#1"
+    },
+    {
+     "id": "blue",
+     "fact": "weighed_tons",
+     "evidence": "reference",
+     "lane": [
+      660,
+      780
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "PERUCETUS, 2023 ESTIMATE",
+     "facts": [
+      "y2023"
+     ],
+     "at": [
+      130,
+      105
+     ],
+     "size": 64,
+     "tone": "quiet"
+    },
+    {
+     "text": "94 TONS",
+     "facts": [
+      "peru_low"
+     ],
+     "cue": "said#1",
+     "at": [
+      430,
+      345
+     ],
+     "size": 72
+    },
+    {
+     "text": "UP TO 375 TONS",
+     "facts": [
+      "peru_high"
+     ],
+     "cue": "three#1",
+     "at": [
+      1210,
+      345
+     ],
+     "size": 84,
+     "tone": "accent"
+    },
+    {
+     "text": "ONE WEIGHED BLUE WHALE: AT LEAST 150 TONS",
+     "facts": [
+      "one",
+      "weighed_tons"
+     ],
+     "at": [
+      130,
+      560
+     ],
+     "size": 72
+    }
+   ]
+  },
+  {
+   "id": "4-05",
+   "kind": "bars",
+   "narration": "About seven months later, a second team ran the numbers again. They got closer to seventy tons, if it was about fifty-six feet long.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "closer#1": {
+     "word": "closer",
+     "nth": 1
+    },
+    "seventy#1": {
+     "word": "seventy",
+     "nth": 1
+    }
+   },
+   "plot": [
+    110,
+    1790
+   ],
+   "max": 400,
+   "disclosure": "US TONS. DASHED BOX: ESTIMATED RANGE.",
+   "bars": [
+    {
+     "id": "peru",
+     "fact": "peru_low",
+     "toFact": "peru_high",
+     "evidence": "faint",
+     "lane": [
+      190,
+      290
+     ]
+    },
+    {
+     "id": "again",
+     "fact": "peru_new_low",
+     "toFact": "peru_new_high",
+     "evidence": "inference",
+     "lane": [
+      480,
+      580
+     ],
+     "cue": "closer#1"
+    },
+    {
+     "id": "blue",
+     "fact": "weighed_tons",
+     "evidence": "reference",
+     "lane": [
+      800,
+      900
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "PERUCETUS, 2023: 94 TO 375 TONS",
+     "facts": [
+      "y2023",
+      "peru_low",
+      "peru_high"
+     ],
+     "at": [
+      130,
+      110
+     ],
+     "size": 56,
+     "tone": "quiet"
+    },
+    {
+     "text": "PERUCETUS, 2024: 66 TO 77 TONS",
+     "facts": [
+      "y2024",
+      "peru_new_low",
+      "peru_new_high"
+     ],
+     "cue": "closer#1",
+     "at": [
+      130,
+      390
+     ],
+     "size": 56,
+     "tone": "quiet"
+    },
+    {
+     "text": "ABOUT 70 TONS, IF 56 FT LONG",
+     "facts": [
+      "peru_about",
+      "peru_ft"
+     ],
+     "cue": "seventy#1",
+     "at": [
+      560,
+      485
+     ],
+     "size": 84,
+     "tone": "accent"
+    },
+    {
+     "text": "BLUE WHALE: AT LEAST 150 TONS",
+     "facts": [
+      "weighed_tons"
+     ],
+     "at": [
+      130,
+      720
+     ],
+     "size": 56,
+     "tone": "quiet"
+    }
+   ]
+  },
+  {
+   "id": "4-06",
+   "kind": "shots",
+   "narration": "For comparison, one eighty-nine-foot blue whale was actually cut up and weighed, piece by piece. It came to at least a hundred and fifty tons.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "piece#1": {
+     "word": "piece",
+     "nth": 1
+    },
+    "eighty-nine-foot#1": {
+     "word": "eighty-nine-foot",
+     "nth": 1
+    },
+    "hundred#1": {
+     "word": "hundred",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-slipway.jpg",
+     "note": "ILLUSTRATION. NOT THE WHALE THAT WAS WEIGHED.",
+     "zoom": [
+      1.05,
+      1.15
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-scale.jpg",
+     "cue": "piece#1",
+     "note": "ILLUSTRATION. NOT THE ACTUAL SCALE.",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ONE 89 FT BLUE WHALE",
+     "facts": [
+      "one",
+      "weighed_ft"
+     ],
+     "cue": "eighty-nine-foot#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96,
+     "until": "piece#1"
+    },
+    {
+     "text": "WEIGHED PIECE BY PIECE",
+     "facts": [],
+     "cue": "piece#1",
+     "at": [
+      110,
+      750
+     ],
+     "size": 84
+    },
+    {
+     "text": "AT LEAST 150 TONS",
+     "facts": [
+      "weighed_tons"
+     ],
+     "cue": "hundred#1",
+     "at": [
+      110,
+      850
+     ],
+     "size": 130,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "4-07",
+   "kind": "shots",
+   "narration": "So on weight, nothing we know of clearly beats the blue whale. In the whole history of life, the biggest animal we have good evidence for is alive right now. So what's in the way of something bigger?",
+   "holdSeconds": 0.35,
+   "cues": {
+    "whole#1": {
+     "word": "whole",
+     "nth": 1
+    },
+    "what's#1": {
+     "word": "what's",
+     "nth": 1
+    },
+    "beats#1": {
+     "word": "beats",
+     "nth": 1
+    },
+    "alive#1": {
+     "word": "alive",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/blue-whale-blow.mp4",
+     "note": "LIVING BLUE WHALE, CALIFORNIA",
+     "credit": "Footage: NOAA Fisheries, Public domain",
+     "startAt": 0.1,
+     "grade": "contrast(1.12) saturate(1.1)",
+     "zoom": [
+      1.12,
+      1.2
+     ],
+     "shade": "bottom",
+     "focus": [
+      50,
+      90
+     ]
+    },
+    {
+     "file": "assets/still-whale-air.jpg",
+     "credit": "Photo: Jess Morten/NOAA, Public domain",
+     "note": "LIVING BLUE WHALE, CALIFORNIA",
+     "zoom": [
+      1,
+      1.12
+     ],
+     "shade": "bottom",
+     "cue": "whole#1"
+    },
+    {
+     "file": "assets/shot-og22-dive.mp4",
+     "cue": "what's#1",
+     "note": "ILLUSTRATION",
+     "startAt": 0,
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "THE HEAVIEST WE KNOW OF",
+     "facts": [],
+     "cue": "beats#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96,
+     "until": "whole#1"
+    },
+    {
+     "text": "AND IT IS ALIVE RIGHT NOW",
+     "facts": [],
+     "cue": "alive#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 104,
+     "tone": "accent",
+     "until": "what's#1"
+    },
+    {
+     "text": "WHAT STOPS SOMETHING BIGGER?",
+     "facts": [],
+     "cue": "what's#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96
+    }
+   ]
+  },
+  {
+   "id": "5-01",
+   "kind": "shots",
+   "narration": "Start with the mouth, because the way a blue whale eats is ridiculous. It speeds up, opens its jaws, and its throat balloons out like a parachute.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "eats#1": {
+     "word": "eats",
+     "nth": 1
+    },
+    "speeds#1": {
+     "word": "speeds",
+     "nth": 1
+    },
+    "mouth#1": {
+     "word": "mouth",
+     "nth": 1
+    },
+    "throat#1": {
+     "word": "throat",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/still-lunge-1.jpg",
+     "credit": "Torres et al. 2020, Figure 2, CC BY 4.0",
+     "note": "REAL BLUE WHALE. DRONE STILLS, 2020 STUDY",
+     "zoom": [
+      1,
+      1.07
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/still-lunge-2.jpg",
+     "cue": "eats#1",
+     "credit": "Torres et al. 2020, Figure 2, CC BY 4.0",
+     "note": "REAL BLUE WHALE. DRONE STILLS, 2020 STUDY",
+     "zoom": [
+      1,
+      1.07
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-gulp.mp4",
+     "cue": "speeds#1",
+     "note": "ILLUSTRATION",
+     "startAt": 4.4,
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "START WITH THE MOUTH",
+     "facts": [],
+     "cue": "mouth#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 104,
+     "until": "speeds#1"
+    },
+    {
+     "text": "THE GULP",
+     "facts": [],
+     "cue": "throat#1",
+     "at": [
+      110,
+      810
+     ],
+     "size": 150,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "5-03",
+   "kind": "shots",
+   "narration": "In a few seconds, the biggest ones can take in as much water as the volume of their own body. Sometimes more.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "water#1": {
+     "word": "water",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/still-lunge-4.jpg",
+     "credit": "Torres et al. 2020, Figure 2, CC BY 4.0",
+     "note": "REAL BLUE WHALE. DRONE STILLS, 2020 STUDY",
+     "zoom": [
+      1,
+      1.08
+     ],
+     "shade": "none",
+     "focus": [
+      35,
+      30
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "ONE GULP:",
+     "facts": [
+      "one"
+     ],
+     "at": [
+      110,
+      290
+     ],
+     "size": 88
+    },
+    {
+     "text": "100% TO 160%",
+     "facts": [
+      "body_low",
+      "body_high"
+     ],
+     "cue": "water#1",
+     "at": [
+      110,
+      420
+     ],
+     "size": 104,
+     "tone": "accent"
+    },
+    {
+     "text": "OF BODY VOLUME",
+     "facts": [],
+     "cue": "water#1",
+     "at": [
+      110,
+      565
+     ],
+     "size": 80
+    },
+    {
+     "text": "2019 STUDY",
+     "facts": [
+      "y2019"
+     ],
+     "cue": "water#1",
+     "at": [
+      110,
+      690
+     ],
+     "size": 48,
+     "tone": "quiet"
+    }
+   ]
+  },
+  {
+   "id": "5-04",
+   "kind": "shots",
+   "narration": "Then the whale has to push all of it back out through its baleen, and keep the krill.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "back#1": {
+     "word": "back",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-baleen.mp4",
+     "note": "ILLUSTRATION. KRILL NOT TO SCALE.",
+     "startAt": 1.5,
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "WATER OUT. KRILL IN.",
+     "facts": [],
+     "cue": "back#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "id": "5-05",
+   "kind": "shots",
+   "narration": "In 2012, a team led by Jean Potvin built a computer model of that gulp, to see how much power it takes.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "computer#1": {
+     "word": "computer",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-wire.jpg",
+     "note": "ILLUSTRATION. NOT THE STUDY'S OWN MODEL.",
+     "zoom": [
+      1,
+      1.15
+     ],
+     "shade": "none"
+    }
+   ],
+   "texts": [
+    {
+     "text": "COMPUTER MODEL, 2012",
+     "facts": [
+      "y2012"
+     ],
+     "cue": "computer#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 104
+    }
+   ]
+  },
+  {
+   "id": "5-05b",
+   "kind": "bars",
+   "narration": "For part of the time an eighty-nine-foot whale is opening its mouth, the model says it needs about twenty percent more power than it can supply with oxygen alone.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "time#1": {
+     "word": "time",
+     "nth": 1
+    },
+    "twenty#1": {
+     "word": "twenty",
+     "nth": 1
+    }
+   },
+   "plot": [
+    110,
+    1690
+   ],
+   "max": 200,
+   "disclosure": "MODEL RESULT, 2012. DURING PART OF THE GULP.",
+   "bars": [
+    {
+     "id": "whale89",
+     "fact": "need_89",
+     "evidence": "inference",
+     "lane": [
+      330,
+      486
+     ]
+    }
+   ],
+   "benchmark": {
+    "fact": "aerobic",
+    "cue": "time#1"
+   },
+   "texts": [
+    {
+     "text": "89 FT WHALE, POWER NEEDED",
+     "facts": [
+      "model_89"
+     ],
+     "at": [
+      130,
+      215
+     ],
+     "size": 64,
+     "tone": "quiet"
+    },
+    {
+     "text": "100%: WHAT EACH WHALE'S OXYGEN CAN SUPPLY",
+     "facts": [
+      "aerobic"
+     ],
+     "cue": "time#1",
+     "at": [
+      500,
+      575
+     ],
+     "size": 56
+    },
+    {
+     "text": "ABOUT 20% OVER",
+     "facts": [
+      "over_89"
+     ],
+     "cue": "twenty#1",
+     "at": [
+      1090,
+      355
+     ],
+     "size": 104,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "5-05c",
+   "kind": "shots",
+   "narration": "It can do that, the way you can sprint up a flight of stairs. It just has to recover afterward.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "sprint#1": {
+     "word": "sprint",
+     "nth": 1
+    },
+    "recover#1": {
+     "word": "recover",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-stairs.jpg",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "LIKE A SPRINT",
+     "facts": [],
+     "cue": "sprint#1",
+     "at": [
+      110,
+      770
+     ],
+     "size": 110
+    },
+    {
+     "text": "THEN IT HAS TO RECOVER",
+     "facts": [],
+     "cue": "recover#1",
+     "at": [
+      110,
+      890
+     ],
+     "size": 84,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "5-07",
+   "kind": "bars",
+   "narration": "Now stretch the whale to a hundred and eight feet. It isn't twenty percent over anymore. It's more than eighty percent over. And the bigger the effort, the longer the recovery.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "hundred#1": {
+     "word": "hundred",
+     "nth": 1
+    },
+    "eighty#1": {
+     "word": "eighty",
+     "nth": 1
+    },
+    "longer#1": {
+     "word": "longer",
+     "nth": 1
+    }
+   },
+   "plot": [
+    110,
+    1690
+   ],
+   "max": 200,
+   "bars": [
+    {
+     "id": "whale89",
+     "fact": "need_89",
+     "evidence": "inference",
+     "lane": [
+      190,
+      310
+     ]
+    },
+    {
+     "id": "whale108",
+     "fact": "need_108",
+     "evidence": "inference",
+     "lane": [
+      430,
+      534
+     ],
+     "cue": "hundred#1"
+    }
+   ],
+   "benchmark": {
+    "fact": "aerobic"
+   },
+   "texts": [
+    {
+     "text": "89 FT WHALE",
+     "facts": [
+      "model_89"
+     ],
+     "at": [
+      130,
+      90
+     ],
+     "size": 60,
+     "tone": "quiet"
+    },
+    {
+     "text": "108 FT, HYPOTHETICAL",
+     "facts": [
+      "model_108"
+     ],
+     "cue": "hundred#1",
+     "at": [
+      130,
+      330
+     ],
+     "size": 60,
+     "tone": "quiet"
+    },
+    {
+     "text": "100%: WHAT EACH WHALE'S OXYGEN CAN SUPPLY",
+     "facts": [
+      "aerobic"
+     ],
+     "at": [
+      500,
+      640
+     ],
+     "size": 56
+    },
+    {
+     "text": "MORE THAN 80% OVER",
+     "facts": [
+      "over_108"
+     ],
+     "cue": "eighty#1",
+     "at": [
+      790,
+      745
+     ],
+     "size": 120,
+     "tone": "accent"
+    },
+    {
+     "text": "LONGER RECOVERY",
+     "facts": [],
+     "cue": "longer#1",
+     "at": [
+      790,
+      900
+     ],
+     "size": 72
+    },
+    {
+     "text": "ABOUT 20% OVER",
+     "facts": [
+      "over_89"
+     ],
+     "at": [
+      1090,
+      215
+     ],
+     "size": 72,
+     "tone": "quiet"
+    }
+   ],
+   "disclosure": "MODEL RESULT, 2012"
+  },
+  {
+   "id": "5-08",
+   "kind": "shots",
+   "narration": "It's a model, and its idea of the limit was borrowed from land mammals. But it points one way. The bigger the whale, the harder that gulp gets.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "land#1": {
+     "word": "land",
+     "nth": 1
+    },
+    "points#1": {
+     "word": "points",
+     "nth": 1
+    },
+    "model#1": {
+     "word": "model",
+     "nth": 1
+    },
+    "harder#1": {
+     "word": "harder",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/still-lunge-2.jpg",
+     "credit": "Torres et al. 2020, Figure 2, CC BY 4.0",
+     "note": "REAL BLUE WHALE. DRONE STILLS, 2020 STUDY",
+     "zoom": [
+      1.12,
+      1
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-horse.jpg",
+     "cue": "land#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-gulp.mp4",
+     "cue": "points#1",
+     "note": "ILLUSTRATION",
+     "startAt": 4.2,
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "IT IS A MODEL",
+     "facts": [],
+     "cue": "model#1",
+     "at": [
+      110,
+      770
+     ],
+     "size": 96,
+     "until": "points#1"
+    },
+    {
+     "text": "LIMIT BORROWED FROM LAND MAMMALS",
+     "facts": [],
+     "cue": "land#1",
+     "at": [
+      110,
+      880
+     ],
+     "size": 76,
+     "tone": "accent",
+     "until": "points#1"
+    },
+    {
+     "text": "BIGGER WHALE, HARDER GULP",
+     "facts": [],
+     "cue": "harder#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "id": "5-09",
+   "kind": "shots",
+   "narration": "And then there's the strainer. As these whales get longer, the gulp grows a lot faster than the baleen that has to filter it.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "longer#1": {
+     "word": "longer",
+     "nth": 1
+    },
+    "strainer#1": {
+     "word": "strainer",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-baleen-mouth.jpg",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/still-baleen.jpg",
+     "cue": "longer#1",
+     "credit": "Photo: Nitahieb, CC0",
+     "note": "REAL BLUE WHALE BALEEN",
+     "zoom": [
+      1,
+      1.12
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "THE STRAINER",
+     "facts": [],
+     "cue": "strainer#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": "5-10",
+   "kind": "lengths",
+   "narration": "If that pattern holds, take our eighty-nine-foot whale and stretch it to a hundred and fifteen.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "stretch#1": {
+     "word": "stretch",
+     "nth": 1
+    },
+    "hundred#1": {
+     "word": "hundred",
+     "nth": 1
+    }
+   },
+   "pxPerFt": 13,
+   "originX": 130,
+   "rulerY": 985,
+   "disclosure": "DASHED WHALE IS IMAGINED",
+   "items": [
+    {
+     "id": "stretched",
+     "shape": "whale-side",
+     "fact": "big_115",
+     "cue": "stretch#1",
+     "evidence": "inference",
+     "body": "plain",
+     "lane": [
+      120,
+      410
+     ]
+    },
+    {
+     "id": "real",
+     "shape": "whale-side",
+     "fact": "weighed_ft",
+     "evidence": "measured",
+     "body": "plain",
+     "lane": [
+      430,
+      640
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "89 FT",
+     "facts": [
+      "weighed_ft"
+     ],
+     "at": [
+      1330,
+      500
+     ],
+     "size": 72,
+     "tone": "quiet"
+    },
+    {
+     "text": "115 FT",
+     "facts": [
+      "big_115"
+     ],
+     "cue": "hundred#1",
+     "at": [
+      1655,
+      228
+     ],
+     "size": 64,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "5-10b",
+   "kind": "bars",
+   "narration": "The mouthful gets two and a half times as big. But the strainer only gets about one point six times the area. So every mouthful should take longer to filter.",
+   "holdSeconds": 0.6,
+   "cues": {
+    "two#1": {
+     "word": "two",
+     "nth": 1
+    },
+    "strainer#1": {
+     "word": "strainer",
+     "nth": 1
+    },
+    "point#1": {
+     "word": "point",
+     "nth": 1
+    },
+    "big#1": {
+     "word": "big",
+     "nth": 1
+    },
+    "area#1": {
+     "word": "area",
+     "nth": 1
+    }
+   },
+   "plot": [
+    130,
+    1690
+   ],
+   "max": 3.4,
+   "disclosure": "IF THE PATTERN HOLDS. IMAGINED WHALE.",
+   "bars": [
+    {
+     "id": "water89",
+     "fact": "one",
+     "evidence": "reference",
+     "lane": [
+      230,
+      310
+     ]
+    },
+    {
+     "id": "water115",
+     "fact": "gulp_x",
+     "evidence": "inference",
+     "lane": [
+      340,
+      420
+     ],
+     "cue": "two#1"
+    },
+    {
+     "id": "strain89",
+     "fact": "one",
+     "evidence": "reference",
+     "lane": [
+      660,
+      740
+     ],
+     "cue": "strainer#1"
+    },
+    {
+     "id": "strain115",
+     "fact": "strain_x",
+     "evidence": "inference",
+     "lane": [
+      770,
+      850
+     ],
+     "cue": "point#1"
+    }
+   ],
+   "texts": [
+    {
+     "text": "WATER IN ONE GULP",
+     "facts": [],
+     "at": [
+      150,
+      125
+     ],
+     "size": 72
+    },
+    {
+     "text": "89 FT WHALE",
+     "facts": [
+      "weighed_ft"
+     ],
+     "at": [
+      625,
+      240
+     ],
+     "size": 56,
+     "tone": "quiet"
+    },
+    {
+     "text": "115 FT: 2.5 TIMES",
+     "facts": [
+      "big_115",
+      "gulp_x"
+     ],
+     "cue": "big#1",
+     "at": [
+      1315,
+      350
+     ],
+     "size": 64,
+     "tone": "accent"
+    },
+    {
+     "text": "STRAINER AREA",
+     "facts": [],
+     "cue": "strainer#1",
+     "at": [
+      150,
+      555
+     ],
+     "size": 72
+    },
+    {
+     "text": "115 FT: ONLY 1.6 TIMES",
+     "facts": [
+      "big_115",
+      "strain_x"
+     ],
+     "cue": "area#1",
+     "at": [
+      905,
+      780
+     ],
+     "size": 64,
+     "tone": "accent"
+    },
+    {
+     "text": "89 FT WHALE",
+     "facts": [
+      "weighed_ft"
+     ],
+     "cue": "strainer#1",
+     "at": [
+      625,
+      670
+     ],
+     "size": 56,
+     "tone": "quiet"
+    }
+   ]
+  },
+  {
+   "id": "5-11",
+   "kind": "shots",
+   "narration": "And on a dive, the whale does all of this holding its breath. In 2019, scientists published the heart rate of one wild blue whale. On its dives, the heart slowed way down. At the lowest point, it was beating twice a minute.",
+   "holdSeconds": 1.8,
+   "cues": {
+    "2019#1": {
+     "word": "2019",
+     "nth": 1
+    },
+    "dives#1": {
+     "word": "dives",
+     "nth": 1
+    },
+    "holding#1": {
+     "word": "holding",
+     "nth": 1
+    },
+    "heart#1": {
+     "word": "heart",
+     "nth": 1
+    },
+    "twice#1": {
+     "word": "twice",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-dive.mp4",
+     "note": "ILLUSTRATION",
+     "startAt": 0,
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-tag.mp4",
+     "cue": "2019#1",
+     "note": "ILLUSTRATION. TAG PLACEMENT SIMPLIFIED.",
+     "startAt": 0,
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-heart.jpg",
+     "cue": "dives#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom",
+     "grade": "brightness(1.55)"
+    }
+   ],
+   "texts": [
+    {
+     "text": "HOLDING ITS BREATH",
+     "facts": [],
+     "cue": "holding#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110,
+     "until": "2019#1"
+    },
+    {
+     "text": "ONE WILD WHALE, 2019",
+     "facts": [
+      "y2019"
+     ],
+     "cue": "heart#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96,
+     "until": "dives#1"
+    },
+    {
+     "text": "AS LOW AS 2 BEATS A MINUTE",
+     "facts": [
+      "bpm"
+     ],
+     "cue": "twice#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 104,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "5-13",
+   "kind": "pulse",
+   "narration": "Listen to the gap between beats. And this is sped up.",
+   "holdSeconds": 7.4,
+   "cues": {
+    "sped#1": {
+     "word": "sped",
+     "nth": 1
+    }
+   },
+   "start": "sped#1",
+   "spanSeconds": 7.5,
+   "beats": [
+    1.2,
+    6.2
+   ],
+   "texts": [
+    {
+     "text": "30 SECONDS BETWEEN BEATS",
+     "facts": [
+      "beat_gap"
+     ],
+     "at": [
+      160,
+      120
+     ],
+     "size": 96,
+     "tone": "quiet"
+    },
+    {
+     "text": "SIMULATED. SHOWN IN 5 SECONDS",
+     "facts": [
+      "shown_gap"
+     ],
+     "cue": "sped#1",
+     "at": [
+      160,
+      235
+     ],
+     "size": 72,
+     "tone": "accent"
+    }
+   ],
+   "disclosure": "SIMULATED. SPED UP."
+  },
+  {
+   "id": "5-14",
+   "kind": "shots",
+   "narration": "So it has to be the body, right? The gulp is too hard, the strainer is too small, and the whale is holding its breath. That would make a pretty good ending. But a few weeks later, a team that included Potvin published another study. And it pointed somewhere else.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "strainer#1": {
+     "word": "strainer",
+     "nth": 1
+    },
+    "whale#1": {
+     "word": "whale",
+     "nth": 1
+    },
+    "later#1": {
+     "word": "later",
+     "nth": 1
+    },
+    "gulp#1": {
+     "word": "gulp",
+     "nth": 1
+    },
+    "breath#1": {
+     "word": "breath",
+     "nth": 1
+    },
+    "another#1": {
+     "word": "another",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/still-lunge-1.jpg",
+     "credit": "Torres et al. 2020, Figure 2, CC BY 4.0",
+     "note": "REAL BLUE WHALE. DRONE STILLS, 2020 STUDY",
+     "zoom": [
+      1,
+      1.07
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-baleen-mouth.jpg",
+     "cue": "strainer#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1.15,
+      1.05
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-dive.mp4",
+     "cue": "whale#1",
+     "note": "ILLUSTRATION",
+     "startAt": 0.5,
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-study.jpg",
+     "cue": "later#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      2,
+      2.25
+     ],
+     "focus": [
+      90,
+      68
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "THE GULP",
+     "facts": [],
+     "cue": "gulp#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 120,
+     "until": "strainer#1"
+    },
+    {
+     "text": "THE STRAINER",
+     "facts": [],
+     "cue": "strainer#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 120,
+     "until": "whale#1"
+    },
+    {
+     "text": "THE BREATH",
+     "facts": [],
+     "cue": "breath#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 120,
+     "until": "later#1"
+    },
+    {
+     "text": "A FEW WEEKS LATER",
+     "facts": [],
+     "cue": "later#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 120,
+     "until": "another#1"
+    },
+    {
+     "text": "ANOTHER STUDY",
+     "facts": [],
+     "cue": "another#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 120,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "6-01",
+   "kind": "shots",
+   "narration": "They wanted to know whether these whales get enough food for the effort. So they put tags on whales, and mapped the krill around them.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "mapped#1": {
+     "word": "mapped",
+     "nth": 1
+    },
+    "enough#1": {
+     "word": "enough",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-tag.mp4",
+     "note": "ILLUSTRATION. TAG PLACEMENT SIMPLIFIED.",
+     "startAt": 3,
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-survey.jpg",
+     "cue": "mapped#1",
+     "note": "ILLUSTRATION. KRILL SIZE AND DENSITY NOT TO SCALE.",
+     "zoom": [
+      1,
+      1.12
+     ],
+     "shade": "bottom",
+     "focus": [
+      75,
+      60
+     ],
+     "grade": "brightness(0.78)"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ENOUGH FOOD FOR THE EFFORT?",
+     "facts": [],
+     "cue": "enough#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 96,
+     "until": "mapped#1"
+    },
+    {
+     "text": "TAGS AND KRILL MAPS",
+     "facts": [],
+     "cue": "mapped#1",
+     "at": [
+      110,
+      840
+     ],
+     "size": 104,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "6-02",
+   "kind": "shots",
+   "narration": "And if you had to guess, you'd probably say there just isn't enough krill to feed anything bigger.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "isn't#1": {
+     "word": "isn't",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-seasons.jpg",
+     "note": "ILLUSTRATION. KRILL SIZE AND DENSITY NOT TO SCALE.",
+     "zoom": [
+      1.35,
+      1.5
+     ],
+     "shade": "bottom",
+     "focus": [
+      95,
+      60
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "NOT ENOUGH KRILL?",
+     "facts": [],
+     "cue": "isn't#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": "6-03",
+   "kind": "shots",
+   "narration": "But their analysis suggested the opposite. At the height of the feeding season, the krill was thick enough that even the largest whales weren't being held back by it. And they wrote that the size of the largest animals doesn't seem to be limited by physiology.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "held#1": {
+     "word": "held",
+     "nth": 1
+    },
+    "thick#1": {
+     "word": "thick",
+     "nth": 1
+    },
+    "limited#1": {
+     "word": "limited",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-swarm.jpg",
+     "note": "ILLUSTRATION. KRILL SIZE AND DENSITY NOT TO SCALE.",
+     "zoom": [
+      1.35,
+      1
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-three-quarter.jpg",
+     "cue": "held#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1.2,
+      1.05
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "PEAK SEASON: THICK ENOUGH",
+     "facts": [],
+     "cue": "thick#1",
+     "at": [
+      110,
+      840
+     ],
+     "size": 104,
+     "tone": "accent",
+     "until": "held#1"
+    },
+    {
+     "text": "NOT LIMITED BY THE BODY?",
+     "facts": [],
+     "cue": "limited#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "id": "6-05",
+   "kind": "shots",
+   "narration": "So maybe the body can handle it. And in season, the food is there. Then what's the problem?",
+   "holdSeconds": 0.35,
+   "cues": {
+    "season#1": {
+     "word": "season",
+     "nth": 1
+    },
+    "handle#1": {
+     "word": "handle",
+     "nth": 1
+    },
+    "food#1": {
+     "word": "food",
+     "nth": 1
+    },
+    "what's#1": {
+     "word": "what's",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/blue-whale-first.mp4",
+     "credit": "Footage: NOAA Fisheries, Public domain",
+     "note": "LIVING BLUE WHALE, CALIFORNIA",
+     "startAt": 0.3,
+     "grade": "contrast(1.12) saturate(1.1)",
+     "zoom": [
+      1.2,
+      1.28
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-swarm.jpg",
+     "cue": "season#1",
+     "note": "ILLUSTRATION. KRILL SIZE AND DENSITY NOT TO SCALE.",
+     "zoom": [
+      1.9,
+      1.7
+     ],
+     "focus": [
+      15,
+      60
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "BODY: MAYBE FINE",
+     "facts": [],
+     "cue": "handle#1",
+     "at": [
+      110,
+      680
+     ],
+     "size": 84
+    },
+    {
+     "text": "FOOD: THERE, IN SEASON",
+     "facts": [],
+     "cue": "food#1",
+     "at": [
+      110,
+      770
+     ],
+     "size": 84
+    },
+    {
+     "text": "SO WHAT'S THE PROBLEM?",
+     "facts": [],
+     "cue": "what's#1",
+     "at": [
+      110,
+      860
+     ],
+     "size": 84,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "6-06",
+   "kind": "shots",
+   "narration": "The problem is, the feast ends. Those huge, dense swarms of krill peak in summer. That summer feast helps the whales build up the fat they draw on for long migrations, and for having calves.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "those#1": {
+     "word": "those",
+     "nth": 1
+    },
+    "long#1": {
+     "word": "long",
+     "nth": 1
+    },
+    "ends#1": {
+     "word": "ends",
+     "nth": 1
+    },
+    "helps#1": {
+     "word": "helps",
+     "nth": 1
+    },
+    "migrations#1": {
+     "word": "migrations",
+     "nth": 1
+    },
+    "summer#1": {
+     "word": "summer",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-seasons.jpg",
+     "note": "ILLUSTRATION. KRILL SIZE AND DENSITY NOT TO SCALE.",
+     "zoom": [
+      1.5,
+      1.5
+     ],
+     "focus": [
+      0,
+      60
+     ],
+     "focusTo": [
+      100,
+      60
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-season.jpg",
+     "cue": "those#1",
+     "note": "ILLUSTRATION. CONCEPT, NOT DATA.",
+     "zoom": [
+      1,
+      1.1
+     ],
+     "shade": "none"
+    },
+    {
+     "file": "assets/shot-og22-calf.jpg",
+     "cue": "long#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "THE FEAST ENDS",
+     "facts": [],
+     "cue": "ends#1",
+     "at": [
+      110,
+      840
+     ],
+     "size": 130,
+     "tone": "accent",
+     "until": "those#1"
+    },
+    {
+     "text": "SUMMER BUILDS THE FAT",
+     "facts": [],
+     "cue": "helps#1",
+     "at": [
+      110,
+      840
+     ],
+     "size": 104,
+     "until": "long#1"
+    },
+    {
+     "text": "FOR MIGRATION, AND FOR CALVES",
+     "facts": [],
+     "cue": "migrations#1",
+     "at": [
+      110,
+      840
+     ],
+     "size": 96
+    },
+    {
+     "text": "SUMMER",
+     "facts": [],
+     "cue": "summer#1",
+     "at": [
+      850,
+      122
+     ],
+     "size": 72,
+     "tone": "accent",
+     "until": "long#1"
+    },
+    {
+     "text": "ONE YEAR",
+     "facts": [],
+     "cue": "those#1",
+     "at": [
+      110,
+      700
+     ],
+     "size": 64,
+     "tone": "quiet",
+     "until": "long#1"
+    }
+   ]
+  },
+  {
+   "id": "6-09",
+   "kind": "shots",
+   "narration": "So the question may not be how much it can eat in one gulp. It may be how many days it gets to do it.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "many#1": {
+     "word": "many",
+     "nth": 1
+    },
+    "gulp#1": {
+     "word": "gulp",
+     "nth": 1
+    },
+    "days#1": {
+     "word": "days",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-gulp.mp4",
+     "note": "ILLUSTRATION",
+     "startAt": 4.75,
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-season.jpg",
+     "cue": "many#1",
+     "note": "ILLUSTRATION. CONCEPT, NOT DATA.",
+     "zoom": [
+      1,
+      1.1
+     ],
+     "shade": "none"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ONE GULP?",
+     "facts": [],
+     "cue": "gulp#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110,
+     "until": "many#1"
+    },
+    {
+     "text": "OR HOW MANY DAYS?",
+     "facts": [],
+     "cue": "days#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "6-10",
+   "kind": "shots",
+   "narration": "A bigger whale is a bigger bet. It needs krill patches dense enough to make those giant gulps pay off, and it needs them to last.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "dense#1": {
+     "word": "dense",
+     "nth": 1
+    },
+    "last#1": {
+     "word": "last",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-krill-dense.mp4",
+     "note": "ILLUSTRATION. KRILL SIZE AND DENSITY NOT TO SCALE.",
+     "startAt": 0.3,
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "DENSE ENOUGH?",
+     "facts": [],
+     "cue": "dense#1",
+     "at": [
+      110,
+      770
+     ],
+     "size": 104
+    },
+    {
+     "text": "LONG ENOUGH?",
+     "facts": [],
+     "cue": "last#1",
+     "at": [
+      110,
+      880
+     ],
+     "size": 104,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "6-11",
+   "kind": "lengths",
+   "narration": "One of the study's authors, Nicholas Pyenson, said that a blue whale a hundred and fifteen feet long would need krill packed more densely than anything we see anywhere in the world.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "whale#1": {
+     "word": "whale",
+     "nth": 1
+    },
+    "hundred#1": {
+     "word": "hundred",
+     "nth": 1
+    },
+    "densely#1": {
+     "word": "densely",
+     "nth": 1
+    }
+   },
+   "pxPerFt": 13,
+   "originX": 130,
+   "rulerY": 985,
+   "disclosure": "DASHED WHALE IS HYPOTHETICAL. DIVER: 6 FT.",
+   "items": [
+    {
+     "id": "imagined",
+     "shape": "whale-side",
+     "fact": "big_115",
+     "evidence": "inference",
+     "body": "plain",
+     "lane": [
+      112,
+      398
+     ],
+     "cue": "whale#1"
+    },
+    {
+     "id": "real",
+     "shape": "whale-side",
+     "fact": "big_ft",
+     "evidence": "measured",
+     "body": "plain",
+     "lane": [
+      445,
+      655
+     ]
+    },
+    {
+     "id": "diver",
+     "shape": "diver",
+     "fact": "diver_ft",
+     "offsetFt": 96,
+     "evidence": "reference",
+     "lane": [
+      402,
+      440
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "90 FT",
+     "facts": [
+      "big_ft"
+     ],
+     "at": [
+      1340,
+      512
+     ],
+     "size": 72,
+     "tone": "quiet"
+    },
+    {
+     "text": "115 FT",
+     "facts": [
+      "big_115"
+     ],
+     "cue": "whale#1",
+     "at": [
+      1655,
+      228
+     ],
+     "size": 64,
+     "tone": "accent"
+    },
+    {
+     "text": "PYENSON: A 115 FT WHALE WOULD NEED",
+     "facts": [
+      "big_115"
+     ],
+     "cue": "hundred#1",
+     "at": [
+      130,
+      668
+     ],
+     "size": 88
+    },
+    {
+     "text": "DENSER KRILL THAN WE SEE ANYWHERE",
+     "facts": [],
+     "cue": "densely#1",
+     "at": [
+      130,
+      775
+     ],
+     "size": 92,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "6-12",
+   "kind": "shots",
+   "narration": "That doesn't mean the gulp model was wrong. A bigger whale might run into both problems. But the wall may not be inside the whale. It may be the end of summer. So, could anything get bigger?",
+   "holdSeconds": 0.35,
+   "cues": {
+    "wall#1": {
+     "word": "wall",
+     "nth": 1
+    },
+    "both#1": {
+     "word": "both",
+     "nth": 1
+    },
+    "anything#1": {
+     "word": "anything",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-survey.jpg",
+     "note": "ILLUSTRATION. KRILL SIZE AND DENSITY NOT TO SCALE.",
+     "zoom": [
+      1.05,
+      1.2
+     ],
+     "shade": "bottom",
+     "focus": [
+      40,
+      80
+     ],
+     "grade": "brightness(0.78)"
+    },
+    {
+     "file": "assets/shot-og22-late-summer.jpg",
+     "cue": "wall#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1.12,
+      1
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "BOTH PROBLEMS?",
+     "facts": [],
+     "cue": "both#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110,
+     "until": "wall#1"
+    },
+    {
+     "text": "THE END OF SUMMER?",
+     "facts": [],
+     "cue": "wall#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 120,
+     "tone": "accent",
+     "until": "anything#1"
+    },
+    {
+     "text": "SO, COULD ANYTHING GET BIGGER?",
+     "facts": [],
+     "cue": "anything#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "id": "7-01",
+   "kind": "shots",
+   "narration": "In 1921, a giant swam right up to us. We shot it, we hooked it to a crane, and we sent planes to bomb it. And a century later, we still can't agree on how long it was.",
+   "holdSeconds": 0.8,
+   "cues": {
+    "hooked#1": {
+     "word": "hooked",
+     "nth": 1
+    },
+    "planes#1": {
+     "word": "planes",
+     "nth": 1
+    },
+    "later#1": {
+     "word": "later",
+     "nth": 1
+    },
+    "1921#1": {
+     "word": "1921",
+     "nth": 1
+    },
+    "can't#1": {
+     "word": "can't",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-harbor.jpg",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-taut.jpg",
+     "cue": "hooked#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1.7,
+      1.5
+     ],
+     "shade": "bottom",
+     "focus": [
+      80,
+      60
+     ]
+    },
+    {
+     "file": "assets/shot-og22-biplanes.jpg",
+     "cue": "planes#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      2,
+      2.2
+     ],
+     "focus": [
+      100,
+      90
+     ],
+     "grade": "brightness(1.15)",
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-harbor.jpg",
+     "cue": "later#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1.4,
+      1.2
+     ],
+     "shade": "bottom",
+     "focus": [
+      45,
+      75
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "PANAMA CANAL, 1921",
+     "facts": [
+      "y1921"
+     ],
+     "cue": "1921#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110,
+     "until": "planes#1"
+    },
+    {
+     "text": "98 FT? 101? 105?",
+     "facts": [
+      "harmer_ft",
+      "bone_ft",
+      "canal_round_ft"
+     ],
+     "cue": "can't#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 130,
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "7-03",
+   "kind": "shots",
+   "narration": "So what do we actually know? The blue whale is the heaviest animal we have good evidence for.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "know#1": {
+     "word": "know",
+     "nth": 1
+    },
+    "heaviest#1": {
+     "word": "heaviest",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/blue-whale-back.mp4",
+     "note": "LIVING BLUE WHALE, CALIFORNIA",
+     "credit": "Footage: NOAA Fisheries, Public domain",
+     "startAt": 0.4,
+     "grade": "contrast(1.12) saturate(1.1)",
+     "zoom": [
+      1.12,
+      1.2
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "KNOWN",
+     "facts": [],
+     "cue": "know#1",
+     "at": [
+      110,
+      730
+     ],
+     "size": 72,
+     "tone": "accent"
+    },
+    {
+     "text": "THE HEAVIEST ANIMAL ON GOOD EVIDENCE",
+     "facts": [],
+     "cue": "heaviest#1",
+     "at": [
+      110,
+      820
+     ],
+     "size": 96
+    }
+   ]
+  },
+  {
+   "id": "7-04",
+   "kind": "shots",
+   "narration": "The records above about a hundred feet are in dispute. They could be real. They could be a jaw, a tail, and a generous tape measure.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "jaw#1": {
+     "word": "jaw",
+     "nth": 1
+    },
+    "dispute#1": {
+     "word": "dispute",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-tape-long.jpg",
+     "note": "ILLUSTRATION. NOT TO SCALE.",
+     "shade": "none",
+     "zoom": [
+      1,
+      1.035
+     ]
+    },
+    {
+     "file": "assets/shot-og22-reel.jpg",
+     "cue": "jaw#1",
+     "note": "RECONSTRUCTION",
+     "zoom": [
+      1.1,
+      1.2
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "DISPUTED",
+     "facts": [],
+     "cue": "dispute#1",
+     "at": [
+      110,
+      730
+     ],
+     "size": 72,
+     "tone": "accent"
+    },
+    {
+     "text": "RECORDS ABOVE 100 FT",
+     "facts": [
+      "hundred_ft"
+     ],
+     "cue": "dispute#1",
+     "at": [
+      110,
+      820
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "id": "7-05",
+   "kind": "shots",
+   "narration": "And nobody has proven there's a hard limit. A bigger whale would probably have a harder gulp, more water to strain, and a feeding season that might not last long enough. Those are good reasons to doubt it. Nobody's shown it's impossible.",
+   "holdSeconds": 0.35,
+   "cues": {
+    "harder#1": {
+     "word": "harder",
+     "nth": 1
+    },
+    "water#1": {
+     "word": "water",
+     "nth": 1
+    },
+    "season#1": {
+     "word": "season",
+     "nth": 1
+    },
+    "good#1": {
+     "word": "good",
+     "nth": 1
+    },
+    "hard#1": {
+     "word": "hard",
+     "nth": 1
+    },
+    "reasons#1": {
+     "word": "reasons",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/still-whales-air.jpg",
+     "credit": "Photo: Jess Morten/NOAA, Public domain",
+     "note": "TWO LIVING BLUE WHALES, CALIFORNIA",
+     "zoom": [
+      1,
+      1.1
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/still-lunge-2.jpg",
+     "cue": "harder#1",
+     "credit": "Torres et al. 2020, Figure 2, CC BY 4.0",
+     "note": "REAL BLUE WHALE. DRONE STILLS, 2020 STUDY",
+     "zoom": [
+      1,
+      1.07
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-baleen-mouth.jpg",
+     "cue": "water#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1,
+      1.09
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-season.jpg",
+     "cue": "season#1",
+     "note": "ILLUSTRATION. CONCEPT, NOT DATA.",
+     "zoom": [
+      1,
+      1.1
+     ],
+     "shade": "none"
+    },
+    {
+     "file": "assets/still-whale-air.jpg",
+     "cue": "good#1",
+     "credit": "Photo: Jess Morten/NOAA, Public domain",
+     "note": "LIVING BLUE WHALE, CALIFORNIA",
+     "zoom": [
+      1.15,
+      1
+     ],
+     "shade": "bottom"
+    }
+   ],
+   "texts": [
+    {
+     "text": "NOT PROVEN",
+     "facts": [],
+     "cue": "hard#1",
+     "at": [
+      110,
+      740
+     ],
+     "size": 72,
+     "tone": "accent",
+     "until": "harder#1"
+    },
+    {
+     "text": "A HARD LIMIT",
+     "facts": [],
+     "cue": "hard#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110,
+     "until": "harder#1"
+    },
+    {
+     "text": "HARDER GULP",
+     "facts": [],
+     "cue": "harder#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110,
+     "until": "water#1"
+    },
+    {
+     "text": "MORE WATER TO STRAIN",
+     "facts": [],
+     "cue": "water#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110,
+     "until": "season#1"
+    },
+    {
+     "text": "A SHORT SEASON",
+     "facts": [],
+     "cue": "season#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110,
+     "until": "reasons#1"
+    },
+    {
+     "text": "REASONS TO DOUBT IT. NOT PROOF.",
+     "facts": [],
+     "cue": "reasons#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "id": "7-06",
+   "kind": "shots",
+   "narration": "So could anything get bigger than a blue whale? Maybe. But a bigger body might not be enough. It might also need a longer summer.",
+   "holdSeconds": 2.4,
+   "cues": {
+    "but#1": {
+     "word": "but",
+     "nth": 1
+    },
+    "longer#1": {
+     "word": "longer",
+     "nth": 1
+    },
+    "bigger#1": {
+     "word": "bigger",
+     "nth": 1
+    },
+    "maybe#1": {
+     "word": "maybe",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-bigger.jpg",
+     "note": "ILLUSTRATION. THE BIGGER ONE IS IMAGINED.",
+     "zoom": [
+      1.12,
+      1
+     ],
+     "shade": "bottom",
+     "grade": "brightness(1.3)"
+    },
+    {
+     "file": "assets/shot-og22-long-whale.jpg",
+     "cue": "but#1",
+     "note": "ILLUSTRATION. IMAGINED WHALE.",
+     "zoom": [
+      1.1,
+      1
+     ],
+     "shade": "bottom"
+    },
+    {
+     "file": "assets/shot-og22-season-long.jpg",
+     "cue": "longer#1",
+     "note": "ILLUSTRATION. CONCEPT, NOT DATA.",
+     "zoom": [
+      1,
+      1.05
+     ],
+     "shade": "none"
+    }
+   ],
+   "texts": [
+    {
+     "text": "BIGGER THAN A BLUE WHALE?",
+     "facts": [],
+     "cue": "bigger#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 104,
+     "until": "maybe#1"
+    },
+    {
+     "text": "MAYBE.",
+     "facts": [],
+     "cue": "maybe#1",
+     "at": [
+      110,
+      810
+     ],
+     "size": 150,
+     "tone": "accent",
+     "until": "longer#1"
+    },
+    {
+     "text": "IT MIGHT NEED A LONGER SUMMER",
+     "facts": [],
+     "cue": "longer#1",
+     "at": [
+      110,
+      830
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "id": "7-07",
+   "kind": "shots",
+   "narration": "Next time, the whale that sank a ship. A survivor said it was about eighty-five feet long. Could a sperm whale really get that big?",
+   "holdSeconds": 3,
+   "cues": {
+    "next#1": {
+     "word": "next",
+     "nth": 1
+    },
+    "eighty-five#1": {
+     "word": "eighty-five",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/shot-og22-sperm-ship.jpg",
+     "note": "ILLUSTRATION. NOT TO SCALE.",
+     "zoom": [
+      1,
+      1.4
+     ],
+     "shade": "bottom",
+     "focus": [
+      80,
+      30
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "NEXT TIME: A SURVIVOR'S CLAIM",
+     "facts": [],
+     "cue": "next#1",
+     "at": [
+      110,
+      730
+     ],
+     "size": 72,
+     "tone": "accent"
+    },
+    {
+     "text": "ABOUT 85 FT?",
+     "facts": [
+      "survivor_ft"
+     ],
+     "cue": "eighty-five#1",
+     "at": [
+      110,
+      820
+     ],
+     "size": 130
+    }
+   ]
+  }
+ ]
+}

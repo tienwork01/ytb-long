@@ -1,0 +1,65 @@
+[
+  {
+    "name": "e-80ft-from-this",
+    "plate": "vertebra-shadow-v8",
+    "generated": true,
+    "outline": null,
+    "words": [
+      {
+        "text": "80 FT",
+        "accent": false
+      },
+      {
+        "text": "FROM THIS?",
+        "accent": false
+      }
+    ],
+    "place": {
+      "left": 65,
+      "top": 26
+    },
+    "size": 255
+  },
+  {
+    "name": "f-80ft-from-this",
+    "plate": "vertebra-broken-n1",
+    "generated": true,
+    "outline": null,
+    "words": [
+      {
+        "text": "80 FT",
+        "accent": false
+      },
+      {
+        "text": "FROM THIS?",
+        "accent": false
+      }
+    ],
+    "place": {
+      "left": 65,
+      "top": 26
+    },
+    "size": 245
+  },
+  {
+    "name": "g-80ft-from-this",
+    "plate": "vertebra-broken-n3",
+    "generated": true,
+    "outline": null,
+    "words": [
+      {
+        "text": "80 FT",
+        "accent": false
+      },
+      {
+        "text": "FROM THIS?",
+        "accent": false
+      }
+    ],
+    "place": {
+      "left": 65,
+      "top": 26
+    },
+    "size": 245
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "file": "cinms-blue-whale.jpg",
+    "sha256": "9e93e77861a2abccb990a835d75a9bcc1db25388c0cc54ef7d770b0f3c143e31",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "author": "Jess Morten/NOAA",
+    "source": "https://commons.wikimedia.org/wiki/File:CINMS_-_BlueWhales_(30550423643).jpg",
+    "changes": "none yet"
+  },
+  {
+    "file": "hope-skeleton.jpg",
+    "sha256": "a647d0c03a4be1a0e8558c8aa029d2527c492ea2ad74530501aadbfa31369e3c",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Andy Li",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_whale_skeleton_at_the_Central_Hall_of_the_Natural_History_Museum_2026-09-03_(1).jpg",
+    "changes": "none yet"
+  },
+  {
+    "file": "akutan-1915.jpeg",
+    "sha256": "8c275128aba018a348c5f8d5312110807ef6b658b606c02d70abe13014ffda54",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "author": "John Nathan Cobb",
+    "source": "https://commons.wikimedia.org/wiki/File:Flensing_a_blue_whale,_probably_at_the_whaling_station_at_Akutan,_Alaska,_ca_1915_(COBB_80).jpeg",
+    "changes": "none yet"
+  },
+  {
+    "file": "baleen-plate.jpg",
+    "sha256": "2eba2587492fd67c0acbbf68b30822ec762191219f868588585c08cad39e08b7",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Nitahieb",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_whale_baleen.JPG",
+    "changes": "none yet"
+  },
+  {
+    "file": "krill-escape.webm",
+    "sha256": "c98d96dff339c0690ca6fce1c3ff5d7bd55bb2f334a14af0a31a8ed9c34a79df",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "author": "Angelica Connor and Donald R Webster",
+    "source": "https://commons.wikimedia.org/wiki/File:Caridoid_escape_response_in_Antarctic_krill,_Euphausia_superba_-_41598_2023_31676_MOESM2_ESM.webm",
+    "changes": "none yet"
+  },
+  {
+    "file": "ichthyotitan-holotype.png",
+    "sha256": "9887afe3f9a0a1517f7aaa72631be1946b0e0f2c264d6a592cfa7421242bf80e",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "author": "D. R. Lomax, P. de la Salle, M. Perillo, J. Reynolds, R. Reynolds, J. F. Waldron",
+    "source": "https://commons.wikimedia.org/wiki/File:Ichthyotitan_holotype_(BRSMG_Cg3178).png",
+    "changes": "none yet"
+  },
+  {
+    "file": "noaa-pacific-whales.mp4",
+    "sha256": "c74bd8674de38ba02f8e95fea8e0b01f672ce4bb048dac75d7561504499d9dcd",
+    "licence": "Public domain",
+    "licenceUrl": "https://videos.fisheries.noaa.gov/detail/videos/b-roll-packages---all",
+    "author": "NOAA Fisheries",
+    "source": "https://videos.fisheries.noaa.gov/detail/video/1105831255001/b-roll:-whales-on-the-pacific-coast",
+    "changes": "none yet"
+  },
+  {
+    "file": "harmer-1923.pdf",
+    "sha256": "60e19775fc2c5080737666d8a5574c4d2cbf272b53153e231d2e724cde1d5e5c",
+    "licence": "Public domain in the U.S. (published 1923)",
+    "licenceUrl": null,
+    "author": "Sidney F. Harmer, Proceedings of the Zoological Society of London",
+    "source": "https://archive.org/details/biostor-107230",
+    "changes": "none yet"
+  },
+  {
+    "file": "torres-2020-fig2.png",
+    "sha256": "d1cf29cde2ce23be58fd3239a03c309938aa5af5449ae69242671bf69f8c3ca8",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "author": "Leigh G. Torres, Dawn R. Barlow, Todd E. Chandler, Jonathan D. Burnett",
+    "source": "https://doi.org/10.7717/peerj.8906",
+    "changes": "none yet"
+  }
+]

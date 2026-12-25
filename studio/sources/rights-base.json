@@ -1,0 +1,58 @@
+[
+  {
+    "file": "body-ichthyotitan.png",
+    "sha256": "35c2edf7ea88d7d38e107eec9fbfd25355a9e118cc7ec1a60f3a96c270914e31",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Drawn in this project",
+    "changes": "Plain grey fill of the project's own outline, no skin detail shown"
+  },
+  {
+    "file": "body-shark-slim-spine.png",
+    "sha256": "067706f701f1a182d333afa2cedc997809daee4070e1ec1e4e15fb9896977397",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "body-shark-slim.png",
+    "sha256": "b5134380d93093ed24253e5c741f8eb6778814bd8592992267df8554de6c6142",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "body-shark-stout-spine.png",
+    "sha256": "7993140ebfd42dd2829c6218d727be93067f00bd543b8c9652d3d8b58ff38b69",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "body-shark-stout.png",
+    "sha256": "efd1e8f9073b515eb8580fba64df9634f859d2d664de1375a4d516052405918c",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Original 3D reconstruction, captions added"
+  },
+  {
+    "file": "body-whale-side.png",
+    "sha256": "ee063cc69c6dfc8de2d54d1b7a5102045ba7a092cbfd928606409c8e154c20e2",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Rendered flat from the blue whale model built in this project"
+  },
+  {
+    "file": "body-whale-top.png",
+    "sha256": "24dd9aa6525e1845315015aa0d94f9dbd52d4754f1bcbac966e8751e0d4afbcb",
+    "licence": "Own work",
+    "author": "Ocean Giants",
+    "source": "Made in this project with Blender",
+    "changes": "Rendered flat from the blue whale model built in this project"
+  }
+]
