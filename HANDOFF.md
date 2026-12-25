@@ -1,6 +1,6 @@
 # Bàn giao: Ocean Giants
 
-Đọc file này trước khi làm bất cứ việc gì. Cập nhật lần cuối: 25/12/2026, 05:10.
+Đọc file này trước khi làm bất cứ việc gì. Cập nhật lần cuối: 25/12/2026, outline OG18.
 
 Kênh YouTube video dài cho khán giả Mỹ, định vị "How do we know?" (làm sao biết sinh vật biển lớn cỡ nào). Đã dựng: **OG16, "How Big Was Megalodon, Really?"** (62 cảnh) và **OG22, "Could Anything Get Bigger Than a Blue Whale?"** (67 cảnh, 12:55), 1080p30.
 
@@ -44,6 +44,7 @@ Kênh YouTube video dài cho khán giả Mỹ, định vị "How do we know?" (l
 | Thumbnail | Đã duyệt: `studio/out/thumbnails/og16/g-80ft-from-this.jpg`, `studio/out/thumbnails/og22/d4-105ft-art.jpg` |
 | Phim tập 2 (OG22) | **Xong bản 4**, chưa đăng, người dùng chưa xem: `studio/out/og22/ban-4.mp4` (giống `full.mp4`) và `ban-4.srt`. 12:55, 23.259 khung, 67/67 cảnh đạt, đỉnh −2,96 dBFS |
 | Điểm tập 2 | Bản 3: 7,5 (Claude), 6,5 (Codex). Bản 4: 7,5 (Claude), 6,0 (Codex). Lỗi còn lại: `research/evidence/studio/og22_blind_score.md` |
+| Tập 3 (OG18) | Outline v4.2 đã duyệt (25/12/2026): `research/outlines/OG18_moby_dick.md`; bằng chứng `research/evidence/OG18_evidence_pack.md`; khóa nguồn từng câu `research/evidence/OG18_evidence_lock.md` (58 câu, 43 trích trực tiếp, 15 suy ra); review `research/evidence/OG18_codex_outline_review.md` (5 vòng `codex exec`, rồi 5 vòng Orca worker, vòng cuối PASS). Đã dùng skill paper-lookup, evidence-lock, documentary-montage-production, long-form-youtube, titles-and-thumbnails. Chưa viết kịch bản, chưa làm hình |
 | Máy Windows | Đã cài và chạy thử ngày 25/12/2026: 0-02 của OG22 trượt kiểm độ dày viền vì khung JPEG, đã sửa bằng khung PNG và nay đạt, xem mục 4 việc 5 |
 | Bộ kiểm | Mã `src/` đã đổi khi làm tập 2, nên `ready_scenes.py --episode og16` báo cảnh cũ; phim OG16 đã chốt không bị ảnh hưởng, đừng dựng lại. `red_test.py` bắt 8/8 lỗi cài sẵn; bài thử của bộ kiểm: 104 bài, 2 bài cũ trượt (`test_round16`, cảnh 8-01 và 6-05) |
 
@@ -61,6 +62,7 @@ Mỗi công cụ chỉ thử một ảnh. Ảnh ChatGPT đã tải và dùng tro
 
 ## 4. Việc tiếp theo
 
+00. **Tập 3 (OG18): outline v4.2 đã được duyệt ngày 25/12/2026; đang viết kịch bản v1.** Đã chốt: cặp A "The Whale That Sank a Ship: How Big Was It?" (thumbnail 85 FT?, B dự phòng); tập 4 là OG08; giữ câu "get that big"; chưa mở hai file PDF. Tàu Essex: nói "a little over 87 feet". Không dùng "8 survivors", "scientists never saw ramming", "the ship went down". Song song: Orca worker Codex thêm hình `ship` và `sperm-whale` vào `studio/verify/`. Script của skill paper-lookup trên Windows chạy bằng `python -X utf8`.
 0. **Tập 2: đã vẽ 8 tranh thay thế cho bản 5, chưa ghép; người dùng dặn chưa dựng lại video (25/12/2026).** Danh sách và vị trí ở cuối `research/sources/og22/generated/README.md`. Phim hiện tại là `ban-4.mp4`. Nếu muốn sửa tiếp, lấy danh sách ở `research/evidence/studio/og22_blind_score.md`. Trang tạp chí Panama Canal Review 1962 (govinfo.gov) phải xin phép tải trước.
 1. **Bản 4 của tập 1 đã được người dùng chốt ngày 24/12/2026.** 62/62 cảnh đạt. Đã ghép 8 clip Gemini, 6 tranh ChatGPT mới và hai cảnh 3D vẽ lại (`xray-swim`, `body-fades`). Chấm mù: 6,6 so với 5,6 của bản 3 (Claude), 7,3 so với 7,0 (Codex); chi tiết và điểm còn yếu ở `research/evidence/studio/og16_blind_score_cut4.md`. Kịch bản cảnh trước khi ghép: `studio/build/backup/og16-truoc-ghep-ban4-20261224.json`.
    Thay đổi của bản 4: bỏ nhãn AI và dòng ghi ChatGPT theo yêu cầu người dùng, chỉ còn chữ ILLUSTRATION; 3 tranh vẽ ở 4-01, 4-02, 4-03; cảnh quay cá thật và chữ trục to hơn ở 2-02 đến 2-04; thợ lặn 6 ft ở 0-02, 0-03. Khi đăng vẫn phải khai báo nội dung AI ở phần cài đặt của YouTube.
