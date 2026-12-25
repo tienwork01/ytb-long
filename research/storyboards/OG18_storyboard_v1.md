@@ -1,6 +1,6 @@
 # OG18 – Bảng cảnh v1: The Whale That Sank a Ship: How Big Was It?
 
-Lập ngày 25/12/2026 từ [kịch bản v1](../scripts/OG18_script_v1.md) đã duyệt. Đây là kế hoạch trên giấy: chưa dựng, chưa thu giọng, chưa tải ảnh hay cảnh quay nào. **Người dùng chưa duyệt.**
+Lập ngày 25/12/2026 từ [kịch bản v1](../scripts/OG18_script_v1.md) đã duyệt. Đây là kế hoạch trên giấy: chưa dựng, chưa thu giọng, chưa tải ảnh hay cảnh quay nào. **Người dùng đã duyệt 25/12/2026**: tải tư liệu thật, danh sách G1–G14, 3D cho cảnh hai cá voi (3D-2), plate 2D cho 3D-1 và 3D-3.
 
 ## Tóm tắt
 
@@ -51,7 +51,7 @@ Lập ngày 25/12/2026 từ [kịch bản v1](../scripts/OG18_script_v1.md) đã
 | Cảnh | Bắt đầu | Dài | Loại | Lời bắt đầu bằng | Hình | Chữ trên màn hình | Tài sản |
 |---|---:|---:|---|---|---|---|---|
 | 1-01 | 1:06 | 8.2 s | R | Owen Chase was the Essex's first… | Trang tên sách, cận chữ "FIRST MATE OF SAID VESSEL" và "1821" | CREDIT: CHASE 1821, HARVARD LIBRARY VIA WIKIMEDIA COMMONS, PUBLIC DOMAIN | R1 |
-| 1-02 | 1:14 | 14.2 s | R | He gives the whale's size in… | Trang chứa câu "eighty-five feet" (trang 27 theo Gutenberg, phải đối chiếu tờ trong bản scan); toàn trang rồi cận câu được tô | "AS WELL AS I COULD JUDGE" · CREDIT NHƯ TRÊN | R2 |
+| 1-02 | 1:14 | 14.2 s | R | He gives the whale's size in… | Trang 26 in sẵn (tờ 53 của bản scan) chứa câu "eighty-five feet" và "twenty rods"; toàn trang rồi cận câu được tô | "AS WELL AS I COULD JUDGE" · CREDIT NHƯ TRÊN | R2 |
 | 1-03 | 1:28 | 8.6 s | 2D | He never says how he arrived… | Thẻ chữ trên nền tối | NO METHOD GIVEN · NO COMPARISON WITH THE SHIP | Thẻ chữ |
 | 1-04 | 1:37 | 8.2 s | 2D | He did get closer looks. The… | Plate sơ đồ nhìn từ trên: tàu; vị trí con vật lúc đầu và lúc nổi lại cách khoảng một thân tàu | ABOUT ONE SHIP'S LENGTH · ILLUSTRATION | P1 (plate Python, qua `shots`) |
 | 1-05 | 1:45 | 6.6 s | 2D | Even then, Chase wrote, it "gave… | Plate P1 thêm mũi tên lao vào tàu; câu trích hiện cạnh | "GAVE US AT FIRST NO ALARM" · ILLUSTRATION | P1 |
@@ -136,11 +136,11 @@ Lập ngày 25/12/2026 từ [kịch bản v1](../scripts/OG18_script_v1.md) đã
 | 7-01 | 9:32 | 5.4 s | G | Next time: the animal sperm whales… | **GIỮ LẠI, không dựng** cho tới khi có nguồn OG08. Dự kiến: cá nhà táng lặn xuống bóng tối | ILLUSTRATION | G10 (chờ) |
 | 7-02 | 9:37 | 5.4 s | G | The giant squid. And the long,… | **GIỮ LẠI, không dựng** cho tới khi có nguồn OG08. Dự kiến: xúc tu mờ trong ánh sáng yếu | ILLUSTRATION | G11 (chờ) |
 
-## Tư liệu thật (R): cần người dùng cho phép tải
+## Tư liệu thật (R): người dùng cho tải 25/12/2026, đã tải R1, R2, R3, R5, R7 vào `research/sources/og18/media/` kèm `rights.json`
 
 | Mã | Tư liệu | Nguồn | Quyền | Dùng ở |
 |---|---|---|---|---|
-| R1, R2 | Sách Chase 1821: trang tên sách và tờ có câu "eighty-five feet" (trang 27 theo Gutenberg, phải đối chiếu tờ trong bản scan) | [Wikimedia Commons, bản scan của Thư viện Harvard](https://commons.wikimedia.org/wiki/File:Narrative_of_the_Most_Extraordinary_and_Distressing_Shipwreck_of_the_Whale-Ship_Essex.djvu) | Public domain ở Mỹ (in trước 1931), kèm Public Domain Mark. Cần xem bản gốc ở Harvard có điều khoản số hóa riêng không. Số trang 27 lấy theo Gutenberg, phải đối chiếu với bản scan | 0-07, 1-01, 1-02. Ghi công: "Chase 1821, Harvard Library via Wikimedia Commons, public domain" |
+| R1, R2 | Sách Chase 1821: trang tên sách (tờ 28) và trang 26 in sẵn (tờ 53) có câu "eighty-five feet". Đã tải 25/12/2026 vào `research/sources/og18/media/`. Bản scan là cuốn sách có ghi chú viết tay của Herman Melville (Houghton *AC85.M4977.R821c); mỗi ảnh có sẵn dòng ghi công của Harvard ở dưới. Dấu [Pg 27] của Gutenberg sai với bản này | [Wikimedia Commons, bản scan của Thư viện Harvard](https://commons.wikimedia.org/wiki/File:Narrative_of_the_Most_Extraordinary_and_Distressing_Shipwreck_of_the_Whale-Ship_Essex.djvu) | Public domain ở Mỹ (in trước 1931), kèm Public Domain Mark. Cần xem bản gốc ở Harvard có điều khoản số hóa riêng không. Số trang 27 lấy theo Gutenberg, phải đối chiếu với bản scan | 0-07, 1-01, 1-02. Ghi công: "Chase 1821, Harvard Library via Wikimedia Commons, public domain" |
 | R3 | "The Sperm Whale in a Flurry", Nathaniel Currier, 1852, Bảo tàng Brooklyn | [Commons](https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Sperm_Whale_in_a_Flurry_-_Nathaniel_Currier.jpg) | Public domain; trang ghi "no known copyright restrictions". Ảnh chỉ 768×571, chỉ dùng cỡ nhỏ hoặc đẩy chậm. Ghi năm là "c. 1852" | 3-10. Ghi công: "Nathaniel Currier, Brooklyn Museum, public domain" |
 | R5 | Bộ đầu cá nhà táng có hàm dưới, bảo tàng Đại học Nagoya | [Commons](https://commons.wikimedia.org/wiki/File:Skeletal_specimen_of_sperm_whale_head.jpg) | CC BY-SA 4.0, cho phép dùng thương mại. Ghi công "Photo: KKPCW (Kyu3), CC BY-SA 4.0, via Wikimedia Commons" kèm đường dẫn nguồn và giấy phép trong phần mô tả; ghi rõ thay đổi (cắt khung) và để bản đã sửa cùng giấy phép. Gọi là "head specimen" trừ khi thấy rõ hàm dưới | 4-06 |
 | R7 | Trang tên *Moby-Dick* bản in Mỹ 1851, tờ 9 của bản scan | [Commons, File:Moby-Dick_(1851)_US_edition.djvu](https://commons.wikimedia.org/wiki/File:Moby-Dick_(1851)_US_edition.djvu), [tờ 9 trên Wikisource](https://en.wikisource.org/wiki/Page:Moby-Dick_(1851)_US_edition.djvu/9). Đã tự mở: tác giả Herman Melville; nguồn Internet Archive `mobydickorwhale01melv`; tờ 9 ghi "NEW YORK: HARPER & BROTHERS … 1851" | Public domain (in 1851). Ghi công: "Herman Melville, 1851, via Wikimedia Commons, public domain" | 0-09 |

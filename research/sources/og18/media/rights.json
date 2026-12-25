@@ -1,0 +1,62 @@
+[
+  {
+    "file": "chase-1821-title.jpg",
+    "sha256": "db8ceae4997477eb0dc24685a9b4b646812aea88ddf9f6fcfdc086a0b17d73fd",
+    "licence": "Public domain (US, published 1821)",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "licenceShownOnCommons": "Public domain",
+    "author": "Owen Chase, 1821; scan: Harvard University, Houghton Library, *AC85.M4977.R821c (B)",
+    "source": "https://commons.wikimedia.org/wiki/File:Narrative_of_the_Most_Extraordinary_and_Distressing_Shipwreck_of_the_Whale-Ship_Essex.djvu",
+    "downloaded": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Narrative_of_the_Most_Extraordinary_and_Distressing_Shipwreck_of_the_Whale-Ship_Essex.djvu/page28-1920px-Narrative_of_the_Most_Extraordinary_and_Distressing_Shipwreck_of_the_Whale-Ship_Essex.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "changes": "none yet",
+    "note": "Title page, djvu leaf 28. Herman Melville's own annotated copy."
+  },
+  {
+    "file": "chase-1821-page26.jpg",
+    "sha256": "31eb3df5ac5f69f1b57a49a5961b3be6d031b8aeb1d08f1e62832b09fc4f06e3",
+    "licence": "Public domain (US, published 1821)",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "licenceShownOnCommons": "Public domain",
+    "author": "Owen Chase, 1821; scan: Harvard University, Houghton Library, *AC85.M4977.R821c (B)",
+    "source": "https://commons.wikimedia.org/wiki/File:Narrative_of_the_Most_Extraordinary_and_Distressing_Shipwreck_of_the_Whale-Ship_Essex.djvu",
+    "downloaded": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Narrative_of_the_Most_Extraordinary_and_Distressing_Shipwreck_of_the_Whale-Ship_Essex.djvu/page53-1920px-Narrative_of_the_Most_Extraordinary_and_Distressing_Shipwreck_of_the_Whale-Ship_Essex.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "changes": "none yet",
+    "note": "Printed page 26 (djvu leaf 53): 'about eighty-five feet in length' and 'about twenty rods'. Gutenberg's [Pg 27] marker is wrong for this copy."
+  },
+  {
+    "file": "moby-dick-1851-title.jpg",
+    "sha256": "2bf12c8f0833e968c86fa882c07b9e4119ec39a7585d6f8e7eed3c05cb80f5a5",
+    "licence": "Public domain (published 1851)",
+    "licenceUrl": null,
+    "licenceShownOnCommons": "Public domain",
+    "author": "Herman Melville, Harper & Brothers, New York, 1851; scan via Internet Archive mobydickorwhale01melv",
+    "source": "https://commons.wikimedia.org/wiki/File:Moby-Dick_(1851)_US_edition.djvu",
+    "downloaded": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Moby-Dick_%281851%29_US_edition.djvu/page9-1280px-Moby-Dick_%281851%29_US_edition.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "changes": "none yet",
+    "note": "Title page, djvu leaf 9."
+  },
+  {
+    "file": "currier-sperm-whale-flurry.jpg",
+    "sha256": "3ee42e5dfcbfef4e8796e8e194de19b6c1ee905b4214aa9045bacfe5284fc846",
+    "licence": "Public domain (no known copyright restrictions)",
+    "licenceUrl": null,
+    "licenceShownOnCommons": "Public domain",
+    "author": "Nathaniel Currier, c. 1852; Brooklyn Museum",
+    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Sperm_Whale_in_a_Flurry_-_Nathaniel_Currier.jpg",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/2/28/Brooklyn_Museum_-_The_Sperm_Whale_in_a_Flurry_-_Nathaniel_Currier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "changes": "none yet",
+    "note": "Hand-coloured lithograph."
+  },
+  {
+    "file": "nagoya-sperm-whale-head.jpg",
+    "sha256": "5b5e471b548219284ff65ff194bf052411bb35c7cdbb35eb69ce0fb0f9cc7acf",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "licenceShownOnCommons": "CC BY-SA 4.0",
+    "author": "KKPCW (Kyu3)",
+    "source": "https://commons.wikimedia.org/wiki/File:Skeletal_specimen_of_sperm_whale_head.jpg",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Skeletal_specimen_of_sperm_whale_head.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "changes": "none yet",
+    "note": "Nagoya University Museum. Not the London jaw."
+  }
+]

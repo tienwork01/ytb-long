@@ -21,7 +21,7 @@ SCENES = [
     ("0-09", "This is the attack", "R", "Trang tên *Moby-Dick* bản in Mỹ 1851 (tờ 9 của bản scan)", "MOBY-DICK, 1851 · CREDIT: HERMAN MELVILLE, 1851, VIA WIKIMEDIA COMMONS, PUBLIC DOMAIN", "R7"),
     ("0-10", "But here's the problem.", "2D", "Plate lengths A thêm cá nhà táng 79 ft nét đặc; giữ tới hết câu hỏi, vạch 85 sáng nhẹ ở câu cuối", "79 FT · ONE CATCH DATASET · 85 FT?", "lengths B"),
     ("1-01", "Owen Chase was the Essex's first mate.", "R", "Trang tên sách, cận chữ \"FIRST MATE OF SAID VESSEL\" và \"1821\"", "CREDIT: CHASE 1821, HARVARD LIBRARY VIA WIKIMEDIA COMMONS, PUBLIC DOMAIN", "R1"),
-    ("1-02", "He gives the whale's size", "R", "Trang chứa câu \"eighty-five feet\" (trang 27 theo Gutenberg, phải đối chiếu tờ trong bản scan); toàn trang rồi cận câu được tô", "\"AS WELL AS I COULD JUDGE\" · CREDIT NHƯ TRÊN", "R2"),
+    ("1-02", "He gives the whale's size", "R", "Trang 26 in sẵn (tờ 53 của bản scan) chứa câu \"eighty-five feet\" và \"twenty rods\"; toàn trang rồi cận câu được tô", "\"AS WELL AS I COULD JUDGE\" · CREDIT NHƯ TRÊN", "R2"),
     ("1-03", "He never says how he arrived", "2D", "Thẻ chữ trên nền tối", "NO METHOD GIVEN · NO COMPARISON WITH THE SHIP", "Thẻ chữ"),
     ("1-04", "He did get closer looks.", "2D", "Plate sơ đồ nhìn từ trên: tàu; vị trí con vật lúc đầu và lúc nổi lại cách khoảng một thân tàu", "ABOUT ONE SHIP'S LENGTH · ILLUSTRATION", "P1 (plate Python, qua `shots`)"),
     ("1-05", "Even then, Chase wrote,", "2D", "Plate P1 thêm mũi tên lao vào tàu; câu trích hiện cạnh", "\"GAVE US AT FIRST NO ALARM\" · ILLUSTRATION", "P1"),
