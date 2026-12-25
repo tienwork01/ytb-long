@@ -1,4 +1,8 @@
+from dataclasses import dataclass
+
+from creature.sperm_whale.head_section import ORGAN_CASE
 from ocean.node_graph import new_material
+from ocean.sperm_skin import skin_shader
 
 SKIN = (0.040, 0.034, 0.031, 1)
 BLUBBER, BLUBBER_INNER = (0.60, 0.47, 0.36, 1), (0.50, 0.31, 0.23, 1)
@@ -8,9 +12,9 @@ WAX, WAX_DEEP = (0.46, 0.265, 0.165, 1), (0.29, 0.140, 0.085, 1)
 FIBRE, FIBRE_SHADE = (0.66, 0.58, 0.485, 1), (0.42, 0.33, 0.255, 1)
 BONE, MARROW, PORE = (0.70, 0.63, 0.50, 1), (0.56, 0.46, 0.33, 1), (0.30, 0.195, 0.125, 1)
 PASSAGE_WALL, PASSAGE_HOLLOW = (0.47, 0.205, 0.180, 1), (0.030, 0.009, 0.008, 1)
-BRAIN, BRAIN_SHADE, BRAIN_CASE = (0.52, 0.30, 0.25, 1), (0.36, 0.175, 0.145, 1), (0.105, 0.036, 0.030, 1)
-LOW_STRESS, MIDDLE_STRESS, HIGH_STRESS = (0.74, 0.66, 0.46, 1), (0.90, 0.33, 0.035, 1), (0.72, 0.022, 0.010, 1)
-SKIN_THICKNESS, ORGAN_CASE, JUNK_CASE, BONE_SHELL = 0.0013, 0.0019, 0.0012, 0.0024
+SAC_SHADE = (0.075, 0.026, 0.022, 1)
+MIDDLE_STRESS, HIGH_STRESS = (0.88, 0.23, 0.030, 1), (0.72, 0.022, 0.010, 1)
+SKIN_THICKNESS, JUNK_CASE, BONE_SHELL = 0.0013, 0.0012, 0.0024
 SOFT_EDGE = 0.00022
 STRESS_SHOWN = "stress shown"
 
@@ -83,11 +87,8 @@ class CutTissue:
         self.lay(self.inside(depth, -0.0014), PASSAGE_WALL, 0.34, 0.5)
         self.lay(between(self.graph, depth, -0.0003, 0.0007), PASSAGE_HOLLOW, 0.60, 0.3)
 
-    def add_brain(self):
-        depth = self.depth("brain", 0.5)
-        self.lay(self.inside(depth, -0.0010), BRAIN_CASE, 0.40, 0.5)
-        folds = self.graph.mix_colour(between(self.graph, self.mottle, 0.36, 0.62), BRAIN_SHADE, BRAIN)
-        self.lay(self.inside(depth), folds, 0.36, 0.5)
+    def add_sac(self):
+        self.lay(between(self.graph, self.depth("sac", 0.2), -0.0003, 0.0003), SAC_SHADE, 0.50, 0.4)
 
     def fibrous(self, stretch):
         strands = texture(self.graph, self.place, stretch, detail=2.0)
@@ -121,26 +122,26 @@ class CutTissue:
         colour = graph.mix_colour(graph.math("MULTIPLY", hollow, 0.50), ivory, PORE)
         if stress is not None:
             shown = graph.add("ShaderNodeValue", label=STRESS_SHOWN).outputs[0]
-            colour = graph.mix_colour(shown, colour, graph.mix_colour(graph.math("MULTIPLY", hollow, 0.34), stress, PORE))
+            colour = graph.mix_colour(shown, colour, graph.mix_colour(graph.math("MULTIPLY", hollow, 0.34), stress_colour(graph, stress, ivory), PORE))
         self.lay(self.inside(depth), colour, 0.52, 0.5)
 
 
-def stress_colour(graph, level):
-    """A schematic scale with two ends and no units: pale bone for lower, deep red for higher."""
+def stress_colour(graph, level, bone):
+    """A schematic scale with two ends and no units: plain bone for lower, deep red for higher."""
     amount = graph.math("MULTIPLY", graph.attribute("forward", "Fac"), level)
-    warm = graph.mix_colour(between(graph, amount, 0.05, 0.60), LOW_STRESS, MIDDLE_STRESS)
+    warm = graph.mix_colour(between(graph, amount, 0.05, 0.60), bone, MIDDLE_STRESS)
     return graph.mix_colour(between(graph, amount, 0.45, 0.95), warm, HIGH_STRESS)
 
 
-def tissue_material(stress=None):
+def tissue_material(stress=None, fade=None):
     """The cut face of a head. With a stress level, the skull can change from bone to the stress scale."""
     material, graph = new_material("cut_tissue")
     cut = CutTissue(graph)
     cut.add_blubber()
     cut.add_organ()
     cut.add_junk()
-    cut.add_bone(None if stress is None else stress_colour(graph, stress))
-    cut.add_brain()
+    cut.add_bone(stress)
+    cut.add_sac()
     cut.add_passage()
     bump = graph.add("ShaderNodeBump", {"Strength": 0.34, "Distance": 0.012, "Height": cut.height}).outputs[0]
     surface = {
@@ -151,7 +152,40 @@ def tissue_material(stress=None):
         "Coat Weight": 0.08,
         "Coat Roughness": 0.30,
     }
-    graph.add("ShaderNodeOutputMaterial", {"Surface": graph.add("ShaderNodeBsdfPrincipled", surface).outputs[0]})
+    shader = graph.add("ShaderNodeBsdfPrincipled", surface).outputs[0]
+    graph.add("ShaderNodeOutputMaterial", {"Surface": thinning_out(graph, shader, fade) if fade else shader})
+    return material
+
+
+@dataclass(frozen=True)
+class Fade:
+    """Two places along the body between which it sinks into the backdrop, and how the camera sees that backdrop."""
+
+    begins: float
+    ends: float
+    glow: tuple
+    backdrop_scale: tuple
+    seen_further_right: float  # the camera looks past the body at a part of the backdrop that lies this much to the side
+
+
+def thinning_out(graph, shader, fade):
+    """A surface that takes on the colour behind it and then clears.
+
+    Clearing alone is grainy where the surface is much brighter than the backdrop.
+    """
+    along = graph.add("ShaderNodeSeparateXYZ", {0: graph.attribute("rest", "Vector")}).outputs["X"]
+    seen = graph.add("ShaderNodeVectorMath", {0: graph.add("ShaderNodeNewGeometry").outputs["Position"], 1: (fade.seen_further_right, 0.0, 0.0)}, operation="ADD").outputs[0]
+    place = graph.add("ShaderNodeVectorMath", {0: seen, 1: [1 / size for size in fade.backdrop_scale]}, operation="MULTIPLY").outputs[0]
+    behind = graph.add("ShaderNodeEmission", {"Color": backdrop_colour(graph, place, fade.glow)}).outputs[0]
+    clear = graph.add("ShaderNodeBsdfTransparent").outputs[0]
+    sunk = graph.add("ShaderNodeMixShader", {0: between(graph, along, fade.begins, fade.ends), 1: shader, 2: behind}).outputs[0]
+    late = between(graph, along, 0.5 * (fade.begins + fade.ends), fade.ends)
+    return graph.add("ShaderNodeMixShader", {0: late, 1: sunk, 2: clear}).outputs[0]
+
+
+def fading_skin_material(fade):
+    material, graph = new_material("fading_skin")
+    graph.add("ShaderNodeOutputMaterial", {"Surface": thinning_out(graph, skin_shader(graph), fade)})
     return material
 
 
@@ -170,14 +204,17 @@ def plate_material():
     return material
 
 
-def backdrop_material(glow):
-    """A dark studio wall with a soft pool of light behind the head."""
-    material, graph = new_material("backdrop")
-    place = graph.add("ShaderNodeTexCoord").outputs["Object"]
+def backdrop_colour(graph, place, glow):
     away = graph.add("ShaderNodeVectorMath", {0: place}, operation="LENGTH").outputs["Value"]
     pool = between(graph, away, 0.0, 1.0, 1.0, 0.0)
     speckled = graph.add("ShaderNodeTexWhiteNoise", {"Vector": place}, noise_dimensions="3D").outputs["Value"]
     even = graph.mix_colour(pool, (0.0045, 0.0052, 0.0065, 1), glow)
-    colour = graph.mix_colour(graph.math("MULTIPLY", speckled, 0.22), even, (0.0, 0.0, 0.0, 1))
+    return graph.mix_colour(graph.math("MULTIPLY", speckled, 0.22), even, (0.0, 0.0, 0.0, 1))
+
+
+def backdrop_material(glow):
+    """A dark studio wall with a soft pool of light behind the head."""
+    material, graph = new_material("backdrop")
+    colour = backdrop_colour(graph, graph.add("ShaderNodeTexCoord").outputs["Object"], glow)
     graph.add("ShaderNodeOutputMaterial", {"Surface": graph.add("ShaderNodeEmission", {"Color": colour}).outputs[0]})
     return material

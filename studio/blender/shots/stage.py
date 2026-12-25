@@ -48,6 +48,7 @@ def add_area(spec, aim):
     panel, target = link_object("panel", lamp), link_object("panel_aim", None)
     panel.location, target.location = spec.location, aim
     panel.constraints.new("TRACK_TO").target = target
+    return panel
 
 
 def vary_flakes(flakes):
