@@ -20,7 +20,7 @@ def evenly_spaced(loop, count):
     return np.stack([np.interp(even, distance, closed[:, axis]) for axis in range(2)], axis=1)
 
 
-def smooth_loop(loop, passes=5):
+def smooth_loop(loop, passes=10):
     for _ in range(passes):
         loop = (np.roll(loop, 1, axis=0) + 2 * loop + np.roll(loop, -1, axis=0)) / 4
     return loop

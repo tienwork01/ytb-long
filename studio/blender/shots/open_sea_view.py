@@ -24,17 +24,18 @@ SEA_HALF_ANGLE = math.radians(15.5)
 AIM_AHEAD, AIM_DROP = 12.0, math.radians(4.3)
 CLAIM_APPEARS, CLAIM_COMPLETE = 1.8, 2.3
 SUPPOSED_OPACITY, NEARNESS, OUTLINE_AHEAD = 0.36, 0.90, 4.0
-LOGGING = Rest(tail_lift=0.045, roll=0.03)
-FLOAT_LEVEL, HEAD_UP = -0.033, 0.010
+LOGGING = Rest(tail_lift=0.042, tail_turn=0.15, roll=0.03)
+FLOAT_LEVEL, HEAD_UP = -0.031, 0.012
 HEAVE_SHARE, PITCH_SHARE = 0.80, 0.70
 BOB_HEIGHT, BOB_SECONDS = 0.0050, 5.6
 FLUKES_PLACE, FLUKES_REACH = 0.45, 0.06
 SUNLIGHT = {"rotation_degrees": (52, 0, -38), "strength": 3.6, "colour": (1.0, 0.95, 0.87), "softness": 0.02}
 
 
-def resting_waterline(x):
+def resting_waterline(x, y):
     """Where still water meets the resting whale, as a height on its unbent body in body lengths."""
-    return (x - 0.5) * HEAD_UP - FLOAT_LEVEL - LOGGING.tail_lift * lifted(x)
+    turn = LOGGING.roll + LOGGING.tail_turn * lifted(x)
+    return ((x - 0.5) * HEAD_UP - FLOAT_LEVEL - LOGGING.tail_lift * lifted(x) - y * np.sin(turn)) / np.cos(turn)
 
 
 class LoggingWhale:
@@ -107,7 +108,8 @@ def measured_view(samples):
     def update(seconds):
         stage.advance(seconds, keys)
         rail.follow(stage.camera.location)
-        sea.move(seconds, near.ride(seconds))
+        placed = near.ride(seconds)
+        near.whale.wet(sea.move(seconds, placed).lapped(placed))
 
     return update
 

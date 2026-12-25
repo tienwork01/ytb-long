@@ -17,7 +17,7 @@ class Rest:
     """How the animal lies in the water, in body lengths and radians."""
 
     tail_lift: float = 0.0
-    tail_turn: float = 0.0
+    tail_turn: float = 0.0  # turns the flukes about the spine, near side down
     roll: float = 0.0
 
 
@@ -55,6 +55,7 @@ class SpermWhale(FloatingBody):
         surface, pale = build_sperm_whale()
         super().__init__(name, surface, length, skin, rest)
         self.body.data.attributes.new("pale", "FLOAT", "POINT").data.foreach_set("value", pale.astype(np.float32))
+        self.body.data.attributes.new("lapped", "FLOAT", "POINT")
         self.eyes = [add_eye(eye_material(0.0), EYE_RADIUS * length) for _ in range(2)]
 
     def pose(self, seconds, origin, pitch=0.0, tail_rise=0.0):
@@ -64,6 +65,11 @@ class SpermWhale(FloatingBody):
         for eye, side in zip(self.eyes, (-1, 1)):
             eye.location = self.points(eye_position(side)[None], seconds, origin, pitch, tail_rise)[0]
         return placed
+
+    def wet(self, lapped):
+        """Sets how near the water each vertex is: 1 at the waterline and below, 0 a metre above."""
+        self.body.data.attributes["lapped"].data.foreach_set("value", lapped.astype(np.float32))
+        self.body.data.update()
 
 
 class DrawnWhale(FloatingBody):

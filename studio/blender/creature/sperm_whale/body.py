@@ -9,16 +9,17 @@ BODY_ROWS, BODY_POINTS = 620, 220
 JAW_ROWS, JAW_POINTS = 120, 40
 FLUKE_STEPS = 121
 BODY_END = 0.955
-SNOUT_DEPTH, SNOUT_BLUNTNESS, SNOUT_MIDDLE = 0.045, 4.0, 0.012
+SNOUT_DEPTH, SNOUT_BLUNTNESS, SNOUT_MIDDLE = 0.036, 4.6, 0.012
 JAW_TIP, JAW_HINGE = 0.072, 0.320
 BLOWHOLE = np.array([0.026, -0.017])
 EYE_X, EYE_SINE = 0.262, -0.50
 FLUKE_FRONT, FLUKE_HALF_SPAN = 0.880, 0.135
 
 STATIONS = np.array([0.0, 0.03, 0.08, 0.15, 0.22, 0.30, 0.36, 0.44, 0.54, 0.64, 0.74, 0.83, 0.90, 0.955])
-BACK = np.array([0.064, 0.072, 0.078, 0.082, 0.084, 0.082, 0.084, 0.089, 0.087, 0.075, 0.055, 0.036, 0.021, 0.008])
+BACK = np.array([0.074, 0.079, 0.084, 0.087, 0.086, 0.079, 0.080, 0.089, 0.087, 0.075, 0.055, 0.036, 0.021, 0.008])
 BELLY = np.array([-0.036, -0.042, -0.048, -0.054, -0.062, -0.082, -0.098, -0.108, -0.102, -0.083, -0.057, -0.036, -0.021, -0.008])
 HALF_WIDTH = np.array([0.042, 0.048, 0.054, 0.058, 0.061, 0.067, 0.075, 0.081, 0.074, 0.057, 0.036, 0.020, 0.012, 0.006])
+DRAWN_KNUCKLES, HAZE_DEPTH = 0.35, 0.045
 KNUCKLES = ((0.728, 0.0070), (0.760, 0.0065), (0.789, 0.0055), (0.818, 0.0045), (0.844, 0.0035))
 
 
@@ -44,12 +45,12 @@ def blunt_snout(x):
     return (1 - ahead**SNOUT_BLUNTNESS) ** (1 / SNOUT_BLUNTNESS)
 
 
-def hump_and_knuckles(x):
+def hump_and_knuckles(x, knuckles):
     hump = 0.0155 * smoothstep(0.565, 0.658, x) * (1 - smoothstep(0.652, 0.738, x))
-    return hump + sum(height * np.exp(-(((x - middle) / 0.0105) ** 2)) for middle, height in KNUCKLES)
+    return hump + knuckles * sum(height * np.exp(-(((x - middle) / 0.0105) ** 2)) for middle, height in KNUCKLES)
 
 
-def cross_section(x, angle):
+def cross_section(x, angle, knuckles=1.0):
     sine, cosine = np.sin(angle), np.cos(angle)
     in_head = 1 - smoothstep(0.24, 0.36, x)
     corner = 1 - 0.26 * in_head
@@ -57,7 +58,7 @@ def cross_section(x, angle):
     side = profile(HALF_WIDTH, x) * rounded(cosine, corner) * chin
     reach = np.where(sine > 0, profile(BACK, x), -profile(BELLY, x))
     height = rounded(sine, corner) * reach
-    ridge = hump_and_knuckles(x) * np.exp(-((cosine / 0.24) ** 2)) * (sine > 0)
+    ridge = hump_and_knuckles(x, knuckles) * np.exp(-((cosine / 0.24) ** 2)) * (sine > 0)
     return side, height + ridge
 
 
@@ -69,10 +70,10 @@ def blowhole_marks(x, side, height):
     return slit, mound
 
 
-def build_trunk():
+def build_trunk(knuckles=1.0):
     x_line = BODY_END * np.linspace(0, 1, BODY_ROWS) ** 1.45
     x, angle = np.meshgrid(x_line, np.linspace(0, 2 * np.pi, BODY_POINTS, endpoint=False), indexing="ij")
-    side, height = cross_section(x, angle)
+    side, height = cross_section(x, angle, knuckles)
     closing = blunt_snout(x)
     side, height = side * closing, SNOUT_MIDDLE + (height - SNOUT_MIDDLE) * closing
     slit, mound = blowhole_marks(x, side, height)
@@ -109,7 +110,7 @@ def build_flukes():
     x = trailing - chord + chord * along[None, :]
     swelling = 0.085 + 0.16 * np.exp(-((share / 0.16) ** 2))
     lift = 0.5 * swelling * chord * thickness[None, :]
-    height = lift - 0.026 * share**2
+    height = lift - 0.006 * share**2
     vertices = np.stack([x, np.broadcast_to(outward * FLUKE_HALF_SPAN, x.shape), height], axis=-1).reshape(-1, 3)
     return Surface(vertices, grid_faces(FLUKE_STEPS, len(along), wrap=True), np.where(lift > 0, 1.0, 0.7).ravel(), np.zeros(x.size))
 
@@ -141,11 +142,14 @@ def build_sperm_whale():
 
 
 def build_drawn_whale(waterline):
-    """The part of the animal above a waterline fixed to its body, and its flukes, to be drawn over the sea.
+    """The part of the animal above a waterline fixed to its body, to be drawn over the sea.
 
-    waterline gives the height of the cut, in body lengths, at a distance x behind the nose.
+    waterline gives the height of the cut, in body lengths, at a distance x behind the nose and y to the side.
+    The shade is the height above the cut, from 0 to 1. Knuckles are softer: dashes cannot follow sharp ones.
     """
-    trunk, _ = build_trunk()
-    x, side, height = trunk.vertices.T
-    cut = replace(trunk, vertices=np.stack([x, side, np.maximum(height, waterline(x))], axis=1))
-    return merge_surfaces([cut, build_flukes()])
+    trunk, _ = build_trunk(DRAWN_KNUCKLES)
+    whole = merge_surfaces([trunk, build_flukes()])
+    x, side, height = whole.vertices.T
+    cut = waterline(x, side)
+    above = np.maximum(height - cut, 0)
+    return replace(whole, vertices=np.stack([x, side, cut + above], axis=1), shade=np.clip(above / HAZE_DEPTH, 0, 1))
