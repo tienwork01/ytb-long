@@ -10,6 +10,7 @@ from ocean.scene import move_vertices, surface_to_object
 
 EYE_RADIUS = 0.0030
 TAIL_BEATS, TAIL_SWING = 0.16, 0.003
+DIVE_BEGINS = 0.86
 
 
 @dataclass(frozen=True)
@@ -17,6 +18,7 @@ class Rest:
     """How the animal lies in the water, in body lengths and radians."""
 
     tail_lift: float = 0.0
+    tail_dive: float = 0.0  # bends the end of the tail stock down, taking the flukes under
     tail_turn: float = 0.0  # turns the flukes about the spine, near side down
     roll: float = 0.0
 
@@ -26,12 +28,17 @@ def lifted(x):
     return smoothstep(0.66, 1.0, x)
 
 
+def tail_height(x, rest):
+    """How far the resting pose raises or sinks each part of the body."""
+    return rest.tail_lift * lifted(x) - rest.tail_dive * smoothstep(DIVE_BEGINS, 1.0, x)
+
+
 def bent_tail(vertices, rest, phase, tail_rise):
     x, y, z = vertices.T
     share = lifted(x)
     beat = TAIL_SWING * share * np.sin(2 * np.pi * phase - 2.2 * (x - 0.66))
     turn = rest.roll + rest.tail_turn * share
-    height = y * np.sin(turn) + z * np.cos(turn) + (rest.tail_lift + tail_rise) * share + beat
+    height = y * np.sin(turn) + z * np.cos(turn) + tail_height(x, rest) + tail_rise * share + beat
     return np.stack([x, y * np.cos(turn) - z * np.sin(turn), height], axis=1)
 
 

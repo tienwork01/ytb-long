@@ -1,3 +1,5 @@
+from dataclasses import dataclass
+
 import bpy
 import numpy as np
 
@@ -11,13 +13,13 @@ GRAVITY = 9.81
 WAVE_COUNT, SHORTEST, LONGEST = 76, 0.9, 34.0
 WAVE_HEIGHT, WIND_HEADING, WIND_SPREAD = 0.52, 0.55, 0.62
 CHOP = 0.75
-CELL, CLEAR_DEPTH, OUT_OF_SIGHT = 0.22, 0.45, -2.0
+CELL, CLEAR_DEPTH, OUT_OF_SIGHT = 0.22, 0.16, -2.0
 SLICK_REACH, MIRROR_REACH = 4.0, 3.6
 WATER_FIELDS = ("covering", "nearness", "rise", "foam")
 COLUMNS, ROWS = 760, 620
 STEEPEST_VIEW, SHALLOWEST_VIEW = 12.5, 0.012
 SEA_DEEP, SKIN_BELOW = (0.004, 0.017, 0.023, 1), (0.026, 0.028, 0.028, 1)
-BODY_MIRRORED, STEEP_WATER = (0.105, 0.105, 0.102, 1), (0.012, 0.042, 0.060, 1)
+BODY_MIRRORED, STEEP_WATER = (0.105, 0.105, 0.102, 1), (0.030, 0.062, 0.080, 1)
 HORIZON_HAZE = (0.47, 0.57, 0.64, 1)
 DISTANT_TROUGH, DISTANT_CREST = (0.150, 0.215, 0.270, 1), (0.330, 0.400, 0.450, 1)
 UPPER_SKY = (0.13, 0.27, 0.47, 1)
@@ -48,6 +50,19 @@ class Waves:
         push = np.concatenate([-self.size * np.sin(turn), -self.size * np.cos(turn)]) * CHOP
         toward = np.concatenate([self.toward, self.toward], axis=1)
         return self.basis @ np.stack([push * toward[0], push * toward[1], rise], axis=1).astype(np.float32)
+
+
+@dataclass(frozen=True)
+class Lee:
+    """Water that a sunken body keeps smooth: short waves die down towards its middle, the long swell runs on."""
+
+    middle: tuple
+    reach: tuple
+    stilled: float  # waves shorter than 2.5 times this are gone at the middle, in metres
+
+    def finest(self, x, y, spacing):
+        away = ((x - self.middle[0]) / self.reach[0]) ** 2 + ((y - self.middle[1]) / self.reach[1]) ** 2
+        return np.maximum(spacing, self.stilled * np.exp(-away))
 
 
 def view_grid(eye_height, half_angle):
@@ -174,12 +189,12 @@ def thinly_covered(surface, animal):
 
 
 class OpenSea:
-    def __init__(self, eye_height, half_angle, flank):
+    def __init__(self, eye_height, half_angle, flank, lee):
         """flank is a row of points along X, given as x and y, where the water meets the animal."""
         x, y, spacing = view_grid(eye_height, half_angle)
         self.rest = np.stack([x, y, np.zeros_like(x)], axis=1).astype(np.float32)
-        self.waves, self.run_up = Waves(x, y, spacing), RunUp()
-        self.foam = Foam(flank[0], Waves(*flank, np.full(len(flank[0]), CELL)), self.run_up)
+        self.waves, self.run_up = Waves(x, y, lee.finest(x, y, spacing)), RunUp()
+        self.foam = Foam(flank[0], Waves(*flank, lee.finest(*flank, CELL)), self.run_up)
         self.mesh = bpy.data.meshes.new("open_sea")
         self.mesh.from_pydata(self.rest.tolist(), [], grid_faces(ROWS, COLUMNS, wrap=False).tolist())
         self.mesh.shade_smooth()

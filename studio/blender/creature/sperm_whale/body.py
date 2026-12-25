@@ -147,11 +147,13 @@ def build_drawn_whale(waterline):
     waterline gives the height of the cut, in body lengths, at a distance x behind the nose and y to the side.
     The shade is the height above the cut, from 0 to 1. Dashes cannot follow small shapes, so the knuckles are
     softer, the head is squarer, and the flukes are narrow: spread out, their far side stands up like a bump.
+    The drawing ends where the back goes under, as the measured whale does for the eye.
     """
     trunk, _ = build_trunk(DRAWN_KNUCKLES, DRAWN_SNOUT)
     flukes = build_flukes()
     whole = merge_surfaces([trunk, replace(flukes, vertices=flukes.vertices * (1, DRAWN_FLUKES, 1))])
     x, side, height = whole.vertices.T
+    x = np.minimum(x, x[height > waterline(x, side)].max())
     cut = waterline(x, side)
     above = np.maximum(height - cut, 0)
     return replace(whole, vertices=np.stack([x, side, cut + above], axis=1), shade=np.clip(above / HAZE_DEPTH, 0, 1))

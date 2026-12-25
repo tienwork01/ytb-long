@@ -5,7 +5,7 @@ from creature.surface import grid_faces
 DASH, GAP, RADIUS = 0.62, 0.34, 0.056
 DASH_POINTS, ROUND = 9, 8
 PROFILE_BINS, LOOP_POINTS = 260, 1000
-CLEARANCE = 0.05
+CLEARANCE = 0.0
 TOWARD_CAMERA = np.array([0.0, -1.0, 0.0])
 
 

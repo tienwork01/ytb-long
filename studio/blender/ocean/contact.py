@@ -7,8 +7,8 @@ from ocean.materials import add_clock
 
 SLICE, FAR_BELOW, NOWHERE = 0.10, -3.0, 50.0
 BRIM, SOFTEN = 0.45, 2
-CALM_ENDS, ENDS_WAVER, END_FADE = 1.6, 0.12, 3.0
-RUN_UP, RUN_UP_REACH = 0.13, 0.80
+CALM_ENDS, ENDS_WAVER, END_FADE = 6.0, 0.12, 3.0
+RUN_UP, RUN_UP_REACH = 0.11, 0.80
 LOBES, SHORTEST_LOBE, LONGEST_LOBE = 26, 1.1, 7.0
 FOAM = (0.52, 0.57, 0.60, 1)
 SLAP, BLINK = (0.10, 0.42), 0.1  # how fast the water must climb to foam, in metres a second
@@ -142,5 +142,5 @@ def torn_foam(graph, amount):
     settings = {"Vector": spot, "W": graph.math("MULTIPLY", add_clock(graph), 0.35), "Scale": 1.0, "Detail": 9.0, "Roughness": 0.68, "Distortion": 0.5}
     lace = graph.add("ShaderNodeTexNoise", settings, noise_dimensions="4D").outputs[0]
     left_over = graph.math("SUBTRACT", graph.math("ADD", lace, graph.math("MULTIPLY", amount, 0.34)), 0.68)
-    whole = graph.add("ShaderNodeMapRange", {0: left_over, 1: 0.0, 2: 0.16, 3: 0.0, 4: 0.80}, interpolation_type="SMOOTHSTEP").outputs[0]
+    whole = graph.add("ShaderNodeMapRange", {0: left_over, 1: 0.0, 2: 0.26, 3: 0.0, 4: 0.70}, interpolation_type="SMOOTHSTEP").outputs[0]
     return graph.math("MULTIPLY", whole, graph.add("ShaderNodeMapRange", {0: amount, 1: 0.05, 2: 0.30}).outputs[0])
