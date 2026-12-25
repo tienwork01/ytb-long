@@ -141,6 +141,11 @@ Mã, kịch bản, bằng chứng và luật nằm trong git từ 25/12/2026. Ph
 | Tiêu đề và thumbnail | `titles-and-thumbnails` |
 | Quy tắc phim tài liệu, bản quyền, nhãn tái dựng | `documentary-montage-production` |
 | Chọn nguồn hình, làm mẫu và vẽ cảnh 3D | `ocean-shot-look` (của dự án) |
+| Hướng nhìn, cỡ cảnh, hướng di chuyển giữa các cảnh | `cinematic-shot-direction` |
+| Nhịp cắt, việc của từng cảnh, cắt tiếng trước hình | `editing-montage` |
+| Nhãn, số, thời gian giữ chữ | `motion-graphics-direction` |
+| Bảng âm thanh theo mốc, sổ bản quyền âm thanh | `sound-design-foley` |
+| Chuyển động vật thể 3D, kiểm khung hình khi máy quay chạy | `blender-animation`, `blender-camera-framing` |
 | Dựng 3D và ánh sáng | `blender-core`, `blender-lighting-lookdev`, `blender-asset-qa` |
 | Sửa component Remotion | `remotion-best-practices` |
 | Nhịp dựng và ghép phim | `ecc:video-editing` |
@@ -149,6 +154,10 @@ Mã, kịch bản, bằng chứng và luật nằm trong git từ 25/12/2026. Ph
 | Trước khi viết mã | `coding-standards` |
 
 Các con số trong skill viết kịch bản và tiêu đề là giả thuyết, không trích như sự thật. Skill mới phải đọc kiểm an toàn trước khi cài.
+
+Bốn skill `sound-design-foley`, `motion-graphics-direction`, `editing-montage`, `cinematic-shot-direction` lấy ngày 25/12/2026 từ `calesthio/generative-media-skills` (MIT, commit `8c85352d`), đã đọc hết trước khi cài. Phần chúng nói về nhãn AI, Shorts hay quảng cáo không áp dụng: nhãn trên hình chỉ là ILLUSTRATION hoặc RECONSTRUCTION.
+
+**Đề xuất, chưa được duyệt:** tranh hiện chỉ phóng to và trượt. Có thể tách tranh thành nhiều lớp chạy khác tốc độ; thử một cảnh, chấm mù, rồi mới làm cả tập.
 
 **Chấm mù:** đưa cho agent mới, chưa biết gì, các bộ khung hình giấu tên của ta và đối thủ; chấm 0 đến 10 theo rõ ý, chữ, độ thật, đa dạng, muốn xem tiếp; bắt nêu lỗi cụ thể. Không nói bộ nào của mình. Mỗi vòng dùng agent mới. Đối thủ ở báo cáo 08 là Astrum Earth và Real Science. Ảnh đối thủ của vòng trước nằm trong thư mục tạm và **đã mất**, phải lấy lại.
 

@@ -40,7 +40,7 @@ Phải thấy `PASS 0-02`. Đã thử trên một bản clone sạch ngày 25/12
 
 ## 4. Skill
 
-Có sẵn trong `.claude/skills/`, clone về là dùng: `verify-ocean-studio`, `ocean-shot-look`, `paper-lookup`, `evidence-lock`, `long-form-youtube`, `titles-and-thumbnails`, `humanizer`, `documentary-montage-production`, `blender-core`, `blender-lighting-lookdev`, `blender-asset-qa`.
+Có sẵn trong `.claude/skills/`, clone về là dùng: `verify-ocean-studio`, `ocean-shot-look`, `paper-lookup`, `evidence-lock`, `long-form-youtube`, `titles-and-thumbnails`, `humanizer`, `documentary-montage-production`, `sound-design-foley`, `motion-graphics-direction`, `editing-montage`, `cinematic-shot-direction`, `blender-core`, `blender-lighting-lookdev`, `blender-asset-qa`, `blender-animation`, `blender-camera-framing`.
 
 Phải cài riêng, đọc nội dung trước khi cài:
 
