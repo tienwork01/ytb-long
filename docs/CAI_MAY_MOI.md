@@ -1,18 +1,20 @@
 # Cài trên máy mới
 
-Đã chạy trên Ubuntu, 8 luồng CPU, RAM 16 GB, GTX 1650 Ti 4 GB. Cần khoảng 5 GB cho thư viện và mô hình giọng, thêm chỗ cho phim: một tập khoảng 3 GB, khung hình 3D có thể lên hàng chục GB.
+Mã viết cho cả Linux và Windows 11, không cần WSL. **Chưa chạy thử trên Windows thật**; mới chạy trên Ubuntu, 8 luồng CPU, RAM 16 GB, GTX 1650 Ti 4 GB. Cần khoảng 5 GB cho thư viện và mô hình giọng, thêm chỗ cho phim: một tập khoảng 3 GB, khung hình 3D có thể lên hàng chục GB.
 
 ## 1. Phần mềm hệ thống
 
 | Phần mềm | Phiên bản đã dùng | Bắt buộc |
 |---|---|---|
 | Node.js | 22.23 | Có |
-| Python | 3.12 | Có |
+| Python | 3.12 | Có, `uv` tự tải nếu máy chưa có |
 | uv | 0.14 | Có |
-| Blender | 5.3.1 (snap) | Chỉ khi vẽ cảnh 3D |
+| Blender | 5.3.1 | Chỉ khi vẽ cảnh 3D |
 | Codex CLI | có đăng nhập | Để review chéo và vẽ tranh |
 
 Không cần cài ffmpeg: dùng `npx remotion ffmpeg`.
+
+Trên Windows, Blender cài ở `C:\Program Files\Blender Foundation\` được tự tìm thấy. Cài chỗ khác thì đặt biến môi trường `BLENDER` bằng đường dẫn đầy đủ tới `blender.exe`. Để thư mục dự án ở đường dẫn ngắn, như `C:\work\ytb-long`, và ngoài OneDrive.
 
 ## 2. Thư viện
 
@@ -24,19 +26,27 @@ npx tsc --noEmit
 cp -n sources/rights-base.json public/assets/rights.json
 ```
 
-Dòng cuối tạo sổ bản quyền của máy này. Bộ kiểm đánh trượt nếu sổ khai file không có trên máy, nên máy mới dùng bản gọn; bản đầy đủ của tập 1 và 2 là `sources/rights-og16-og22.json`.
+Trên Windows (PowerShell), thay dòng cuối bằng lệnh sau, chỉ chạy khi chưa có `rights.json`:
+
+```powershell
+Copy-Item sources/rights-base.json public/assets/rights.json
+```
+
+Lệnh này tạo sổ bản quyền của máy này. Bộ kiểm đánh trượt nếu sổ khai file không có trên máy, nên máy mới dùng bản gọn; bản đầy đủ của tập 1 và 2 là `sources/rights-og16-og22.json`.
 
 Lần tạo giọng đầu tiên sẽ tải mô hình Kokoro-82M từ Hugging Face; lần dựng đầu tiên Remotion có thể tải trình duyệt riêng.
 
 ## 3. Thử cả dây chuyền
 
 ```bash
-.venv/bin/python voice/synthesize.py --episode episodes/og22.json --scene 0-02
-.venv/bin/python pipeline/render.py --episode og22 --scene 0-02
-.venv/bin/python pipeline/verify_scenes.py --episode og22
+uv run python voice/synthesize.py --episode episodes/og22.json --scene 0-02
+uv run python pipeline/render.py --episode og22 --scene 0-02
+uv run python pipeline/verify_scenes.py --episode og22
 ```
 
-Phải thấy `PASS 0-02`. Đã thử trên một bản clone sạch ngày 25/12/2026, cùng máy cũ; chưa thử trên máy khác. Phần vẽ 3D bằng Blender chưa thử trên bản clone.
+Các lệnh `uv run python ...` giống nhau trên cả hai hệ. Muốn thử thêm khóa file: `uv run python pipeline/test_file_lock.py`.
+
+Phải thấy `PASS 0-02`. Đã thử trên một bản clone sạch ngày 25/12/2026, cùng máy cũ; chưa thử trên máy khác. Phần vẽ 3D đã thử 4 khung `lone-tooth` trên bản sao mã, cũng ở máy cũ.
 
 ## 4. Skill
 

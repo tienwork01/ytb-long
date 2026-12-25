@@ -28,18 +28,18 @@ def record_file(shot):
 
 
 def read_record(shot):
-    return json.loads(record_file(shot).read_text()) if record_file(shot).exists() else None
+    return json.loads(record_file(shot).read_text(encoding="utf-8")) if record_file(shot).exists() else None
 
 
 def write_record(shot, record):
-    record_file(shot).write_text(json.dumps(record, indent=2) + "\n")
+    record_file(shot).write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
 
 
 def look_of_frames(shot):
     if not any((FRAMES / shot).glob("[0-9]*.png")):
         return None
     note = FRAMES / shot / "look.txt"
-    return note.read_text().strip() if note.exists() else "classic"
+    return note.read_text(encoding="utf-8").strip() if note.exists() else "classic"
 
 
 def defect(record):

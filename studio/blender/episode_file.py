@@ -5,7 +5,7 @@ STUDIO = Path(__file__).resolve().parent.parent
 
 
 def load_episode(episode_id):
-    return json.loads((STUDIO / "episodes" / f"{episode_id}.json").read_text())
+    return json.loads((STUDIO / "episodes" / f"{episode_id}.json").read_text(encoding="utf-8"))
 
 
 def find_scene(episode, scene_id):
@@ -13,7 +13,7 @@ def find_scene(episode, scene_id):
 
 
 def load_words(episode_id, scene_id):
-    return json.loads((STUDIO / "build" / episode_id / "voice" / f"{scene_id}.words.json").read_text())
+    return json.loads((STUDIO / "build" / episode_id / "voice" / f"{scene_id}.words.json").read_text(encoding="utf-8"))
 
 
 def cue_seconds(episode, scene, words, name):

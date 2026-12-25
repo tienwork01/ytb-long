@@ -51,7 +51,7 @@ def export_body(body_id, fineness):
     outline = trace_boundary(render_mask(build_shark(fineness), bodies / f"{body_id}-with-fins.png"))
     points = smooth_closed(outline.astype(float), CONTOUR_SMOOTHING)[::CONTOUR_STEP] / IMAGE_WIDTH
     shape_file = STUDIO / "src" / "shapes" / f"shark-{body_id}.json"
-    shape_file.write_text(json.dumps({"polygons": [np.round(points, 5).tolist()]}) + "\n")
+    shape_file.write_text(json.dumps({"polygons": [np.round(points, 5).tolist()]}) + "\n", encoding="utf-8")
 
 
 def main():

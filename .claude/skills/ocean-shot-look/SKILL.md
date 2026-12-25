@@ -32,16 +32,16 @@ Blind reviewers gave the final Blender look 6 to 7 out of 10 for realism as a la
 ## 3. Sample, look, approve, render
 
 ```bash
-.venv/bin/python pipeline/shots3d/sample.py SHOT --frames N --make
-.venv/bin/python pipeline/shots3d/sample.py SHOT --frames N --approve
-pipeline/shots3d/finish_shot.sh SHOT N
+uv run python pipeline/shots3d/sample.py SHOT --frames N --make
+uv run python pipeline/shots3d/sample.py SHOT --frames N --approve
+uv run python pipeline/shots3d/finish_shot.py SHOT N
 ```
 
 1. `--make` takes 2 to 3 minutes and writes three stills and a two-second clip to `build/shot-samples/SHOT/`. It fails when the background stands still.
 2. Look at both files and fix what you can see yourself.
 3. The user handed approval to independent review on 24/12/2026 and does not want to be asked per sample. When the picture changes during the shot (a fade, a cut-away, a reveal), add a sheet of that moment: the three stock stills missed dark fin roots in the body-fades fade. Send the sample and the version in use today, unnamed as A and B, to Codex and to a fresh agent with the same brief. Ask each for BLOCKING and MINOR faults and a choice of A, B or NEITHER.
    Run `--approve` only when both choose the new sample. The agent that made the shot never counts as a reviewer. After a fix, make a new sample and use fresh reviewers. After three failed rounds keep the old shot and tell the user.
-4. `finish_shot.sh` refuses to render without an approval for the same look, length and code. Any change in `blender/` voids it: finish the code first, then sample.
+4. `finish_shot.py` refuses to render without an approval for the same look, length and code. Any change in `blender/` voids it: finish the code first, then sample.
 5. Old frames in `build/shots3d/SHOT` belong to the classic look. Move the folder to `build/backup/` before a natural render.
 
 Make all samples of an episode in one batch and review them together. Full HD costs about 3 to 4 seconds a frame on the GTX 1650 Ti.
@@ -49,7 +49,7 @@ Make all samples of an episode in one batch and review them together. Full HD co
 ## 4. After any change to the look
 
 ```bash
-.venv/bin/python blender/test_natural_look.py
+uv run python blender/test_natural_look.py
 ```
 
 Render one classic frame and compare it with the backup in `build/backup/blender-truoc-natural-20261224`: a difference above 1 grey level is a defect.

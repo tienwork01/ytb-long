@@ -2,10 +2,12 @@ import hashlib
 import json
 import os
 import subprocess
+import sys
 import tempfile
 import unittest
 import struct
 import zlib
+from contextlib import closing
 from unittest.mock import patch
 from pathlib import Path
 
@@ -15,6 +17,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 from verify import audio, data, media, reading, report, scale
 from verify.depth import depth_before_checks, depth_checks
+from verify.fixture_fonts import font_path
 from verify.verify import radius_timing_checks, scene_frames, sync_checks, text_timing_checks, verify_episode, verify_scene
 from verify.text_pixels import final_text_checks, text_measure
 
@@ -41,7 +44,7 @@ class VerifierTests(unittest.TestCase):
         self.assertFalse(negative[4], negative)
 
     def test_long_label_does_not_hide_item_or_a_cut_snout(self):
-        font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 42)
+        font = ImageFont.truetype(font_path(), 42)
         label = 'GREAT WHITE BUILD'
         image = Image.new('RGB', (900, 220), (18, 26, 42))
         draw = ImageDraw.Draw(image)
@@ -62,7 +65,7 @@ class VerifierTests(unittest.TestCase):
         self.check_pair(good, scale.length_checks(cut, scene, facts), 'scale.shark.origin')
 
     def test_disclosure_crop_excludes_fin_tip_and_reads_defect(self):
-        font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 27)
+        font = ImageFont.truetype(font_path(), 27)
 
         def frame_with_label(label):
             image = Image.new('RGB', (1920, 1080), (18, 26, 42))
@@ -105,12 +108,12 @@ class VerifierTests(unittest.TestCase):
         self.assertNotEqual(reading.normalize('A ~ B 7'), reading.normalize('A ≈ B 6'))
 
     def test_encoded_text_reads_detect_digit_changes(self):
-        font_path = '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
+        font_file = font_path()
 
         def encoded_frame(label, position, size):
             image = Image.new('RGB', (1920, 1080), (18, 26, 42))
             draw = ImageDraw.Draw(image)
-            draw.text(position, label, font=ImageFont.truetype(font_path, size), fill=(240, 240, 240))
+            draw.text(position, label, font=ImageFont.truetype(font_file, size), fill=(240, 240, 240))
             still = self.root / 'reading.png'
             video = self.root / 'reading.mp4'
             image.save(still)
@@ -118,7 +121,8 @@ class VerifierTests(unittest.TestCase):
                                                      '-i', str(still), '-t', '0.1', '-c:v', 'libx264',
                                                      '-pix_fmt', 'yuv420p', '-y', str(video)])
             subprocess.run(command, check=True, capture_output=True)
-            return next(media.frames(video, limit=1))
+            with closing(media.frames(video, limit=1)) as decoded:
+                return next(decoded)
 
         for expected, good_label, bad_label, position in [
             ('SPINE: 36 FT', 'SPINE: 36 FT', 'SPINE: 39 FT', (120, 200)),
@@ -295,8 +299,9 @@ class VerifierTests(unittest.TestCase):
             command = media.run_remotion('ffmpeg', ['-loglevel', 'error', '-loop', '1', '-framerate', '30',
                                                     '-i', str(image), '-frames:v', '1', '-c:v', 'libx264',
                                                     '-pix_fmt', 'yuv420p', str(video)])
-            subprocess.run(command, check=True, capture_output=True, text=True)
-            return next(media.frames(video, 1000, 1000, limit=1))
+            subprocess.run(command, check=True, capture_output=True, text=True, encoding='utf-8')
+            with closing(media.frames(video, 1000, 1000, limit=1)) as decoded:
+                return next(decoded)
 
         good = scale.radius_checks(encode_circle('dashed', True), scene, facts)
         bad = scale.radius_checks(encode_circle('solid', False), scene, facts)
@@ -365,7 +370,7 @@ class VerifierTests(unittest.TestCase):
                                                 '-i', str(self.root / 'frame-%03d.png'),
                                                 '-i', str(wav), '-c:v', 'libx264', '-pix_fmt', 'yuv420p',
                                                 '-c:a', 'aac', '-ar', '48000', str(path)])
-        completed = subprocess.run(command, capture_output=True, text=True)
+        completed = subprocess.run(command, capture_output=True, text=True, encoding='utf-8')
         self.assertEqual(completed.returncode, 0, completed.stderr)
         info = media.probe(path)
         self.assertEqual(info['streams'][0]['codec_name'], 'h264')
@@ -401,9 +406,9 @@ class VerifierTests(unittest.TestCase):
         (assets / 'a.bin').write_bytes(b'asset')
         entry = {'file': 'a.bin', 'sha256': hashlib.sha256(b'asset').hexdigest(), 'licence': 'CC0',
                  'author': 'A', 'source': 'local', 'changes': 'none'}
-        (assets / 'rights.json').write_text(json.dumps([entry]))
+        (assets / 'rights.json').write_text(json.dumps([entry]), encoding='utf-8')
         good = data.rights_checks(self.root)
-        (assets / 'rights.json').write_text(json.dumps([dict(entry, sha256='bad')]))
+        (assets / 'rights.json').write_text(json.dumps([dict(entry, sha256='bad')]), encoding='utf-8')
         self.check_pair(good, data.rights_checks(self.root), 'rights.a.bin')
 
     def test_scale_lane_and_style(self):
@@ -586,15 +591,15 @@ class VerifierTests(unittest.TestCase):
         video.write_bytes(b'video')
         self.assertEqual(report.result(*data.fresh_checks(self.root, episode, scene, words)[0]).status, 'INCONCLUSIVE')
         values = {'scene': scene, 'facts': episode['facts'], 'words': words}
-        props.write_text(json.dumps(values))
+        props.write_text(json.dumps(values), encoding='utf-8')
         os.utime(props, ns=(1_000_000_000, 1_000_000_000))
         os.utime(video, ns=(2_000_000_000, 2_000_000_000))
         good = data.fresh_checks(self.root, episode, scene, words)
         self.assertEqual(report.result(*good[0]).status, 'PASS')
         for key, value in [('scene', {'id': 'wrong'}), ('facts', {}), ('words', [])]:
-            props.write_text(json.dumps(dict(values, **{key: value})))
+            props.write_text(json.dumps(dict(values, **{key: value})), encoding='utf-8')
             self.assertEqual(report.result(*data.fresh_checks(self.root, episode, scene, words)[0]).status, 'FAIL')
-        props.write_text(json.dumps(values))
+        props.write_text(json.dumps(values), encoding='utf-8')
         os.utime(props, ns=(3_000_000_000, 3_000_000_000))
         self.assertEqual(report.result(*data.fresh_checks(self.root, episode, scene, words)[0]).status, 'FAIL')
 
@@ -606,7 +611,7 @@ class VerifierTests(unittest.TestCase):
         output.mkdir(parents=True)
         voice.mkdir(parents=True)
         sf.write(voice / 's.wav', .24 * np.sin(2 * np.pi * 400 * np.arange(12000) / 24000), 24000)
-        (voice / 's.words.json').write_text(json.dumps([{'text': 'Go.', 'start': 0, 'end': .5}]))
+        (voice / 's.words.json').write_text(json.dumps([{'text': 'Go.', 'start': 0, 'end': .5}]), encoding='utf-8')
         image = self.root / 'still.png'
         frame = np.full((180, 320, 3), 20, dtype=np.uint8)
         frame[40:120, 60:200] = 180
@@ -622,7 +627,7 @@ class VerifierTests(unittest.TestCase):
             if with_audio:
                 command += ['-c:a', 'aac', '-ar', '48000']
             command += [str(video)]
-            encoded = subprocess.run(media.run_remotion('ffmpeg', command), capture_output=True, text=True)
+            encoded = subprocess.run(media.run_remotion('ffmpeg', command), capture_output=True, text=True, encoding='utf-8')
             self.assertEqual(encoded.returncode, 0, encoded.stderr)
             return next(item for item in verify_scene(self.root, episode, scene) if item.check == 'audio.narration')
 
@@ -661,7 +666,7 @@ class VerifierTests(unittest.TestCase):
         path.write_text(json.dumps({'id': 'e', 'leadInSeconds': .4,
                                     'facts': {'a': {'value': 1, 'basis': 'inference', 'source': 'S1'}},
                                     'scenes': [{'id': 's', 'kind': 'lengths', 'narration': 'One.',
-                                                'holdSeconds': 1, 'items': []}]}))
+                                                'holdSeconds': 1, 'items': []}]}), encoding='utf-8')
         results = verify_episode(path)
         self.assertEqual(report.exit_code(results), 2)
         self.assertIn('data.fact.a', [item.check for item in results])
@@ -719,7 +724,7 @@ class VerifierTests(unittest.TestCase):
         body_dir.mkdir(parents=True)
         assets = self.root / 'public' / 'assets'
         assets.mkdir(parents=True)
-        (assets / 'rights.json').write_text('[]')
+        (assets / 'rights.json').write_text('[]', encoding='utf-8')
         body = np.zeros((40, 100, 3), dtype=np.uint8)
         body[10:30] = 255
         write_png(body_dir / 'a.png', body)
@@ -736,17 +741,18 @@ class VerifierTests(unittest.TestCase):
              'bodies': [{'id': 'a', 'finenessFact': 'fineness'}]},
         ]
         episode = self.root / 'episodes' / 'e.json'
-        episode.write_text(json.dumps({'id': 'e', 'leadInSeconds': 0, 'facts': facts, 'scenes': scenes}))
+        episode.write_text(json.dumps({'id': 'e', 'leadInSeconds': 0, 'facts': facts, 'scenes': scenes}), encoding='utf-8')
         tone = .24 * np.sin(2 * np.pi * 400 * np.arange(24000) / 24000)
         for scene in scenes:
             scene_id = scene['id']
             wav = voice_dir / f'{scene_id}.wav'
             sf.write(wav, tone, 24000)
-            (voice_dir / f'{scene_id}.words.json').write_text(json.dumps([{'text': 'Go.', 'start': 0, 'end': 1}]))
+            (voice_dir / f'{scene_id}.words.json').write_text(
+                json.dumps([{'text': 'Go.', 'start': 0, 'end': 1}]), encoding='utf-8')
             props = self.root / 'build' / 'e' / 'props' / f'{scene_id}.json'
             props.parent.mkdir(parents=True, exist_ok=True)
             props.write_text(json.dumps({'scene': scene, 'facts': facts,
-                                         'words': [{'text': 'Go.', 'start': 0, 'end': 1}]}))
+                                         'words': [{'text': 'Go.', 'start': 0, 'end': 1}]}), encoding='utf-8')
             frame = np.full((1080, 1920, 3), 20, dtype=np.uint8)
             frame[600:700, 700:1100] = [25, 35, 65]
             if scene_id == 'lengths':
@@ -765,19 +771,18 @@ class VerifierTests(unittest.TestCase):
             command = media.run_remotion('ffmpeg', ['-loglevel', 'error', '-loop', '1', '-framerate', '30',
                 '-i', str(image_path), '-i', str(wav), '-af', 'apad=pad_dur=1', '-t', '2',
                 '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ar', '48000', str(output)])
-            encoded = subprocess.run(command, capture_output=True, text=True)
+            encoded = subprocess.run(command, capture_output=True, text=True, encoding='utf-8')
             self.assertEqual(encoded.returncode, 0, encoded.stderr)
         project = Path(__file__).resolve().parent.parent
-        python = project / '.venv' / 'bin' / 'python'
         for invocation in (['-m', 'verify.verify'], ['verify/verify.py']):
-            command = [str(python), *invocation, '--episode', str(episode)]
-            completed = subprocess.run(command, cwd=project, capture_output=True, text=True)
+            command = [sys.executable, *invocation, '--episode', str(episode)]
+            completed = subprocess.run(command, cwd=project, capture_output=True, text=True, encoding='utf-8')
             self.assertEqual(completed.returncode, 0, completed.stdout + completed.stderr)
-        broken = json.loads(episode.read_text())
+        broken = json.loads(episode.read_text(encoding='utf-8'))
         broken['scenes'][0]['items'][0]['fact'] = 'radius'
-        episode.write_text(json.dumps(broken))
-        completed = subprocess.run([str(python), '-m', 'verify.verify', '--episode', str(episode)],
-                                   cwd=project, capture_output=True, text=True)
+        episode.write_text(json.dumps(broken), encoding='utf-8')
+        completed = subprocess.run([sys.executable, '-m', 'verify.verify', '--episode', str(episode)],
+                                   cwd=project, capture_output=True, text=True, encoding='utf-8')
         self.assertEqual(completed.returncode, 1, completed.stdout + completed.stderr)
 
 

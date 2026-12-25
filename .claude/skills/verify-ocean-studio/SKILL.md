@@ -14,9 +14,9 @@ Run everything from `studio/`. `CONTRACT.md` is the only thing the renderer and 
 No server. Dependencies are pinned in `package.json` and `pyproject.toml`; Blender 5.3 comes from the system.
 
 ```bash
-.venv/bin/python voice/synthesize.py --episode episodes/og16.json          # WAV + word timings
+uv run python voice/synthesize.py --episode episodes/og16.json          # WAV + word timings
 blender --background --factory-startup --python-exit-code 1 --python blender/render_silhouettes.py -- --episode og16   # only when a body changes
-.venv/bin/python pipeline/render.py --episode og16 --scene 2-06             # out/og16/2-06.mp4
+uv run python pipeline/render.py --episode og16 --scene 2-06             # out/og16/2-06.mp4
 ```
 
 `--scene` can repeat; leave it out for the whole episode. A film scene took about 9 minutes for 14 seconds on the GTX 1650 Ti; the flat scenes under a minute.
@@ -24,16 +24,16 @@ blender --background --factory-startup --python-exit-code 1 --python blender/ren
 ## Doctor
 
 ```bash
-npx tsc --noEmit && npx remotion versions && .venv/bin/python -m unittest verify.test_verify
+npx tsc --noEmit && npx remotion versions && uv run python -m unittest verify.test_verify
 ```
 
 ## Drive
 
 ```bash
-.venv/bin/python pipeline/verify_scenes.py --episode og16                    # every scene that has not passed yet, four at a time
-.venv/bin/python -m verify.verify --episode episodes/og16.json --scene 2-06   # one scene, no record: 0 pass, 1 fail, 2 inconclusive
-.venv/bin/python pipeline/ready_scenes.py --episode og16                     # passed, not verified, or why it is stale
-.venv/bin/python pipeline/red/red_test.py                                        # renders known defects; every line must say CAUGHT
+uv run python pipeline/verify_scenes.py --episode og16                    # every scene that has not passed yet, four at a time
+uv run python -m verify.verify --episode episodes/og16.json --scene 2-06   # one scene, no record: 0 pass, 1 fail, 2 inconclusive
+uv run python pipeline/ready_scenes.py --episode og16                     # passed, not verified, or why it is stale
+uv run python pipeline/red/red_test.py                                        # renders known defects; every line must say CAUGHT
 ```
 
 `assemble.py` joins the full episode only when `verify_scenes.py` recorded a pass for each exact MP4. Changing a video or the verifier voids the pass.

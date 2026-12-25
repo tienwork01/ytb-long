@@ -22,7 +22,7 @@ def checked_shot(filename, note=None):
         assets.mkdir(parents=True)
         (assets / filename).write_bytes(b'source')
         (assets / 'rights.json').write_text(json.dumps([
-            {'file': filename, 'author': 'Studio', 'licence': 'Own work'}]))
+            {'file': filename, 'author': 'Studio', 'licence': 'Own work'}]), encoding='utf-8')
         shot = {'file': f'assets/{filename}'}
         if note is not None:
             shot['note'] = note

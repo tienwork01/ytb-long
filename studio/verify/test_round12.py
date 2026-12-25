@@ -9,11 +9,12 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 from verify import audio, media, scale, shots
+from verify.fixture_fonts import font_path
 from verify.text_pixels import final_text_checks
 from verify.verify import scene_frames
 
 
-FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+FONT = font_path(bold=True)
 NAVY = (18, 26, 42)
 
 

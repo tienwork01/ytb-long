@@ -159,7 +159,7 @@ def note_words(frame):
     from tesserocr import PSM, PyTessBaseAPI
     from .reading import TESSDATA
 
-    engine = PyTessBaseAPI(path=str(TESSDATA), lang='eng')
+    engine = PyTessBaseAPI(path=TESSDATA, lang='eng')
     try:
         engine.SetPageSegMode(PSM.SINGLE_LINE)
         bounds = small_print_bounds(frame, 'note')

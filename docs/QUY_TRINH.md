@@ -33,13 +33,13 @@ Luật đầy đủ ở `HANDOFF.md` mục 2, định dạng ở `studio/CONTRAC
 ## Lệnh, chạy trong `studio/`
 
 ```bash
-.venv/bin/python voice/synthesize.py --episode episodes/ID.json --scene CANH
-.venv/bin/python pipeline/episode_assets.py --episode ID --only FILE
-.venv/bin/python pipeline/preview_stills.py --episode ID --scene CANH
-.venv/bin/python pipeline/render.py --episode ID --scene CANH
-.venv/bin/python pipeline/verify_scenes.py --episode ID
-.venv/bin/python pipeline/ready_scenes.py --episode ID
-.venv/bin/python pipeline/assemble.py --episode ID
+uv run python voice/synthesize.py --episode episodes/ID.json --scene CANH
+uv run python pipeline/episode_assets.py --episode ID --only FILE
+uv run python pipeline/preview_stills.py --episode ID --scene CANH
+uv run python pipeline/render.py --episode ID --scene CANH
+uv run python pipeline/verify_scenes.py --episode ID
+uv run python pipeline/ready_scenes.py --episode ID
+uv run python pipeline/assemble.py --episode ID
 ```
 
 `assemble.py` thành công thì không in gì. Bỏ `--scene` để làm cả tập. Cảnh 3D: theo skill `ocean-shot-look`, phải làm mẫu và duyệt trước.

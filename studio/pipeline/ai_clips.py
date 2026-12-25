@@ -1,8 +1,7 @@
-import subprocess
-
 from cut_footage import VIDEO_OPTIONS
 from rights import ASSETS, record_rights
 from scene_props import STUDIO
+from tools import run_ffmpeg
 
 SOURCES = STUDIO / "sources" / "ai-video"
 RIGHTS = {
@@ -16,7 +15,7 @@ RIGHTS = {
 def main():
     for clip in sorted(SOURCES.glob("*.mp4")):
         name = f"shot-ai-{clip.stem}.mp4"
-        subprocess.run(["npx", "remotion", "ffmpeg", "-y", "-loglevel", "error", "-i", str(clip), *VIDEO_OPTIONS, str(ASSETS / name)], cwd=STUDIO, check=True)
+        run_ffmpeg("-i", str(clip), *VIDEO_OPTIONS, str(ASSETS / name))
         record_rights(name, RIGHTS)
         print(name)
 

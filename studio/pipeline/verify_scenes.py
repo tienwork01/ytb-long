@@ -1,4 +1,5 @@
 import argparse
+import os
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -16,10 +17,10 @@ VERDICTS = {0: "PASS", 1: "FAIL", 2: "INCONCLUSIVE"}
 def verify_scene(episode_id, scene):
     seen = evidence(episode_id, scene["id"])
     command = [sys.executable, "-m", "verify.verify", "--episode", f"episodes/{episode_id}.json", "--scene", scene["id"]]
-    checked = subprocess.run(command, cwd=STUDIO, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    checked = subprocess.run(command, cwd=STUDIO, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, encoding="utf-8", env={**os.environ, "PYTHONUTF8": "1"})
     report = STUDIO / "out" / "reports" / episode_id / f"{scene['id']}.txt"
     report.parent.mkdir(parents=True, exist_ok=True)
-    report.write_text(checked.stdout)
+    report.write_text(checked.stdout, encoding="utf-8")
     record_verdict(episode_id, scene["id"], {**seen, "exit": checked.returncode})
     faults = [line for line in checked.stdout.splitlines() if line.startswith(("FAIL", "INCONCLUSIVE"))]
     summary = "\n    ".join([f"{VERDICTS.get(checked.returncode, 'CRASHED')} {scene['id']}", *faults])

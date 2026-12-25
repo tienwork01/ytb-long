@@ -10,7 +10,7 @@ FPS = 30
 
 
 def load_episode(episode_id):
-    return json.loads((STUDIO / "episodes" / f"{episode_id}.json").read_text())
+    return json.loads((STUDIO / "episodes" / f"{episode_id}.json").read_text(encoding="utf-8"))
 
 
 def voice_seconds(episode, scene):
@@ -34,12 +34,12 @@ def write_props(episode, scene, film):
         "facts": episode["facts"],
         "leadInSeconds": episode["leadInSeconds"],
         "scene": scene,
-        "words": json.loads((voice / f"{scene['id']}.words.json").read_text()),
+        "words": json.loads((voice / f"{scene['id']}.words.json").read_text(encoding="utf-8")),
         "voiceSeconds": voice_seconds(episode, scene),
         "voiceFile": publish(voice / f"{scene['id']}.wav", episode["id"]),
         "filmFile": publish(film, episode["id"]) if film else None,
     }
     path = STUDIO / "build" / episode["id"] / "props" / f"{scene['id']}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(props, indent=1))
+    path.write_text(json.dumps(props, indent=1), encoding="utf-8")
     return path

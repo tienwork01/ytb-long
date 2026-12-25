@@ -8,13 +8,14 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 from verify import graph, media, scale
+from verify.fixture_fonts import font_path
 from verify.reading import read_checks
 from verify.shots import shot_checks, shot_schedule
 from verify.text_pixels import final_text_checks, text_measure, text_visible
 from verify.verify import text_timing_checks
 
 
-FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
+FONT = font_path()
 BACKGROUND = (18, 26, 42)
 
 
@@ -126,7 +127,7 @@ class RoundElevenTests(unittest.TestCase):
             (asset / 'still-b.png').write_bytes(b'b')
             rights = [{'file': name, 'author': 'Jane Doe', 'licence': 'CC BY 4.0'}
                       for name in ('still-a.png', 'still-b.png')]
-            (asset / 'rights.json').write_text(json.dumps(rights))
+            (asset / 'rights.json').write_text(json.dumps(rights), encoding='utf-8')
             scene = {'shots': [{'file': 'assets/still-a.png', 'credit': 'Jane Doe CC BY 4.0'},
                                {'file': 'assets/still-b.png', 'cue': 'next', 'credit': 'Jane Doe CC BY 4.0'}],
                      'cues': {'next': {'word': 'next'}}, 'texts': []}
@@ -177,7 +178,7 @@ class RoundElevenTests(unittest.TestCase):
             asset.mkdir(parents=True)
             (asset / 'movie.mp4').write_bytes(b'video')
             (asset / 'rights.json').write_text(json.dumps([
-                {'file': 'movie.mp4', 'author': 'Jane', 'licence': 'Own work'}]))
+                {'file': 'movie.mp4', 'author': 'Jane', 'licence': 'Own work'}]), encoding='utf-8')
             scene = {'shots': [{'file': 'assets/movie.mp4', 'startAt': 2}], 'texts': []}
             info = {'format': {'duration': '2.5'}}
             schedule = shot_schedule(scene, [], 0, info)
@@ -235,7 +236,7 @@ class RoundElevenTests(unittest.TestCase):
             asset.mkdir(parents=True)
             (asset / 'shot-model.png').write_bytes(b'picture')
             (asset / 'rights.json').write_text(json.dumps([
-                {'file': 'shot-model.png', 'author': 'Studio', 'licence': 'Own work'}]))
+                {'file': 'shot-model.png', 'author': 'Studio', 'licence': 'Own work'}]), encoding='utf-8')
             scene = {'shots': [{'file': 'assets/shot-model.png', 'note': 'RECONSTRUCTION'}], 'texts': []}
             info = {'format': {'duration': '2'}}
             schedule = shot_schedule(scene, [], 0, info)

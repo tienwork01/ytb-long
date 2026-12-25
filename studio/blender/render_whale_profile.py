@@ -72,7 +72,7 @@ def save_outline(sprite, view):
     mask = pixels.reshape(SPRITE_HEIGHT, SPRITE_WIDTH, 4)[::-1, :, 3] > 0.5
     points = smooth_closed(trace_boundary(mask).astype(float), CONTOUR_SMOOTHING)[::CONTOUR_STEP] / SPRITE_WIDTH
     shape = STUDIO / "src" / "shapes" / f"whale-{view}.json"
-    shape.write_text(json.dumps({"polygons": [np.round(points, 5).tolist()]}) + "\n")
+    shape.write_text(json.dumps({"polygons": [np.round(points, 5).tolist()]}) + "\n", encoding="utf-8")
 
 
 def main():

@@ -13,7 +13,7 @@ Kênh YouTube video dài cho khán giả Mỹ, định vị "How do we know?" (l
 
    ```bash
    cd studio
-   .venv/bin/python pipeline/ready_scenes.py --episode og16
+   uv run python pipeline/ready_scenes.py --episode og16
    ```
 
    `passed` nghĩa là video khớp với JSON, giọng đọc, tư liệu và mã `src/` hiện tại, và đúng file đó đã qua bộ kiểm. `not verified` là dựng rồi nhưng chưa kiểm. Dòng khác nói lý do phải dựng lại. Lệnh này **không** biết khi mã trong `blender/` thay đổi: sửa mã 3D thì phải tự vẽ lại cảnh 3D đó.
@@ -77,12 +77,14 @@ Mỗi công cụ chỉ thử một ảnh. Ảnh ChatGPT đã tải và dùng tro
 4. Sửa cảnh nào thì chạy lại, trong `studio/`:
 
    ```bash
-   .venv/bin/python pipeline/render.py --episode og16 --scene ID
-   .venv/bin/python pipeline/verify_scenes.py --episode og16
-   .venv/bin/python pipeline/assemble.py --episode og16
+   uv run python pipeline/render.py --episode og16 --scene ID
+   uv run python pipeline/verify_scenes.py --episode og16
+   uv run python pipeline/assemble.py --episode og16
    ```
 
-   Cảnh 3D mới phải làm mẫu và được Codex cùng một agent mới duyệt mù trước, không hỏi người dùng (skill `ocean-shot-look`). Sửa mã 3D thì chuyển thư mục khung cũ trong `build/shots3d/` sang `build/backup/` rồi chạy `pipeline/shots3d/finish_shot.sh CANH SO_KHUNG`. Sửa `verify/` thì chạy lại `pipeline/red/red_test.py`.
+   Cảnh 3D mới phải làm mẫu và được Codex cùng một agent mới duyệt mù trước, không hỏi người dùng (skill `ocean-shot-look`). Sửa mã 3D thì chuyển thư mục khung cũ trong `build/shots3d/` sang `build/backup/` rồi chạy `uv run python pipeline/shots3d/finish_shot.py CANH SO_KHUNG`. Sửa `verify/` thì chạy lại `pipeline/red/red_test.py`.
+
+5. **Mã đã sửa để chạy cả Windows (25/12/2026), chưa thử trên máy Windows thật.** Khóa file ở `pipeline/file_lock.py`, gọi Remotion và Blender qua `pipeline/tools.py`; `finish_shot.sh` thay bằng `finish_shot.py`. Mã `blender/` và `verify/` đổi, nên mẫu 3D đã duyệt phải làm lại nếu vẽ tiếp, và `ready_scenes.py` báo các cảnh cũ chưa kiểm; phim đã xong không đổi.
 
 ## 5. Công nghệ
 
@@ -105,9 +107,9 @@ Máy: GTX 1650 Ti 4 GB, 8 luồng CPU, RAM 16 GB.
 Lệnh ít dùng:
 
 ```bash
-.venv/bin/python voice/synthesize.py --episode episodes/og16.json
-.venv/bin/python pipeline/cut_footage.py
-.venv/bin/python pipeline/shots3d/encode_shot.py --frames build/shots3d/TEN_CANH
+uv run python voice/synthesize.py --episode episodes/og16.json
+uv run python pipeline/cut_footage.py
+uv run python pipeline/shots3d/encode_shot.py --frames build/shots3d/TEN_CANH
 npx tsc --noEmit
 ```
 
@@ -179,11 +181,11 @@ Bốn skill `sound-design-foley`, `motion-graphics-direction`, `editing-montage`
 - 3D khoảng 1,7 giây mỗi khung; toàn bộ gần 9.000 khung mất khoảng 4 tiếng một luồng. Ghép một cảnh mất 0,5 đến 2,5 phút.
 - Số mẫu mỗi khung: 12 cho cảnh dưới nước, 20 cho hóa thạch cận, đặt sẵn trong `render_shot.py`. Đo ngày 23/12: 12 mẫu nhanh hơn khoảng 30%, lệch không đáng kể (PSNR từ 51 dB ở mọi cảnh nước); hóa thạch cận lệch nhiều hơn (46 dB) nên giữ 20.
 - Tăng số luồng Remotion lên 6 hoặc 8 làm chậm hơn mặc định.
-- Hơn hai tiến trình Blender thì vật thể biến mất hoặc sập. `finish_shot.sh` bắt được khung hỏng; nếu in FAIL sau 8 lượt thì chạy lại.
+- Hơn hai tiến trình Blender thì vật thể biến mất hoặc sập. `finish_shot.py` bắt được khung hỏng; nếu in FAIL sau 8 lượt thì chạy lại.
 - `build/machine.lock` là khóa chung: các cảnh 3D chạy cùng nhau được, còn dựng và kiểm video thì chạy một mình. Lệnh bị tắt ngang có thể để lại thư mục tạm `build/site-*` khoảng 740 MB, xóa được khi không có gì đang chạy. Nếu lệnh báo "Waiting for the 3D or video job", việc khác đang chạy; không xóa file khóa.
 - Đừng đánh bóng mãi cá mập 3D. Người chấm luôn đòi thêm hình thật, con người, ánh sáng ban ngày.
 - Bài thử của bộ kiểm xanh hết vẫn từng để lọt 5/9 lỗi cài sẵn. Phải chạy `red_test.py` và xem bằng mắt.
-- Muốn dừng: tắt tiến trình cha (shell, `finish_shot.sh`, `render.py`) trước, tiến trình con sau. Khung 3D đã vẽ được giữ lại; cảnh Remotion đang dở phải dựng lại.
+- Muốn dừng: tắt tiến trình cha (shell, `finish_shot.py`, `render.py`) trước, tiến trình con sau. Khung 3D đã vẽ được giữ lại; cảnh Remotion đang dở phải dựng lại.
 - Giữ máy không ngủ khi dựng lâu.
 - **Xem ảnh tĩnh trước khi dựng:** `pipeline/preview_stills.py --episode og22 --scene ID`. Khoảng 30 giây cho 13 cảnh, bắt được phần lớn lỗi bố cục.
 - Sửa thông số trong JSON của cảnh trước; đụng vào `src/` là mọi cảnh thành cũ và phải dựng lại hết (67 cảnh khoảng 37 phút).
@@ -212,5 +214,5 @@ Tập 2 là **OG22 (cá voi xanh)**, theo lời hẹn cuối tập 1. Hồ sơ n
 4. Lập bảng cảnh, tìm tư liệu thật có giấy phép dùng được trước, 3D chỉ bù chỗ thiếu.
 5. Viết `studio/episodes/<id>.json` theo `CONTRACT.md`, tạo giọng đọc.
 6. Làm 4 đến 6 khung mẫu, chấm mù, chốt phong cách.
-6b. **Thumbnail (bắt buộc):** khai trong `studio/episodes/<id>-thumbnails.json`, dựng nền ở `blender/shots/`, chạy `.venv/bin/python pipeline/thumbnails.py --episode <id>`. Ra `studio/out/thumbnails/<id>/`, kèm `phone-size.png`. Cho Codex và một người soát độc lập chấm, chọn một, sửa theo góp ý. **So trực tiếp với trang tìm kiếm YouTube trước khi chọn.** Tập 2: bản đề xuất là `d4-105ft-art.jpg`, nền do công cụ tạo ảnh có sẵn trong Codex CLI vẽ (người dùng yêu cầu dùng công cụ tạo ảnh vì người dựng 3D trông như mô hình), chữ do Remotion đặt. Codex và một agent độc lập đều chấm đạt, **người dùng đã duyệt ngày 23/12/2026**. Điểm yếu: ở cỡ điện thoại cá voi hơi lẫn vào mặt nước. Ảnh gốc và prompt ở `research/sources/og22/generated/`; nền ghi `"generated": true` trong JSON để bỏ qua Blender. Đây là minh họa AI: không dùng làm tư liệu, và khai báo AI khi đăng. Đã loại `b1-too-big` (quá giống đối thủ), `d1` và `d3` (sai ý hoặc sai cơ học). `c-105ft` là bản 3D dự phòng. Tập 1: bản đề xuất là `g-80ft-from-this.jpg` trong `studio/out/thumbnails/og16/`, cùng cách làm, **người dùng đã duyệt ngày 23/12/2026** (Codex và một agent độc lập đều chấm đạt ngày 23/12/2026). Đã thay `e` (đốt sống giống đĩa đá, vách đất có vân tranh vẽ) và loại `f` (vẫn giống bát). Điểm yếu còn lại của `g`: đốt sống còn khoảng 3/4 trong khi mảnh thật quan trọng nhất chỉ khoảng 1/3 một mặt, nên phần mô tả phải ghi là minh họa; vòng tăng trưởng hơi giống thớ gỗ. Kinh nghiệm: tạo ảnh mới, đừng sửa chồng nhiều lần vì sinh vân xoáy. Ảnh gốc, prompt và script ghép ở `research/sources/og16/generated/`. Tập chỉ có nền AI thì chạy thêm `--keep-plates`.
+6b. **Thumbnail (bắt buộc):** khai trong `studio/episodes/<id>-thumbnails.json`, dựng nền ở `blender/shots/`, chạy `uv run python pipeline/thumbnails.py --episode <id>`. Ra `studio/out/thumbnails/<id>/`, kèm `phone-size.png`. Cho Codex và một người soát độc lập chấm, chọn một, sửa theo góp ý. **So trực tiếp với trang tìm kiếm YouTube trước khi chọn.** Tập 2: bản đề xuất là `d4-105ft-art.jpg`, nền do công cụ tạo ảnh có sẵn trong Codex CLI vẽ (người dùng yêu cầu dùng công cụ tạo ảnh vì người dựng 3D trông như mô hình), chữ do Remotion đặt. Codex và một agent độc lập đều chấm đạt, **người dùng đã duyệt ngày 23/12/2026**. Điểm yếu: ở cỡ điện thoại cá voi hơi lẫn vào mặt nước. Ảnh gốc và prompt ở `research/sources/og22/generated/`; nền ghi `"generated": true` trong JSON để bỏ qua Blender. Đây là minh họa AI: không dùng làm tư liệu, và khai báo AI khi đăng. Đã loại `b1-too-big` (quá giống đối thủ), `d1` và `d3` (sai ý hoặc sai cơ học). `c-105ft` là bản 3D dự phòng. Tập 1: bản đề xuất là `g-80ft-from-this.jpg` trong `studio/out/thumbnails/og16/`, cùng cách làm, **người dùng đã duyệt ngày 23/12/2026** (Codex và một agent độc lập đều chấm đạt ngày 23/12/2026). Đã thay `e` (đốt sống giống đĩa đá, vách đất có vân tranh vẽ) và loại `f` (vẫn giống bát). Điểm yếu còn lại của `g`: đốt sống còn khoảng 3/4 trong khi mảnh thật quan trọng nhất chỉ khoảng 1/3 một mặt, nên phần mô tả phải ghi là minh họa; vòng tăng trưởng hơi giống thớ gỗ. Kinh nghiệm: tạo ảnh mới, đừng sửa chồng nhiều lần vì sinh vân xoáy. Ảnh gốc, prompt và script ghép ở `research/sources/og16/generated/`. Tập chỉ có nền AI thì chạy thêm `--keep-plates`.
 7. Dựng, kiểm, ghép, review như mục 4. Cảnh trượt thì không ghép.

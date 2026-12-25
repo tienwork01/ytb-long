@@ -1,5 +1,8 @@
 import json
+import platform
 import subprocess
+import sys
+from contextlib import closing
 from pathlib import Path
 
 import numpy as np
@@ -11,13 +14,20 @@ FPS = 30
 
 
 def run_remotion(tool, arguments):
-    binary = Path(__file__).resolve().parent.parent / "node_modules" / "@remotion" / "compositor-linux-x64-gnu" / tool
+    package = "compositor-linux-x64-gnu"
+    if sys.platform == "win32":
+        package = "compositor-win32-x64-msvc"
+        tool += ".exe"
+    elif sys.platform == "darwin":
+        arch = "arm64" if platform.machine() == "arm64" else "x64"
+        package = f"compositor-darwin-{arch}"
+    binary = Path(__file__).resolve().parent.parent / "node_modules" / "@remotion" / package / tool
     return [str(binary), *arguments]
 
 
 def probe(path):
     command = run_remotion("ffprobe", ["-v", "error", "-show_streams", "-show_format", "-of", "json", str(path)])
-    completed = subprocess.run(command, capture_output=True, check=True, text=True)
+    completed = subprocess.run(command, capture_output=True, check=True, text=True, encoding="utf-8")
     return json.loads(completed.stdout)
 
 
@@ -42,7 +52,7 @@ def frames(path, width=WIDTH, height=HEIGHT, limit=None):
         if not finished and process.poll() is None:
             process.terminate()
         process.stdout.close()
-        error = process.stderr.read().decode(errors="replace")
+        error = process.stderr.read().decode("utf-8", errors="replace")
         return_code = process.wait()
         process.stderr.close()
         if finished and return_code:
@@ -59,7 +69,8 @@ def fraction(value):
 def image_pixels(path):
     info = probe(path)
     stream = next(stream for stream in info["streams"] if stream["codec_type"] == "video")
-    return next(frames(path, stream["width"], stream["height"], limit=1))
+    with closing(frames(path, stream["width"], stream["height"], limit=1)) as decoded:
+        return next(decoded)
 
 
 def container_checks(info, frame_count, expected_frames):

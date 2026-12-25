@@ -1,11 +1,11 @@
 import argparse
 import json
-import subprocess
 
 from PIL import Image
 
 from rights import ASSETS, record_rights
 from scene_props import FPS, STUDIO
+from tools import run_ffmpeg
 
 FOOTAGE = STUDIO / "sources" / "footage"
 STILL_WIDTH = 2880
@@ -16,7 +16,7 @@ VIDEO_OPTIONS = [*ENCODING, "-vf", FULL_FRAME]
 
 def cut_clip(cut, source, target):
     window = ["-ss", str(cut["start"]), "-i", str(source), "-t", str(cut["seconds"])]
-    subprocess.run(["npx", "remotion", "ffmpeg", "-y", "-loglevel", "error", *window, *VIDEO_OPTIONS, str(target)], cwd=STUDIO, check=True)
+    run_ffmpeg(*window, *VIDEO_OPTIONS, str(target))
     return f"Trimmed to {cut['start']}-{round(cut['start'] + cut['seconds'], 2)} s, sound removed, re-encoded, colour adjusted, captions added"
 
 
@@ -32,7 +32,7 @@ def main():
     parser = argparse.ArgumentParser(description="Cut the approved footage listed in sources/cuts.json into public/assets.")
     parser.add_argument("--only", action="append")
     arguments = parser.parse_args()
-    plan = json.loads((STUDIO / "sources" / "cuts.json").read_text())
+    plan = json.loads((STUDIO / "sources" / "cuts.json").read_text(encoding="utf-8"))
     for cut in plan["cuts"]:
         if arguments.only and cut["file"] not in arguments.only:
             continue

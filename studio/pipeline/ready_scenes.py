@@ -1,8 +1,8 @@
 import argparse
 import json
-import subprocess
 
 from scene_props import STUDIO, frame_count, load_episode, voice_seconds
+from tools import run_remotion
 from verdicts import verdict_problem
 
 COUNT_FRAMES = ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=nb_frames", "-of", "csv=p=0"]
@@ -10,7 +10,7 @@ ONLY_WITH = {"Shots.tsx": "shots", "Clips.tsx": "clips", "Thumbnail.tsx": "thumb
 
 
 def rendered_frames(video):
-    counted = subprocess.run(["npx", "remotion", "ffprobe", *COUNT_FRAMES, str(video)], cwd=STUDIO, check=True, capture_output=True, text=True)
+    counted = run_remotion("ffprobe", *COUNT_FRAMES, str(video), capture_output=True, text=True)
     return int(counted.stdout.strip().strip(","))
 
 
@@ -37,7 +37,7 @@ def problem_with(episode, scene):
     props = STUDIO / "build" / episode["id"] / "props" / f"{scene['id']}.json"
     if not video.exists() or not props.exists():
         return "not rendered"
-    used = json.loads(props.read_text())
+    used = json.loads(props.read_text(encoding="utf-8"))
     if used["scene"] != scene or used["voiceSeconds"] != voice_seconds(episode, scene):
         return "rendered from an older episode file"
     inputs_taken = props.stat().st_mtime

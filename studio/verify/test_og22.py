@@ -5,6 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 from verify.bars import bar_text_checks
 from verify.drawing import SMALL_PRINT
+from verify.fixture_fonts import font_path
 from verify.length_drawings import outline_checks
 from verify.overlays import prepare_drawing
 from verify.report import result
@@ -425,7 +426,7 @@ class PulseDrawingTests(unittest.TestCase):
 
 def note_frame(message):
     image = blank((1920, 1080))
-    font = ImageFont.truetype('DejaVuSans.ttf', 27)
+    font = ImageFont.truetype(font_path(), 27)
     ImageDraw.Draw(image).text((1450, 65), message, font=font, fill=SMALL_PRINT)
     return np.asarray(image)
 
@@ -434,7 +435,7 @@ def gradient_note_frame(message):
     red = np.interp(np.arange(1920), [640, 1430], [195, 10])
     row = np.stack((red, red + 18, red + 55), axis=1).astype(np.uint8)
     image = Image.fromarray(np.broadcast_to(row, (1080, 1920, 3)))
-    font = ImageFont.truetype('DejaVuSans.ttf', 27)
+    font = ImageFont.truetype(font_path(), 27)
     ImageDraw.Draw(image).text((1825, 65), message, font=font, fill=SMALL_PRINT, anchor='ra')
     return np.asarray(image)
 
@@ -459,7 +460,7 @@ class WhaleNoteTests(unittest.TestCase):
 
     def test_shot_notes_fall_back_to_white_letters(self):
         image = Image.new('1', (1920, 1080))
-        font = ImageFont.truetype('DejaVuSans.ttf', 27)
+        font = ImageFont.truetype(font_path(), 27)
         for message in ('RECONSTRUCTION', 'ILLUSTRATION'):
             with self.subTest(message=message):
                 frame = image.copy()

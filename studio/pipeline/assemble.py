@@ -1,6 +1,5 @@
 import argparse
 import json
-import subprocess
 
 import numpy as np
 import soundfile
@@ -9,6 +8,7 @@ from mix import mix
 from ready_scenes import require_ready
 from scene_props import FPS, STUDIO, frame_count, load_episode
 from score import RATE
+from tools import run_ffmpeg
 from verdicts import require_verified
 
 
@@ -25,10 +25,12 @@ def join(episode, rows, target):
     folder = STUDIO / "build" / episode["id"]
     sound, listing = folder / "mix.wav", folder / "scenes.txt"
     soundfile.write(sound, np.clip(mix(episode, rows), -0.98, 0.98), RATE, subtype="PCM_24")
-    listing.write_text("".join(f"file '{STUDIO / 'out' / episode['id'] / (scene['id'] + '.mp4')}'\nduration {end - start:.6f}\n" for scene, start, end in rows))
+    videos = (STUDIO / "out" / episode["id"]).as_posix()
+    parts = [f"file '{videos}/{scene['id']}.mp4'\nduration {end - start:.6f}\n" for scene, start, end in rows]
+    listing.write_text("".join(parts), encoding="utf-8", newline="\n")
     streams = ["-f", "concat", "-safe", "0", "-i", str(listing), "-i", str(sound), "-map", "0:v", "-map", "1:a"]
     codecs = ["-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart"]
-    subprocess.run(["npx", "remotion", "ffmpeg", "-y", "-loglevel", "error", *streams, *codecs, str(target)], cwd=STUDIO, check=True)
+    run_ffmpeg(*streams, *codecs, str(target))
 
 
 def write_captions(episode, rows, target):
@@ -38,14 +40,14 @@ def write_captions(episode, rows, target):
 
     blocks = []
     for scene, start, _ in rows:
-        words = json.loads((STUDIO / "build" / episode["id"] / "voice" / f"{scene['id']}.words.json").read_text())
+        words = json.loads((STUDIO / "build" / episode["id"] / "voice" / f"{scene['id']}.words.json").read_text(encoding="utf-8"))
         spoken = scene["narration"].split()
         shift = start + episode["leadInSeconds"]
         for first in range(0, len(words), 9):
             group = words[first : first + 9]
             text = " ".join(spoken[first : first + 9] if len(spoken) == len(words) else [word["text"] for word in group])
             blocks.append(f"{len(blocks) + 1}\n{stamp(shift + group[0]['start'])} --> {stamp(shift + group[-1]['end'])}\n{text}\n")
-    target.write_text("\n".join(blocks))
+    target.write_text("\n".join(blocks), encoding="utf-8")
 
 
 def main():

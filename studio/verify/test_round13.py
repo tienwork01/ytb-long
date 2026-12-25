@@ -8,10 +8,11 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 from verify import reading, scale, shots
+from verify.fixture_fonts import font_path
 from verify.text_pixels import final_text_checks
 
 
-FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
+FONT = font_path()
 BACKGROUND = (18, 26, 42)
 SMALL_PRINT = (190, 203, 211)
 

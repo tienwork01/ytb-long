@@ -1,13 +1,14 @@
 import argparse
-import fcntl
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+sys.path.append(str(Path(__file__).resolve().parent.parent / "pipeline"))
 
 import bpy
 
 from exposure import expose
+from file_lock import held
 from look import IN_OPEN_WATER, LOOKS, chosen_look, choose_look, usual_look
 from shots import bodies, fossils, gulp, meal, whales
 
@@ -58,15 +59,23 @@ def usual_samples(shot):
 
 
 def keep_one_look(folder, name):
-    with (folder / LOOK_NOTE).open("a+") as note:
-        fcntl.flock(note, fcntl.LOCK_EX)
-        note.seek(0)
+    note = folder / LOOK_NOTE
+    with held(folder / "look.lock"):
         frames_without_a_note = "classic" if any(folder.glob("[0-9]*.png")) else name
-        present = note.read().strip() or frames_without_a_note
+        present = (note.read_text(encoding="utf-8").strip() if note.exists() else "") or frames_without_a_note
         if present != name:
             raise SystemExit(f"{folder} holds {present} frames: pass --look {present}, or move them away first")
-        note.truncate(0)
-        note.write(name)
+        note.write_text(name, encoding="utf-8")
+
+
+def render_frames(arguments):
+    update = SHOTS[arguments.shot](arguments.samples or usual_samples(arguments.shot))
+    bpy.context.scene.render.resolution_percentage = arguments.percent
+    for frame in range(arguments.start, arguments.frames, arguments.step):
+        path = arguments.out / f"{frame:05d}.png"
+        if path.exists():
+            continue
+        expose(update, frame, path)
 
 
 def main():
@@ -75,13 +84,8 @@ def main():
     choose_look(look)
     arguments.out.mkdir(parents=True, exist_ok=True)
     keep_one_look(arguments.out, look)
-    update = SHOTS[arguments.shot](arguments.samples or usual_samples(arguments.shot))
-    bpy.context.scene.render.resolution_percentage = arguments.percent
-    for frame in range(arguments.start, arguments.frames, arguments.step):
-        path = arguments.out / f"{frame:05d}.png"
-        if path.exists():
-            continue
-        expose(update, frame, path)
+    with held(arguments.out / "rendering.lock", shared=True):
+        render_frames(arguments)
 
 
 main()

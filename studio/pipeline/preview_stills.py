@@ -1,11 +1,11 @@
 import argparse
-import subprocess
 from concurrent.futures import ThreadPoolExecutor
 
 from cue_times import cue_seconds
 from machine import whole_machine
 from remotion_site import bundled_site
 from scene_props import FPS, STUDIO, frame_count, load_episode, write_props
+from tools import run_remotion
 
 WORKERS = 3
 BEFORE_CHANGE_SECONDS = 0.1
@@ -19,7 +19,7 @@ def moments(episode, scene):
 
 
 def take_still(site, props, target, frame):
-    subprocess.run(["npx", "remotion", "still", site, "Scene", str(target), f"--props={props}", f"--frame={frame}", "--scale=0.5", "--log=error"], cwd=STUDIO, check=True)
+    run_remotion("still", site, "Scene", str(target), f"--props={props}", f"--frame={frame}", "--scale=0.5", "--log=error")
 
 
 def main():

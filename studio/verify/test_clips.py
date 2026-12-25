@@ -10,6 +10,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 from verify.clips import clip_checks
+from verify.fixture_fonts import font_path
 from verify.media import run_remotion
 
 
@@ -22,10 +23,10 @@ class ClipTests(unittest.TestCase):
         assets.mkdir(parents=True)
         self.source = assets / 'source.mp4'
         self.video = self.root / 'scene.mp4'
-        font = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+        font = font_path(bold=True)
         credit = 'Footage: Example Author, CC BY 3.0.'
         (assets / 'rights.json').write_text(json.dumps([{
-            'file': 'source.mp4', 'author': 'Example Author', 'licence': 'CC BY 3.0'}]))
+            'file': 'source.mp4', 'author': 'Example Author', 'licence': 'CC BY 3.0'}]), encoding='utf-8')
         self.scene = {'cues': {'start': {'word': 'start'}, 'stop': {'word': 'stop'},
                                'early': {'word': 'early'}, 'late': {'word': 'late'}},
                       'clips': [{'file': 'assets/source.mp4', 'cue': 'start', 'until': 'stop',
@@ -63,7 +64,7 @@ class ClipTests(unittest.TestCase):
 
     def encode(self, args):
         command = run_remotion('ffmpeg', ['-loglevel', 'error', '-y', *args])
-        result = subprocess.run(command, capture_output=True, text=True)
+        result = subprocess.run(command, capture_output=True, text=True, encoding='utf-8')
         self.assertEqual(result.returncode, 0, result.stderr)
 
     def rows(self, scene=None, video=None):
@@ -89,8 +90,8 @@ class ClipTests(unittest.TestCase):
         }
         other = self.root / 'public' / 'assets' / 'other.mp4'
         for index in range(45):
-            Image.fromarray(255 - np.asarray(Image.open(self.root / f'source_{index:03}.png'))).save(
-                self.root / f'other_{index:03}.png')
+            with Image.open(self.root / f'source_{index:03}.png') as source:
+                Image.fromarray(255 - np.asarray(source)).save(self.root / f'other_{index:03}.png')
         self.encode(['-framerate', '30', '-i', str(self.root / 'other_%03d.png'),
                      '-c:v', 'libx264', '-pix_fmt', 'yuv420p', str(other)])
         for suffix, change in changes.items():

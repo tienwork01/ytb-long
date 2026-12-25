@@ -1,15 +1,17 @@
 import argparse
 import json
-import subprocess
+import sys
 from pathlib import Path
 
 import numpy as np
 import soundfile
 from kokoro import KPipeline
 
+sys.path.insert(1, str(Path(__file__).resolve().parent.parent / "pipeline"))
+
+from tools import STUDIO, run_ffmpeg
 from words import collect_words
 
-STUDIO = Path(__file__).resolve().parent.parent
 SAMPLE_RATE = 24000
 LOUDNESS_FILTER = "loudnorm=I=-16:TP=-4.5:LRA=11:linear=true"
 
@@ -25,8 +27,7 @@ def synthesise(pipeline, scene, voice):
 
 
 def normalise_loudness(raw_path, final_path):
-    command = ["npx", "remotion", "ffmpeg", "-y", "-loglevel", "error", "-i", str(raw_path), "-af", LOUDNESS_FILTER, "-ar", str(SAMPLE_RATE), "-ac", "1", str(final_path)]
-    subprocess.run(command, cwd=STUDIO, check=True)
+    run_ffmpeg("-i", str(raw_path), "-af", LOUDNESS_FILTER, "-ar", str(SAMPLE_RATE), "-ac", "1", str(final_path))
     raw_path.unlink()
 
 
@@ -35,7 +36,7 @@ def write_scene_voice(pipeline, scene, voice, folder):
     raw_path = folder / f"{scene['id']}.raw.wav"
     soundfile.write(raw_path, audio, SAMPLE_RATE)
     normalise_loudness(raw_path, folder / f"{scene['id']}.wav")
-    (folder / f"{scene['id']}.words.json").write_text(json.dumps(words, indent=1))
+    (folder / f"{scene['id']}.words.json").write_text(json.dumps(words, indent=1), encoding="utf-8")
 
 
 def main():
@@ -43,7 +44,7 @@ def main():
     parser.add_argument("--episode", type=Path, required=True)
     parser.add_argument("--scene")
     arguments = parser.parse_args()
-    episode = json.loads(arguments.episode.read_text())
+    episode = json.loads(arguments.episode.read_text(encoding="utf-8"))
     folder = STUDIO / "build" / episode["id"] / "voice"
     folder.mkdir(parents=True, exist_ok=True)
     pipeline = KPipeline(lang_code="a", repo_id="hexgrad/Kokoro-82M", device="cpu")

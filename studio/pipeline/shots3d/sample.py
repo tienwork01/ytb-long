@@ -11,7 +11,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from approval import BLENDER, SAMPLES, Request, approve, code_fingerprint, objection, record_file, write_record
 from look_check import LEAST_BACKGROUND_MOTION, WINDOW, background_motion
-from scene_props import FPS, STUDIO
+from scene_props import FPS
+from tools import run_blender, run_ffmpeg
 
 sys.path.insert(0, str(BLENDER))
 
@@ -40,16 +41,14 @@ def clip_of(frames):
 
 
 def render(request, folder, take):
-    script = ["--python", str(BLENDER / "render_shot.py")]
     span = ["--start", str(take.start), "--frames", str(take.stop), "--step", str(take.step), "--percent", str(take.percent)]
-    blender = ["blender", "--background", "--factory-startup", "--python-exit-code", "1"]
-    subprocess.run([*blender, *script, "--", "--shot", request.shot, "--look", request.look, *span, "--out", str(folder)], stdout=subprocess.DEVNULL, check=True)
+    run_blender("render_shot.py", "--shot", request.shot, "--look", request.look, *span, "--out", str(folder), stdout=subprocess.DEVNULL, check=True)
 
 
 def encode(folder, start, target):
     source = ["-framerate", str(FPS), "-start_number", str(start), "-i", str(folder / "%05d.png")]
     codec = ["-vf", "crop=trunc(iw/2)*2:trunc(ih/2)*2", "-c:v", "libx264", "-crf", "16", "-pix_fmt", "yuv420p"]
-    subprocess.run(["npx", "remotion", "ffmpeg", "-y", "-loglevel", "error", *source, *codec, str(target)], cwd=STUDIO, check=True)
+    run_ffmpeg(*source, *codec, str(target))
 
 
 def stack_stills(stills, target):

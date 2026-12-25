@@ -11,7 +11,7 @@ from .scale import component_boxes
 from .text_pixels import TONES, text_region_bounds
 
 
-TESSDATA = Path(__file__).parent / 'tessdata'
+TESSDATA = Path(__file__).resolve().with_name('tessdata').as_posix() + '/'
 PAD = 12
 SMALL_PRINT_TONE = (188, 190, 190)
 
@@ -152,7 +152,7 @@ def read_checks(frame, scene, before=None):
         return checks
     try:
         from tesserocr import PyTessBaseAPI, PSM, RIL
-        engine = PyTessBaseAPI(path=str(TESSDATA), lang='eng')
+        engine = PyTessBaseAPI(path=TESSDATA, lang='eng')
     except (ImportError, OSError, RuntimeError) as error:
         for index, entry in enumerate(scene.get('texts', [])):
             checks.append((f'text.{index}.read', None, entry['text'], 0, False, str(error)))

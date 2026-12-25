@@ -23,14 +23,14 @@ def verdict_path(episode_id, scene_id):
 def record_verdict(episode_id, scene_id, verdict):
     path = verdict_path(episode_id, scene_id)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(verdict))
+    path.write_text(json.dumps(verdict), encoding="utf-8")
 
 
 def verdict_problem(episode_id, scene_id):
     path = verdict_path(episode_id, scene_id)
     if not path.exists():
         return "not verified"
-    verdict = json.loads(path.read_text())
+    verdict = json.loads(path.read_text(encoding="utf-8"))
     if verdict["exit"] != 0:
         return "failed verification" if verdict["exit"] == 1 else "verification inconclusive"
     current = evidence(episode_id, scene_id)

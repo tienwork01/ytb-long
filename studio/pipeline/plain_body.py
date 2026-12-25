@@ -39,7 +39,7 @@ def main():
     parser = argparse.ArgumentParser(description="Fill a hand-drawn outline with plain grey so it reads as a body without inventing skin detail.")
     parser.add_argument("shape")
     name = parser.parse_args().shape
-    source = json.loads((STUDIO / "src" / "shapes" / "hand-drawn.json").read_text())[name]
+    source = json.loads((STUDIO / "src" / "shapes" / "hand-drawn.json").read_text(encoding="utf-8"))[name]
     points = np.array(source["polygons"][0], dtype=float)
     body = shaded(silhouette(smooth_outline(points) if source.get("smooth") else points))
     file = f"body-{name}.png"

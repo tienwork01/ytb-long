@@ -1,12 +1,12 @@
 import argparse
 import json
-import subprocess
 
 from PIL import Image, ImageOps
 
 from cut_footage import ENCODING, FULL_FRAME, STILL_WIDTH
 from rights import ASSETS, record_rights
 from scene_props import STUDIO
+from tools import run_ffmpeg
 
 FRAME = (1920, 1080)
 CANVAS_COLOUR = (10, 16, 22)
@@ -20,7 +20,7 @@ def enlarged_part(crop):
 def cut_video(entry, source, target):
     window = ["-ss", str(entry.get("start", 0)), "-i", str(source), "-t", str(entry["seconds"])]
     picture = f"{enlarged_part(entry['crop'])},{FULL_FRAME}:flags=lanczos" if "crop" in entry else FULL_FRAME
-    subprocess.run(["npx", "remotion", "ffmpeg", "-y", "-loglevel", "error", *window, *ENCODING, "-vf", picture, str(target)], cwd=STUDIO, check=True)
+    run_ffmpeg(*window, *ENCODING, "-vf", picture, str(target))
 
 
 def cropped(entry, source):
@@ -51,7 +51,7 @@ def main():
     parser.add_argument("--episode", required=True)
     parser.add_argument("--only", action="append")
     arguments = parser.parse_args()
-    plan = json.loads((STUDIO / "sources" / f"{arguments.episode}.json").read_text())
+    plan = json.loads((STUDIO / "sources" / f"{arguments.episode}.json").read_text(encoding="utf-8"))
     for entry in plan["files"]:
         if arguments.only and entry["file"] not in arguments.only:
             continue

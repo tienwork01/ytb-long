@@ -36,17 +36,22 @@ def parse_arguments():
     return parser.parse_args()
 
 
-def main():
-    arguments = parse_arguments()
-    paths = [arguments.folder / f"{number:05d}.png" for number in range(arguments.frames)]
+def check_frames(folder, count, discard):
+    paths = [folder / f"{number:05d}.png" for number in range(count)]
     absent = [path.name for path in paths if not path.exists()]
     present = [path for path in paths if path.exists()]
     with Pool(3) as pool:
         broken = find_broken_frames(pool.map(thumbnail, present))
-    for index in broken if arguments.discard else []:
+    for index in broken if discard else []:
         present[index].replace(present[index].with_suffix(".broken"))
-    sys.stdout.write(f"{arguments.folder.name}: {len(present)} frames, {len(absent)} absent, broken {[present[index].stem for index in broken]}\n")
-    return 1 if broken or absent else 0
+    sys.stdout.write(f"{folder.name}: {len(present)} frames, {len(absent)} absent, broken {[present[index].stem for index in broken]}\n")
+    sys.stdout.flush()
+    return not broken and not absent
+
+
+def main():
+    arguments = parse_arguments()
+    return 0 if check_frames(arguments.folder, arguments.frames, arguments.discard) else 1
 
 
 if __name__ == "__main__":

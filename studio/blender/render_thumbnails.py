@@ -45,7 +45,7 @@ def main():
         if name in arguments.traced:
             cutout = arguments.out / f"{name}-cutout.png"
             render_to(cutout, see_through=True)
-            (arguments.out / f"{name}.json").write_text(json.dumps(np.round(silhouette(cutout), 1).tolist()))
+            (arguments.out / f"{name}.json").write_text(json.dumps(np.round(silhouette(cutout), 1).tolist()), encoding="utf-8")
 
 
 main()

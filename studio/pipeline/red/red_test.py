@@ -1,5 +1,6 @@
 """Render each known defect into a real video and check that the verifier rejects it for the right reason."""
 import json
+import os
 import subprocess
 import sys
 import time
@@ -11,6 +12,7 @@ from defects import DEFECTS
 from machine import whole_machine
 from remotion_site import bundled_site, render_video
 from scene_props import STUDIO, load_episode
+from tools import link_folder
 
 EPISODE = "og16"
 LAB = STUDIO / "build" / "red"
@@ -19,24 +21,24 @@ LAB = STUDIO / "build" / "red"
 def prepare_lab():
     (LAB / "episodes").mkdir(parents=True, exist_ok=True)
     (LAB / "out" / EPISODE).mkdir(parents=True, exist_ok=True)
-    (LAB / "episodes" / f"{EPISODE}.json").write_text(json.dumps(load_episode(EPISODE)))
+    (LAB / "episodes" / f"{EPISODE}.json").write_text(json.dumps(load_episode(EPISODE)), encoding="utf-8")
     for name in ("build", "public"):
         if not (LAB / name).exists():
-            (LAB / name).symlink_to(STUDIO / name)
+            link_folder(LAB / name, STUDIO / name)
 
 
 def render_defect(site, defect):
-    props = json.loads((STUDIO / "build" / EPISODE / "props" / f"{defect.scene}.json").read_text())
+    props = json.loads((STUDIO / "build" / EPISODE / "props" / f"{defect.scene}.json").read_text(encoding="utf-8"))
     defect.spoil(props)
     path = LAB / "props.json"
-    path.write_text(json.dumps(props))
+    path.write_text(json.dumps(props), encoding="utf-8")
     target = LAB / "out" / EPISODE / f"{defect.scene}.mp4"
     render_video(site, path, target)
 
 
 def failed_checks(scene):
     command = [sys.executable, "-m", "verify.verify", "--episode", str(LAB / "episodes" / f"{EPISODE}.json"), "--scene", scene]
-    result = subprocess.run(command, cwd=STUDIO, capture_output=True, text=True)
+    result = subprocess.run(command, cwd=STUDIO, capture_output=True, encoding="utf-8", env={**os.environ, "PYTHONUTF8": "1"})
     failed = [line.split()[1].rstrip(":") for line in result.stdout.splitlines() if line.startswith("FAIL")]
     return result.returncode, failed
 

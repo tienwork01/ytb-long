@@ -2,6 +2,7 @@
 
 import json
 import unittest
+from contextlib import closing
 from functools import lru_cache
 from pathlib import Path
 
@@ -12,26 +13,27 @@ from verify.reading import read_checks
 
 
 ROOT = Path(__file__).resolve().parent.parent
-EPISODE = json.loads((ROOT / 'episodes' / 'og16.json').read_text())
+EPISODE = json.loads((ROOT / 'episodes' / 'og16.json').read_text(encoding='utf-8'))
 
 
 @lru_cache(maxsize=2)
 def scene_sample(scene_id, index):
     scene = next(item for item in EPISODE['scenes'] if item['id'] == scene_id)
     words = json.loads((ROOT / 'build' / EPISODE['id'] / 'voice' /
-                        f'{scene_id}.words.json').read_text())
+                        f'{scene_id}.words.json').read_text(encoding='utf-8'))
     video = ROOT / 'out' / EPISODE['id'] / f'{scene_id}.mp4'
     entry = scene['texts'][index]
     cue = cue_seconds(scene, words, EPISODE['leadInSeconds'], entry['cue'])
     windows = clip_windows(scene, words, EPISODE['leadInSeconds'])
     before = None
-    for frame_index, frame in enumerate(frames(video)):
-        if covered(frame_index / 30, windows):
-            continue
-        if frame_index / 30 < cue:
-            before = frame.copy()
-        if frame_index / 30 >= cue + .5:
-            return scene, frame.copy(), before
+    with closing(frames(video)) as decoded:
+        for frame_index, frame in enumerate(decoded):
+            if covered(frame_index / 30, windows):
+                continue
+            if frame_index / 30 < cue:
+                before = frame.copy()
+            if frame_index / 30 >= cue + .5:
+                return scene, frame.copy(), before
     raise AssertionError(f'no opaque frame for {scene_id}')
 
 
