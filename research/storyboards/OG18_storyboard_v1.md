@@ -1,6 +1,6 @@
 # OG18 – Bảng cảnh v1: The Whale That Sank a Ship: How Big Was It?
 
-Lập ngày 25/12/2026 từ [kịch bản v1](../scripts/OG18_script_v1.md) đã duyệt. Đây là kế hoạch trên giấy: chưa dựng, chưa thu giọng, chưa tải ảnh hay cảnh quay nào. **Người dùng đã duyệt 25/12/2026**: tải tư liệu thật, danh sách G1–G14, 3D cho cảnh hai cá voi (3D-2), plate 2D cho 3D-1 và 3D-3.
+Lập ngày 25/12/2026 từ [kịch bản v1](../scripts/OG18_script_v1.md) đã duyệt. Đây là kế hoạch trên giấy: chưa dựng, chưa thu giọng, chưa tải ảnh hay cảnh quay nào. **Người dùng đã duyệt 25/12/2026**: tải tư liệu thật, danh sách G1–G14, 3D cho cảnh hai cá voi (3D-2), plate 2D cho 3D-1 và 3D-3. **Đổi ngày 25/12/2026 theo người dùng:** cả 3D-1 và 3D-3 cũng làm bằng Blender.
 
 ## Tóm tắt
 
