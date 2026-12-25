@@ -19,7 +19,8 @@ class Request:
 def code_fingerprint():
     digest = hashlib.sha256()
     for path in sorted(BLENDER.rglob("*.py")):
-        digest.update(path.relative_to(BLENDER).as_posix().encode() + path.read_bytes())
+        # The same code checked out with Windows line endings must give the same fingerprint.
+        digest.update(path.relative_to(BLENDER).as_posix().encode() + path.read_bytes().replace(b"\r\n", b"\n"))
     return digest.hexdigest()
 
 
