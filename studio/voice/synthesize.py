@@ -14,6 +14,9 @@ from words import collect_words
 
 SAMPLE_RATE = 24000
 LOUDNESS_FILTER = "loudnorm=I=-16:TP=-4.5:LRA=11:linear=true"
+# loudnorm makes anything under 3 s too quiet, so short lines are padded with silence while it measures.
+SHORTEST_MEASURED_SECONDS = 3
+PADDED_SECONDS = 4
 
 
 def synthesise(pipeline, scene, voice):
@@ -26,8 +29,15 @@ def synthesise(pipeline, scene, voice):
     return np.concatenate(chunks), words
 
 
+def loudness_filter(seconds):
+    if seconds >= SHORTEST_MEASURED_SECONDS:
+        return LOUDNESS_FILTER
+    return f"apad=whole_dur={PADDED_SECONDS},{LOUDNESS_FILTER},atrim=duration={seconds}"
+
+
 def normalise_loudness(raw_path, final_path):
-    run_ffmpeg("-i", str(raw_path), "-af", LOUDNESS_FILTER, "-ar", str(SAMPLE_RATE), "-ac", "1", str(final_path))
+    seconds = soundfile.info(raw_path).duration
+    run_ffmpeg("-i", str(raw_path), "-af", loudness_filter(seconds), "-ar", str(SAMPLE_RATE), "-ac", "1", str(final_path))
     raw_path.unlink()
 
 
