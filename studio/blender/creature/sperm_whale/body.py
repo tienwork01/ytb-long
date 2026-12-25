@@ -1,3 +1,5 @@
+from dataclasses import replace
+
 import numpy as np
 
 from creature.fins import FinPlan, airfoil, build_fin
@@ -7,7 +9,7 @@ BODY_ROWS, BODY_POINTS = 620, 220
 JAW_ROWS, JAW_POINTS = 120, 40
 FLUKE_STEPS = 121
 BODY_END = 0.955
-SNOUT_DEPTH, SNOUT_BLUNTNESS, SNOUT_MIDDLE = 0.045, 3.3, 0.012
+SNOUT_DEPTH, SNOUT_BLUNTNESS, SNOUT_MIDDLE = 0.045, 4.0, 0.012
 JAW_TIP, JAW_HINGE = 0.072, 0.320
 BLOWHOLE = np.array([0.026, -0.017])
 EYE_X, EYE_SINE = 0.262, -0.50
@@ -43,7 +45,7 @@ def blunt_snout(x):
 
 
 def hump_and_knuckles(x):
-    hump = 0.018 * smoothstep(0.575, 0.662, x) * (1 - smoothstep(0.656, 0.722, x))
+    hump = 0.0155 * smoothstep(0.565, 0.658, x) * (1 - smoothstep(0.652, 0.738, x))
     return hump + sum(height * np.exp(-(((x - middle) / 0.0105) ** 2)) for middle, height in KNUCKLES)
 
 
@@ -101,13 +103,13 @@ def build_flukes():
     outward = np.linspace(-1, 1, FLUKE_STEPS)[:, None]
     share = np.abs(outward)
     leading = FLUKE_FRONT + 0.074 * share**1.10 + 0.022 * share**5
-    trailing = 1.002 - 0.034 * np.exp(-((share / 0.085) ** 2)) - 0.016 * share**2
+    trailing = 1.002 - 0.034 * np.exp(-((share / 0.085) ** 2)) - 0.030 * share**2
     rounding = np.sqrt(np.clip(1 - np.clip((share - 0.86) / 0.14, 0, 1) ** 2, 0, 1))
     chord = (trailing - leading) * rounding
     x = trailing - chord + chord * along[None, :]
     swelling = 0.085 + 0.16 * np.exp(-((share / 0.16) ** 2))
     lift = 0.5 * swelling * chord * thickness[None, :]
-    height = lift - 0.012 * share**2
+    height = lift - 0.026 * share**2
     vertices = np.stack([x, np.broadcast_to(outward * FLUKE_HALF_SPAN, x.shape), height], axis=-1).reshape(-1, 3)
     return Surface(vertices, grid_faces(FLUKE_STEPS, len(along), wrap=True), np.where(lift > 0, 1.0, 0.7).ravel(), np.zeros(x.size))
 
@@ -136,3 +138,14 @@ def build_sperm_whale():
     jaw, pale_jaw = build_jaw()
     fins = merge_surfaces([build_flukes(), *(build_fin(flipper_plan(side)) for side in (-1, 1))])
     return merge_surfaces([trunk, jaw, fins]), np.concatenate([lip, pale_jaw, np.zeros(len(fins.vertices))])
+
+
+def build_drawn_whale(waterline):
+    """The part of the animal above a waterline fixed to its body, and its flukes, to be drawn over the sea.
+
+    waterline gives the height of the cut, in body lengths, at a distance x behind the nose.
+    """
+    trunk, _ = build_trunk()
+    x, side, height = trunk.vertices.T
+    cut = replace(trunk, vertices=np.stack([x, side, np.maximum(height, waterline(x))], axis=1))
+    return merge_surfaces([cut, build_flukes()])

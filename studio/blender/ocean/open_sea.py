@@ -11,6 +11,8 @@ WAVE_COUNT, SHORTEST, LONGEST = 76, 0.9, 34.0
 WAVE_HEIGHT, WIND_HEADING, WIND_SPREAD = 0.52, 0.55, 0.62
 CHOP = 0.75
 CELL, CLEAR_DEPTH, OUT_OF_SIGHT = 0.22, 0.28, -2.0
+WASH_DEPTH, WASH_PASSES = 0.30, 5
+FOAM = (0.62, 0.67, 0.70, 1)
 COLUMNS, ROWS = 760, 620
 STEEPEST_VIEW, SHALLOWEST_VIEW = 12.5, 0.012
 SEA_DEEP, SKIN_BELOW = (0.004, 0.017, 0.023, 1), (0.050, 0.052, 0.050, 1)
@@ -54,11 +56,21 @@ def view_grid(eye_height, half_angle):
     return x.ravel(), y.ravel(), spacing.ravel()
 
 
-def ripples(graph, far):
+def gusts(graph):
+    """Where the wind touches down: broad patches of rougher, darker water between smoother, paler ones."""
+    place = graph.add("ShaderNodeNewGeometry").outputs["Position"]
+    spot = graph.add("ShaderNodeVectorMath", {0: place, 1: (0.035, 0.022, 0.0)}, operation="MULTIPLY").outputs[0]
+    drifting = {"Vector": spot, "W": graph.math("MULTIPLY", add_clock(graph), 0.03), "Scale": 1.0, "Detail": 3.0, "Roughness": 0.55}
+    broad = graph.add("ShaderNodeTexNoise", drifting, noise_dimensions="4D").outputs[0]
+    return graph.add("ShaderNodeMapRange", {0: broad, 1: 0.36, 2: 0.64}, interpolation_type="SMOOTHSTEP").outputs[0]
+
+
+def ripples(graph, far, gust):
     clock = add_clock(graph)
     place = graph.add("ShaderNodeNewGeometry").outputs["Position"]
     squeezed = graph.add("ShaderNodeVectorMath", {0: place, 1: (1.0, 0.55, 1.0)}, operation="MULTIPLY").outputs[0]
-    strength = graph.math("SUBTRACT", 1.0, graph.math("MULTIPLY", far, 0.85))
+    calmer = graph.math("SUBTRACT", 1.0, graph.math("MULTIPLY", far, 0.85))
+    strength = graph.math("MULTIPLY", calmer, graph.math("ADD", 0.55, graph.math("MULTIPLY", gust, 0.80)))
     normal = graph.add("ShaderNodeNewGeometry").outputs["Normal"]
     for scale, speed, distance in RIPPLES:
         settings = {"Vector": squeezed, "W": graph.math("MULTIPLY", clock, speed), "Scale": scale, "Detail": 3.0, "Roughness": 0.55, "Distortion": 0.3}
@@ -87,15 +99,30 @@ def seen_through(graph):
     return graph.math("ADD", graph.math("MULTIPLY", covering, 0.35), graph.math("MULTIPLY", brim, 0.50))
 
 
+def washing(graph):
+    """Thin torn foam where the swell laps the animal; it comes and goes and never makes a line."""
+    place = graph.add("ShaderNodeNewGeometry").outputs["Position"]
+    drawn_out = graph.add("ShaderNodeVectorMath", {0: place, 1: (0.8, 1.6, 1.0)}, operation="MULTIPLY").outputs[0]
+    settings = {"Vector": drawn_out, "W": graph.math("MULTIPLY", add_clock(graph), 0.35), "Scale": 1.0, "Detail": 7.0, "Roughness": 0.68, "Distortion": 0.8}
+    torn = graph.add("ShaderNodeTexNoise", settings, noise_dimensions="4D").outputs[0]
+    wash = graph.attribute("wash", "Fac")
+    patches = graph.add("ShaderNodeMapRange", {0: torn, 1: 0.47, 2: 0.62, 3: 0.0, 4: 0.80}, interpolation_type="SMOOTHSTEP").outputs[0]
+    beside = graph.add("ShaderNodeMapRange", {0: wash, 1: 0.01, 2: 0.22}).outputs[0]
+    against = graph.add("ShaderNodeMapRange", {0: wash, 1: 0.30, 2: 0.60, 3: 1.0, 4: 0.25}).outputs[0]
+    return graph.math("MULTIPLY", patches, graph.math("MULTIPLY", beside, against))
+
+
 def sea_material():
     material, graph = new_material("open_sea")
     distance = graph.add("ShaderNodeCameraData").outputs["View Distance"]
     far = graph.add("ShaderNodeMapRange", {0: distance, 1: 60.0, 2: 700.0}).outputs[0]
     roughness = graph.math("ADD", 0.09, graph.math("MULTIPLY", far, 0.26))
-    surface = {"Base Color": SEA_DEEP, "Roughness": roughness, "IOR": 1.333, "Normal": ripples(graph, far)}
+    surface = {"Base Color": SEA_DEEP, "Roughness": roughness, "IOR": 1.333, "Normal": ripples(graph, far, gusts(graph))}
     open_water = graph.add("ShaderNodeBsdfPrincipled", surface).outputs[0]
     skin = graph.add("ShaderNodeBsdfDiffuse", {"Color": SKIN_BELOW}).outputs[0]
-    water = graph.add("ShaderNodeMixShader", {0: seen_through(graph), 1: open_water, 2: skin}).outputs[0]
+    clear = graph.add("ShaderNodeMixShader", {0: seen_through(graph), 1: open_water, 2: skin}).outputs[0]
+    foam = graph.add("ShaderNodeBsdfDiffuse", {"Color": FOAM}).outputs[0]
+    water = graph.add("ShaderNodeMixShader", {0: washing(graph), 1: clear, 2: foam}).outputs[0]
     painted = graph.add("ShaderNodeEmission", {"Color": distant_sea(graph, distance)}).outputs[0]
     beyond = graph.add("ShaderNodeMapRange", {0: distance, 1: 130.0, 2: 480.0, 3: 0.0, 4: 0.96}, interpolation_type="SMOOTHSTEP").outputs[0]
     whole = graph.add("ShaderNodeMixShader", {0: beyond, 1: water, 2: painted}).outputs[0]
@@ -125,22 +152,34 @@ def daylight_world():
     return world
 
 
-def skin_just_below(surface, animal):
-    """1 where the water barely covers the animal, fading to 0 where it is deep or there is none."""
+def spread(field):
+    for _ in range(WASH_PASSES):
+        for axis in (0, 1):
+            field = (np.roll(field, 1, axis) + field + np.roll(field, -1, axis)) / 3
+    return field
+
+
+def around_animal(surface, animal):
+    """Where the water barely covers the animal, and where it laps against it, both from 0 to 1."""
+    margin = WASH_PASSES + 1
     cells = np.floor(animal[:, :2] / CELL).astype(int)
-    low, size = cells.min(axis=0) - 1, np.ptp(cells, axis=0) + 3
+    low, size = cells.min(axis=0) - margin, np.ptp(cells, axis=0) + 2 * margin + 1
     back = np.full(size, OUT_OF_SIGHT)
     np.maximum.at(back, tuple((cells - low).T), animal[:, 2])
     place = surface[:, :2] / CELL - low - 0.5
     near = np.flatnonzero(np.all((place >= 0) & (place < size - 1), axis=1))
     corner = place[near].astype(int)
     (column, row), (across, along) = corner.T, (place[near] - corner).T
-    nearer = (1 - across) * back[column, row] + across * back[column + 1, row]
-    farther = (1 - across) * back[column, row + 1] + across * back[column + 1, row + 1]
-    depth = surface[near, 2] - (1 - along) * nearer - along * farther
-    covering = np.zeros(len(surface), np.float32)
-    covering[near] = np.exp(-np.clip(depth, 0, None) / CLEAR_DEPTH)
-    return covering
+
+    def blended(field):
+        nearer = (1 - across) * field[column, row] + across * field[column + 1, row]
+        farther = (1 - across) * field[column, row + 1] + across * field[column + 1, row + 1]
+        return (1 - along) * nearer + along * farther
+
+    covering, wash = np.zeros((2, len(surface)), np.float32)
+    covering[near] = np.exp(-np.clip(surface[near, 2] - blended(back), 0, None) / CLEAR_DEPTH)
+    wash[near] = blended(spread((back > -WASH_DEPTH).astype(float)))
+    return covering, wash
 
 
 class OpenSea:
@@ -151,7 +190,8 @@ class OpenSea:
         self.mesh = bpy.data.meshes.new("open_sea")
         self.mesh.from_pydata(self.rest.tolist(), [], grid_faces(ROWS, COLUMNS, wrap=False).tolist())
         self.mesh.shade_smooth()
-        self.covering = self.mesh.attributes.new("covering", "FLOAT", "POINT").data
+        for name in ("covering", "wash"):
+            self.mesh.attributes.new(name, "FLOAT", "POINT")
         self.mesh.materials.append(sea_material())
         link_object("open_sea", self.mesh)
 
@@ -159,5 +199,6 @@ class OpenSea:
         """Moves the water; animal holds every point of the body that floats in it."""
         surface = self.rest + self.waves.shift(seconds)
         self.mesh.vertices.foreach_set("co", surface.ravel())
-        self.covering.foreach_set("value", skin_just_below(surface, animal))
+        for name, values in zip(("covering", "wash"), around_animal(surface, animal)):
+            self.mesh.attributes[name].data.foreach_set("value", values)
         self.mesh.update()

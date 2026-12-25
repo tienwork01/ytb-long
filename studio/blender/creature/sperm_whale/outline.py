@@ -2,14 +2,25 @@ import numpy as np
 
 from creature.surface import grid_faces
 
-DASH, GAP, RADIUS = 0.80, 0.52, 0.068
-DASH_POINTS, ROUND = 7, 8
-PROFILE_BINS = 110
-CLEARANCE = 0.13
+DASH, GAP, RADIUS = 0.62, 0.34, 0.056
+DASH_POINTS, ROUND = 9, 8
+PROFILE_BINS, LOOP_POINTS = 260, 1000
+CLEARANCE = 0.05
 TOWARD_CAMERA = np.array([0.0, -1.0, 0.0])
 
 
-def smooth_loop(loop, passes=3):
+def travelled(path):
+    return np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(path, axis=0), axis=1))])
+
+
+def evenly_spaced(loop, count):
+    closed = np.concatenate([loop, loop[:1]])
+    distance = travelled(closed)
+    even = np.linspace(0, distance[-1], count, endpoint=False)
+    return np.stack([np.interp(even, distance, closed[:, axis]) for axis in range(2)], axis=1)
+
+
+def smooth_loop(loop, passes=5):
     for _ in range(passes):
         loop = (np.roll(loop, 1, axis=0) + 2 * loop + np.roll(loop, -1, axis=0)) / 4
     return loop
@@ -23,35 +34,26 @@ def widened(loop, clearance):
 
 
 class Silhouette:
-    """The edge of a floating animal as the eye sees it, on an upright plane at a chosen distance."""
+    """The edge of an animal as the eye sees it, on an upright plane at a chosen distance."""
 
     def __init__(self, placed, eye, distance):
         self.eye, self.distance = eye, distance
-        x = placed[:, 0]
+        x = self.seen(placed)[:, 0]
         slices = np.digitize(x, np.linspace(x.min(), x.max(), PROFILE_BINS + 1)[1:-1])
-        self.members = [np.flatnonzero(slices == number) for number in range(PROFILE_BINS)]
+        self.members = [inside for inside in (np.flatnonzero(slices == number) for number in range(PROFILE_BINS)) if len(inside)]
 
     def seen(self, points):
         return self.eye + (points - self.eye) * (self.distance / (points[..., 1:2] - self.eye[1]))
 
-    def outline(self, placed, water):
-        """A closed path; its lower side is the waterline, given as the water height at every vertex."""
-        top, foot = [], []
-        for inside in self.members:
-            points, level = placed[inside], water[inside]
-            dry = np.flatnonzero(points[:, 2] > level)
-            lowest = dry[np.argmin(self.seen(points[dry])[:, 2])] if len(dry) else np.argmax(points[:, 2] - level)
-            shore = self.seen(np.array([points[:, 0].mean(), points[lowest, 1], level[lowest]]))
-            peak = self.seen(points[dry])[:, 2].max() if len(dry) else shore[2]
-            top.append((shore[0], max(peak, shore[2])))
-            foot.append((shore[0], shore[2]))
-        loop = widened(smooth_loop(np.array(top + foot[::-1])), CLEARANCE)
+    def outline(self, placed):
+        """A closed path around the animal, from the nose over the back to the flukes and home below."""
+        across, _, up = self.seen(placed).T
+        places = [across[self.members[0]].min(), *(across[inside].mean() for inside in self.members[1:-1]), across[self.members[-1]].max()]
+        top = [(place, up[inside].max()) for place, inside in zip(places, self.members)]
+        foot = [(place, up[inside].min()) for place, inside in zip(places, self.members)]
+        loop = widened(smooth_loop(evenly_spaced(np.array(top + foot[::-1]), LOOP_POINTS)), CLEARANCE)
         loop = np.concatenate([loop, loop[:1]])
         return np.stack([loop[:, 0], np.full(len(loop), self.distance), loop[:, 1]], axis=1)
-
-
-def travelled(path):
-    return np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(path, axis=0), axis=1))])
 
 
 def dash_count(path):
@@ -59,8 +61,10 @@ def dash_count(path):
 
 
 def dash_vertices(path, count):
+    """Dashes spread evenly along the path; the first one sits across its start, the front of the head."""
     distance = travelled(path)
-    along = (np.arange(count)[:, None] + np.linspace(0, DASH / (DASH + GAP), DASH_POINTS)) * distance[-1] / count
+    share = DASH / (DASH + GAP)
+    along = (np.arange(count)[:, None] + np.linspace(-0.5 * share, 0.5 * share, DASH_POINTS)) * distance[-1] / count % distance[-1]
     points = np.stack([np.interp(along, distance, path[:, axis]) for axis in range(3)], axis=-1)
     direction = np.gradient(points, axis=1)
     direction /= np.linalg.norm(direction, axis=-1, keepdims=True)

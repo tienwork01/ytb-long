@@ -3,7 +3,7 @@ import math
 import bpy
 import numpy as np
 
-from creature.sperm_whale.floating import Rest, SpermWhale
+from creature.sperm_whale.floating import DrawnWhale, Rest, SpermWhale, lifted
 from creature.sperm_whale.outline import Silhouette, dash_count, dash_faces, dash_vertices
 from creature.surface import smoothstep
 from ocean.open_sea import OpenSea, Waves, daylight_world
@@ -15,30 +15,34 @@ from shots.stage import Stage, add_sun
 
 FOOT = 0.3048
 EYE_HEIGHT = 20 * FOOT
+EYE = np.array([0.0, 0.0, EYE_HEIGHT])
 MEASURED_WHALE, CLAIMED_WHALE = 52 * FOOT, 85 * FOOT
 CLAIMED_DISTANCE = 330 * FOOT
 MEASURED_DISTANCE = CLAIMED_DISTANCE * MEASURED_WHALE / CLAIMED_WHALE
 LENS, APERTURE = 85, 13.0
 SEA_HALF_ANGLE = math.radians(15.5)
 AIM_AHEAD, AIM_DROP = 12.0, math.radians(4.3)
-CLAIM_APPEARS, DASHES_COMPLETE, CLAIM_COMPLETE = 1.8, 2.1, 2.8
-SUPPOSED_OPACITY = 0.66
-LOGGING = Rest(tail_lift=0.058, roll=0.03)
-FLOAT_LEVEL, HEAD_UP = -0.057, 0.016
-HEAVE_SHARE, PITCH_SHARE = 0.70, 0.55
-BOB_HEIGHT, BOB_SECONDS = 0.0065, 5.6
+CLAIM_APPEARS, CLAIM_COMPLETE = 1.8, 2.3
+SUPPOSED_OPACITY, NEARNESS, OUTLINE_AHEAD = 0.36, 0.90, 4.0
+LOGGING = Rest(tail_lift=0.045, roll=0.03)
+FLOAT_LEVEL, HEAD_UP = -0.033, 0.010
+HEAVE_SHARE, PITCH_SHARE = 0.80, 0.70
+BOB_HEIGHT, BOB_SECONDS = 0.0050, 5.6
 FLUKES_PLACE, FLUKES_REACH = 0.45, 0.06
-OUTLINE_AHEAD = 10.0
-OUTLINE_POINTS, FLANK, FINEST_AT_FLANK = 60, 0.07, 0.8
 SUNLIGHT = {"rotation_degrees": (52, 0, -38), "strength": 3.6, "colour": (1.0, 0.95, 0.87), "softness": 0.02}
+
+
+def resting_waterline(x):
+    """Where still water meets the resting whale, as a height on its unbent body in body lengths."""
+    return (x - 0.5) * HEAD_UP - FLOAT_LEVEL - LOGGING.tail_lift * lifted(x)
 
 
 class LoggingWhale:
     """A sperm whale resting side-on at the surface, centred on the line of sight."""
 
-    def __init__(self, name, length, distance, skin):
-        self.length, self.distance = length, distance
-        self.whale = SpermWhale(name, length, skin, LOGGING)
+    def __init__(self, whale, distance):
+        length = whale.length
+        self.whale, self.length, self.distance = whale, length, distance
         along = np.linspace(-0.4, 0.4, 9) * length
         self.water = Waves(along, np.full(9, distance), finest=np.full(9, 0.1 * length))
         reach = np.linspace(-FLUKES_REACH, FLUKES_REACH, 5) * length
@@ -55,15 +59,12 @@ class LoggingWhale:
 
 
 class DashedOutline:
-    """A dashed line around what shows of the animal above the water, laid flat just in front of it."""
+    """A dashed line that keeps to the profile of the drawn animal, laid flat just in front of it."""
 
     def __init__(self, claimed):
-        self.along = np.linspace(-0.5, 0.5, OUTLINE_POINTS) * claimed.length
-        flank = np.full(OUTLINE_POINTS, claimed.distance - FLANK * claimed.length)
-        self.water = Waves(self.along, flank, finest=np.full(OUTLINE_POINTS, FINEST_AT_FLANK))
         placed = claimed.ride(0.0)
-        self.silhouette = Silhouette(placed, np.array([0.0, 0.0, EYE_HEIGHT]), claimed.distance - OUTLINE_AHEAD)
-        path = self.path(placed, 0.0)
+        self.silhouette = Silhouette(placed, EYE, NEARNESS * claimed.distance - OUTLINE_AHEAD)
+        path = self.silhouette.outline(placed)
         self.count, self.material = dash_count(path), dash_material()
         mesh = bpy.data.meshes.new("dashes")
         mesh.from_pydata(dash_vertices(path, self.count).tolist(), [], dash_faces(self.count).tolist())
@@ -71,11 +72,8 @@ class DashedOutline:
         self.dashes = link_object("dashes", mesh)
         self.dashes.visible_shadow = False
 
-    def path(self, placed, seconds):
-        return self.silhouette.outline(placed, np.interp(placed[:, 0], self.along, self.water.shift(seconds)[:, 2]))
-
-    def follow(self, placed, seconds):
-        move_vertices(self.dashes, dash_vertices(self.path(placed, seconds), self.count))
+    def follow(self, placed):
+        move_vertices(self.dashes, dash_vertices(self.silhouette.outline(placed), self.count))
 
 
 def deck_view():
@@ -102,7 +100,7 @@ def deck_stage(samples):
 def measured_view(samples):
     """The sea and the measured whale, which both versions of the shot share."""
     stage, keys = deck_stage(samples), deck_view()
-    near = LoggingWhale("measured_whale", MEASURED_WHALE, MEASURED_DISTANCE, sperm_skin_material())
+    near = LoggingWhale(SpermWhale("measured_whale", MEASURED_WHALE, sperm_skin_material(), LOGGING), MEASURED_DISTANCE)
     rail = ShipRail()
     sea = OpenSea(EYE_HEIGHT, SEA_HALF_ANGLE)
 
@@ -121,17 +119,17 @@ def sperm_perspective_near(samples):
 
 def sperm_perspective(samples):
     move_measured, skin = measured_view(samples), supposed_skin_material(SUPPOSED_OPACITY)
-    claimed = LoggingWhale("claimed_whale", CLAIMED_WHALE, CLAIMED_DISTANCE, skin)
-    claimed.whale.body.visible_shadow = False
+    drawn = DrawnWhale("claimed_whale", CLAIMED_WHALE, skin, LOGGING, resting_waterline, EYE, NEARNESS)
+    claimed = LoggingWhale(drawn, CLAIMED_DISTANCE)
     outline = DashedOutline(claimed)
 
     def update(seconds):
         move_measured(seconds)
-        outline.follow(claimed.ride(seconds), seconds)
+        outline.follow(claimed.ride(seconds))
         presence = float(smoothstep(CLAIM_APPEARS, CLAIM_COMPLETE, seconds))
-        for part in (*claimed.whale.parts(), outline.dashes):
+        for part in (drawn.body, outline.dashes):
             part.hide_render = presence == 0
         set_presence(skin, presence)
-        set_presence(outline.material, float(smoothstep(CLAIM_APPEARS, DASHES_COMPLETE, seconds)))
+        set_presence(outline.material, presence)
 
     return update
