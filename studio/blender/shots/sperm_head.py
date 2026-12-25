@@ -22,7 +22,7 @@ from creature.sperm_whale.head_section import (
 from creature.surface import smoothstep
 from ocean.scene import link_object, move_vertices
 from ocean.sperm_skin import sperm_skin_material
-from ocean.tissue import STRESS_SHOWN, Fade, backdrop_material, fading_skin_material, plate_material, set_value, tissue_material
+from ocean.tissue import LOAD, Fade, backdrop_material, fading_skin_material, plate_material, set_value, tissue_material
 from shots.camera_path import CameraKey
 from shots.stage import Panel, Stage, add_area
 
@@ -40,19 +40,19 @@ EDGE_LIGHTS = (  # from behind, above and below: they draw the outline of the da
     Panel((-3.2, 3.6, -5.0), 900.0, 3.4, COOL),
 )
 
-HEAD_ENDS, FADE_BEGINS, FADE_ENDS = 0.380, 0.334, 0.374  # the neck sinks into the dark behind the skull
+HEAD_ENDS, FADE_BEGINS, FADE_ENDS = 0.386, 0.336, 0.381  # the neck sinks into the dark behind the skull
 THICKER = 0.0008  # the sheets across the junk are drawn heavier here than in the large view, to be seen at half its size
-GAP = 0.432  # from one head to the other in body lengths
-PLATE_FOOT, PLATE_HEAD, PLATE_DEPTH, PLATE_THICKNESS = -0.044, 0.079, 0.075, 0.013
+GAP = 0.458  # from one head to the other in body lengths
+PLATE_FOOT, PLATE_HEAD, PLATE_DEPTH, PLATE_THICKNESS = -0.038, 0.073, 0.075, 0.013
+PLATE_TOUCHES = 0.0022  # it covers the dark line of the cut skin, which would look like a gap between plate and head
 PLATE_LEAN = 0.12  # the front of the head falls back towards the chin, and the plate lies along it
 PLATE_MIDDLE = 0.5 * (PLATE_FOOT + PLATE_HEAD)
-PLATE_AWAY, PLATE_PRESSED = -0.030, 0.0125
+PLATE_AWAY, PLATE_PRESSED = -0.016, 0.0125  # it starts nearer to its own head than to the end of the other one
 PUSH_BEGINS, PUSH_ENDS = 0.8, 3.4
-STRESS_BEGINS, STRESS_COMPLETE = 2.8, 4.0
 GIVE = 0.080  # how far behind the plate the tissue still moves, in body lengths
 BULGE = 0.04  # how much taller the pressed front becomes
-STRESS_WITH, STRESS_WITHOUT = 0.20, 1.0
-FAR_LENS, FAR_AWAY, FROM_THE_FRONT = 200, 48.5, math.radians(12)
+STRESS_WITH, STRESS_WITHOUT = 0.28, 1.0
+FAR_LENS, FAR_AWAY, FROM_THE_FRONT = 200, 50.0, math.radians(12)
 
 
 def shown(points):
@@ -202,13 +202,15 @@ class PressedHead:
         self.front = lambda level: np.interp(level, height, ahead)
 
     def press(self, plate_at):
+        load = max(plate_at, 0.0) / PLATE_PRESSED
         for part, points in self.parts:
             x, side, height = points.reshape(-1, 3).T
             front, above = self.front(height), height - PLATE_MIDDLE
             pushed = np.maximum(plate_at - PLATE_LEAN * above - front, 0) * (1 - smoothstep(0.0, GIVE, x - front))
-            swollen = BULGE * max(plate_at, 0.0) / PLATE_PRESSED * np.exp(-(((x - 0.034) / 0.026) ** 2))
+            swollen = BULGE * load * np.exp(-(((x - 0.034) / 0.026) ** 2))
             part.move(np.stack([x + pushed, side, height + swollen * above], axis=1))
-        self.plate.location = shown((self.along + plate_at - 0.5 * PLATE_THICKNESS, 0.5 * PLATE_DEPTH, PLATE_MIDDLE))
+        self.plate.location = shown((self.along + plate_at + PLATE_TOUCHES - 0.5 * PLATE_THICKNESS, 0.5 * PLATE_DEPTH, PLATE_MIDDLE))
+        set_value(self.tissue, LOAD, load)
 
 
 def plate():
@@ -244,7 +246,6 @@ def sperm_head_impact(samples):
         plate_at = PLATE_AWAY + (PLATE_PRESSED - PLATE_AWAY) * float(smoothstep(PUSH_BEGINS, PUSH_ENDS, seconds))
         for head in heads:
             head.press(plate_at)
-            set_value(head.tissue, STRESS_SHOWN, float(smoothstep(STRESS_BEGINS, STRESS_COMPLETE, seconds)))
         stage.advance(seconds, keys)
 
     return update
