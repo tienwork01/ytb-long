@@ -13,7 +13,7 @@ LOOKS = {
     "classic": Look("classic", natural=False, side_light=1.0, exposures=1),
     "natural": Look("natural", natural=True, side_light=1.0, exposures=4),
 }
-IN_OPEN_WATER = {"xray-swim", "xray-close", "body-fades", "stout-to-slim", "slim-swim", "rare-giant", "whale-tail", "whale-pass", "last-meal", "the-gulp"}
+IN_OPEN_WATER = {"xray-swim", "xray-close", "body-fades", "stout-to-slim", "slim-swim", "rare-giant", "whale-tail", "whale-pass", "last-meal", "the-gulp", "sperm-perspective", "sperm-perspective-near"}
 _chosen = LOOKS["classic"]
 
 

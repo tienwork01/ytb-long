@@ -1,0 +1,81 @@
+from ocean.node_graph import new_material
+from ocean.worn_skin import stretched, worn_colour, worn_normal
+
+BACK_BROWN = (0.060, 0.050, 0.043, 1)
+BELLY_BROWN = (0.120, 0.106, 0.094, 1)
+WORN_PATCH = (0.155, 0.138, 0.122, 1)
+PALE_LIP = (0.520, 0.480, 0.430, 1)
+SLIT_BLACK = (0.006, 0.006, 0.007, 1)
+GUESS_CYAN = (0.02, 0.50, 0.74, 1)
+HEAD_ENDS, WRINKLES_BEGIN = 0.27, 0.36
+TAIL_BEGINS, FLUKES_BEGIN = 0.84, 0.92
+
+
+def furrows(graph, rest):
+    """The prune-like skin behind the head: long shallow furrows that wander along the flank."""
+    settings = {"Vector": stretched(graph, rest, 17.0, 105.0), "Scale": 1.0, "Detail": 3.0, "Roughness": 0.55, "Distortion": 0.35}
+    wander = graph.add("ShaderNodeTexNoise", settings).outputs[0]
+    away = graph.math("ABSOLUTE", graph.math("SUBTRACT", wander, 0.5))
+    folds = graph.math("SUBTRACT", 1.0, graph.math("MULTIPLY", away, 5.0))
+    along = graph.add("ShaderNodeSeparateXYZ", {0: rest}).outputs["X"]
+    behind_head = graph.add("ShaderNodeMapRange", {0: along, 1: HEAD_ENDS, 2: WRINKLES_BEGIN, 3: 0.10, 4: 1.0}, interpolation_type="SMOOTHSTEP").outputs[0]
+    before_flukes = graph.add("ShaderNodeMapRange", {0: along, 1: TAIL_BEGINS, 2: FLUKES_BEGIN, 3: 1.0, 4: 0.15}, interpolation_type="SMOOTHSTEP").outputs[0]
+    return graph.math("MULTIPLY", graph.math("MAXIMUM", folds, 0.0), graph.math("MULTIPLY", behind_head, before_flukes))
+
+
+def skin_shader(graph):
+    rest = graph.attribute("rest", "Vector")
+    clouds = graph.add("ShaderNodeTexNoise", {"Vector": rest, "Scale": 15.0, "Detail": 7.0, "Roughness": 0.62, "Distortion": 0.6}).outputs[0]
+    patches = graph.add("ShaderNodeMapRange", {0: clouds, 1: 0.44, 2: 0.68}, interpolation_type="SMOOTHSTEP").outputs[0]
+    base = graph.mix_colour(graph.attribute("shade", "Fac"), BELLY_BROWN, BACK_BROWN)
+    patched = graph.mix_colour(graph.math("MULTIPLY", patches, 0.65), base, WORN_PATCH)
+    folds = furrows(graph, rest)
+    creased = graph.mix_colour(graph.math("MULTIPLY", folds, 0.55), patched, SLIT_BLACK)
+    lipped = graph.mix_colour(graph.attribute("pale", "Fac"), worn_colour(graph, rest, creased, 0.28), PALE_LIP)
+    colour = graph.mix_colour(graph.attribute("dark", "Fac"), lipped, SLIT_BLACK)
+    sunken = graph.math("MULTIPLY", folds, -1.0)
+    wrinkled = graph.add("ShaderNodeBump", {"Strength": 0.45, "Distance": 0.05, "Height": sunken, "Normal": worn_normal(graph, rest, 0.22)}).outputs[0]
+    wet = graph.add("ShaderNodeMapRange", {0: clouds, 1: 0.35, 2: 0.65, 3: 0.36, 4: 0.58}).outputs[0]
+    return graph.add("ShaderNodeBsdfPrincipled", {"Base Color": colour, "Roughness": wet, "Normal": wrinkled}).outputs[0]
+
+
+def sperm_skin_material():
+    material, graph = new_material("sperm_skin")
+    graph.add("ShaderNodeOutputMaterial", {"Surface": skin_shader(graph)})
+    return material
+
+
+def presence_node(graph):
+    return graph.add("ShaderNodeValue", label="presence").outputs[0]
+
+
+def fade_from_clear(graph, presence, shader):
+    clear = graph.add("ShaderNodeBsdfTransparent").outputs[0]
+    shown = graph.add("ShaderNodeMixShader", {0: presence, 1: clear, 2: shader}).outputs[0]
+    graph.add("ShaderNodeOutputMaterial", {"Surface": shown})
+
+
+def supposed_skin_material(opacity):
+    """See-through skin for an animal nobody measured; set_presence fades it in."""
+    material, graph = new_material("supposed_skin")
+    facing = graph.add("ShaderNodeLayerWeight", {"Blend": 0.35}).outputs["Facing"]
+    glow = graph.add("ShaderNodeEmission", {"Color": GUESS_CYAN, "Strength": 0.55}).outputs[0]
+    rim = graph.math("ADD", 0.22, graph.math("MULTIPLY", facing, 0.40))
+    tinted = graph.add("ShaderNodeMixShader", {0: rim, 1: skin_shader(graph), 2: glow}).outputs[0]
+    fade_from_clear(graph, graph.math("MULTIPLY", presence_node(graph), opacity), tinted)
+    material.surface_render_method, material.use_transparency_overlap = "BLENDED", False
+    return material
+
+
+def dash_material():
+    material, graph = new_material("dashes")
+    glow = graph.add("ShaderNodeEmission", {"Color": GUESS_CYAN, "Strength": 1.1}).outputs[0]
+    fade_from_clear(graph, presence_node(graph), glow)
+    material.surface_render_method = "BLENDED"
+    return material
+
+
+def set_presence(material, presence):
+    for node in material.node_tree.nodes:
+        if node.label == "presence":
+            node.outputs[0].default_value = presence
