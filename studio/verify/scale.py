@@ -124,6 +124,22 @@ def measurement_mask(frame, item, scene, expected_start, expected_width):
     return mask
 
 
+def length_bounds(mask, item):
+    if item.get('shape') != 'ship':
+        return extent(mask)
+    if item['evidence'] in ('inference', 'faint'):
+        # The hull is below the rigging. Its dashed strokes need a shared bounding box.
+        bands = list(row_runs(mask.any(axis=1)))
+        if not bands:
+            return None
+        top, bottom = bands[-1]
+        left, right, _, _ = extent(mask[top:bottom])
+        return [left, right, top, bottom]
+    hull = max((box for box in component_boxes(mask) if box[4] >= MIN_DASH_AREA),
+               key=lambda box: (box[3], box[1] - box[0]), default=None)
+    return hull[:4] if hull is not None else None
+
+
 def length_checks(frame, scene, facts, before=False):
     checks = []
     for item in scene["items"]:
@@ -135,14 +151,15 @@ def length_checks(frame, scene, facts, before=False):
         expected = value * scale
         expected_start = scene["originX"] + item.get("offsetFt", 0) * scale
         mask = measurement_mask(frame, item, scene, expected_start, expected)
-        bounds = extent(mask)
+        bounds = length_bounds(mask, item)
         name = f"scale.{item['id']}{'.before' if before else ''}"
         measured = 'absent' if bounds is None else bounds[1] - bounds[0]
         checks.append((name, measured, expected, expected * 0.015,
                        bounds is not None and abs(measured - expected) <= expected * 0.015))
         checks.append((f"{name}.origin", 'absent' if bounds is None else bounds[0], expected_start,
                        max(2, expected * 0.015), bounds is not None and abs(bounds[0] - expected_start) <= max(2, expected * 0.015)))
-        bounds_y = 'absent' if bounds is None else [bounds[2] + item['lane'][0], bounds[3] + item['lane'][0]]
+        lane_bounds = extent(mask) if item.get('shape') == 'ship' else bounds
+        bounds_y = 'absent' if lane_bounds is None else [lane_bounds[2] + item['lane'][0], lane_bounds[3] + item['lane'][0]]
         outside = colour_mask(frame, item['evidence'])
         outside[item['lane'][0]:item['lane'][1]] = False
         for other in scene.get('laneItems', scene['items']):
@@ -184,13 +201,22 @@ def style_checks(frame, scene):
             if item["evidence"] in ("inference", "faint"):
                 checks.append((f"{name}.dashes", 'absent', ">= 6 strokes", 0, False))
             continue
-        left, right, top, bottom = bounds
-        interior = mask[top + 3:bottom - 3, left + 3:right - 3]
-        fill = float(interior.mean()) if interior.size else 0.0
         evidence = item["evidence"]
         expected = "filled" if evidence in ("fossil", "reference") else "outline"
+        shape = item.get('shape')
+        hull = length_bounds(mask, item) if shape == 'ship' else None
+        fill_bounds = hull if hull is not None and expected == 'filled' else bounds
+        left, right, top, bottom = fill_bounds
+        interior = mask[top + 3:bottom - 3, left + 3:right - 3]
+        fill = float(interior.mean()) if interior.size else 0.0
         passed = fill > 0.35 if expected == "filled" else fill < 0.20
         checks.append((name, round(fill, 4), expected, "fill fraction 0.35/0.20", passed))
+        if shape == 'ship':
+            rigging = hull is not None and bounds[2] < hull[2]
+            checks.append((f'{name}.rigging', rigging, 'separate rigging above hull', 0, rigging))
+        if shape == 'sperm-whale' and expected == 'filled':
+            pieces = sum(box[4] >= MIN_DASH_AREA for box in component_boxes(mask))
+            checks.append((f'{name}.silhouette', pieces, 'one filled silhouette', 0, pieces == 1))
         if expected == "outline":
             components = [box for box in component_boxes(mask) if box[4] >= MIN_DASH_AREA]
             strokes = len(components)

@@ -3,11 +3,12 @@ from PIL import Image, ImageDraw, ImageFilter
 
 from .drawing import (DEFAULT_DRAW_SECONDS, Phase, Timeline, box_mask, cue_time, drawing_windows, exclude_labels,
                       fact_value, number, outline_thickness, pixel_width, positive, visible_boxes, whole)
-from .scale import clear_small_print, extent, measurement_mask, row_runs
+from .scale import clear_small_print, extent, length_bounds, measurement_mask, row_runs
 
 
 GREY_SHAPES = {'whale-side', 'whale-top', 'ichthyotitan', 'perucetus'}
-LENGTH_SHAPES = GREY_SHAPES | {'bone-row', 'column', 'diver', 'shark-slim', 'shark-stout'}
+OG18_SHAPES = {'ship', 'sperm-whale'}
+LENGTH_SHAPES = GREY_SHAPES | OG18_SHAPES | {'bone-row', 'column', 'diver', 'shark-slim', 'shark-stout'}
 LENGTH_EVIDENCE = {'measured', 'reference', 'fossil', 'inference', 'faint'}
 RULER_RUN = 80
 
@@ -17,7 +18,7 @@ def custom_style(item):
 
 
 def extended_length(item):
-    return custom_style(item) or 'growth' in item or 'drawSeconds' in item
+    return custom_style(item) or item.get('shape') in OG18_SHAPES or 'growth' in item or 'drawSeconds' in item
 
 
 def check_length_item(item):
@@ -53,11 +54,11 @@ def length_phases(item, scene, facts, timing):
     return phases
 
 
-def occupied(mask):
+def occupied(mask, item):
     if mask.sum() < 8:
         return None
-    bounds = extent(mask)
-    return [bounds[0], bounds[1] - bounds[0]]
+    bounds = length_bounds(mask, item)
+    return [bounds[0], bounds[1] - bounds[0]] if bounds is not None else None
 
 
 def enclosed(mask):
@@ -167,10 +168,13 @@ class LengthDrawing:
         top, bottom = self.item['lane']
         region = frame[top:bottom]
         masks = self.item_masks(frame, region)
-        reading = occupied(np.logical_or.reduce(masks))
+        mask = np.logical_or.reduce(masks)
+        reading = occupied(mask, self.item)
         if len(masks) == 2 and not self.all_slots_seen:
             self.observe_slots(masks, moment)
         activity = reading
+        if activity is None and self.item.get('shape') == 'ship' and mask.sum() >= 8:
+            activity = [self.start, 0]
         if activity is None and len(masks) == 1 and custom_style(self.item) and self.unoutlined_body(frame, region):
             activity = [self.start, 0]
         self.timeline.observe(activity, moment, lambda width: self.inspect(frame, masks, (reading, width)))
