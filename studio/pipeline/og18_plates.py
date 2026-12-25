@@ -1,6 +1,6 @@
 """Draws the 2D diagram plates of OG18 to scale and prints the ratios measured on the drawn coordinates."""
 
-import hashlib
+import argparse
 import json
 from functools import cache
 
@@ -8,11 +8,10 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from plain_body import smooth_outline
-from rights import ASSETS, OWN_WORK
+from rights import ASSETS, OWN_WORK, record_rights
 from scene_props import STUDIO
 
 FRAME, OVERSAMPLE = (1920, 1080), 3
-LEDGER = STUDIO / "build" / "og18-plates-rights.json"
 # Barlow Condensed, the font of the captions, is only fetched by Remotion while rendering; this is the closest one on the machine.
 FONT = "C:/Windows/Fonts/bahnschrift.ttf"
 
@@ -395,6 +394,10 @@ def plate_p3():
     feet = np.arange(1, 17) * scale
     plate.measure((165, ground), (165, ground - PERSON_FT * scale), MUTED, ticks=feet[: PERSON_FT - 1])
     plate.measure((start, 455), (start + JAW_FT * scale, 455), MUTED, ticks=feet)
+    for foot in range(2, PERSON_FT + 1, 2):
+        plate.write(str(foot), (146, ground - foot * scale), 36, TEXT, "rm")
+    for foot in range(0, 16, 5):
+        plate.write(str(foot) if foot else "0 FT", (start + foot * scale, 432), 36, TEXT, "mb")
     jaw_px, person_px = reach(jaw, right, STROKE), reach(figure, up)
     report("p3", f"jaw {jaw_px:.1f} px = {jaw_px / scale:.2f} ft; person {person_px:.1f} px = {person_px / scale:.2f} ft; jaw / person {jaw_px / person_px:.3f} (want {JAW_FT / PERSON_FT:.3f})")
     return plate
@@ -423,7 +426,7 @@ HEADING, COLUMNS = "EXAMPLE ENTRIES, NOT REAL RECORDS", (("DATE", 300), ("SPECIE
 ENTRIES = (("JAN 4", "M", 47), ("JAN 4", "F", 31), ("JAN 9", "M", 58), ("JAN 15", "M", 44), ("JAN 22", "F", 29), ("FEB 2", "M", 56), ("FEB 3", "M", 42), ("FEB 11", "M", 49))
 # The new number, or None for a small whale lifted to the legal minimum: that length is not in the evidence lock, so it stays a word.
 EDITS = {1: None, 2: 51, 4: None, 5: 50}
-TABLE, HEAD_HEIGHT, ROW_HEIGHT = (260, 138, 1660), 66, 63
+TABLE, HEAD_HEIGHT, ROW_HEIGHT = (260, 150, 1660), 66, 63
 
 
 def plate_p4(edited):
@@ -437,7 +440,7 @@ def plate_p4(edited):
     plate.lines([((left, y), (right, y)) for y in rows[1:]], RULE, 2)
     plate.lines([((x - 40, top), (x - 40, bottom)) for _, x in COLUMNS[1:]], RULE, 2)
     plate.lines([((left, y), (right, y)) for y in (top, rows[0], bottom)], MUTED, 3)
-    plate.write(HEADING, (left, top - 20), 38, QUIET, "ls")
+    plate.write(HEADING, (left, top - 22), 68, TEXT, "ls", 700)
     for title, x in COLUMNS:
         plate.write(title, (x, top + HEAD_HEIGHT / 2), 38, QUIET, "lm", 700)
     for index, (y, (date, sex, length)) in enumerate(zip(rows + ROW_HEIGHT / 2 + 1, ENTRIES)):
@@ -466,19 +469,14 @@ PLATES = {
 }
 
 
-def rights_row(file, changes):
-    digest = hashlib.sha256((ASSETS / file).read_bytes()).hexdigest()
-    return {"file": file, "sha256": digest, **OWN_WORK, "source": "Drawn in this project with Python", "changes": changes}
-
-
 def main():
-    rows = []
-    for name, (draw, changes) in PLATES.items():
+    parser = argparse.ArgumentParser(description="Draw the plates into public/assets, each with a rights entry.")
+    parser.add_argument("--only", action="append", choices=PLATES)
+    for name in parser.parse_args().only or PLATES:
+        draw, changes = PLATES[name]
         file = f"shot-og18-plate-{name}.png"
         draw().save(file)
-        rows.append(rights_row(file, changes))
-    LEDGER.parent.mkdir(exist_ok=True)
-    LEDGER.write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        record_rights(file, {**OWN_WORK, "source": "Drawn in this project with Python", "changes": changes})
     print("\n".join(MEASURED))
 
 

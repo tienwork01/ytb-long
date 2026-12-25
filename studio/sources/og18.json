@@ -75,6 +75,12 @@
    "seconds": 5
   },
   {
+   "file": "shot-og18-ramming.jpg",
+   "from": "G3.png",
+   "origin": "muse-still",
+   "make": "still"
+  },
+  {
    "file": "shot-og18-broken-bow.mp4",
    "from": "G5.mp4",
    "origin": "muse-clip",
@@ -107,6 +113,12 @@
   {
    "file": "shot-og18-living-whale.jpg",
    "from": "G12.png",
+   "origin": "muse-still",
+   "make": "still"
+  },
+  {
+   "file": "shot-og18-leaving-ship.jpg",
+   "from": "G6a.png",
    "origin": "muse-still",
    "make": "still"
   },

@@ -433,7 +433,15 @@
         {
           "file": "assets/shot-og18-first-strike.mp4",
           "note": "RECONSTRUCTION",
-          "startAt": 0.6
+          "startAt": 0.6,
+          "zoom": [
+            1.5,
+            1.6
+          ],
+          "focus": [
+            0,
+            70
+          ]
         }
       ],
       "texts": []
@@ -971,18 +979,18 @@
           "word": "whale",
           "nth": 1
         },
-        "anyone#1": {
-          "word": "anyone",
-          "nth": 1
-        },
         "compare#1": {
           "word": "compare",
           "nth": 1
+        },
+        "eighty-seven#1": {
+          "word": "eighty-seven",
+          "nth": 1
         }
       },
-      "pxPerFt": 11.5,
+      "pxPerFt": 13,
       "originX": 130,
-      "rulerY": 980,
+      "rulerY": 975,
       "disclosure": "ILLUSTRATION, LENGTHS TO SCALE",
       "items": [
         {
@@ -991,31 +999,9 @@
           "fact": "ship_ft",
           "evidence": "reference",
           "lane": [
-            110,
-            285
+            180,
+            380
           ]
-        },
-        {
-          "id": "typical",
-          "shape": "sperm-whale",
-          "fact": "typical_male_ft",
-          "evidence": "reference",
-          "lane": [
-            295,
-            450
-          ],
-          "cue": "whale#1"
-        },
-        {
-          "id": "longest",
-          "shape": "sperm-whale",
-          "fact": "longest_recorded_ft",
-          "evidence": "reference",
-          "lane": [
-            460,
-            692
-          ],
-          "cue": "anyone#1"
         },
         {
           "id": "claim",
@@ -1023,59 +1009,57 @@
           "fact": "chase_claim_ft",
           "evidence": "inference",
           "lane": [
-            700,
-            950
+            520,
+            810
           ],
-          "cue": "compare#1"
+          "cue": "whale#1"
         }
       ],
       "texts": [
         {
-          "text": "SHIP",
-          "facts": [],
-          "at": [
-            1190,
-            180
+          "text": "SHIP: A LITTLE OVER 87 FT",
+          "facts": [
+            "ship_ft"
           ],
-          "size": 64,
-          "tone": "quiet"
+          "cue": "eighty-seven#1",
+          "at": [
+            130,
+            410
+          ],
+          "size": 64
         },
         {
-          "text": "52 FT",
-          "facts": [
-            "typical_male_ft"
-          ],
+          "text": "WHALE SIZE UNKNOWN",
+          "facts": [],
           "cue": "whale#1",
           "at": [
-            1190,
-            320
+            130,
+            850
           ],
-          "size": 104
+          "size": 84
         },
         {
-          "text": "79 FT",
-          "facts": [
-            "longest_recorded_ft"
-          ],
-          "cue": "anyone#1",
-          "at": [
-            1190,
-            525
-          ],
-          "size": 104
-        },
-        {
-          "text": "85 FT",
+          "text": "85 FT?",
           "facts": [
             "chase_claim_ft"
           ],
           "cue": "compare#1",
           "at": [
-            1190,
-            775
+            1320,
+            560
           ],
-          "size": 104,
+          "size": 130,
           "tone": "accent"
+        },
+        {
+          "text": "CHASE'S ESTIMATE",
+          "facts": [],
+          "cue": "compare#1",
+          "at": [
+            1320,
+            710
+          ],
+          "size": 64
         }
       ]
     },
@@ -1161,16 +1145,9 @@
       },
       "shots": [
         {
-          "file": "assets/still-essex-first-mate.jpg",
-          "credit": "Owen Chase, 1821, Harvard Library, via Wikimedia Commons. Public domain (US, published 1821)",
-          "zoom": [
-            1,
-            1.2
-          ],
-          "focus": [
-            45,
-            45
-          ],
+          "file": "assets/shot-og18-whale-alongside.mp4",
+          "note": "RECONSTRUCTION",
+          "startAt": 2,
           "shade": "all"
         },
         {
@@ -1270,6 +1247,17 @@
           ],
           "size": 130,
           "tone": "accent"
+        },
+        {
+          "text": "SOURCE: NOAA FISHERIES",
+          "facts": [],
+          "cue": "NOAA#1",
+          "at": [
+            470,
+            815
+          ],
+          "size": 56,
+          "tone": "quiet"
         },
         {
           "text": "ABOUT 200 FT AWAY",
@@ -1710,13 +1698,17 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-plate-p4.png",
+          "file": "assets/shot-og18-living-whale.jpg",
           "note": "ILLUSTRATION",
           "zoom": [
-            1,
-            1.05
+            1.12,
+            1.25
           ],
-          "shade": "none"
+          "focus": [
+            40,
+            45
+          ],
+          "shade": "all"
         }
       ],
       "texts": [
@@ -1726,7 +1718,7 @@
           "cue": "records#1",
           "at": [
             110,
-            830
+            450
           ],
           "size": 130,
           "tone": "accent"
@@ -1747,16 +1739,8 @@
           "word": "fifty-two",
           "nth": 1
         },
-        "table#1": {
-          "word": "table",
-          "nth": 1
-        },
         "lower#1": {
           "word": "lower",
-          "nth": 1
-        },
-        "under#1": {
-          "word": "under",
           "nth": 1
         }
       },
@@ -1765,7 +1749,7 @@
         1790
       ],
       "max": 85,
-      "disclosure": "LENGTHS TO SCALE",
+      "disclosure": "ILLUSTRATION, LENGTHS TO SCALE",
       "bars": [
         {
           "id": "share",
@@ -1774,8 +1758,7 @@
           "lane": [
             300,
             480
-          ],
-          "cue": "under#1"
+          ]
         }
       ],
       "texts": [
@@ -1805,16 +1788,16 @@
           "size": 110
         },
         {
-          "text": "(TABLE 3)",
+          "text": "MCCLAIN ET AL. 2015, PEERJ, TABLE 3",
           "facts": [
+            "study_year",
             "table_number"
           ],
-          "cue": "table#1",
           "at": [
             130,
             180
           ],
-          "size": 64,
+          "size": 60,
           "tone": "quiet"
         },
         {
@@ -1868,10 +1851,9 @@
           "fact": "longest_recorded_ft",
           "evidence": "reference",
           "lane": [
-            140,
-            580
-          ],
-          "cue": "longest#1"
+            120,
+            560
+          ]
         }
       ],
       "texts": [
@@ -1883,9 +1865,9 @@
           "cue": "seventy-nine#1",
           "at": [
             130,
-            640
+            600
           ],
-          "size": 190,
+          "size": 180,
           "tone": "accent"
         },
         {
@@ -1894,9 +1876,9 @@
           "cue": "male#1",
           "at": [
             760,
-            660
+            610
           ],
-          "size": 110
+          "size": 100
         },
         {
           "text": "SOUTH PACIFIC",
@@ -1904,9 +1886,9 @@
           "cue": "South#1",
           "at": [
             1090,
-            660
+            610
           ],
-          "size": 110
+          "size": 100
         },
         {
           "text": "1933",
@@ -1915,10 +1897,33 @@
           ],
           "cue": "1933#1",
           "at": [
-            760,
-            800
+            1090,
+            730
           ],
-          "size": 110
+          "size": 100
+        },
+        {
+          "text": "LONGEST IN THIS DATASET",
+          "facts": [],
+          "cue": "longest#1",
+          "at": [
+            130,
+            820
+          ],
+          "size": 64
+        },
+        {
+          "text": "MCCLAIN ET AL. 2015, PEERJ, TABLE 3",
+          "facts": [
+            "study_year",
+            "table_number"
+          ],
+          "at": [
+            130,
+            900
+          ],
+          "size": 52,
+          "tone": "quiet"
         }
       ]
     },
@@ -2171,7 +2176,7 @@
           "file": "assets/shot-og18-plate-p4b.png",
           "note": "ILLUSTRATION",
           "zoom": [
-            1.15,
+            1.08,
             1
           ],
           "shade": "none",
@@ -2226,21 +2231,58 @@
         "credible#1": {
           "word": "credible",
           "nth": 1
+        },
+        "lengths#1": {
+          "word": "lengths",
+          "nth": 1
+        },
+        "concluded#1": {
+          "word": "concluded",
+          "nth": 1
         }
       },
       "shots": [
         {
-          "file": "assets/shot-og18-plate-p4.png",
+          "file": "assets/shot-open-sea-empty.mp4",
           "note": "ILLUSTRATION",
           "zoom": [
-            1.3,
-            1
+            1.2,
+            1.2
           ],
-          "shade": "all",
           "focus": [
             50,
-            10
-          ]
+            0
+          ],
+          "shade": "all"
+        },
+        {
+          "file": "assets/shot-sperm-perspective-near.mp4",
+          "cue": "lengths#1",
+          "note": "ILLUSTRATION",
+          "zoom": [
+            1.2,
+            1.2
+          ],
+          "focus": [
+            50,
+            0
+          ],
+          "shade": "all"
+        },
+        {
+          "file": "assets/shot-open-sea-empty.mp4",
+          "cue": "concluded#1",
+          "note": "ILLUSTRATION",
+          "startAt": 3,
+          "zoom": [
+            1.2,
+            1.2
+          ],
+          "focus": [
+            50,
+            0
+          ],
+          "shade": "all"
         }
       ],
       "texts": [
@@ -2421,7 +2463,8 @@
             770
           ],
           "size": 130,
-          "tone": "accent"
+          "tone": "accent",
+          "until": "male#1"
         },
         {
           "text": "ASSUMED SCALE: 6 FT PERSON",
@@ -2681,8 +2724,8 @@
           "word": "1992",
           "nth": 1
         },
-        "Natural#1": {
-          "word": "Natural",
+        "British#1": {
+          "word": "British",
           "nth": 1
         }
       },
@@ -2705,49 +2748,83 @@
           "cue": "London's#1",
           "note": "ILLUSTRATION",
           "zoom": [
-            1.9,
-            1.5
+            1.12,
+            1.25
           ],
           "focus": [
-            20,
-            70
+            40,
+            45
           ],
           "shade": "all"
         }
       ],
       "texts": [
         {
-          "text": "BRITISH MUSEUM (NATURAL HISTORY)",
+          "text": "GUINNESS:",
           "facts": [],
           "cue": "museums#1",
           "at": [
             110,
-            336
+            230
           ],
-          "size": 100
+          "size": 64,
+          "tone": "quiet"
         },
         {
-          "text": "1992",
+          "text": "BRITISH MUSEUM",
+          "facts": [],
+          "cue": "museums#1",
+          "at": [
+            110,
+            320
+          ],
+          "size": 84
+        },
+        {
+          "text": "2015 STUDY:",
+          "facts": [
+            "study_year"
+          ],
+          "cue": "museums#1",
+          "at": [
+            960,
+            230
+          ],
+          "size": 64,
+          "tone": "quiet"
+        },
+        {
+          "text": "NATURAL HISTORY MUSEUM",
+          "facts": [],
+          "cue": "museums#1",
+          "at": [
+            960,
+            320
+          ],
+          "size": 84
+        },
+        {
+          "text": "RENAMED 1992",
           "facts": [
             "museum_name_year"
           ],
           "cue": "1992#1",
           "at": [
             110,
-            480
+            560
           ],
           "size": 130,
           "tone": "accent"
         },
         {
-          "text": "NATURAL HISTORY MUSEUM",
+          "text": "FORMERLY BRITISH MUSEUM (NATURAL HISTORY)",
           "facts": [],
-          "cue": "Natural#1",
+          "cue": "British#1",
           "at": [
             110,
-            650
+            730
           ],
-          "size": 110
+          "size": 76
         }
       ]
     },
@@ -2886,7 +2963,7 @@
       ],
       "texts": [
         {
-          "text": "84 FT",
+          "text": "84 FT BODY LENGTH",
           "facts": [
             "jaw_whale_ft"
           ],
@@ -3036,41 +3113,41 @@
           "credit": "Owen Chase, 1821, Harvard Library, via Wikimedia Commons. Public domain (US, published 1821)",
           "zoom": [
             1,
-            1.2
+            1.1
           ],
           "focus": [
-            70,
+            40,
             55
           ],
           "shade": "all"
         },
         {
-          "file": "assets/shot-og18-plate-p4b.png",
+          "file": "assets/shot-open-sea-empty.mp4",
           "cue": "catch#1",
           "note": "ILLUSTRATION",
           "zoom": [
-            1.15,
-            1
+            1.2,
+            1.2
           ],
-          "shade": "all",
           "focus": [
             50,
-            40
-          ]
+            0
+          ],
+          "shade": "all"
         },
         {
-          "file": "assets/shot-og18-plate-p3b-faded.png",
+          "file": "assets/shot-sperm-perspective-near.mp4",
           "cue": "couldn't#1",
-          "note": "ILLUSTRATION OF THE CLAIM",
+          "note": "ILLUSTRATION",
           "zoom": [
             1.2,
-            1
+            1.2
           ],
-          "shade": "all",
           "focus": [
-            20,
-            30
-          ]
+            50,
+            0
+          ],
+          "shade": "all"
         }
       ],
       "texts": [
@@ -3084,32 +3161,43 @@
             110,
             270
           ],
-          "size": 130,
+          "size": 110,
           "tone": "accent"
         },
         {
-          "text": "ONE DATASET: 79 FT",
+          "text": "LONGEST IN ONE DATASET: 79 FT",
           "facts": [
             "longest_recorded_ft"
           ],
           "cue": "seventy-nine#1",
           "at": [
             110,
-            460
+            440
           ],
-          "size": 130
+          "size": 110
         },
         {
-          "text": "JAW CLAIM: 84 FT, UNVERIFIED",
+          "text": "GUINNESS: NEARLY 84 FT BODY LENGTH",
           "facts": [
             "jaw_whale_ft"
           ],
           "cue": "verify#1",
           "at": [
             110,
-            650
+            610
           ],
-          "size": 120
+          "size": 92
+        },
+        {
+          "text": "UNVERIFIED",
+          "facts": [],
+          "cue": "verify#1",
+          "at": [
+            110,
+            740
+          ],
+          "size": 104,
+          "tone": "accent"
         }
       ]
     },
@@ -3121,10 +3209,6 @@
       "cues": {
         "open#1": {
           "word": "open",
-          "nth": 1
-        },
-        "could#1": {
-          "word": "could",
           "nth": 1
         }
       },
@@ -3141,8 +3225,7 @@
           "lane": [
             170,
             600
-          ],
-          "cue": "could#1"
+          ]
         }
       ],
       "texts": [
@@ -3354,17 +3437,24 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-leaving-ship.mp4",
-          "note": "RECONSTRUCTION"
+          "file": "assets/shot-og18-leaving-ship.jpg",
+          "note": "RECONSTRUCTION",
+          "zoom": [
+            1,
+            1.1
+          ],
+          "focus": [
+            50,
+            60
+          ]
         },
         {
-          "file": "assets/shot-og18-leaving-ship.mp4",
+          "file": "assets/shot-og18-leaving-ship.jpg",
           "cue": "Chase's#1",
           "note": "RECONSTRUCTION",
-          "startAt": 0.9,
           "zoom": [
             1.7,
-            1.8
+            1.85
           ],
           "focus": [
             58,
@@ -3503,6 +3593,10 @@
         "called#1": {
           "word": "called",
           "nth": 1
+        },
+        "2016#1": {
+          "word": "2016",
+          "nth": 1
         }
       },
       "shots": [
@@ -3511,20 +3605,34 @@
           "note": "ILLUSTRATION"
         },
         {
-          "file": "assets/still-nagoya-head.jpg",
+          "file": "assets/shot-og18-ramming.jpg",
           "cue": "called#1",
-          "credit": "Photo: KKPCW (Kyu3), CC BY-SA 4.0, via Wikimedia Commons",
+          "note": "ILLUSTRATION",
           "zoom": [
-            1.06,
+            1,
             1.12
           ],
           "focus": [
-            40,
-            45
+            60,
+            60
           ]
         }
       ],
-      "texts": []
+      "texts": [
+        {
+          "text": "SOURCE: PANAGIOTOPOULOU ET AL. 2016, PEERJ",
+          "facts": [
+            "ramming_study_year"
+          ],
+          "cue": "2016#1",
+          "at": [
+            110,
+            940
+          ],
+          "size": 56,
+          "tone": "quiet"
+        }
+      ]
     },
     {
       "id": "6-08",
@@ -3538,6 +3646,10 @@
         },
         "charge#1": {
           "word": "charge",
+          "nth": 1
+        },
+        "1997#1": {
+          "word": "1997",
           "nth": 1
         }
       },
@@ -3574,7 +3686,33 @@
           "startAt": 0.8
         }
       ],
-      "texts": []
+      "texts": [
+        {
+          "text": "GULF OF CALIFORNIA, 1997",
+          "facts": [
+            "pilot_year"
+          ],
+          "cue": "1997#1",
+          "at": [
+            110,
+            840
+          ],
+          "size": 84
+        },
+        {
+          "text": "REPORTED IN PANAGIOTOPOULOU ET AL. 2016, PEERJ",
+          "facts": [
+            "ramming_study_year"
+          ],
+          "cue": "1997#1",
+          "at": [
+            110,
+            950
+          ],
+          "size": 56,
+          "tone": "quiet"
+        }
+      ]
     },
     {
       "id": "6-09",
@@ -3582,10 +3720,6 @@
       "narration": "And a 2016 computer model suggests the tissue inside a sperm whale's forehead may help soften the blow on its skull.",
       "holdSeconds": 0.35,
       "cues": {
-        "computer#1": {
-          "word": "computer",
-          "nth": 1
-        },
         "soften#1": {
           "word": "soften",
           "nth": 1
@@ -3623,23 +3757,11 @@
         {
           "text": "BLUE = LOWER, RED = HIGHER STRESS",
           "facts": [],
-          "cue": "soften#1",
           "at": [
             110,
             110
           ],
           "size": 52,
-          "tone": "quiet"
-        },
-        {
-          "text": "SCHEMATIC",
-          "facts": [],
-          "cue": "computer#1",
-          "at": [
-            110,
-            800
-          ],
-          "size": 56,
           "tone": "quiet"
         },
         {
@@ -3654,8 +3776,10 @@
           "tone": "accent"
         },
         {
-          "text": "BASED ON A COMPUTER MODEL",
-          "facts": [],
+          "text": "COMPUTER MODEL: PANAGIOTOPOULOU ET AL. 2016, PEERJ",
+          "facts": [
+            "ramming_study_year"
+          ],
           "cue": "model#1",
           "at": [
             110,
@@ -3682,15 +3806,15 @@
       },
       "shots": [
         {
-          "file": "assets/still-essex-title.jpg",
-          "credit": "Owen Chase, 1821, Harvard Library, via Wikimedia Commons. Public domain (US, published 1821)",
+          "file": "assets/shot-og18-ramming.jpg",
+          "note": "RECONSTRUCTION",
           "zoom": [
-            1,
-            1.2
+            1.5,
+            1.75
           ],
           "focus": [
-            70,
-            60
+            45,
+            70
           ],
           "shade": "all"
         }
