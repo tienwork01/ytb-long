@@ -10,7 +10,7 @@ import bpy
 from exposure import expose
 from file_lock import held
 from look import IN_OPEN_WATER, LOOKS, chosen_look, choose_look, usual_look
-from shots import bodies, fossils, gulp, meal, open_sea_view, whales
+from shots import bodies, fossils, gulp, meal, open_sea_empty, open_sea_view, sperm_head, whales
 
 SHOTS = {
     "vertebra-pair": fossils.vertebra_pair,
@@ -34,6 +34,9 @@ SHOTS = {
     "the-gulp": gulp.the_gulp,
     "sperm-perspective": open_sea_view.sperm_perspective,
     "sperm-perspective-near": open_sea_view.sperm_perspective_near,
+    "open-sea-empty": open_sea_empty.open_sea_empty,
+    "sperm-head-section": sperm_head.sperm_head_section,
+    "sperm-head-impact": sperm_head.sperm_head_impact,
 }
 
 SAMPLES_IN_WATER, SAMPLES_UP_CLOSE = 12, 20
