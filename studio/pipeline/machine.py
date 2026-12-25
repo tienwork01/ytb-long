@@ -1,9 +1,12 @@
+import os
 import sys
+import tempfile
+from pathlib import Path
 
 from file_lock import held
-from scene_props import STUDIO
 
-LOCK = STUDIO / "build" / "machine.lock"
+# One lock for the whole machine, so worktrees side by side do not render at the same time.
+LOCK = Path(os.environ.get("OCEAN_GIANTS_MACHINE_LOCK") or Path(tempfile.gettempdir()) / "ocean-giants-machine.lock")
 
 
 def say_waiting():
