@@ -3598,14 +3598,43 @@
       ],
       "texts": [
         {
+          "text": "WITH PARTITIONS",
+          "facts": [],
+          "at": [
+            110,
+            250
+          ],
+          "size": 60
+        },
+        {
+          "text": "WITHOUT PARTITIONS",
+          "facts": [],
+          "at": [
+            1050,
+            250
+          ],
+          "size": 60
+        },
+        {
+          "text": "BLUE = LOWER, RED = HIGHER STRESS",
+          "facts": [],
+          "cue": "soften#1",
+          "at": [
+            110,
+            110
+          ],
+          "size": 52,
+          "tone": "quiet"
+        },
+        {
           "text": "SCHEMATIC",
           "facts": [],
           "cue": "computer#1",
           "at": [
             110,
-            720
+            800
           ],
-          "size": 64,
+          "size": 56,
           "tone": "quiet"
         },
         {
@@ -3614,9 +3643,9 @@
           "cue": "soften#1",
           "at": [
             110,
-            800
+            870
           ],
-          "size": 96,
+          "size": 80,
           "tone": "accent"
         },
         {
@@ -3625,9 +3654,9 @@
           "cue": "model#1",
           "at": [
             110,
-            920
+            965
           ],
-          "size": 72
+          "size": 56
         }
       ]
     },
