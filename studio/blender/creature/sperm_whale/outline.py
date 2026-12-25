@@ -20,7 +20,7 @@ def evenly_spaced(loop, count):
     return np.stack([np.interp(even, distance, closed[:, axis]) for axis in range(2)], axis=1)
 
 
-def smooth_loop(loop, passes=10):
+def smooth_loop(loop, passes=5):
     for _ in range(passes):
         loop = (np.roll(loop, 1, axis=0) + 2 * loop + np.roll(loop, -1, axis=0)) / 4
     return loop
@@ -46,12 +46,13 @@ class Silhouette:
         return self.eye + (points - self.eye) * (self.distance / (points[..., 1:2] - self.eye[1]))
 
     def outline(self, placed):
-        """A closed path around the animal, from the nose over the back to the flukes and home below."""
+        """A closed path around the animal, from the front of the head over the back to the flukes and home below."""
         across, _, up = self.seen(placed).T
         places = [across[self.members[0]].min(), *(across[inside].mean() for inside in self.members[1:-1]), across[self.members[-1]].max()]
         top = [(place, up[inside].max()) for place, inside in zip(places, self.members)]
         foot = [(place, up[inside].min()) for place, inside in zip(places, self.members)]
-        loop = widened(smooth_loop(evenly_spaced(np.array(top + foot[::-1]), LOOP_POINTS)), CLEARANCE)
+        front = (places[0], (top[0][1] + foot[0][1]) / 2)
+        loop = widened(smooth_loop(evenly_spaced(np.array([front, *top, *foot[::-1]]), LOOP_POINTS)), CLEARANCE)
         loop = np.concatenate([loop, loop[:1]])
         return np.stack([loop[:, 0], np.full(len(loop), self.distance), loop[:, 1]], axis=1)
 
@@ -61,10 +62,10 @@ def dash_count(path):
 
 
 def dash_vertices(path, count):
-    """Dashes spread evenly along the path; the first one sits across its start, the front of the head."""
+    """Dashes spread evenly along the path; its start, the front of the head, is a gap, so dashes turn the corners."""
     distance = travelled(path)
     share = DASH / (DASH + GAP)
-    along = (np.arange(count)[:, None] + np.linspace(-0.5 * share, 0.5 * share, DASH_POINTS)) * distance[-1] / count % distance[-1]
+    along = (np.arange(count)[:, None] + 0.5 + np.linspace(-0.5 * share, 0.5 * share, DASH_POINTS)) * distance[-1] / count % distance[-1]
     points = np.stack([np.interp(along, distance, path[:, axis]) for axis in range(3)], axis=-1)
     direction = np.gradient(points, axis=1)
     direction /= np.linalg.norm(direction, axis=-1, keepdims=True)

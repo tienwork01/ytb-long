@@ -19,7 +19,7 @@ STATIONS = np.array([0.0, 0.03, 0.08, 0.15, 0.22, 0.30, 0.36, 0.44, 0.54, 0.64, 
 BACK = np.array([0.074, 0.079, 0.084, 0.087, 0.086, 0.079, 0.080, 0.089, 0.087, 0.075, 0.055, 0.036, 0.021, 0.008])
 BELLY = np.array([-0.036, -0.042, -0.048, -0.054, -0.062, -0.082, -0.098, -0.108, -0.102, -0.083, -0.057, -0.036, -0.021, -0.008])
 HALF_WIDTH = np.array([0.042, 0.048, 0.054, 0.058, 0.061, 0.067, 0.075, 0.081, 0.074, 0.057, 0.036, 0.020, 0.012, 0.006])
-DRAWN_KNUCKLES, HAZE_DEPTH = 0.35, 0.045
+DRAWN_KNUCKLES, DRAWN_SNOUT, DRAWN_FLUKES, HAZE_DEPTH = 0.35, 0.014, 0.2, 0.045
 KNUCKLES = ((0.728, 0.0070), (0.760, 0.0065), (0.789, 0.0055), (0.818, 0.0045), (0.844, 0.0035))
 
 
@@ -40,8 +40,8 @@ def rounded(value, power):
     return np.sign(value) * np.abs(value) ** power
 
 
-def blunt_snout(x):
-    ahead = np.clip(1 - x / SNOUT_DEPTH, 0, 1)
+def blunt_snout(x, depth):
+    ahead = np.clip(1 - x / depth, 0, 1)
     return (1 - ahead**SNOUT_BLUNTNESS) ** (1 / SNOUT_BLUNTNESS)
 
 
@@ -70,11 +70,11 @@ def blowhole_marks(x, side, height):
     return slit, mound
 
 
-def build_trunk(knuckles=1.0):
+def build_trunk(knuckles=1.0, snout=SNOUT_DEPTH):
     x_line = BODY_END * np.linspace(0, 1, BODY_ROWS) ** 1.45
     x, angle = np.meshgrid(x_line, np.linspace(0, 2 * np.pi, BODY_POINTS, endpoint=False), indexing="ij")
     side, height = cross_section(x, angle, knuckles)
-    closing = blunt_snout(x)
+    closing = blunt_snout(x, snout)
     side, height = side * closing, SNOUT_MIDDLE + (height - SNOUT_MIDDLE) * closing
     slit, mound = blowhole_marks(x, side, height)
     receding = 0.012 * smoothstep(0.045, -0.045, height) * (1 - smoothstep(0.0, 0.10, x))
@@ -145,10 +145,12 @@ def build_drawn_whale(waterline):
     """The part of the animal above a waterline fixed to its body, to be drawn over the sea.
 
     waterline gives the height of the cut, in body lengths, at a distance x behind the nose and y to the side.
-    The shade is the height above the cut, from 0 to 1. Knuckles are softer: dashes cannot follow sharp ones.
+    The shade is the height above the cut, from 0 to 1. Dashes cannot follow small shapes, so the knuckles are
+    softer, the head is squarer, and the flukes are narrow: spread out, their far side stands up like a bump.
     """
-    trunk, _ = build_trunk(DRAWN_KNUCKLES)
-    whole = merge_surfaces([trunk, build_flukes()])
+    trunk, _ = build_trunk(DRAWN_KNUCKLES, DRAWN_SNOUT)
+    flukes = build_flukes()
+    whole = merge_surfaces([trunk, replace(flukes, vertices=flukes.vertices * (1, DRAWN_FLUKES, 1))])
     x, side, height = whole.vertices.T
     cut = waterline(x, side)
     above = np.maximum(height - cut, 0)

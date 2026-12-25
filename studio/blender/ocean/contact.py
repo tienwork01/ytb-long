@@ -11,6 +11,10 @@ CALM_ENDS, ENDS_WAVER, END_FADE = 1.6, 0.12, 3.0
 RUN_UP, RUN_UP_REACH = 0.13, 0.80
 LOBES, SHORTEST_LOBE, LONGEST_LOBE = 26, 1.1, 7.0
 FOAM = (0.52, 0.57, 0.60, 1)
+SLAP, BLINK = (0.10, 0.42), 0.1  # how fast the water must climb to foam, in metres a second
+FOAM_AGES, FOAM_LASTS, FOAM_REACH = np.arange(0.0, 3.3, 0.3), 1.3, 3.0
+FOAM_DRIFT, FOAM_SPREAD = 0.30, 0.45
+FOAM_START, FOAM_WIDTH, BREAKS = 0.45, 0.40, (0.05, 0.50)
 
 
 class RunUp:
@@ -107,21 +111,36 @@ class Waterline:
         return 1 - np.clip(animal[:, 2] - self.along(self.level, animal[:, 0]), 0, 1)
 
 
-def torn_foam(graph, distance):
-    """Clots of foam that hug the waterline for a metre or two and then leave it bare.
+class Foam:
+    """Foam thrown up where the water climbs the flank fast, which then drifts downwind, spreads and is gone in seconds."""
 
-    distance runs from 0 at the waterline to 1 where the foam ends, over the water or up the skin.
-    """
-    place = graph.add("ShaderNodeNewGeometry").outputs["Position"]
-    clock = add_clock(graph)
+    def __init__(self, places, water, run_up):
+        self.places, self.water, self.run_up = places, water, run_up
 
-    def noise(stretch, pace, detail):
-        spot = graph.add("ShaderNodeVectorMath", {0: place, 1: stretch}, operation="MULTIPLY").outputs[0]
-        settings = {"Vector": spot, "W": graph.math("MULTIPLY", clock, pace), "Scale": 1.0, "Detail": detail, "Roughness": 0.70, "Distortion": 0.4}
-        return graph.add("ShaderNodeTexNoise", settings, noise_dimensions="4D").outputs[0]
+    def slapped(self, seconds):
+        """How hard the water climbs the flank at each place, from 0 to 1."""
+        now, before = (self.water.shift(moment)[:, 2] + self.run_up.height(self.places, moment) for moment in (seconds, seconds - BLINK))
+        return smoothstep(*SLAP, (now - before) / BLINK)
 
-    clots = graph.add("ShaderNodeMapRange", {0: noise((0.55, 0.12, 0.0), 0.22, 3.0), 1: 0.42, 2: 0.66}, interpolation_type="SMOOTHSTEP").outputs[0]
-    thinning = graph.math("SUBTRACT", 1.0, distance)
-    holes = graph.add("ShaderNodeMapRange", {0: noise((6.0, 3.5, 26.0), 0.5, 10.0), 1: 0.36, 2: 0.62, 3: 0.05, 4: 1.0}).outputs[0]
-    left_over = graph.math("SUBTRACT", graph.math("MULTIPLY", clots, thinning), holes)
-    return graph.add("ShaderNodeMapRange", {0: left_over, 1: -0.10, 2: 0.50, 3: 0.0, 4: 0.80}, interpolation_type="SMOOTHSTEP").outputs[0]
+    def amount(self, x, gap, seconds, waterline):
+        """How much foam lies at each point; none is thrown where the animal does not break the surface."""
+        amount = np.zeros(len(x))
+        breaking = smoothstep(*BREAKS, waterline.along(waterline.top - waterline.level, self.places, outside=0.0))
+        close = np.flatnonzero(gap < FOAM_REACH)
+        for age in FOAM_AGES:
+            thrown = np.interp(x[close] - FOAM_DRIFT * age, self.places, breaking * self.slapped(seconds - age))
+            spread = (gap[close] - FOAM_START - FOAM_SPREAD * age) / (FOAM_WIDTH + FOAM_SPREAD * age)
+            amount[close] = np.maximum(amount[close], thrown * np.exp(-age / FOAM_LASTS - spread**2))
+        return amount
+
+
+def torn_foam(graph, amount):
+    """Foam as lace that opens into scraps as it thins; it lies on the water and moves with it."""
+    drift = graph.add("ShaderNodeCombineXYZ", {0: graph.math("MULTIPLY", add_clock(graph), -FOAM_DRIFT)}).outputs[0]
+    place = graph.add("ShaderNodeVectorMath", {0: graph.attribute("rest", "Vector"), 1: drift}, operation="ADD").outputs[0]
+    spot = graph.add("ShaderNodeVectorMath", {0: place, 1: (2.0, 0.9, 0.0)}, operation="MULTIPLY").outputs[0]
+    settings = {"Vector": spot, "W": graph.math("MULTIPLY", add_clock(graph), 0.35), "Scale": 1.0, "Detail": 9.0, "Roughness": 0.68, "Distortion": 0.5}
+    lace = graph.add("ShaderNodeTexNoise", settings, noise_dimensions="4D").outputs[0]
+    left_over = graph.math("SUBTRACT", graph.math("ADD", lace, graph.math("MULTIPLY", amount, 0.34)), 0.68)
+    whole = graph.add("ShaderNodeMapRange", {0: left_over, 1: 0.0, 2: 0.16, 3: 0.0, 4: 0.80}, interpolation_type="SMOOTHSTEP").outputs[0]
+    return graph.math("MULTIPLY", whole, graph.add("ShaderNodeMapRange", {0: amount, 1: 0.05, 2: 0.30}).outputs[0])

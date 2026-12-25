@@ -2,7 +2,7 @@ import bpy
 import numpy as np
 
 from creature.surface import grid_faces, smoothstep
-from ocean.contact import FOAM, NOWHERE, RunUp, Waterline, torn_foam
+from ocean.contact import FOAM, NOWHERE, Foam, RunUp, Waterline, torn_foam
 from ocean.materials import add_clock
 from ocean.node_graph import NodeGraph, new_material
 from ocean.scene import link_object
@@ -11,9 +11,9 @@ GRAVITY = 9.81
 WAVE_COUNT, SHORTEST, LONGEST = 76, 0.9, 34.0
 WAVE_HEIGHT, WIND_HEADING, WIND_SPREAD = 0.52, 0.55, 0.62
 CHOP = 0.75
-CELL, CLEAR_DEPTH, OUT_OF_SIGHT = 0.22, 0.28, -2.0
-FOAM_REACH, SLICK_REACH, MIRROR_REACH = 3.2, 5.0, 9.0
-WATER_FIELDS = ("covering", "nearness", "rise")
+CELL, CLEAR_DEPTH, OUT_OF_SIGHT = 0.22, 0.45, -2.0
+SLICK_REACH, MIRROR_REACH = 4.0, 3.6
+WATER_FIELDS = ("covering", "nearness", "rise", "foam")
 COLUMNS, ROWS = 760, 620
 STEEPEST_VIEW, SHALLOWEST_VIEW = 12.5, 0.012
 SEA_DEEP, SKIN_BELOW = (0.004, 0.017, 0.023, 1), (0.026, 0.028, 0.028, 1)
@@ -73,7 +73,7 @@ def ripples(graph, far, gust, slick):
     squeezed = graph.add("ShaderNodeVectorMath", {0: place, 1: (1.0, 0.55, 1.0)}, operation="MULTIPLY").outputs[0]
     calmer = graph.math("SUBTRACT", 1.0, graph.math("MULTIPLY", far, 0.85))
     windy = graph.math("MULTIPLY", calmer, graph.math("ADD", 0.55, graph.math("MULTIPLY", gust, 0.80)))
-    strength = graph.math("MULTIPLY", windy, graph.math("SUBTRACT", 1.0, graph.math("MULTIPLY", slick, 0.55)))
+    strength = graph.math("MULTIPLY", windy, graph.math("SUBTRACT", 1.0, graph.math("MULTIPLY", slick, 0.25)))
     normal = graph.add("ShaderNodeNewGeometry").outputs["Normal"]
     for scale, speed, distance in RIPPLES:
         settings = {"Vector": squeezed, "W": graph.math("MULTIPLY", clock, speed), "Scale": scale, "Detail": 3.0, "Roughness": 0.55, "Distortion": 0.3}
@@ -107,7 +107,7 @@ def mirrored_body(graph, normal, gap):
     bounced = graph.add("ShaderNodeSeparateXYZ", {0: graph.add("ShaderNodeVectorMath", {0: onward, 1: normal}, operation="REFLECT").outputs[0]})
     climb = graph.math("DIVIDE", bounced.outputs["Z"], graph.math("MAXIMUM", bounced.outputs["Y"], 0.05))
     passes_over = graph.math("SUBTRACT", graph.math("MULTIPLY", climb, gap), graph.attribute("rise", "Fac"))
-    met = graph.add("ShaderNodeMapRange", {0: passes_over, 1: -0.12, 2: 0.12, 3: 1.0, 4: 0.0}, interpolation_type="SMOOTHSTEP").outputs[0]
+    met = graph.add("ShaderNodeMapRange", {0: passes_over, 1: -0.60, 2: 0.30, 3: 1.0, 4: 0.0}, interpolation_type="SMOOTHSTEP").outputs[0]
     return graph.math("MULTIPLY", met, within(graph, gap, MIRROR_REACH))
 
 
@@ -125,9 +125,8 @@ def sea_material():
     mirror = graph.add("ShaderNodeEmission", {"Color": graph.mix_colour(glancing, STEEP_WATER, BODY_MIRRORED)}).outputs[0]
     sheltered = graph.add("ShaderNodeMixShader", {0: mirrored_body(graph, normal, gap), 1: open_water, 2: mirror}).outputs[0]
     clear = graph.add("ShaderNodeMixShader", {0: graph.math("MULTIPLY", graph.attribute("covering", "Fac"), 0.7), 1: sheltered, 2: skin}).outputs[0]
-    away = graph.math("DIVIDE", gap, FOAM_REACH)
     foam = graph.add("ShaderNodeBsdfDiffuse", {"Color": FOAM}).outputs[0]
-    water = graph.add("ShaderNodeMixShader", {0: torn_foam(graph, graph.math("MINIMUM", away, 1.0)), 1: clear, 2: foam}).outputs[0]
+    water = graph.add("ShaderNodeMixShader", {0: torn_foam(graph, graph.attribute("foam", "Fac")), 1: clear, 2: foam}).outputs[0]
     painted = graph.add("ShaderNodeEmission", {"Color": distant_sea(graph, distance)}).outputs[0]
     beyond = graph.add("ShaderNodeMapRange", {0: distance, 1: 130.0, 2: 480.0, 3: 0.0, 4: 0.96}, interpolation_type="SMOOTHSTEP").outputs[0]
     whole = graph.add("ShaderNodeMixShader", {0: beyond, 1: water, 2: painted}).outputs[0]
@@ -175,15 +174,18 @@ def thinly_covered(surface, animal):
 
 
 class OpenSea:
-    def __init__(self, eye_height, half_angle):
+    def __init__(self, eye_height, half_angle, flank):
+        """flank is a row of points along X, given as x and y, where the water meets the animal."""
         x, y, spacing = view_grid(eye_height, half_angle)
         self.rest = np.stack([x, y, np.zeros_like(x)], axis=1).astype(np.float32)
         self.waves, self.run_up = Waves(x, y, spacing), RunUp()
+        self.foam = Foam(flank[0], Waves(*flank, np.full(len(flank[0]), CELL)), self.run_up)
         self.mesh = bpy.data.meshes.new("open_sea")
         self.mesh.from_pydata(self.rest.tolist(), [], grid_faces(ROWS, COLUMNS, wrap=False).tolist())
         self.mesh.shade_smooth()
         for name in WATER_FIELDS:
             self.mesh.attributes.new(name, "FLOAT", "POINT")
+        self.mesh.attributes.new("rest", "FLOAT_VECTOR", "POINT").data.foreach_set("vector", self.rest.ravel())
         self.mesh.materials.append(sea_material())
         link_object("open_sea", self.mesh)
 
@@ -192,9 +194,10 @@ class OpenSea:
         surface = self.rest + self.waves.shift(seconds)
         waterline = Waterline(animal, surface, lambda x: self.run_up.height(x, seconds))
         surface[:, 2] += waterline.heave(surface)
-        nearness = NOWHERE - np.minimum(waterline.gap(surface), NOWHERE)
+        gap = np.minimum(waterline.gap(surface), NOWHERE)
+        foam = self.foam.amount(self.rest[:, 0], gap, seconds, waterline)
         self.mesh.vertices.foreach_set("co", surface.ravel())
-        for name, values in zip(WATER_FIELDS, (thinly_covered(surface, animal), nearness, waterline.rise(surface))):
+        for name, values in zip(WATER_FIELDS, (thinly_covered(surface, animal), NOWHERE - gap, waterline.rise(surface), foam)):
             self.mesh.attributes[name].data.foreach_set("value", values.astype(np.float32))
         self.mesh.update()
         return waterline

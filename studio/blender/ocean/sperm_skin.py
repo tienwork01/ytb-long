@@ -1,4 +1,3 @@
-from ocean.contact import FOAM, torn_foam
 from ocean.node_graph import new_material
 from ocean.worn_skin import stretched, worn_colour, worn_normal
 
@@ -8,10 +7,9 @@ WORN_PATCH = (0.155, 0.138, 0.122, 1)
 PALE_LIP = (0.520, 0.480, 0.430, 1)
 SLIT_BLACK = (0.006, 0.006, 0.007, 1)
 FAR_HAZE = (0.62, 0.78, 0.86, 1)
-GUESS_CYAN, DASH_CYAN = (0.36, 0.86, 1.0, 1), (0.0, 0.27, 0.66, 1)
+GUESS_CYAN, DASH_CYAN = (0.36, 0.86, 1.0, 1), (0.0, 0.21, 0.58, 1)
 HEAD_ENDS, WRINKLES_BEGIN = 0.27, 0.36
 TAIL_BEGINS, FLUKES_BEGIN = 0.84, 0.92
-FOAM_CLIMB = 0.16
 
 
 def furrows(graph, rest):
@@ -45,8 +43,7 @@ def skin_shader(graph):
     sunken = graph.math("MULTIPLY", folds, -1.0)
     wrinkled = graph.add("ShaderNodeBump", {"Strength": 0.45, "Distance": 0.05, "Height": sunken, "Normal": worn_normal(graph, rest, 0.22)}).outputs[0]
     worn = graph.add("ShaderNodeMapRange", {0: clouds, 1: 0.35, 2: 0.65, 3: 0.44, 4: 0.64}).outputs[0]
-    lapped = graph.attribute("lapped", "Fac")
-    washed = lapped_by_water(graph, clouds, lapped)
+    washed = lapped_by_water(graph, clouds, graph.attribute("lapped", "Fac"))
     wet = graph.math("SUBTRACT", worn, graph.math("MULTIPLY", washed, 0.05))
     soaked = graph.mix_colour(graph.math("ADD", 0.12, graph.math("MULTIPLY", washed, 0.55)), colour, SLIT_BLACK)
     along = graph.add("ShaderNodeSeparateXYZ", {0: rest}).outputs["X"]
@@ -55,15 +52,12 @@ def skin_shader(graph):
     beads = graph.add("ShaderNodeMapRange", {0: clouds, 1: 0.40, 2: 0.62, 3: 0.75, 4: 0.15}).outputs[0]
     running = graph.math("MULTIPLY", dulled, graph.math("MAXIMUM", washed, beads))
     film = {
-        "Specular IOR Level": graph.math("MULTIPLY", dulled, 0.4),
-        "Coat Weight": graph.math("MULTIPLY", running, graph.math("ADD", 0.25, graph.math("MULTIPLY", behind_head, 0.75))),
-        "Coat Roughness": graph.math("SUBTRACT", 0.42, graph.math("MULTIPLY", behind_head, 0.18)),
+        "Specular IOR Level": graph.math("MULTIPLY", dulled, 0.32),
+        "Coat Weight": graph.math("MULTIPLY", running, graph.math("ADD", 0.18, graph.math("MULTIPLY", behind_head, 0.42))),
+        "Coat Roughness": graph.math("SUBTRACT", 0.46, graph.math("MULTIPLY", behind_head, 0.14)),
         "Coat Normal": wrinkled,
     }
-    skin = graph.add("ShaderNodeBsdfPrincipled", {"Base Color": soaked, "Roughness": wet, "Normal": wrinkled, **film}).outputs[0]
-    climb = graph.math("DIVIDE", graph.math("SUBTRACT", 1.0, lapped), FOAM_CLIMB)
-    foam = graph.add("ShaderNodeBsdfDiffuse", {"Color": FOAM}).outputs[0]
-    return graph.add("ShaderNodeMixShader", {0: torn_foam(graph, graph.math("MINIMUM", climb, 1.0)), 1: skin, 2: foam}).outputs[0]
+    return graph.add("ShaderNodeBsdfPrincipled", {"Base Color": soaked, "Roughness": wet, "Normal": wrinkled, **film}).outputs[0]
 
 
 def sperm_skin_material():

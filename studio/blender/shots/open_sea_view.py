@@ -24,18 +24,24 @@ SEA_HALF_ANGLE = math.radians(15.5)
 AIM_AHEAD, AIM_DROP = 12.0, math.radians(4.3)
 CLAIM_APPEARS, CLAIM_COMPLETE = 1.8, 2.3
 SUPPOSED_OPACITY, NEARNESS, OUTLINE_AHEAD = 0.36, 0.90, 4.0
-LOGGING = Rest(tail_lift=0.042, tail_turn=0.15, roll=0.03)
+LOGGING = Rest(tail_lift=0.026, roll=0.03)
 FLOAT_LEVEL, HEAD_UP = -0.031, 0.012
-HEAVE_SHARE, PITCH_SHARE = 0.80, 0.70
-BOB_HEIGHT, BOB_SECONDS = 0.0050, 5.6
+HEAVE_SHARE, PITCH_SHARE, TAIL_SHARE = 0.90, 1.0, 0.78
+BOB_HEIGHT, BOB_SECONDS = 0.0045, 5.6
+NOD, NOD_SECONDS, NOD_START = 0.006, 4.6, 0.6
 FLUKES_PLACE, FLUKES_REACH = 0.45, 0.06
+TAIL_SHOWN, FLANK = 0.016, 1.1
 SUNLIGHT = {"rotation_degrees": (52, 0, -38), "strength": 3.6, "colour": (1.0, 0.95, 0.87), "softness": 0.02}
 
 
-def resting_waterline(x, y):
-    """Where still water meets the resting whale, as a height on its unbent body in body lengths."""
+def drawn_waterline(x, y):
+    """Where still water meets the resting whale, as a height on its unbent body in body lengths.
+
+    It dips at the tail, to draw the sunken flukes as well: the drawing has to show the whole length.
+    """
     turn = LOGGING.roll + LOGGING.tail_turn * lifted(x)
-    return ((x - 0.5) * HEAD_UP - FLOAT_LEVEL - LOGGING.tail_lift * lifted(x) - y * np.sin(turn)) / np.cos(turn)
+    dip = (LOGGING.tail_lift + FLUKES_PLACE * HEAD_UP + TAIL_SHOWN) * lifted(x)
+    return ((x - 0.5) * HEAD_UP - FLOAT_LEVEL - dip - y * np.sin(turn)) / np.cos(turn)
 
 
 class LoggingWhale:
@@ -53,8 +59,10 @@ class LoggingWhale:
     def ride(self, seconds):
         rise = self.water.shift(seconds)[:, 2]
         bob = BOB_HEIGHT * self.length * math.sin(2 * math.pi * seconds / BOB_SECONDS)
-        heave, pitch = HEAVE_SHARE * rise.mean() + bob, PITCH_SHARE * float(self.lever @ rise) - HEAD_UP
-        tail_rise = (self.water_at_flukes.shift(seconds)[:, 2].mean() - heave) / self.length - FLUKES_PLACE * pitch
+        nod = NOD * math.sin(2 * math.pi * seconds / NOD_SECONDS + NOD_START)
+        heave, pitch = HEAVE_SHARE * rise.mean() + bob, PITCH_SHARE * float(self.lever @ rise) + nod - HEAD_UP
+        tail_water = TAIL_SHARE * self.water_at_flukes.shift(seconds)[:, 2].mean()
+        tail_rise = (tail_water - heave) / self.length - FLUKES_PLACE * pitch
         origin = (-0.5 * self.length, self.distance, heave + FLOAT_LEVEL * self.length)
         return self.whale.pose(seconds, origin, pitch, tail_rise)
 
@@ -103,7 +111,8 @@ def measured_view(samples):
     stage, keys = deck_stage(samples), deck_view()
     near = LoggingWhale(SpermWhale("measured_whale", MEASURED_WHALE, sperm_skin_material(), LOGGING), MEASURED_DISTANCE)
     rail = ShipRail()
-    sea = OpenSea(EYE_HEIGHT, SEA_HALF_ANGLE)
+    along = np.linspace(-0.55, 0.55, 180) * MEASURED_WHALE
+    sea = OpenSea(EYE_HEIGHT, SEA_HALF_ANGLE, (along, np.full(180, MEASURED_DISTANCE - FLANK)))
 
     def update(seconds):
         stage.advance(seconds, keys)
@@ -121,7 +130,7 @@ def sperm_perspective_near(samples):
 
 def sperm_perspective(samples):
     move_measured, skin = measured_view(samples), supposed_skin_material(SUPPOSED_OPACITY)
-    drawn = DrawnWhale("claimed_whale", CLAIMED_WHALE, skin, LOGGING, resting_waterline, EYE, NEARNESS)
+    drawn = DrawnWhale("claimed_whale", CLAIMED_WHALE, skin, LOGGING, drawn_waterline, EYE, NEARNESS)
     claimed = LoggingWhale(drawn, CLAIMED_DISTANCE)
     outline = DashedOutline(claimed)
 
@@ -132,6 +141,6 @@ def sperm_perspective(samples):
         for part in (drawn.body, outline.dashes):
             part.hide_render = presence == 0
         set_presence(skin, presence)
-        set_presence(outline.material, presence)
+        set_presence(outline.material, math.sqrt(presence))
 
     return update
