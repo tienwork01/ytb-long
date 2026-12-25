@@ -4,7 +4,7 @@ from contextlib import contextmanager
 from scene_props import STUDIO
 from tools import run_remotion
 
-QUALITY = ["--codec=h264", "--crf=16", "--pixel-format=yuv420p", "--color-space=bt709", "--audio-codec=aac", "--log=error"]
+QUALITY = ["--codec=h264", "--crf=16", "--pixel-format=yuv420p", "--color-space=bt709", "--image-format=png", "--audio-codec=aac", "--log=error"]
 
 
 @contextmanager

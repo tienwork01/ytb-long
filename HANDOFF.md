@@ -44,6 +44,7 @@ Kênh YouTube video dài cho khán giả Mỹ, định vị "How do we know?" (l
 | Thumbnail | Đã duyệt: `studio/out/thumbnails/og16/g-80ft-from-this.jpg`, `studio/out/thumbnails/og22/d4-105ft-art.jpg` |
 | Phim tập 2 (OG22) | **Xong bản 4**, chưa đăng, người dùng chưa xem: `studio/out/og22/ban-4.mp4` (giống `full.mp4`) và `ban-4.srt`. 12:55, 23.259 khung, 67/67 cảnh đạt, đỉnh −2,96 dBFS |
 | Điểm tập 2 | Bản 3: 7,5 (Claude), 6,5 (Codex). Bản 4: 7,5 (Claude), 6,0 (Codex). Lỗi còn lại: `research/evidence/studio/og22_blind_score.md` |
+| Máy Windows | Đã cài và chạy thử ngày 25/12/2026: 0-02 của OG22 trượt kiểm độ dày viền vì khung JPEG, đã sửa bằng khung PNG và nay đạt, xem mục 4 việc 5 |
 | Bộ kiểm | Mã `src/` đã đổi khi làm tập 2, nên `ready_scenes.py --episode og16` báo cảnh cũ; phim OG16 đã chốt không bị ảnh hưởng, đừng dựng lại. `red_test.py` bắt 8/8 lỗi cài sẵn; bài thử của bộ kiểm: 104 bài, 2 bài cũ trượt (`test_round16`, cảnh 8-01 và 6-05) |
 
 **Yếu nhất:** đĩa đốt sống lặp ở 6:32 đến 7:37, biểu đồ giữ lâu ở 3:12 đến 3:47, cá trong suốt lặp nhiều; nhãn AI nên to hơn và có nền tối.
@@ -84,7 +85,8 @@ Mỗi công cụ chỉ thử một ảnh. Ảnh ChatGPT đã tải và dùng tro
 
    Cảnh 3D mới phải làm mẫu và được Codex cùng một agent mới duyệt mù trước, không hỏi người dùng (skill `ocean-shot-look`). Sửa mã 3D thì chuyển thư mục khung cũ trong `build/shots3d/` sang `build/backup/` rồi chạy `uv run python pipeline/shots3d/finish_shot.py CANH SO_KHUNG`. Sửa `verify/` thì chạy lại `pipeline/red/red_test.py`.
 
-5. **Mã đã sửa để chạy cả Windows (25/12/2026), chưa thử trên máy Windows thật.** Khóa file ở `pipeline/file_lock.py`, gọi Remotion và Blender qua `pipeline/tools.py`; `finish_shot.sh` thay bằng `finish_shot.py`. Mã `blender/` và `verify/` đổi, nên mẫu 3D đã duyệt phải làm lại nếu vẽ tiếp, và `ready_scenes.py` báo các cảnh cũ chưa kiểm; phim đã xong không đổi.
+5. **Thử trên Windows 11 thật ngày 25/12/2026** (Node 24.21, uv 0.14, không WSL, không Blender): `test_file_lock.py` đạt 4/4; tạo giọng và dựng 0-02 chạy được; `verify_scenes.py --episode og22` trượt 0-02 vì viền trắng của cá voi `real` chỉ khoảng 3 px thay vì 6 px (`style.real.stroke.settled` 2,97, `final` 2,93, sai số cho phép 2,5). Nguyên nhân (đo trên 11 khung cuối): Chrome dựng viền đúng (ảnh tĩnh PNG đo 4,6 px), nhưng Remotion mặc định chuyển khung sang JPEG trước khi mã hóa, và ảnh JPEG trên Windows làm lệch màu ở mép viền ra ngoài khoảng màu bộ kiểm chấp nhận. Thêm `--image-format=png` cho 4,36 px, `--jpeg-quality=100` cho 4,30 px. **Đã sửa:** thêm `--image-format=png` vào `QUALITY` trong `pipeline/remotion_site.py`; dựng lại 0-02 (27 giây) thì `PASS 0-02`, viền đo 4,46 px. Mọi cảnh dựng sau này đều qua PNG; `red_test.py` chỉ với 8 lỗi cài ở cảnh 2-06 của OG16 (cảnh duy nhất không cần `public/assets`): bắt 8/8, cảnh 2-06 sạch đạt hết. 7 lỗi ở 2-02, 3-02, 3-05, 5-03, 7-06 chưa chạy được trên máy này vì thiếu tư liệu. Chưa thử lại trên Linux.
+   **Mã đã sửa để chạy cả Windows (25/12/2026).** Khóa file ở `pipeline/file_lock.py`, gọi Remotion và Blender qua `pipeline/tools.py`; `finish_shot.sh` thay bằng `finish_shot.py`. Mã `blender/` và `verify/` đổi, nên mẫu 3D đã duyệt phải làm lại nếu vẽ tiếp, và `ready_scenes.py` báo các cảnh cũ chưa kiểm; phim đã xong không đổi.
 
 ## 5. Công nghệ
 
