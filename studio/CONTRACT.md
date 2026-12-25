@@ -119,6 +119,15 @@ A heart trace. The baseline runs at y 560 from x 160 to 1760 and stands for `spa
 ### shots
 Footage of a living blue whale has a file name that starts with `blue-whale-` and needs a `note` that starts with "LIVING" and contains "BLUE WHALE".
 
+## Additions for og18
+
+These rules add to the ones above. Nothing above changes for scenes that do not use them.
+
+### lengths
+- New shape `ship`: a sailing ship seen from the side. The hull is one closed part that spans the full item width, so the item length is the hull length. Three masts and their sails are separate parts above the hull; none reaches past either end of the hull. All parts stay inside the lane and use the item colour by the base rule for its `evidence` (solid for `reference` and `fossil`, dashed outline for `inference` and `faint`). A `ship` item is therefore several separate pieces of the item colour, the widest of which is the hull.
+- New shape `sperm-whale`: one closed side silhouette, head at the left, that spans the full item width. It follows the base rule for its `evidence` like any other single-part shape.
+- Neither shape carries a body picture unless the item sets `body`; when it does, the `whale-side` rule above applies.
+
 ## Colours (sRGB before encoding)
 
 | Meaning | `evidence` | Colour | Drawing |
