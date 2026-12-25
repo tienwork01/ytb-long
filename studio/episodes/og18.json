@@ -3494,11 +3494,29 @@
       "kind": "shots",
       "narration": "Scientists have suggested several jobs for a sperm whale's enormous forehead. In a 2016 study, researchers called ramming the most controversial of them.",
       "holdSeconds": 0.35,
-      "cues": {},
+      "cues": {
+        "called#1": {
+          "word": "called",
+          "nth": 1
+        }
+      },
       "shots": [
         {
           "file": "assets/shot-sperm-head-section.mp4",
           "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/still-nagoya-head.jpg",
+          "cue": "called#1",
+          "credit": "Photo: KKPCW (Kyu3), CC BY-SA 4.0, via Wikimedia Commons",
+          "zoom": [
+            1.06,
+            1.12
+          ],
+          "focus": [
+            40,
+            45
+          ]
         }
       ],
       "texts": []
@@ -3574,7 +3592,7 @@
       },
       "shots": [
         {
-          "file": "assets/shot-sperm-head-section-stress.mp4",
+          "file": "assets/shot-sperm-head-impact.mp4",
           "note": "ILLUSTRATION"
         }
       ],
