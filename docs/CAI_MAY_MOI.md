@@ -14,7 +14,7 @@ Mã viết cho cả Linux và Windows 11, không cần WSL. **Chưa chạy thử
 
 Không cần cài ffmpeg: dùng `npx remotion ffmpeg`.
 
-Trên Windows, Blender cài ở `C:\Program Files\Blender Foundation\` được tự tìm thấy. Cài chỗ khác thì đặt biến môi trường `BLENDER` bằng đường dẫn đầy đủ tới `blender.exe`. Để thư mục dự án ở đường dẫn ngắn, như `C:\work\ytb-long`, và ngoài OneDrive.
+Trên Windows, Blender cài ở `C:\Program Files\Blender Foundation\` được tự tìm thấy. Cài chỗ khác thì đặt biến môi trường `BLENDER` bằng đường dẫn đầy đủ tới `blender.exe`. Cài bằng winget cần bấm xác nhận quyền quản trị (UAC); khi không có người ngồi máy, dùng bản zip portable: tải `blender-5.3.1-windows-x64.zip` từ download.blender.org, đối chiếu SHA256 với file `blender-5.3.1.sha256` cùng thư mục, giải nén vào `%LOCALAPPDATA%\Programs\Blender`, rồi đặt `BLENDER` cho tài khoản người dùng. Máy Windows hiện tại cài theo cách này ngày 25/12/2026. Để thư mục dự án ở đường dẫn ngắn, như `C:\work\ytb-long`, và ngoài OneDrive.
 
 ## 2. Thư viện
 

@@ -1,6 +1,6 @@
 # OG18 – Kịch bản v1: The Whale That Sank a Ship: How Big Was It?
 
-**Bản nháp 25/12/2026, chưa duyệt.** Viết theo [outline v4.2](../outlines/OG18_moby_dick.md) đã duyệt. Bản đọc sạch: [OG18_narration_v1.md](OG18_narration_v1.md).
+**Người dùng đã duyệt 25/12/2026, giữ độ dài khoảng 9 phút.** Codex PASS vòng 3. Viết theo [outline v4.2](../outlines/OG18_moby_dick.md) đã duyệt. Bản đọc sạch: [OG18_narration_v1.md](OG18_narration_v1.md).
 
 - **Độ dài:** 1.361 từ lời đọc (đếm bằng máy trên bản đọc sạch, sau review Codex vòng 2), khoảng 9 phút 4 giây nếu đọc 150 từ/phút, chưa tính quãng nghỉ. **Ngắn hơn mức 12–14 phút của outline**; chưa kéo dài vì không muốn độn chữ, chờ người dùng quyết.
 - **Mã `{C#}`** trỏ tới sổ khẳng định trong [hồ sơ bằng chứng](../evidence/OG18_evidence_pack.md). `{I#}` là suy luận hoặc phép tính của kịch bản, giải thích ở cuối file. Bỏ hết khi thu âm.

@@ -119,6 +119,10 @@ Lập ngày 2026-12-25. Dùng cùng [outline](../outlines/OG18_moby_dick.md). M�
 | C30 | "In his words, the whale 'gave us at first no alarm.'" | S1, nguyên văn | Đạt |
 | C31 | "Chase thought it was stunned." | S1: "(apparently stunned with the violence of the blow,)" | Đạt |
 | C32 | "It hit the ship with its head." | S1: "struck the ship with his head, just forward of the fore-chains" | Đạt |
+| C34 | Trên hình: "MOBY-DICK, 1851" | R7, tờ 9 bản in Mỹ (Wikisource đã kiểm): "MOBY-DICK; OR, THE WHALE. BY HERMAN MELVILLE … NEW YORK: HARPER & BROTHERS … 1851." Commons ghi public domain | Đạt |
+| C35 | Trên hình: "SPERM WHALING, C. 1852" | Trang Commons của tranh Currier, Bảo tàng Brooklyn (R3), theo agent tra cứu; ghi "c." vì chưa tự xem ngày trên trang bảo tàng | Ghi "c. 1852" |
+| C36 | Trên hình: "85 VS 79: ABOUT +6 FT" | Suy ra: 85 − 78,7 = 6,3 (C2, C12) | Suy ra, ghi "about" |
+| C37 | Trên hình: "ASSUMED SCALE: 6 FT PERSON" | Thước giả định của hình, không phải dữ kiện | Ghi rõ là giả định |
 | C33 | "For sperm whales, the size data came from whaling records kept by the International Whaling Commission." | S4, phần phương pháp: "Size data obtained for P. macrocephalus came from the International Whaling Commission's (IWC) whaling records (data held by IWC). Extending as far back as the 1880s" | Đạt |
 
 **Không được nói:** "Moby Dick was real"; "scientists confirmed it was 85 feet"; "the biggest sperm whale ever"; "87 feet 7 inches"; "eight survivors" (đến khi có nguồn); "the whale wanted revenge" như sự thật; "the records were faked" cho riêng con 1933.
