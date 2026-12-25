@@ -52,7 +52,8 @@ PUSH_BEGINS, PUSH_ENDS = 0.8, 3.4
 GIVE = 0.080  # how far behind the plate the tissue still moves, in body lengths
 BULGE = 0.04  # how much taller the pressed front becomes
 STRESS_WITH, STRESS_WITHOUT = 0.28, 1.0
-FAR_LENS, FAR_AWAY, FROM_THE_FRONT = 200, 50.0, math.radians(12)
+FAR_LENS, FAR_AWAY, FROM_THE_FRONT = 200, 52.5, math.radians(12)
+NEARER, LOWER, AIM_LOWER = 0.40, 0.04, 0.024  # each second, up to the last frame: the picture must still move when the push is over
 
 
 def shown(points):
@@ -239,13 +240,12 @@ def sperm_head_impact(samples):
     face, jaw = build_head_face(HEAD_ENDS), build_jaw_face()
     divided, whole = (with_partitions(face, sheets) for sheets in (face.tissue.partition + THICKER, np.full(len(face.points), NOWHERE)))
     heads = [PressedHead(-0.5 * GAP, (divided, jaw), skin, STRESS_WITH, fade), PressedHead(0.5 * GAP, (whole, jaw), skin, STRESS_WITHOUT, fade)]
-    aim = (-0.18, 0.0, 0.0)
-    keys = [CameraKey(0.0, from_the_front(FAR_AWAY + 1.0, 1.6), aim), CameraKey(9.0, from_the_front(FAR_AWAY, 1.2), aim)]
 
     def update(seconds):
         plate_at = PLATE_AWAY + (PLATE_PRESSED - PLATE_AWAY) * float(smoothstep(PUSH_BEGINS, PUSH_ENDS, seconds))
         for head in heads:
             head.press(plate_at)
-        stage.advance(seconds, keys)
+        place, aim = from_the_front(FAR_AWAY - NEARER * seconds, 1.6 - LOWER * seconds), (-0.18, 0.0, 0.12 - AIM_LOWER * seconds)
+        stage.advance(seconds, [CameraKey(seconds, place, aim)])
 
     return update
