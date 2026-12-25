@@ -474,7 +474,7 @@ def rights_row(file, changes):
 def main():
     rows = []
     for name, (draw, changes) in PLATES.items():
-        file = f"og18-plate-{name}.png"
+        file = f"shot-og18-plate-{name}.png"
         draw().save(file)
         rows.append(rights_row(file, changes))
     LEDGER.parent.mkdir(exist_ok=True)
