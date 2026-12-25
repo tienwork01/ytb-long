@@ -94,6 +94,14 @@ def deep_hit(level=0.5):
     return level * np.sin(sweep) * np.exp(-2.6 * time) * np.clip(time / 0.012, 0, 1)
 
 
+def timber_hit(level=0.7):
+    """A deep thud with a short splintering crack on top, for a ship's hull being struck."""
+    time = np.arange(int(1.2 * RATE)) / RATE
+    crack = np.random.default_rng(18).standard_normal(len(time)) * np.exp(-38 * time)
+    crack = np.convolve(crack, np.ones(6) / 6, mode="same")
+    return deep_hit(level)[: len(time)] + level * 0.5 * crack
+
+
 def compose(chapters, hits, seconds):
     track = np.zeros((int(seconds * RATE), 2))
     for name, start, end in chapters:

@@ -3,11 +3,12 @@ import soundfile
 
 from cue_times import cue_seconds
 from scene_props import STUDIO
-from score import RATE, add_at, compose, deep_hit
+from score import RATE, add_at, compose, deep_hit, timber_hit
 
 BED_RMS_DB = -34.0
 DUCK_DEPTH = 0.45
-QUIET_SCENES = {"og16": {"2-06": None}, "og22": {"3-02": "hundred#1", "5-13": None}}
+QUIET_SCENES = {"og16": {"2-06": None}, "og22": {"3-02": "hundred#1", "5-13": None}, "og18": {"0-05": "hits#1"}}
+IMPACTS = {"og18": {"0-05": "hits#1"}}
 HEARTBEAT_LEVELS = ((0.0, 0.42), (0.27, 0.26))
 VOICE_RATE = 24000
 
@@ -68,4 +69,8 @@ def mix(episode, rows):
     edges = np.clip(np.minimum(np.arange(len(voice)) / (2 * RATE), (len(voice) - np.arange(len(voice))) / (3 * RATE)), 0, 1)
     mixed = voice[:, None] + bed * (np.clip(smooth(level, 0.8), 0, 2) * edges)[:, None]
     add_heartbeats(mixed, episode, rows)
+    for scene, start, _ in rows:
+        cue = IMPACTS.get(episode["id"], {}).get(scene["id"])
+        if cue:
+            add_at(mixed, start + cue_seconds(episode, scene, cue), timber_hit(0.35))
     return mixed
