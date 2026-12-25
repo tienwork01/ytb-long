@@ -1,0 +1,275 @@
+{
+ "origins": {
+  "chase": {
+   "folder": "../research/sources/og18/media",
+   "licence": "Public domain (US, published 1821)",
+   "author": "Owen Chase, 1821, Harvard Library",
+   "source": "https://commons.wikimedia.org/wiki/File:Narrative_of_the_Most_Extraordinary_and_Distressing_Shipwreck_of_the_Whale-Ship_Essex.djvu",
+   "changes": "Scan: Harvard University, Houghton Library, *AC85.M4977.R821c (B). Cropped from the scanned page and placed on a dark frame, slow zoom, captions added"
+  },
+  "melville": {
+   "folder": "../research/sources/og18/media",
+   "licence": "Public domain (published 1851)",
+   "author": "Herman Melville, 1851",
+   "source": "https://commons.wikimedia.org/wiki/File:Moby-Dick_(1851)_US_edition.djvu",
+   "changes": "Title page of the Harper & Brothers edition, scan via Internet Archive mobydickorwhale01melv. Cropped and placed on a dark frame, slow zoom, captions added"
+  },
+  "currier": {
+   "folder": "../research/sources/og18/media",
+   "licence": "Public domain (no known copyright restrictions)",
+   "author": "Nathaniel Currier, Brooklyn Museum",
+   "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Sperm_Whale_in_a_Flurry_-_Nathaniel_Currier.jpg",
+   "changes": "Hand-coloured lithograph, c. 1852. Margins cropped, enlarged and placed on a dark frame, slow zoom, captions added"
+  },
+  "nagoya": {
+   "folder": "../research/sources/og18/media",
+   "licence": "CC BY-SA 4.0",
+   "author": "KKPCW (Kyu3)",
+   "source": "https://commons.wikimedia.org/wiki/File:Skeletal_specimen_of_sperm_whale_head.jpg",
+   "changes": "Cropped and placed on a dark frame, slow zoom, captions added; the adapted picture is shared under the same licence, CC BY-SA 4.0"
+  },
+  "muse-still": {
+   "folder": "../research/sources/og18/generated",
+   "licence": "Own work",
+   "author": "Studio, generated with Muse",
+   "source": "Generated in Muse on 2026-12-25 from a prompt written for this project",
+   "changes": "Resized, slow zoom, captions added"
+  },
+  "muse-clip": {
+   "folder": "../research/sources/og18/generated",
+   "licence": "Own work",
+   "author": "Studio, generated with Muse",
+   "source": "Generated in Muse on 2026-12-25 from a prompt written for this project",
+   "changes": "Enlarged to 1920x1080, 30 frames per second, no sound, captions added"
+  }
+ },
+ "files": [
+  {
+   "file": "shot-og18-patching-boat.jpg",
+   "from": "G1.png",
+   "origin": "muse-still",
+   "make": "still"
+  },
+  {
+   "file": "shot-og18-whale-far.mp4",
+   "from": "G2.mp4",
+   "origin": "muse-clip",
+   "make": "video",
+   "start": 0,
+   "seconds": 5
+  },
+  {
+   "file": "shot-og18-whale-near.mp4",
+   "from": "G14_v3.mp4",
+   "origin": "muse-clip",
+   "make": "video",
+   "start": 0,
+   "seconds": 5
+  },
+  {
+   "file": "shot-og18-first-strike.mp4",
+   "from": "G3_v2.mp4",
+   "origin": "muse-clip",
+   "make": "video",
+   "start": 0,
+   "seconds": 5
+  },
+  {
+   "file": "shot-og18-broken-bow.mp4",
+   "from": "G5.mp4",
+   "origin": "muse-clip",
+   "make": "video",
+   "start": 0,
+   "seconds": 8
+  },
+  {
+   "file": "shot-og18-whale-alongside.mp4",
+   "from": "G13.mp4",
+   "origin": "muse-clip",
+   "make": "video",
+   "start": 0,
+   "seconds": 10
+  },
+  {
+   "file": "shot-og18-pumps.jpg",
+   "from": "G4_v3.png",
+   "origin": "muse-still",
+   "make": "still"
+  },
+  {
+   "file": "shot-og18-living-whale.mp4",
+   "from": "G12.mp4",
+   "origin": "muse-clip",
+   "make": "video",
+   "start": 0,
+   "seconds": 5
+  },
+  {
+   "file": "shot-og18-living-whale.jpg",
+   "from": "G12.png",
+   "origin": "muse-still",
+   "make": "still"
+  },
+  {
+   "file": "shot-og18-leaving-ship.mp4",
+   "from": "G6a.mp4",
+   "origin": "muse-clip",
+   "make": "video",
+   "start": 0,
+   "seconds": 5
+  },
+  {
+   "file": "shot-og18-on-her-side.mp4",
+   "from": "G6b.mp4",
+   "origin": "muse-clip",
+   "make": "video",
+   "start": 0,
+   "seconds": 5
+  },
+  {
+   "file": "shot-og18-three-boats.jpg",
+   "from": "G7.png",
+   "origin": "muse-still",
+   "make": "still"
+  },
+  {
+   "file": "shot-og18-cutting-in.jpg",
+   "from": "G8.png",
+   "origin": "muse-still",
+   "make": "still"
+  },
+  {
+   "file": "shot-og18-two-males.jpg",
+   "from": "G9.png",
+   "origin": "muse-still",
+   "make": "still"
+  },
+  {
+   "file": "shot-og18-two-males.mp4",
+   "from": "G9.mp4",
+   "origin": "muse-clip",
+   "make": "video",
+   "start": 0,
+   "seconds": 5
+  },
+  {
+   "file": "still-essex-title.jpg",
+   "from": "chase-1821-title.jpg",
+   "origin": "chase",
+   "make": "canvas",
+   "crop": [
+    230,
+    380,
+    1420,
+    1120
+   ],
+   "place": [
+    760,
+    110,
+    1064
+   ]
+  },
+  {
+   "file": "still-essex-first-mate.jpg",
+   "from": "chase-1821-title.jpg",
+   "origin": "chase",
+   "make": "canvas",
+   "crop": [
+    330,
+    2040,
+    1240,
+    640
+   ],
+   "place": [
+    96,
+    110,
+    1500
+   ]
+  },
+  {
+   "file": "still-essex-page26.jpg",
+   "from": "chase-1821-page26.jpg",
+   "origin": "chase",
+   "make": "canvas",
+   "crop": [
+    180,
+    90,
+    1640,
+    2840
+   ],
+   "place": [
+    1150,
+    40,
+    560
+   ]
+  },
+  {
+   "file": "still-essex-page26-size.jpg",
+   "from": "chase-1821-page26.jpg",
+   "origin": "chase",
+   "make": "canvas",
+   "crop": [
+    300,
+    1640,
+    1400,
+    480
+   ],
+   "place": [
+    96,
+    130,
+    1728
+   ]
+  },
+  {
+   "file": "still-moby-dick-title.jpg",
+   "from": "moby-dick-1851-title.jpg",
+   "origin": "melville",
+   "make": "canvas",
+   "crop": [
+    60,
+    90,
+    1160,
+    960
+   ],
+   "place": [
+    840,
+    110,
+    984
+   ]
+  },
+  {
+   "file": "still-whale-flurry.jpg",
+   "from": "currier-sperm-whale-flurry.jpg",
+   "origin": "currier",
+   "make": "canvas",
+   "crop": [
+    62,
+    70,
+    646,
+    432
+   ],
+   "place": [
+    640,
+    110,
+    1184
+   ]
+  },
+  {
+   "file": "still-nagoya-head.jpg",
+   "from": "nagoya-sperm-whale-head.jpg",
+   "origin": "nagoya",
+   "make": "canvas",
+   "crop": [
+    0,
+    230,
+    1529,
+    1500
+   ],
+   "place": [
+    800,
+    60,
+    1000
+   ]
+  }
+ ]
+}
