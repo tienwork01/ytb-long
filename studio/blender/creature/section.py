@@ -55,7 +55,8 @@ def depth_inside(points, loop):
 
 def reach_at(loop, x):
     """The lowest and highest place of a closed curve at every x, and 0 for both where it does not reach."""
-    known = np.linspace(loop[:, 0].min(), loop[:, 0].max(), 80)[1:-1]
+    lowest, highest = loop[:, 0].min(), loop[:, 0].max()
+    known = lowest + (highest - lowest) * (0.5 - 0.5 * np.cos(np.linspace(0, np.pi, 160)[1:-1]))
     start, end = loop, np.roll(loop, -1, axis=0)
     step = np.where(end[:, 0] == start[:, 0], 1e-9, end[:, 0] - start[:, 0])
     share = (known[:, None] - start[:, 0]) / step

@@ -15,31 +15,35 @@ from creature.sperm_whale.body import blowhole_marks, blunt_snout, cross_section
 from creature.surface import grid_faces, smoothstep
 
 FACE_ROWS, FACE_COLUMNS, JAW_FACE_COLUMNS = 940, 340, 44
-SHELL_ROWS, SHELL_POINTS, WALL_RINGS = 380, 111, 60
-SECTION_END, BODY_SHOWN = 0.372, 0.62
+SHELL_ROWS, SHELL_POINTS, WALL_COLUMNS, WALL_ROWS = 380, 141, 70, 300
+SECTION_END, BODY_SHOWN = 0.398, 0.62
 QUARTER_TURN = 0.5 * np.pi
 SPERMACETI_ORGAN = smooth_loop([
-    (0.0235, 0.0460), (0.0290, 0.0590), (0.0500, 0.0665), (0.1000, 0.0690), (0.1600, 0.0710), (0.2100, 0.0700), (0.2500, 0.0650), (0.2770, 0.0555),
-    (0.2870, 0.0440), (0.2800, 0.0320), (0.2580, 0.0235), (0.2200, 0.0200), (0.1600, 0.0195), (0.1000, 0.0215), (0.0500, 0.0250), (0.0300, 0.0330),
+    (0.0235, 0.0460), (0.0290, 0.0590), (0.0500, 0.0665), (0.1000, 0.0690), (0.1600, 0.0685), (0.2100, 0.0668), (0.2500, 0.0638), (0.2760, 0.0592),
+    (0.2905, 0.0505), (0.2945, 0.0395), (0.2895, 0.0285), (0.2770, 0.0215), (0.2550, 0.0195), (0.2200, 0.0198), (0.1600, 0.0195), (0.1000, 0.0215), (0.0500, 0.0250), (0.0300, 0.0330),
 ])
 JUNK = smooth_loop([
     (0.0215, -0.0060), (0.0245, 0.0065), (0.0360, 0.0115), (0.1000, 0.0110), (0.1800, 0.0085), (0.2250, 0.0065), (0.2500, 0.0030),
     (0.2470, -0.0045), (0.2200, -0.0150), (0.1800, -0.0215), (0.1300, -0.0235), (0.0900, -0.0250), (0.0600, -0.0300), (0.0360, -0.0290), (0.0245, -0.0195),
 ])
-SKULL = smooth_loop([
-    (0.0795, -0.0360), (0.0920, -0.0290), (0.1300, -0.0268), (0.1800, -0.0250), (0.2230, -0.0185), (0.2560, -0.0040), (0.2810, 0.0170),
-    (0.3010, 0.0420), (0.3160, 0.0630), (0.3260, 0.0660), (0.3320, 0.0520), (0.3360, 0.0300), (0.3450, 0.0120), (0.3520, -0.0020),
-    (0.3450, -0.0160), (0.3250, -0.0260), (0.3000, -0.0340), (0.2600, -0.0410), (0.2000, -0.0440), (0.1400, -0.0435), (0.1000, -0.0420), (0.0850, -0.0400),
+ROSTRUM = [(0.0795, -0.0360), (0.0920, -0.0292), (0.1300, -0.0268), (0.1800, -0.0232), (0.2250, -0.0150), (0.2440, -0.0050), (0.2550, 0.0050)]
+SKULL = smooth_loop([  # it runs in under the organ here; basin_depths hollows it out to the shape of the organ
+    *ROSTRUM, (0.2630, 0.0130), (0.2720, 0.0260), (0.2800, 0.0430), (0.2868, 0.0580), (0.2950, 0.0648),
+    (0.3060, 0.0655), (0.3190, 0.0595), (0.3320, 0.0470), (0.3410, 0.0300), (0.3445, 0.0110),
+    (0.3400, -0.0070), (0.3250, -0.0210), (0.3000, -0.0310), (0.2600, -0.0390), (0.2000, -0.0435), (0.1400, -0.0435), (0.1000, -0.0420), (0.0850, -0.0400),
 ])
+BASIN_LINE = smooth_line([*ROSTRUM, (0.2720, 0.0150), (0.2920, 0.0245), (0.2985, 0.0395), (0.2945, 0.0530), (0.2885, 0.0610)])
 NASAL_PASSAGE = smooth_line([
     (0.0270, 0.0830), (0.0215, 0.0690), (0.0165, 0.0540), (0.0165, 0.0400), (0.0225, 0.0260), (0.0400, 0.0185), (0.0800, 0.0165),
-    (0.1400, 0.0155), (0.2000, 0.0145), (0.2400, 0.0135), (0.2620, 0.0085), (0.2740, -0.0040), (0.2800, -0.0200), (0.2830, -0.0440),
+    (0.1400, 0.0152), (0.2000, 0.0148), (0.2380, 0.0140), (0.2500, 0.0122), (0.2590, 0.0085),
 ])
 JAW_BONE_FROM, JAW_BONE_TO, JAW_BONE_HALF = 0.077, 0.218, 0.0056
-SKULL_FRONT, SKULL_LENGTH = 0.080, 0.270
 PARTITIONS, PARTITIONS_FROM, PARTITIONS_TO = 12, 0.034, 0.205
 BLUBBER, LINING = 0.0092, 0.0026
-SAC_WIDTH, SKULL_WIDTH = 0.040, 0.046
+ORGAN_CASE, SAC_HALF = 0.0019, 0.0009
+OVERLAP = 0.0004  # the bone reaches this far into the case of the organ, or their uneven edges would let muscle through
+SAC_WIDTH, SKULL_WIDTH, JAW_BONE_WIDTH = 0.040, 0.046, 0.0075
+FOLD = 0.040  # radius of the round corner between the cut along the middle and the cut across the near side
 NOWHERE = -1.0
 
 
@@ -54,7 +58,8 @@ class Tissue:
     partition: np.ndarray
     bone: np.ndarray
     passage: np.ndarray
-    forward: np.ndarray  # place along the skull, 1 at its front end and 0 at its rear
+    sac: np.ndarray
+    forward: np.ndarray  # 1 at the front end of the skull, sinking along the basin and with depth behind it
 
 
 @dataclass(frozen=True)
@@ -95,25 +100,40 @@ def skin_marks(points, angle):
     return smoothstep(-0.9, 0.2, np.sin(angle)), np.maximum(slit, 0.55 * socket)
 
 
-def partition_depth(points):
+def partition_depth(x, height):
     """Sheets of connective tissue standing across the junk: thickest near the front, thin towards the rear."""
     generator = np.random.default_rng(6)
     places = np.linspace(PARTITIONS_FROM, PARTITIONS_TO, PARTITIONS) + generator.uniform(-0.0012, 0.0012, PARTITIONS)
     leans, bows = generator.uniform(-0.05, 0.10, PARTITIONS), generator.uniform(2.0, 5.0, PARTITIONS)
     share = np.linspace(0, 1, PARTITIONS)
     halves = 0.0007 + 0.0016 * np.exp(-(((share - 0.14) / 0.30) ** 2))
-    x, up = points[:, 0], points[:, 1] + 0.008
+    up = height + 0.008
     broad_on_top = 1 + 0.6 * smoothstep(-0.010, 0.018, up)
-    depth = np.full(len(points), NOWHERE)
+    depth = np.full(len(x), NOWHERE)
     for place, lean, bow, half in zip(places, leans, bows, halves):
         depth = np.maximum(depth, half * broad_on_top - np.abs(x - place - lean * up + bow * up**2))
     return depth
 
 
-def passage_depth(points):
+def passage_depth(points, side=0.0):
+    """The way from the blowhole to the bony nares."""
     away, along = distance_to_line(points, NASAL_PASSAGE)
-    half = 0.0013 + 0.0016 * np.exp(-(((along - 0.20) / 0.07) ** 2))
-    return half * (1 - smoothstep(0.90, 1.0, along)) - 0.0020 * smoothstep(0.97, 1.0, along) - away
+    half = 0.0013 + 0.0016 * np.exp(-(((along - 0.20) / 0.07) ** 2)) + 0.0011 * smoothstep(0.93, 1.0, along)
+    return half - np.hypot(away, np.maximum(side - 0.020, 0))
+
+
+def basin_depths(organ, skull, height):
+    """The skull hollowed out so that the organ lies in it, and the thin air sac between the two behind the organ."""
+    sac_half = SAC_HALF * smoothstep(0.018, 0.034, height)
+    against = organ + ORGAN_CASE
+    return np.minimum(skull, -against - 2 * sac_half + OVERLAP), np.minimum(sac_half - np.abs(against + sac_half), skull)
+
+
+def load_share(points):
+    """How strongly the load on the front of the skull is drawn: a schematic fall, not a measured one."""
+    away, along = distance_to_line(points, BASIN_LINE)
+    behind = smoothstep(0.004, 0.050, away)
+    return (1 - 0.55 * along) * (1 - 0.70 * behind) * (1 - smoothstep(0.318, 0.343, points[:, 0]))
 
 
 def jaw_bone_depth(points):
@@ -123,17 +143,53 @@ def jaw_bone_depth(points):
     return half - 1e-4 - np.abs(points[:, 1] - profile(BELLY, points[:, 0]) + 0.0062)
 
 
-def tissue_on_the_middle(points, skin, coat, bone):
-    """The parts at points given as x and height on the plane that halves the head."""
+def off_the_middle(depth_of, low, high, width, points, side):
+    """Depth in a part that is known on the middle plane and narrows to both sides like an ellipse."""
+    if not side.any():
+        return depth_of(points)
+    half = 0.5 * (high - low)
+    wide = np.maximum(np.minimum(width, 1.5 * half), 1e-6)
+    flat, across = depth_of(points), side / wide
+    upward = np.maximum(1 - flat / np.maximum(half, 1e-6), 0)
+    outward = np.hypot(upward, across)
+    size = half + (wide - half) * (across / np.maximum(outward, 1e-6)) ** 2
+    return np.where(half > 0, (1 - outward) * size, -np.hypot(np.minimum(flat, 0), side))
+
+
+def head_tissue(points, side, skin):
+    """The parts of the head at points given as x and height, at a distance to the side of the middle."""
+
+    def inside(loop, width):
+        return off_the_middle(lambda flat: depth_inside(flat, loop), *reach_at(loop, points[:, 0]), width, points, side)
+
+    organ = inside(SPERMACETI_ORGAN, SAC_WIDTH)
+    bone, sac = basin_depths(organ, inside(SKULL, SKULL_WIDTH), points[:, 1])
     return Tissue(
         skin=skin,
-        blubber=coat - skin,
-        organ=depth_inside(points, SPERMACETI_ORGAN),
-        junk=depth_inside(points, JUNK),
-        partition=partition_depth(points),
+        blubber=coat_thickness(points, side) - skin,
+        organ=organ,
+        junk=inside(JUNK, SAC_WIDTH),
+        partition=partition_depth(*points.T),
         bone=bone,
-        passage=passage_depth(points),
-        forward=1 - np.clip((points[:, 0] - SKULL_FRONT) / SKULL_LENGTH, 0, 1),
+        passage=passage_depth(points, side),
+        sac=sac,
+        forward=load_share(points),
+    )
+
+
+def jaw_tissue(points, side, skin):
+    middle = profile(BELLY, points[:, 0]) - 0.0062
+    nowhere = np.full(len(points), NOWHERE)
+    return Tissue(
+        skin=skin,
+        blubber=LINING - skin,
+        organ=nowhere,
+        junk=nowhere,
+        partition=nowhere,
+        bone=off_the_middle(jaw_bone_depth, middle - JAW_BONE_HALF, middle + JAW_BONE_HALF, JAW_BONE_WIDTH, points, side),
+        passage=nowhere,
+        sac=nowhere,
+        forward=np.zeros(len(points)),
     )
 
 
@@ -157,26 +213,25 @@ def outside_line():
     return np.vstack([below[::-1], above[1:]])
 
 
-def coat_thickness(points):
+def coat_thickness(points, side=0.0):
     """Blubber, and only a thin lining on the roof of the mouth."""
     x, height = points.T
-    roof = smoothstep(0.045, 0.030, height - profile(BELLY, x)) * smoothstep(JAW_TIP - 0.006, JAW_TIP + 0.012, x) * (1 - smoothstep(0.24, 0.31, x))
+    roof = smoothstep(0.045, 0.030, height - profile(BELLY, x)) * smoothstep(JAW_TIP - 0.006, JAW_TIP + 0.012, x) * (1 - smoothstep(0.24, 0.31, x)) * (1 - smoothstep(0.012, 0.030, side))
     return BLUBBER + (LINING - BLUBBER) * roof
 
 
-def without_partitions(face):
-    """The same cut with the junk as one block."""
-    whole = replace(face.tissue, partition=np.full(len(face.points), NOWHERE))
-    return raised_face(face.points[:, [0, 2]], face.faces, whole)
+def with_partitions(face, partition):
+    """The same cut with other sheets across the junk."""
+    return raised_face(face.points[:, [0, 2]], face.faces, replace(face.tissue, partition=partition))
 
 
-def build_head_face():
-    x = SECTION_END * np.linspace(0, 1, FACE_ROWS)[:, None] ** 1.25
+def build_head_face(end=SECTION_END):
+    x = end * np.linspace(0, 1, FACE_ROWS)[:, None] ** 1.25
     below, above = (trunk_ring(x, np.full_like(x, turn))[..., 2] for turn in (-QUARTER_TURN, QUARTER_TURN))
     height = below + np.linspace(0, 1, FACE_COLUMNS) * (above - below)
     points = np.stack([(x + receding(x, height)).ravel(), height.ravel()], axis=1)
     skin, _ = distance_to_line(points, outside_line())
-    tissue = tissue_on_the_middle(points, skin, coat_thickness(points), depth_inside(points, SKULL))
+    tissue = head_tissue(points, np.zeros(len(points)), skin)
     return raised_face(points, grid_faces(FACE_ROWS, FACE_COLUMNS, wrap=False), tissue)
 
 
@@ -188,8 +243,21 @@ def build_jaw_face():
     height = below + np.linspace(0, 1, JAW_FACE_COLUMNS) * (above - below)
     points = np.stack([np.broadcast_to(x, height.shape).ravel(), height.ravel()], axis=1)
     skin = np.minimum(np.minimum(height - below, above - height), x - JAW_TIP).ravel()
-    tissue = tissue_on_the_middle(points, skin, LINING, jaw_bone_depth(points))
+    tissue = jaw_tissue(points, np.zeros(len(points)), skin)
     return raised_face(points, grid_faces(FACE_ROWS, JAW_FACE_COLUMNS, wrap=False), tissue)
+
+
+def rounded_fold(cut, side):
+    """How far the cut runs ahead near the middle, so that its two faces meet in a round corner instead of a crease."""
+    radius = np.clip(0.8 * cut, 1e-6, FOLD)  # the corner grows with the cut, or it would run out in front of the nose
+    return radius * (1 - np.sqrt(np.clip(1 - np.clip(1 - side / radius, 0, 1) ** 2, 0, 1)))
+
+
+def carried_on(line, further=0.02):
+    """A row of points with a straight piece added at both ends."""
+    first, last = line[0] - line[1], line[-1] - line[-2]
+    ends = [end + further * way / max(np.hypot(*way), 1e-9) for end, way in ((line[0], first), (line[-1], last))]
+    return np.vstack([ends[0], line, ends[1]])
 
 
 class SkinShell:
@@ -197,15 +265,21 @@ class SkinShell:
 
     def __init__(self, ring, starts, ends, far_side):
         self.ring, self.starts, self.ends = ring, starts, ends
-        self.angle = np.linspace(-1, 1, SHELL_POINTS) * QUARTER_TURN + (0.0 if far_side else np.pi)
+        turn = np.linspace(-1, 1, SHELL_POINTS)
+        # close together at the top and bottom, where the round corner of the cut runs far in few steps
+        self.angle = (turn + 0.97 * np.sin(np.pi * turn) / np.pi) * QUARTER_TURN + (0.0 if far_side else np.pi)
         self.share = np.linspace(0, 1, SHELL_ROWS)[:, None] ** 1.45
         self.faces = grid_faces(SHELL_ROWS, SHELL_POINTS, wrap=False)
 
+    def cut_place(self, cut, slant, side):
+        """The x of the cut at a distance from the middle; it slopes back towards the outside."""
+        return np.clip(cut + slant * side - (rounded_fold(cut, side) if slant else 0.0), self.starts, self.ends)
+
     def edge(self, cut, slant):
-        """Where the cut meets the skin, as x at every angle; the cut slopes back towards the outside."""
+        """Where the cut meets the skin, as x at every angle."""
         x = np.full(SHELL_POINTS, float(np.clip(cut, self.starts, self.ends)))
         for _ in range(6):
-            x = np.clip(cut + slant * np.abs(self.ring(x, self.angle)[:, 1]), self.starts, self.ends)
+            x = self.cut_place(cut, slant, np.abs(self.ring(x, self.angle)[:, 1]))
         return x
 
     def points(self, cut, slant):
@@ -219,26 +293,35 @@ class SkinShell:
 class CutWall:
     """The slanting face that the cut leaves across the near half of the body."""
 
-    def __init__(self, shell):
-        self.shell, self.faces = shell, grid_faces(WALL_RINGS, SHELL_POINTS, wrap=False)
-        self.outward = np.linspace(0, 1, WALL_RINGS)[:, None] ** 0.6
+    def __init__(self, shell, tissue_at):
+        self.shell, self.tissue_at = shell, tissue_at
+        self.faces = grid_faces(WALL_COLUMNS, WALL_ROWS, wrap=False)
+        self.outward = 0.5 - 0.5 * np.cos(np.pi * np.linspace(0, 1, WALL_COLUMNS))
+        self.upward = np.linspace(0, 1, WALL_ROWS)
 
-    def points(self, cut, slant):
-        rim = self.shell.ring(self.shell.edge(cut, slant), self.shell.angle)
-        middle = np.array([rim[:, 0].min(), 0.0, 0.5 * (rim[0, 2] + rim[-1, 2])])
-        return middle + self.outward[..., None] * (rim - middle)
+    def spread(self, cut, slant, widest):
+        """Distance from the middle measured along the bent cut, as if it were laid flat."""
+        side = widest * np.linspace(0, 1, 400) ** 3
+        steps = np.hypot(np.diff(side), np.diff(self.shell.cut_place(cut, slant, side)))
+        return lambda out: np.interp(out, side, np.append(0, np.cumsum(steps)))
 
-    def tissue(self, points):
-        rim, middle = points[-1], points[0]
-        skin = ((1 - self.outward) * np.hypot(rim[:, 1], rim[:, 2] - middle[:, 2])).ravel()
-        x, side, height = points.reshape(-1, 3).T
-        depths = []
-        for part, width in ((SPERMACETI_ORGAN, SAC_WIDTH), (JUNK, SAC_WIDTH), (SKULL, SKULL_WIDTH)):
-            low, high = reach_at(part, x)
-            half = np.maximum(0.5 * (high - low), 1e-6)
-            wide = np.minimum(width, 1.5 * half)
-            depth = (1 - np.hypot((height - 0.5 * (low + high)) / half, side / wide)) * np.minimum(half, wide)
-            depths.append(np.where(high > low, depth, NOWHERE))
-        organ, junk, bone = depths
-        nowhere = np.full(len(x), NOWHERE)
-        return Tissue(skin, BLUBBER - skin, organ, junk, nowhere, bone, nowhere, np.zeros(len(x)))
+    def cut_at(self, cut, slant):
+        """Columns from the lower to the upper skin, set out from the middle to the side."""
+        edge = self.shell.edge(cut, slant)
+        rim = self.shell.ring(edge, self.shell.angle)
+        side, level = np.abs(rim[:, 1]), rim[:, 2]
+        if level[0] > level[-1]:
+            side, level = side[::-1], level[::-1]
+        widest = int(np.argmax(side))
+        out = side[widest] * self.outward
+        low = np.interp(out, side[: widest + 1], level[: widest + 1])
+        high = np.interp(out, side[widest:][::-1], level[widest:][::-1])
+        height = (low[:, None] + (high - low)[:, None] * self.upward).ravel()
+        out = np.repeat(out, WALL_ROWS)
+        place = self.shell.cut_place(cut, slant, out)
+        flat = np.stack([place + (receding(place, height) if self.shell.ring is trunk_ring else 0.0), height], axis=1)
+        spread = self.spread(cut, slant, side[widest])
+        skin, _ = distance_to_line(np.stack([spread(out), height], axis=1), carried_on(np.stack([spread(side), level], axis=1)))
+        tissue = self.tissue_at(flat, out, skin)
+        raised = relief(tissue) * (1 - smoothstep(0.0, FOLD, out))
+        return np.stack([flat[:, 0], -out - raised, height], axis=1), tissue
