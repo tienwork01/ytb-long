@@ -21,6 +21,16 @@ def normalize(value):
                    for char in value.casefold() if not char.isspace())
 
 
+def headline_matches(read, expected):
+    # The OCR model reads a lone capital I as "|" in this condensed font. Accept that only for
+    # the whole word at the same position as a lone I in the expected text.
+    words, wanted = read.split(), expected.split()
+    if len(words) == len(wanted):
+        words = [want if want.strip('"\'“”‘’.,:;!?()') == 'I' and word == want.replace('I', '|') else word
+                 for word, want in zip(words, wanted)]
+    return normalize(' '.join(words)) == normalize(expected)
+
+
 def edit_distance(left, right):
     costs = list(range(len(right) + 1))
     for row, char in enumerate(left, 1):
@@ -162,7 +172,7 @@ def read_checks(frame, scene, before=None):
         return checks
     try:
         for index, entry in enumerate(scene.get('texts', [])):
-            wanted = normalize(entry['text'])
+            wanted = entry['text']
             current_bounds = headline_bounds(frame, entry)
             prior = (before or {}).get(index)
             bounds_options = [headline_bounds(frame, entry, prior)] if prior is not None else []
@@ -174,7 +184,7 @@ def read_checks(frame, scene, before=None):
                 engine.SetPageSegMode(PSM.SINGLE_LINE)
                 engine.SetImage(image)
                 read = engine.GetUTF8Text().strip()
-                if normalize(read) != wanted:
+                if not headline_matches(read, wanted):
                     boxes = [box for _, box, _, _ in engine.GetComponentImages(RIL.WORD, True)]
                     if len(boxes) > 1:
                         parts = []
@@ -187,21 +197,21 @@ def read_checks(frame, scene, before=None):
                             engine.SetImage(crop)
                             parts.append(engine.GetUTF8Text().strip())
                         alternate = ' '.join(parts)
-                        if normalize(alternate) == wanted:
+                        if headline_matches(alternate, wanted):
                             read = alternate
-                if normalize(read) != wanted:
+                if not headline_matches(read, wanted):
                     colour, gray = isolated_images(frame, bounds, TONES[entry.get('tone', 'plain')])
                     for mode, candidate in ((PSM.SINGLE_LINE, colour), (PSM.SINGLE_WORD, gray)):
                         engine.SetPageSegMode(mode)
                         engine.SetImage(candidate)
                         alternate = engine.GetUTF8Text().strip()
-                        if normalize(alternate) == wanted:
+                        if headline_matches(alternate, wanted):
                             read = alternate
                             break
-                if normalize(read) == wanted:
+                if headline_matches(read, wanted):
                     break
             checks.append((f'text.{index}.read', read, entry['text'], 0,
-                           bool(read) and normalize(read) == wanted))
+                           bool(read) and headline_matches(read, wanted)))
         for kind in ('disclosure', 'credit', 'note'):
             if not scene.get(kind):
                 continue
