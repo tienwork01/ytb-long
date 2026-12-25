@@ -2,42 +2,52 @@ import numpy as np
 
 from creature.surface import grid_faces
 
-DASH, GAP, RADIUS = 1.10, 0.80, 0.065
+DASH, GAP, RADIUS = 0.80, 0.52, 0.068
 DASH_POINTS, ROUND = 7, 8
 PROFILE_BINS = 110
-CLEARANCE = 0.16
+CLEARANCE = 0.13
 TOWARD_CAMERA = np.array([0.0, -1.0, 0.0])
 
 
-def upper_edge(placed, floor):
-    """Which vertices make the top edge of the animal as seen from the side, nose to tail."""
-    x, height = placed[:, 0], placed[:, 2]
-    bins = np.digitize(x, np.linspace(x.min(), x.max(), PROFILE_BINS + 1)[1:-1])
-    members = [np.flatnonzero(bins == number) for number in range(PROFILE_BINS)]
-    highest = [inside[np.argmax(height[inside])] for inside in members if len(inside)]
-    return np.array([index for index in highest if height[index] > floor])
-
-
-def smooth_path(path, passes=3):
+def smooth_loop(loop, passes=3):
     for _ in range(passes):
-        path = np.concatenate([path[:1], (path[:-2] + 2 * path[1:-1] + path[2:]) / 4, path[-1:]])
-    return path
+        loop = (np.roll(loop, 1, axis=0) + 2 * loop + np.roll(loop, -1, axis=0)) / 4
+    return loop
 
 
-def seen_on_plane(points, eye, distance):
-    """Slides every point along its line of sight, so the outline is flat but looks the same."""
-    return eye + (points - eye) * (distance / (points[:, 1] - eye[1]))[:, None]
+def widened(loop, clearance):
+    """Moves a loop outward; it must run along the top from nose to tail, then back below."""
+    slope = np.roll(loop, -1, axis=0) - np.roll(loop, 1, axis=0)
+    outward = np.stack([-slope[:, 1], slope[:, 0]], axis=1)
+    return loop + clearance * outward / np.linalg.norm(outward, axis=1, keepdims=True)
 
 
-def closed_outline(top, tail_end, waterline):
-    """The top edge moved outward a little, then back along the water to the nose."""
-    top = smooth_path(top)
-    slope = np.gradient(top, axis=0)
-    outward = np.stack([-slope[:, 2], np.zeros(len(top)), slope[:, 0]], axis=1)
-    top = top + CLEARANCE * outward / np.linalg.norm(outward, axis=1, keepdims=True)
-    nose, tail = top[0, 0] - 2 * CLEARANCE, tail_end + 2 * CLEARANCE
-    plane = top[0, 1]
-    return np.concatenate([top, [[tail, plane, waterline], [nose, plane, waterline]], top[:1]])
+class Silhouette:
+    """The edge of a floating animal as the eye sees it, on an upright plane at a chosen distance."""
+
+    def __init__(self, placed, eye, distance):
+        self.eye, self.distance = eye, distance
+        x = placed[:, 0]
+        slices = np.digitize(x, np.linspace(x.min(), x.max(), PROFILE_BINS + 1)[1:-1])
+        self.members = [np.flatnonzero(slices == number) for number in range(PROFILE_BINS)]
+
+    def seen(self, points):
+        return self.eye + (points - self.eye) * (self.distance / (points[..., 1:2] - self.eye[1]))
+
+    def outline(self, placed, water):
+        """A closed path; its lower side is the waterline, given as the water height at every vertex."""
+        top, foot = [], []
+        for inside in self.members:
+            points, level = placed[inside], water[inside]
+            dry = np.flatnonzero(points[:, 2] > level)
+            lowest = dry[np.argmin(self.seen(points[dry])[:, 2])] if len(dry) else np.argmax(points[:, 2] - level)
+            shore = self.seen(np.array([points[:, 0].mean(), points[lowest, 1], level[lowest]]))
+            peak = self.seen(points[dry])[:, 2].max() if len(dry) else shore[2]
+            top.append((shore[0], max(peak, shore[2])))
+            foot.append((shore[0], shore[2]))
+        loop = widened(smooth_loop(np.array(top + foot[::-1])), CLEARANCE)
+        loop = np.concatenate([loop, loop[:1]])
+        return np.stack([loop[:, 0], np.full(len(loop), self.distance), loop[:, 1]], axis=1)
 
 
 def travelled(path):

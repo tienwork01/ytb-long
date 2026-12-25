@@ -107,7 +107,7 @@ def build_flukes():
     x = trailing - chord + chord * along[None, :]
     swelling = 0.085 + 0.16 * np.exp(-((share / 0.16) ** 2))
     lift = 0.5 * swelling * chord * thickness[None, :]
-    height = 0.010 * share**1.5 + lift
+    height = lift - 0.012 * share**2
     vertices = np.stack([x, np.broadcast_to(outward * FLUKE_HALF_SPAN, x.shape), height], axis=-1).reshape(-1, 3)
     return Surface(vertices, grid_faces(FLUKE_STEPS, len(along), wrap=True), np.where(lift > 0, 1.0, 0.7).ravel(), np.zeros(x.size))
 

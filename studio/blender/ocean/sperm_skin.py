@@ -6,7 +6,7 @@ BELLY_BROWN = (0.120, 0.106, 0.094, 1)
 WORN_PATCH = (0.155, 0.138, 0.122, 1)
 PALE_LIP = (0.520, 0.480, 0.430, 1)
 SLIT_BLACK = (0.006, 0.006, 0.007, 1)
-GUESS_CYAN = (0.02, 0.50, 0.74, 1)
+GUESS_CYAN, DASH_CYAN = (0.02, 0.50, 0.74, 1), (0.0, 0.27, 0.66, 1)
 HEAD_ENDS, WRINKLES_BEGIN = 0.27, 0.36
 TAIL_BEGINS, FLUKES_BEGIN = 0.84, 0.92
 
@@ -23,6 +23,13 @@ def furrows(graph, rest):
     return graph.math("MULTIPLY", graph.math("MAXIMUM", folds, 0.0), graph.math("MULTIPLY", behind_head, before_flukes))
 
 
+def lapped_by_water(graph, clouds):
+    """How freshly the swell has washed the skin: darkest at the waterline, gone half a metre up."""
+    height = graph.add("ShaderNodeSeparateXYZ", {0: graph.add("ShaderNodeNewGeometry").outputs["Position"]}).outputs["Z"]
+    ragged = graph.math("ADD", height, graph.math("MULTIPLY", clouds, 0.5))
+    return graph.add("ShaderNodeMapRange", {0: ragged, 1: 0.22, 2: 0.62, 3: 1.0, 4: 0.0}, interpolation_type="SMOOTHSTEP").outputs[0]
+
+
 def skin_shader(graph):
     rest = graph.attribute("rest", "Vector")
     clouds = graph.add("ShaderNodeTexNoise", {"Vector": rest, "Scale": 15.0, "Detail": 7.0, "Roughness": 0.62, "Distortion": 0.6}).outputs[0]
@@ -35,8 +42,11 @@ def skin_shader(graph):
     colour = graph.mix_colour(graph.attribute("dark", "Fac"), lipped, SLIT_BLACK)
     sunken = graph.math("MULTIPLY", folds, -1.0)
     wrinkled = graph.add("ShaderNodeBump", {"Strength": 0.45, "Distance": 0.05, "Height": sunken, "Normal": worn_normal(graph, rest, 0.22)}).outputs[0]
-    wet = graph.add("ShaderNodeMapRange", {0: clouds, 1: 0.35, 2: 0.65, 3: 0.36, 4: 0.58}).outputs[0]
-    return graph.add("ShaderNodeBsdfPrincipled", {"Base Color": colour, "Roughness": wet, "Normal": wrinkled}).outputs[0]
+    worn = graph.add("ShaderNodeMapRange", {0: clouds, 1: 0.35, 2: 0.65, 3: 0.36, 4: 0.58}).outputs[0]
+    washed = lapped_by_water(graph, clouds)
+    wet = graph.math("SUBTRACT", worn, graph.math("MULTIPLY", washed, 0.05))
+    soaked = graph.mix_colour(graph.math("MULTIPLY", washed, 0.5), colour, SLIT_BLACK)
+    return graph.add("ShaderNodeBsdfPrincipled", {"Base Color": soaked, "Roughness": wet, "Normal": wrinkled}).outputs[0]
 
 
 def sperm_skin_material():
@@ -60,7 +70,7 @@ def supposed_skin_material(opacity):
     material, graph = new_material("supposed_skin")
     facing = graph.add("ShaderNodeLayerWeight", {"Blend": 0.35}).outputs["Facing"]
     glow = graph.add("ShaderNodeEmission", {"Color": GUESS_CYAN, "Strength": 0.55}).outputs[0]
-    rim = graph.math("ADD", 0.22, graph.math("MULTIPLY", facing, 0.40))
+    rim = graph.math("ADD", 0.15, graph.math("MULTIPLY", facing, 0.40))
     tinted = graph.add("ShaderNodeMixShader", {0: rim, 1: skin_shader(graph), 2: glow}).outputs[0]
     fade_from_clear(graph, graph.math("MULTIPLY", presence_node(graph), opacity), tinted)
     material.surface_render_method, material.use_transparency_overlap = "BLENDED", False
@@ -69,7 +79,7 @@ def supposed_skin_material(opacity):
 
 def dash_material():
     material, graph = new_material("dashes")
-    glow = graph.add("ShaderNodeEmission", {"Color": GUESS_CYAN, "Strength": 1.1}).outputs[0]
+    glow = graph.add("ShaderNodeEmission", {"Color": DASH_CYAN, "Strength": 1.0}).outputs[0]
     fade_from_clear(graph, presence_node(graph), glow)
     material.surface_render_method = "BLENDED"
     return material

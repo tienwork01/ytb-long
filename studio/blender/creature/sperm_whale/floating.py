@@ -9,7 +9,7 @@ from ocean.materials import eye_material
 from ocean.scene import move_vertices, surface_to_object
 
 EYE_RADIUS = 0.0030
-TAIL_BEATS = 0.16
+TAIL_BEATS, TAIL_SWING = 0.16, 0.003
 
 
 @dataclass(frozen=True)
@@ -21,12 +21,12 @@ class Rest:
     roll: float = 0.0
 
 
-def bent_tail(vertices, rest, phase):
+def bent_tail(vertices, rest, phase, tail_rise):
     x, y, z = vertices.T
     share = smoothstep(0.66, 1.0, x)
-    beat = 0.010 * share * np.sin(2 * np.pi * phase - 2.2 * (x - 0.66))
+    beat = TAIL_SWING * share * np.sin(2 * np.pi * phase - 2.2 * (x - 0.66))
     turn = rest.roll + rest.tail_turn * share
-    height = y * np.sin(turn) + z * np.cos(turn) + rest.tail_lift * share + beat
+    height = y * np.sin(turn) + z * np.cos(turn) + (rest.tail_lift + tail_rise) * share + beat
     return np.stack([x, y * np.cos(turn) - z * np.sin(turn), height], axis=1)
 
 
@@ -41,15 +41,18 @@ class SpermWhale:
     def parts(self):
         return [self.body, *self.eyes]
 
-    def points(self, vertices, seconds, origin, pitch=0.0):
-        bent = bent_tail(vertices, self.rest, seconds * TAIL_BEATS)
+    def points(self, vertices, seconds, origin, pitch=0.0, tail_rise=0.0):
+        bent = bent_tail(vertices, self.rest, seconds * TAIL_BEATS, tail_rise)
         bent[:, 2] += (bent[:, 0] - 0.5) * pitch
         return bent * self.length + np.asarray(origin)
 
-    def pose(self, seconds, origin, pitch=0.0):
-        """Puts the nose at the origin, head towards -X, and returns every vertex in the world."""
-        placed = self.points(self.shape, seconds, origin, pitch)
+    def pose(self, seconds, origin, pitch=0.0, tail_rise=0.0):
+        """Puts the nose at the origin, head towards -X, and returns every vertex in the world.
+
+        tail_rise lifts the tail, in body lengths, on top of its resting pose.
+        """
+        placed = self.points(self.shape, seconds, origin, pitch, tail_rise)
         move_vertices(self.body, placed)
         for eye, side in zip(self.eyes, (-1, 1)):
-            eye.location = self.points(eye_position(side)[None], seconds, origin, pitch)[0]
+            eye.location = self.points(eye_position(side)[None], seconds, origin, pitch, tail_rise)[0]
         return placed
