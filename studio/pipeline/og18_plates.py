@@ -460,15 +460,145 @@ def plate_summary():
 
 
 # An example, not a record: no length is given, and the two sizes only say "large" and "undersized".
-LARGE_PX, UNDERSIZED_PX = 1500, 720
+LARGE_PX, UNDERSIZED_PX, EXAMPLE_LEFT, EXAMPLE_LABELS = 1140, 640, 110, 1400
 
 
-def plate_example(name, length):
-    """One whale over an empty lower half, where the scene writes how it was recorded."""
+def plate_example(name, caught, recorded):
+    """The whale as caught over the length written down for it; the scene writes in the lower part."""
     plate, right = Plate(), np.array([1.0, 0.0])
-    whale = place(WHALE_BESIDE, (110, 0), right, length)
-    plate.fill(whale + [0, 540 - whale[:, 1].max()], REFERENCE)
-    report(name, f"whale {reach(whale, right):.0f} px long; not to scale")
+    for x in (EXAMPLE_LEFT, EXAMPLE_LEFT + caught):
+        plate.dotted((x, 140), (x, 650), MUTED, 3, 14, 0.7)
+    for length, middle, label, stroke in ((caught, 250, "AS CAUGHT", 0), (recorded, 535, "AS RECORDED", STROKE)):
+        whale = place(WHALE_BESIDE, (EXAMPLE_LEFT, 0), right, length, stroke)
+        whale += [0, middle - (whale[:, 1].min() + whale[:, 1].max()) / 2]
+        if stroke:
+            plate.claim(whale)
+        else:
+            plate.fill(whale, REFERENCE)
+        plate.write(label, (EXAMPLE_LABELS, middle), 64, INFERENCE if stroke else REFERENCE, "lm", 700)
+    report(name, f"caught {caught} px, recorded {recorded} px; an example, not to scale")
+    return plate
+
+
+def plate_unreported():
+    """Some catches in the books, some not. The numbers of whales are an example, not a count."""
+    plate, right, length = Plate(), np.array([1.0, 0.0]), 370
+    for row, (count, label) in enumerate(((4, "REPORTED"), (3, "NOT REPORTED"))):
+        middle = 235 + 215 * row
+        for column in range(count):
+            whale = place(WHALE_BESIDE, (110 + column * 440, 0), right, length, FINE_STROKE * row)
+            whale += [0, middle - (whale[:, 1].min() + whale[:, 1].max()) / 2]
+            if row:
+                plate.claim(whale, 1.0, FINE_STROKE, FINE_PERIOD)
+            else:
+                plate.fill(whale, REFERENCE)
+        plate.write(label, (110, middle + 66), 48, INFERENCE if row else REFERENCE, "lt", 700)
+    return plate
+
+
+PAPER, WHITE_PAPER, INK, PENCIL, HEADINGS = (214, 204, 178), (232, 232, 226), (52, 44, 38), (120, 106, 88), (92, 60, 44)
+
+
+def sheet(plate, left, top, right, bottom, colour=PAPER):
+    """A sheet of paper with a soft shadow. The sheets below are drawn by us, none is a scan."""
+    for spread in (18, 12, 6):
+        plate.fill([(left - spread, top), (right + spread, top), (right + spread, bottom + spread), (left - spread, bottom + spread)], (0, 0, 0), 0.22)
+    plate.fill([(left, top), (right, top), (right, bottom), (left, bottom)], colour)
+
+
+def scribble(rng, left, middle, width, height=9):
+    """Handwriting that cannot be read, so that no value is shown."""
+    x = np.arange(0, width, 3.0)
+    phase = np.cumsum(rng.uniform(0.35, 0.95, len(x)))
+    return np.stack([left + x + 3 * np.cos(phase), middle + height * np.sin(phase) * rng.uniform(0.45, 1, len(x))], axis=1)
+
+
+def plate_ledger():
+    """A page of a whaling logbook without a single readable entry."""
+    plate, rng = Plate(), np.random.default_rng(18)
+    left, top, right, bottom, head, row = 1000, 160, 1830, 1010, 300, 75
+    sheet(plate, left, top, right, bottom)
+    plate.write("CATCH RECORD", ((left + right) / 2, top + 26), 56, INK, "mt", 700)
+    edges = np.linspace(left + 30, right - 30, 5)
+    rules = np.arange(head, bottom - 20, row)
+    plate.lines([((edges[0], y), (edges[-1], y)) for y in rules], PENCIL, 2)
+    plate.lines([((edges[0], head), (edges[-1], head))], INK, 5)
+    plate.lines([((x, head - 60), (x, rules[-1])) for x in edges], PENCIL, 2)
+    for x, x_next, column in zip(edges, edges[1:], ("LENGTH", "SEX", "PLACE", "YEAR")):
+        plate.write(column, ((x + x_next) / 2, head - 14), 44, HEADINGS, "mb", 700)
+        for y in rules[:-1]:
+            plate.lines([scribble(rng, x + 24, y + row * 0.58, rng.uniform(0.45, 0.75) * (x_next - x))], INK, 3)
+    return plate
+
+
+def plate_paper():
+    """The first page of a study, drawn by us: only its short title, authors and journal are written out."""
+    plate, rng = Plate(), np.random.default_rng(7)
+    left, top, right, bottom = 1110, 150, 1810, 1070
+    sheet(plate, left, top, right, bottom, WHITE_PAPER)
+    plate.write("ROYAL SOCIETY OPEN SCIENCE", (left + 50, top + 46), 36, HEADINGS, "lt", 700)
+    plate.lines([((left + 50, top + 100), (right - 50, top + 100))], INK, 4)
+    plate.write("What’s the catch?", (left + 50, top + 128), 84, INK, "lt", 700)
+    plate.write("Ivashchenko & Clapham", (left + 50, top + 236), 48, INK, "lt")
+    y = top + 330
+    for count in (7, 6, 3):
+        for line in range(count):
+            end = right - 50 if line < count - 1 else left + 50 + rng.uniform(0.35, 0.7) * (right - left - 100)
+            plate.lines([((left + 50, y), (end, y))], (150, 152, 150), 9)
+            y += 28
+        y += 34
+    return plate
+
+
+def plate_record():
+    """A museum card with empty fields: the record we could not find."""
+    plate = Plate()
+    left, top, right, bottom = 1010, 200, 1820, 800
+    sheet(plate, left, top, right, bottom)
+    plate.write("SPERM WHALE JAW", (left + 50, top + 44), 68, INK, "lt", 700)
+    plate.lines([((left + 50, top + 134), (right - 50, top + 134))], HEADINGS, 5)
+    for index, field in enumerate(("FROM", "MEASURED BY", "METHOD")):
+        y = top + 250 + index * 130
+        width = plate.write(field, (left + 50, y), 48, HEADINGS, "lb", 700)
+        plate.dotted((left + 50 + width + 24, y - 6), (right - 50, y - 6), PENCIL, 5, 14)
+    return plate
+
+
+# The three boxes of the source trail; the scenes write the names, so that each keeps its fact and its cue.
+TRAIL_TOP, TRAIL_BOTTOM, TRAIL_WIDTH, TRAIL_LEFTS = 300, 840, 500, (110, 710, 1310)
+
+
+def plate_trail():
+    """Where the 84 ft was taken from: a list of records, a study, a book."""
+    plate = Plate(ground())
+    for left in TRAIL_LEFTS:
+        right = left + TRAIL_WIDTH
+        box = [(left, TRAIL_TOP), (right, TRAIL_TOP), (right, TRAIL_BOTTOM), (left, TRAIL_BOTTOM)]
+        plate.fill(box, PANEL)
+        plate.lines([[*box, box[0]]], MUTED, 4)
+    # Guinness names no source, so nothing links it to the study; the study does name the book.
+    plate.write("?", (TRAIL_LEFTS[1] - 50, 550), 110, ACCENT, "mm", 700)
+    plate.arrow((TRAIL_LEFTS[2] - 86, 550), (TRAIL_LEFTS[2] - 12, 550), ACCENT, 10, 34)
+    first, second, third = (left + TRAIL_WIDTH / 2 for left in TRAIL_LEFTS)
+    top = TRAIL_TOP + 34
+    draw_jaw(plate, (first - 170, top + 90), np.array([1.0, 0.0]), 340, 4, 20, 0.35, 2)
+    plate.fill([(second - 56, top), (second + 56, top), (second + 56, top + 150), (second - 56, top + 150)], WHITE_PAPER)
+    plate.lines([((second - 40, top + 22 + 18 * line), (second + (16 if line == 6 else 40), top + 22 + 18 * line)) for line in range(7)], PENCIL, 5)
+    for side in (-1, 1):
+        plate.fill([(third, top + 22), (third + side * 70, top + 4), (third + side * 130, top + 14), (third + side * 130, top + 136), (third + side * 70, top + 126), (third, top + 146)], PAPER)
+        plate.lines([((third + side * 18, top + 42 + 20 * line), (third + side * 112, top + 34 + 20 * line)) for line in range(5)], PENCIL, 4)
+    plate.lines([((third, top + 22), (third, top + 146))], INK, 4)
+    return plate
+
+
+def plate_same_jaw():
+    """The jaw of each source, drawn alike, because nothing shows whether they are one."""
+    plate, length = Plate(), 700
+    for left, label in ((110, "GUINNESS"), (1110, "MCCLAIN ET AL.")):
+        draw_jaw(plate, (left, 430), np.array([1.0, 0.0]), length, STROKE, DASH_PERIOD, 0.2, 4)
+        plate.write(label, (left + length / 2, 500), 64, TEXT, "mt", 700)
+    plate.write("=", (960, 390), 150, ACCENT, "mm", 700)
+    plate.write("?", (960, 260), 150, ACCENT, "mm", 700)
     return plate
 
 
@@ -480,13 +610,19 @@ PLATES = {
     "p3": (plate_p3, "Diagram of a claim, lengths to scale; shape of the jaw drawn by us"),
     "p3b": (lambda: plate_p3b("p3b", 0.85), "Diagram of a claim with assumed proportions, lengths to scale"),
     "p3b-faded": (lambda: plate_p3b("p3b-faded", 0.3), "Diagram of a claim with assumed proportions, lengths to scale"),
-    "p4-large": (lambda: plate_example("p4-large", LARGE_PX), "Example of a large whale, not to scale"),
-    "p4-undersized": (lambda: plate_example("p4-undersized", UNDERSIZED_PX), "Example of an undersized whale, not to scale"),
+    "p4-large": (lambda: plate_example("p4-large", LARGE_PX, 880), "Example of a large whale recorded shorter, not to scale"),
+    "p4-undersized": (lambda: plate_example("p4-undersized", UNDERSIZED_PX, 860), "Example of an undersized whale recorded longer, not to scale"),
+    "unreported": (plate_unreported, "Example of reported and unreported catches, not a count"),
+    "ledger": (plate_ledger, "Logbook page drawn by us, no readable entry"),
+    "paper": (plate_paper, "First page of a study drawn by us, body text shown as lines"),
+    "record": (plate_record, "Empty museum card drawn by us"),
+    "trail": (plate_trail, "Three empty boxes joined by arrows"),
+    "same-jaw": (plate_same_jaw, "The same drawn jaw twice, not to scale"),
     "summary": (plate_summary, "Empty table on a plain ground"),
     "ground": (lambda: Plate(ground()), "Plain ground for captions"),
 }
-# These two show no animal, ship or place. The contract asks a note of files named shot-*, and here a note would describe nothing.
-PLAIN = {"summary", "ground"}
+# These show no scene that a note could describe. The contract asks a note of files named shot-*.
+PLAIN = {"summary", "ground", "trail"}
 
 
 def main():

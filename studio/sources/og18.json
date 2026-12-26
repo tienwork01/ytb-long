@@ -541,6 +541,19 @@
     130,
     924
    ]
+  },
+  {
+   "file": "shot-og18-under-sail.jpg",
+   "from": "G6a.png",
+   "origin": "muse-still",
+   "make": "still",
+   "crop": [
+    180,
+    10,
+    1010,
+    568
+   ],
+   "changes": "Cropped, enlarged, slow zoom, captions added"
   }
  ]
 }
