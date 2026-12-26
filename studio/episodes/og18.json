@@ -260,6 +260,24 @@
       "unit": "year",
       "basis": "measured",
       "source": "Panagiotopoulou et al. 2016, PeerJ 4:e1895: pilot's account, two adult males, Gulf of California (C17)"
+    },
+    "length_ratio_79": {
+      "value": 1.52,
+      "unit": "x",
+      "basis": "arithmetic",
+      "source": "79 / 52 = 1.52 (C38)"
+    },
+    "weight_ratio_79": {
+      "value": 3.5,
+      "unit": "x",
+      "basis": "arithmetic",
+      "source": "(79 / 52)^3 = 3.51 with the same shape and density (C38)"
+    },
+    "weight_vs_79": {
+      "value": 25,
+      "unit": "%",
+      "basis": "arithmetic",
+      "source": "(85 / 79)^3 = 1.246, about a quarter more, same shape and density (C38)"
     }
   },
   "scenes": [
@@ -1728,7 +1746,7 @@
     {
       "id": "3-03",
       "kind": "bars",
-      "narration": "In the study's own table, about ninety-five out of every hundred measured whales were under about fifty-two feet. The text of the same paper gives an even lower cutoff.",
+      "narration": "In the study's own table, about ninety-five out of every hundred measured whales were under about fifty-two feet.",
       "holdSeconds": 0.6,
       "cues": {
         "ninety-five#1": {
@@ -1737,10 +1755,6 @@
         },
         "fifty-two#1": {
           "word": "fifty-two",
-          "nth": 1
-        },
-        "lower#1": {
-          "word": "lower",
           "nth": 1
         }
       },
@@ -1798,17 +1812,6 @@
             180
           ],
           "size": 60,
-          "tone": "quiet"
-        },
-        {
-          "text": "TEXT GIVES A LOWER CUTOFF",
-          "facts": [],
-          "cue": "lower#1",
-          "at": [
-            130,
-            760
-          ],
-          "size": 84,
           "tone": "quiet"
         }
       ]
@@ -2019,19 +2022,23 @@
     {
       "id": "3-06",
       "kind": "bars",
-      "narration": "Six feet doesn't sound like much. But size doesn't grow in a straight line. If an eighty-five-foot whale had the same shape and density as a fifty-two-footer, it would weigh about four point four times as much.",
+      "narration": "Six feet doesn't sound like much. But weight grows much faster than length. With the same shape and density, an eighty-five-foot whale would weigh about a quarter more than a seventy-nine-footer, and about four point four times as much as a fifty-two-footer.",
       "holdSeconds": 0.8,
       "cues": {
-        "weigh#1": {
-          "word": "weigh",
-          "nth": 1
-        },
-        "four#1": {
-          "word": "four",
+        "weight#1": {
+          "word": "weight",
           "nth": 1
         },
         "shape#1": {
           "word": "shape",
+          "nth": 1
+        },
+        "quarter#1": {
+          "word": "quarter",
+          "nth": 1
+        },
+        "four#1": {
+          "word": "four",
           "nth": 1
         }
       },
@@ -2060,7 +2067,7 @@
             600,
             740
           ],
-          "cue": "weigh#1"
+          "cue": "weight#1"
         }
       ],
       "texts": [
@@ -2073,12 +2080,12 @@
           ],
           "size": 64,
           "tone": "quiet",
-          "until": "weigh#1"
+          "until": "weight#1"
         },
         {
           "text": "WEIGHT",
           "facts": [],
-          "cue": "weigh#1",
+          "cue": "weight#1",
           "at": [
             170,
             64
@@ -2109,6 +2116,20 @@
           "size": 84
         },
         {
+          "text": "ABOUT 25% MORE THAN 79 FT",
+          "facts": [
+            "weight_vs_79",
+            "longest_recorded_ft"
+          ],
+          "cue": "quarter#1",
+          "at": [
+            880,
+            790
+          ],
+          "size": 64,
+          "tone": "accent"
+        },
+        {
           "text": "4.4 TIMES",
           "facts": [
             "weight_ratio"
@@ -2127,9 +2148,9 @@
           "cue": "shape#1",
           "at": [
             170,
-            810
+            900
           ],
-          "size": 84
+          "size": 64
         }
       ]
     },
@@ -3838,6 +3859,72 @@
           "at": [
             110,
             580
+          ],
+          "size": 84
+        }
+      ]
+    },
+    {
+      "id": "6-11",
+      "kind": "shots",
+      "narration": "So how big was the whale that sank the Essex? Nobody measured it. Eighty-five feet is one man's estimate from the deck, and nothing we found can confirm it or rule it out.",
+      "holdSeconds": 2.5,
+      "cues": {
+        "Nobody#1": {
+          "word": "Nobody",
+          "nth": 1
+        },
+        "and#1": {
+          "word": "and",
+          "nth": 1
+        },
+        "nothing#1": {
+          "word": "nothing",
+          "nth": 1
+        },
+        "rule#1": {
+          "word": "rule",
+          "nth": 1
+        }
+      },
+      "shots": [
+        {
+          "file": "assets/shot-og18-whale-far.mp4",
+          "note": "RECONSTRUCTION"
+        },
+        {
+          "file": "assets/shot-sperm-perspective.mp4",
+          "cue": "Nobody#1",
+          "note": "ILLUSTRATION"
+        },
+        {
+          "file": "assets/shot-open-sea-empty.mp4",
+          "cue": "and#1",
+          "note": "ILLUSTRATION",
+          "shade": "all"
+        }
+      ],
+      "texts": [
+        {
+          "text": "85 FT?",
+          "facts": [
+            "chase_claim_ft"
+          ],
+          "cue": "nothing#1",
+          "at": [
+            110,
+            380
+          ],
+          "size": 190,
+          "tone": "accent"
+        },
+        {
+          "text": "ONE ESTIMATE, NEVER MEASURED",
+          "facts": [],
+          "cue": "rule#1",
+          "at": [
+            110,
+            620
           ],
           "size": 84
         }

@@ -62,13 +62,13 @@ In 2015, a team of researchers asked a simple question: how big do the ocean's g
 
 For sperm whales, the size data came from whaling records kept by the International Whaling Commission.
 
-In the study's own table, about ninety-five out of every hundred measured whales were under about fifty-two feet. The text of the same paper gives an even lower cutoff.
+In the study's own table, about ninety-five out of every hundred measured whales were under about fifty-two feet.
 
 The longest was about seventy-nine feet. A male, caught in the South Pacific in 1933.
 
 So Chase's whale would be about six feet longer than the longest one in that whole record.
 
-Six feet doesn't sound like much. But size doesn't grow in a straight line. If an eighty-five-foot whale had the same shape and density as a fifty-two-footer, it would weigh about four point four times as much.
+Six feet doesn't sound like much. But weight grows much faster than length. With the same shape and density, an eighty-five-foot whale would weigh about a quarter more than a seventy-nine-footer, and about four point four times as much as a fifty-two-footer.
 
 Now, can we trust those records? Not completely.
 
@@ -134,6 +134,11 @@ And a 2016 computer model suggests the tissue inside a sperm whale's forehead ma
 
 Chase himself was sure the attack was deliberate. He called it "decided, calculating mischief." That was his opinion.
 
+So how big was the whale that sank the Essex? Nobody measured it. Eighty-five feet is one man's estimate from the deck, and nothing we found can confirm it or rule it out.
+
 ## Next Time
 
 [PENDING OG08 SOURCES] Next time: the animal sperm whales dive into the dark to hunt. The giant squid. And the long, strange search to see one alive.
+
+
+> Bản 2 (26/12/2026), người dùng duyệt sau chấm mù bản 1: bỏ câu "even lower cutoff" ở 3-03, sửa phép so cân nặng ở 3-06 (so cả với 79 ft), thêm cảnh kết 6-11.
