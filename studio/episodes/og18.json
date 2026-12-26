@@ -278,6 +278,12 @@
       "unit": "%",
       "basis": "arithmetic",
       "source": "(85 / 79)^3 = 1.246, about a quarter more, same shape and density (C38)"
+    },
+    "share_all": {
+      "value": 100,
+      "unit": "%",
+      "basis": "arithmetic",
+      "source": "All measured sperm whales in Table 3 of McClain et al. 2015, the whole that the 95% is a share of (C13)"
     }
   },
   "scenes": [
@@ -441,24 +447,19 @@
       "kind": "shots",
       "narration": "Then it comes at them, and hits the ship with its head.",
       "holdSeconds": 0.3,
-      "cues": {
-        "hits#1": {
-          "word": "hits",
-          "nth": 1
-        }
-      },
+      "cues": {},
       "shots": [
         {
           "file": "assets/shot-og18-first-strike.mp4",
           "note": "RECONSTRUCTION",
           "startAt": 0.6,
           "zoom": [
-            1.5,
-            1.6
+            2.5,
+            2.6
           ],
           "focus": [
-            0,
-            70
+            49,
+            64
           ]
         }
       ],
@@ -982,7 +983,15 @@
       "shots": [
         {
           "file": "assets/shot-og18-whale-alongside.mp4",
-          "note": "RECONSTRUCTION"
+          "note": "RECONSTRUCTION",
+          "zoom": [
+            2.3,
+            2.4
+          ],
+          "focus": [
+            80,
+            25
+          ]
         }
       ],
       "texts": []
@@ -1119,12 +1128,12 @@
           "file": "assets/shot-og18-pumps.jpg",
           "note": "RECONSTRUCTION",
           "zoom": [
-            1.05,
-            1.18
+            1.3,
+            1.42
           ],
           "focus": [
-            35,
-            65
+            10,
+            75
           ]
         }
       ],
@@ -1152,12 +1161,12 @@
           "word": "judging",
           "nth": 1
         },
-        "one#1": {
-          "word": "one",
-          "nth": 1
-        },
         "no#1": {
           "word": "no",
+          "nth": 1
+        },
+        "one#1": {
+          "word": "one",
           "nth": 1
         }
       },
@@ -1165,7 +1174,15 @@
         {
           "file": "assets/shot-og18-whale-alongside.mp4",
           "note": "RECONSTRUCTION",
-          "startAt": 2,
+          "startAt": 0.6,
+          "zoom": [
+            2.6,
+            2.6
+          ],
+          "focus": [
+            78,
+            60
+          ],
           "shade": "all"
         },
         {
@@ -1314,29 +1331,41 @@
       ],
       "texts": [
         {
-          "text": "HYPOTHETICAL 85 FT",
+          "text": "52 FT, ABOUT 200 FT AWAY",
+          "facts": [
+            "typical_male_ft",
+            "near_distance_ft"
+          ],
+          "at": [
+            110,
+            930
+          ],
+          "size": 76
+        },
+        {
+          "text": "85 FT?",
           "facts": [
             "chase_claim_ft"
           ],
-          "cue": "eighty-five-foot#1",
           "at": [
-            110,
-            770
+            1010,
+            930
           ],
-          "size": 110,
-          "tone": "accent"
+          "size": 76,
+          "tone": "accent",
+          "cue": "eighty-five-foot#1"
         },
         {
           "text": "330 FT AWAY",
           "facts": [
             "chase_distance_ft"
           ],
-          "cue": "three#1",
           "at": [
-            110,
-            905
+            1245,
+            930
           ],
-          "size": 84
+          "size": 76,
+          "cue": "three#1"
         }
       ]
     },
@@ -1346,12 +1375,12 @@
       "narration": "From the same spot, those two whales would look almost exactly the same length.",
       "holdSeconds": 0.35,
       "cues": {
-        "look#1": {
-          "word": "look",
-          "nth": 1
-        },
         "almost#1": {
           "word": "almost",
+          "nth": 1
+        },
+        "look#1": {
+          "word": "look",
           "nth": 1
         }
       },
@@ -1367,12 +1396,12 @@
           "note": "ILLUSTRATION",
           "startAt": 2.6,
           "zoom": [
-            1.6,
-            1.7
+            1.3,
+            1.36
           ],
           "focus": [
             42,
-            56
+            52
           ]
         }
       ],
@@ -1383,20 +1412,45 @@
           "cue": "almost#1",
           "at": [
             110,
-            800
+            795
           ],
           "size": 104,
           "tone": "accent"
         },
         {
-          "text": "ILLUSTRATIVE CALCULATION",
-          "facts": [],
-          "cue": "look#1",
+          "text": "52 FT, ABOUT 200 FT AWAY",
+          "facts": [
+            "typical_male_ft",
+            "near_distance_ft"
+          ],
           "at": [
             110,
-            925
+            930
           ],
-          "size": 64
+          "size": 76
+        },
+        {
+          "text": "85 FT?",
+          "facts": [
+            "chase_claim_ft"
+          ],
+          "at": [
+            1010,
+            930
+          ],
+          "size": 76,
+          "tone": "accent"
+        },
+        {
+          "text": "330 FT AWAY",
+          "facts": [
+            "chase_distance_ft"
+          ],
+          "at": [
+            1245,
+            930
+          ],
+          "size": 76
         }
       ]
     },
@@ -1406,16 +1460,16 @@
       "narration": "That's just geometry. It assumes both whales are lying the same way, side on, and it ignores the waves. It doesn't prove Chase was wrong. It only shows how hard it is to judge size by eye at sea.",
       "holdSeconds": 0.35,
       "cues": {
+        "assumes#1": {
+          "word": "assumes",
+          "nth": 1
+        },
         "ignores#1": {
           "word": "ignores",
           "nth": 1
         },
         "shows#1": {
           "word": "shows",
-          "nth": 1
-        },
-        "assumes#1": {
-          "word": "assumes",
           "nth": 1
         }
       },
@@ -1438,13 +1492,13 @@
           "cue": "ignores#1",
           "note": "ILLUSTRATION",
           "zoom": [
-            1.25,
-            1.32
+            1.22,
+            1.28
           ],
           "shade": "none",
           "focus": [
-            0,
-            45
+            100,
+            40
           ]
         },
         {
@@ -1469,7 +1523,7 @@
           "cue": "assumes#1",
           "at": [
             110,
-            800
+            820
           ],
           "size": 104,
           "tone": "accent"
@@ -1480,7 +1534,7 @@
           "cue": "ignores#1",
           "at": [
             110,
-            920
+            935
           ],
           "size": 84
         }
@@ -1641,12 +1695,16 @@
           "word": "question",
           "nth": 1
         },
+        "researchers#1": {
+          "word": "researchers",
+          "nth": 1
+        },
         "team#1": {
           "word": "team",
           "nth": 1
         },
-        "researchers#1": {
-          "word": "researchers",
+        "twenty-five#1": {
+          "word": "twenty-five",
           "nth": 1
         }
       },
@@ -1700,6 +1758,18 @@
             920
           ],
           "size": 84
+        },
+        {
+          "text": "25 OCEAN GIANTS",
+          "facts": [
+            "study_species"
+          ],
+          "cue": "twenty-five#1",
+          "at": [
+            1010,
+            920
+          ],
+          "size": 84
         }
       ]
     },
@@ -1716,20 +1786,29 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-living-whale.jpg",
+          "file": "assets/shot-open-sea-empty.mp4",
           "note": "ILLUSTRATION",
           "zoom": [
-            1.12,
-            1.25
+            1.2,
+            1.2
           ],
           "focus": [
-            40,
-            45
+            50,
+            0
           ],
           "shade": "all"
         }
       ],
       "texts": [
+        {
+          "text": "SPERM WHALE SIZE DATA:",
+          "facts": [],
+          "at": [
+            110,
+            330
+          ],
+          "size": 84
+        },
         {
           "text": "IWC WHALING RECORDS",
           "facts": [],
@@ -1749,12 +1828,12 @@
       "narration": "In the study's own table, about ninety-five out of every hundred measured whales were under about fifty-two feet.",
       "holdSeconds": 0.6,
       "cues": {
-        "ninety-five#1": {
-          "word": "ninety-five",
-          "nth": 1
-        },
         "fifty-two#1": {
           "word": "fifty-two",
+          "nth": 1
+        },
+        "ninety-five#1": {
+          "word": "ninety-five",
           "nth": 1
         }
       },
@@ -1762,20 +1841,42 @@
         130,
         1790
       ],
-      "max": 85,
-      "disclosure": "ILLUSTRATION, LENGTHS TO SCALE",
+      "max": 100,
+      "disclosure": "SCHEMATIC, SHARE TO SCALE",
       "bars": [
         {
           "id": "share",
-          "fact": "share_cutoff_ft",
+          "fact": "share_under",
           "evidence": "reference",
           "lane": [
-            300,
+            330,
             480
+          ]
+        },
+        {
+          "id": "all",
+          "fact": "share_all",
+          "evidence": "inference",
+          "lane": [
+            300,
+            510
           ]
         }
       ],
       "texts": [
+        {
+          "text": "MCCLAIN ET AL. 2015, PEERJ, TABLE 3",
+          "facts": [
+            "study_year",
+            "table_number"
+          ],
+          "at": [
+            130,
+            180
+          ],
+          "size": 60,
+          "tone": "quiet"
+        },
         {
           "text": "95%",
           "facts": [
@@ -1783,8 +1884,8 @@
           ],
           "cue": "ninety-five#1",
           "at": [
-            1200,
-            300
+            130,
+            560
           ],
           "size": 190,
           "tone": "accent"
@@ -1797,19 +1898,18 @@
           "cue": "fifty-two#1",
           "at": [
             130,
-            540
+            800
           ],
           "size": 110
         },
         {
-          "text": "MCCLAIN ET AL. 2015, PEERJ, TABLE 3",
+          "text": "100% = ALL MEASURED",
           "facts": [
-            "study_year",
-            "table_number"
+            "share_all"
           ],
           "at": [
-            130,
-            180
+            1240,
+            540
           ],
           "size": 60,
           "tone": "quiet"
@@ -1998,7 +2098,7 @@
           "tone": "accent"
         },
         {
-          "text": "85 FT",
+          "text": "85 FT?",
           "facts": [
             "chase_claim_ft"
           ],
@@ -2025,20 +2125,20 @@
       "narration": "Six feet doesn't sound like much. But weight grows much faster than length. With the same shape and density, an eighty-five-foot whale would weigh about a quarter more than a seventy-nine-footer, and about four point four times as much as a fifty-two-footer.",
       "holdSeconds": 0.8,
       "cues": {
-        "weight#1": {
-          "word": "weight",
-          "nth": 1
-        },
-        "shape#1": {
-          "word": "shape",
+        "four#1": {
+          "word": "four",
           "nth": 1
         },
         "quarter#1": {
           "word": "quarter",
           "nth": 1
         },
-        "four#1": {
-          "word": "four",
+        "shape#1": {
+          "word": "shape",
+          "nth": 1
+        },
+        "weight#1": {
+          "word": "weight",
           "nth": 1
         }
       },
@@ -2054,9 +2154,20 @@
           "fact": "length_one",
           "evidence": "reference",
           "lane": [
-            300,
-            440
+            250,
+            340
           ]
+        },
+        {
+          "id": "longest",
+          "fact": "weight_ratio_79",
+          "fromFact": "length_ratio_79",
+          "evidence": "reference",
+          "lane": [
+            460,
+            550
+          ],
+          "cue": "weight#1"
         },
         {
           "id": "claim",
@@ -2064,8 +2175,8 @@
           "fromFact": "length_ratio",
           "evidence": "inference",
           "lane": [
-            600,
-            740
+            670,
+            760
           ],
           "cue": "weight#1"
         }
@@ -2076,21 +2187,21 @@
           "facts": [],
           "at": [
             170,
-            64
+            60
           ],
-          "size": 64,
+          "size": 60,
           "tone": "quiet",
           "until": "weight#1"
         },
         {
-          "text": "WEIGHT",
+          "text": "RELATIVE WEIGHT",
           "facts": [],
           "cue": "weight#1",
           "at": [
             170,
-            64
+            60
           ],
-          "size": 64,
+          "size": 60,
           "tone": "quiet"
         },
         {
@@ -2100,20 +2211,31 @@
           ],
           "at": [
             170,
-            170
+            150
           ],
-          "size": 84
+          "size": 68
         },
         {
-          "text": "85 FT",
+          "text": "79 FT",
+          "facts": [
+            "longest_recorded_ft"
+          ],
+          "at": [
+            170,
+            360
+          ],
+          "size": 68
+        },
+        {
+          "text": "85 FT?",
           "facts": [
             "chase_claim_ft"
           ],
           "at": [
             170,
-            470
+            570
           ],
-          "size": 84
+          "size": 68
         },
         {
           "text": "ABOUT 25% MORE THAN 79 FT",
@@ -2123,23 +2245,24 @@
           ],
           "cue": "quarter#1",
           "at": [
-            880,
-            790
+            170,
+            785
           ],
-          "size": 64,
+          "size": 68,
           "tone": "accent"
         },
         {
-          "text": "4.4 TIMES",
+          "text": "4.4 TIMES 52 FT",
           "facts": [
-            "weight_ratio"
+            "weight_ratio",
+            "typical_male_ft"
           ],
           "cue": "four#1",
           "at": [
-            1310,
-            390
+            1010,
+            785
           ],
-          "size": 140,
+          "size": 100,
           "tone": "accent"
         },
         {
@@ -2148,9 +2271,9 @@
           "cue": "shape#1",
           "at": [
             170,
-            900
+            930
           ],
-          "size": 64
+          "size": 60
         }
       ]
     },
@@ -2159,23 +2282,54 @@
       "kind": "shots",
       "narration": "Now, can we trust those records? Not completely.",
       "holdSeconds": 0.6,
-      "cues": {},
+      "cues": {
+        "completely#1": {
+          "word": "completely",
+          "nth": 1
+        },
+        "trust#1": {
+          "word": "trust",
+          "nth": 1
+        }
+      },
       "shots": [
         {
-          "file": "assets/shot-og18-plate-p4.png",
+          "file": "assets/shot-og18-living-whale.mp4",
           "note": "ILLUSTRATION",
           "zoom": [
-            1,
-            1.15
+            1.3,
+            1.3
           ],
-          "shade": "none",
           "focus": [
-            50,
-            10
-          ]
+            30,
+            60
+          ],
+          "shade": "all"
         }
       ],
-      "texts": []
+      "texts": [
+        {
+          "text": "CAN WE TRUST THE RECORDS?",
+          "facts": [],
+          "cue": "trust#1",
+          "at": [
+            110,
+            380
+          ],
+          "size": 120
+        },
+        {
+          "text": "NOT COMPLETELY",
+          "facts": [],
+          "cue": "completely#1",
+          "at": [
+            110,
+            560
+          ],
+          "size": 130,
+          "tone": "accent"
+        }
+      ]
     },
     {
       "id": "3-08",
@@ -2187,14 +2341,32 @@
           "word": "Soviet",
           "nth": 1
         },
-        "shorter#1": {
-          "word": "shorter",
+        "bigger#1": {
+          "word": "bigger",
+          "nth": 1
+        },
+        "underreported#1": {
+          "word": "underreported",
           "nth": 1
         }
       },
       "shots": [
         {
+          "file": "assets/shot-open-sea-empty.mp4",
+          "note": "ILLUSTRATION",
+          "zoom": [
+            1.5,
+            1.5
+          ],
+          "focus": [
+            80,
+            60
+          ],
+          "shade": "all"
+        },
+        {
           "file": "assets/shot-og18-plate-p4b.png",
+          "cue": "bigger#1",
           "note": "ILLUSTRATION",
           "zoom": [
             1.08,
@@ -2220,9 +2392,20 @@
           "tone": "accent"
         },
         {
+          "text": "CATCHES UNDERREPORTED",
+          "facts": [],
+          "cue": "underreported#1",
+          "at": [
+            110,
+            920
+          ],
+          "size": 84,
+          "until": "bigger#1"
+        },
+        {
           "text": "LENGTHS MISREPORTED",
           "facts": [],
-          "cue": "shorter#1",
+          "cue": "bigger#1",
           "at": [
             110,
             920
@@ -2359,48 +2542,83 @@
       "narration": "So some big whales may have gone into the books shorter than they were. But neither study says that happened to the 1933 whale, or that any of them was eighty-five feet.",
       "holdSeconds": 0.35,
       "cues": {
-        "whales#1": {
-          "word": "whales",
+        "1933#1": {
+          "word": "1933",
+          "nth": 1
+        },
+        "eighty-five#1": {
+          "word": "eighty-five",
+          "nth": 1
+        },
+        "neither#1": {
+          "word": "neither",
+          "nth": 1
+        },
+        "shorter#1": {
+          "word": "shorter",
           "nth": 1
         }
       },
       "shots": [
         {
-          "file": "assets/still-whale-flurry.jpg",
-          "credit": "Nathaniel Currier, Brooklyn Museum. Public domain (no known copyright restrictions)",
+          "file": "assets/shot-og18-living-whale.jpg",
+          "note": "ILLUSTRATION",
           "zoom": [
-            1,
-            1.08
+            1.5,
+            1.6
           ],
           "focus": [
-            70,
-            45
-          ]
+            80,
+            50
+          ],
+          "shade": "all"
         }
       ],
       "texts": [
         {
-          "text": "SPERM WHALING,",
+          "text": "SOME LENGTHS MAY BE TOO SHORT",
           "facts": [],
-          "cue": "whales#1",
+          "cue": "shorter#1",
           "at": [
             110,
-            400
+            260
           ],
-          "size": 68
+          "size": 100
         },
         {
-          "text": "C. 1852",
-          "facts": [
-            "lithograph_year"
-          ],
-          "cue": "whales#1",
+          "text": "NEITHER STUDY SHOWS THAT:",
+          "facts": [],
+          "cue": "neither#1",
           "at": [
             110,
-            490
+            470
           ],
-          "size": 130,
+          "size": 84,
           "tone": "accent"
+        },
+        {
+          "text": "THE 1933 WHALE WAS LONGER",
+          "facts": [
+            "longest_year"
+          ],
+          "cue": "1933#1",
+          "at": [
+            110,
+            600
+          ],
+          "size": 84
+        },
+        {
+          "text": "ANY OF THEM WAS 85 FT",
+          "facts": [
+            "chase_claim_ft"
+          ],
+          "cue": "eighty-five#1",
+          "at": [
+            110,
+            720
+          ],
+          "size": 84
         }
       ]
     },
@@ -2577,7 +2795,7 @@
           "size": 64
         },
         {
-          "text": "85 FT",
+          "text": "85 FT?",
           "facts": [
             "chase_claim_ft"
           ],
@@ -2661,30 +2879,30 @@
       "narration": "The 2015 study mentions what looks like the same jaw. It calls that body length \"purported,\" and traces it to a book published in 1995.",
       "holdSeconds": 0.6,
       "cues": {
-        "study#1": {
-          "word": "study",
+        "book#1": {
+          "word": "book",
           "nth": 1
         },
         "purported#1": {
           "word": "purported",
           "nth": 1
         },
-        "book#1": {
-          "word": "book",
+        "study#1": {
+          "word": "study",
           "nth": 1
         }
       },
       "shots": [
         {
-          "file": "assets/shot-og18-living-whale.jpg",
-          "note": "ILLUSTRATION",
+          "file": "assets/shot-og18-plate-p3.png",
+          "note": "ILLUSTRATION OF THE CLAIM",
           "zoom": [
-            1.25,
-            1
+            2.0,
+            1.4
           ],
           "focus": [
-            40,
-            45
+            100,
+            50
           ],
           "shade": "all"
         }
@@ -2733,6 +2951,18 @@
       "narration": "The two sources name different museums. That could just be an old name: until 1992, London's Natural History Museum was officially called the British Museum, Natural History. But that doesn't tell us whether both mean the same jaw, or who measured the whale.",
       "holdSeconds": 0.6,
       "cues": {
+        "1992#1": {
+          "word": "1992",
+          "nth": 1
+        },
+        "British#1": {
+          "word": "British",
+          "nth": 1
+        },
+        "But#1": {
+          "word": "But",
+          "nth": 1
+        },
         "London's#1": {
           "word": "London's",
           "nth": 1
@@ -2741,12 +2971,8 @@
           "word": "museums",
           "nth": 1
         },
-        "1992#1": {
-          "word": "1992",
-          "nth": 1
-        },
-        "British#1": {
-          "word": "British",
+        "same#1": {
+          "word": "same",
           "nth": 1
         }
       },
@@ -2765,18 +2991,32 @@
           ]
         },
         {
-          "file": "assets/shot-og18-living-whale.jpg",
+          "file": "assets/shot-og18-plate-p3.png",
           "cue": "London's#1",
-          "note": "ILLUSTRATION",
+          "note": "ILLUSTRATION OF THE CLAIM",
           "zoom": [
-            1.12,
-            1.25
+            1.4,
+            1.75
           ],
+          "shade": "all",
           "focus": [
-            40,
-            45
+            100,
+            50
+          ]
+        },
+        {
+          "file": "assets/shot-og18-plate-p3b.png",
+          "cue": "But#1",
+          "note": "ILLUSTRATION OF THE CLAIM",
+          "zoom": [
+            2.2,
+            1.5
           ],
-          "shade": "all"
+          "shade": "all",
+          "focus": [
+            70,
+            60
+          ]
         }
       ],
       "texts": [
@@ -2786,20 +3026,20 @@
           "cue": "museums#1",
           "at": [
             110,
-            230
+            205
           ],
-          "size": 64,
+          "size": 56,
           "tone": "quiet"
         },
         {
-          "text": "BRITISH MUSEUM",
+          "text": "BRITISH MUSEUM, LONDON",
           "facts": [],
           "cue": "museums#1",
           "at": [
             110,
-            320
+            290
           ],
-          "size": 84
+          "size": 64
         },
         {
           "text": "2015 STUDY:",
@@ -2808,44 +3048,55 @@
           ],
           "cue": "museums#1",
           "at": [
-            960,
-            230
+            900,
+            205
           ],
-          "size": 64,
+          "size": 56,
           "tone": "quiet"
         },
         {
-          "text": "NATURAL HISTORY MUSEUM",
+          "text": "NATURAL HISTORY MUSEUM, LONDON",
           "facts": [],
           "cue": "museums#1",
           "at": [
-            960,
-            320
+            900,
+            290
           ],
-          "size": 84
+          "size": 64
         },
         {
-          "text": "RENAMED 1992",
+          "text": "NATURAL HISTORY MUSEUM, UNTIL 1992:",
           "facts": [
             "museum_name_year"
           ],
           "cue": "1992#1",
           "at": [
             110,
-            560
+            480
           ],
-          "size": 130,
+          "size": 84,
           "tone": "accent"
         },
         {
-          "text": "FORMERLY BRITISH MUSEUM (NATURAL HISTORY)",
+          "text": "BRITISH MUSEUM (NATURAL HISTORY)",
           "facts": [],
           "cue": "British#1",
           "at": [
             110,
-            730
+            600
           ],
-          "size": 76
+          "size": 100
+        },
+        {
+          "text": "SAME SPECIMEN? UNCONFIRMED",
+          "facts": [],
+          "cue": "same#1",
+          "at": [
+            110,
+            800
+          ],
+          "size": 110,
+          "tone": "accent"
         }
       ]
     },
@@ -2854,16 +3105,7 @@
       "kind": "shots",
       "narration": "We looked for the museum's own record of the jaw: where it came from, who measured the whale, and how. We couldn't find one.",
       "holdSeconds": 0.6,
-      "cues": {
-        "record#1": {
-          "word": "record",
-          "nth": 1
-        },
-        "jaw#1": {
-          "word": "jaw",
-          "nth": 1
-        }
-      },
+      "cues": {},
       "shots": [
         {
           "file": "assets/still-nagoya-head.jpg",
@@ -2882,7 +3124,6 @@
         {
           "text": "A SPERM WHALE",
           "facts": [],
-          "cue": "record#1",
           "at": [
             110,
             340
@@ -2892,7 +3133,6 @@
         {
           "text": "HEAD SPECIMEN, NAGOYA",
           "facts": [],
-          "cue": "record#1",
           "at": [
             110,
             425
@@ -2902,7 +3142,6 @@
         {
           "text": "NOT THE LONDON JAW",
           "facts": [],
-          "cue": "jaw#1",
           "at": [
             110,
             560
@@ -3458,28 +3697,28 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-leaving-ship.jpg",
+          "file": "assets/shot-og18-heeling-ship.jpg",
           "note": "RECONSTRUCTION",
           "zoom": [
             1,
-            1.1
+            1.08
           ],
           "focus": [
-            50,
-            60
+            60,
+            55
           ]
         },
         {
-          "file": "assets/shot-og18-leaving-ship.jpg",
+          "file": "assets/shot-og18-heeling-ship.jpg",
           "cue": "Chase's#1",
           "note": "RECONSTRUCTION",
           "zoom": [
-            1.7,
-            1.85
+            1.9,
+            2.05
           ],
           "focus": [
-            58,
-            85
+            90,
+            38
           ]
         },
         {
@@ -3520,15 +3759,15 @@
       "cues": {},
       "shots": [
         {
-          "file": "assets/shot-og18-cutting-in.jpg",
+          "file": "assets/shot-og18-capsized-hull.jpg",
           "note": "RECONSTRUCTION",
           "zoom": [
             1.05,
-            1.2
+            1.18
           ],
           "focus": [
-            45,
-            65
+            55,
+            62
           ]
         }
       ],
@@ -3569,6 +3808,18 @@
         }
       ],
       "texts": [
+        {
+          "text": "PERIOD PRINT, C. 1852: NOT THE ANN ALEXANDER",
+          "facts": [
+            "lithograph_year"
+          ],
+          "at": [
+            110,
+            150
+          ],
+          "size": 60,
+          "tone": "quiet"
+        },
         {
           "text": "LITTELL'S LIVING AGE,",
           "facts": [],
@@ -3611,12 +3862,16 @@
       "narration": "Scientists have suggested several jobs for a sperm whale's enormous forehead. In a 2016 study, researchers called ramming the most controversial of them.",
       "holdSeconds": 0.35,
       "cues": {
+        "2016#1": {
+          "word": "2016",
+          "nth": 1
+        },
         "called#1": {
           "word": "called",
           "nth": 1
         },
-        "2016#1": {
-          "word": "2016",
+        "controversial#1": {
+          "word": "controversial",
           "nth": 1
         }
       },
@@ -3626,20 +3881,31 @@
           "note": "ILLUSTRATION"
         },
         {
-          "file": "assets/shot-og18-ramming.jpg",
+          "file": "assets/shot-og18-males-collide.jpg",
           "cue": "called#1",
           "note": "ILLUSTRATION",
           "zoom": [
             1,
-            1.12
+            1.08
           ],
           "focus": [
-            60,
-            60
+            52,
+            35
           ]
         }
       ],
       "texts": [
+        {
+          "text": "\"MOST CONTROVERSIAL\" FUNCTION: RAMMING",
+          "facts": [],
+          "cue": "controversial#1",
+          "at": [
+            110,
+            815
+          ],
+          "size": 84,
+          "tone": "accent"
+        },
         {
           "text": "SOURCE: PANAGIOTOPOULOU ET AL. 2016, PEERJ",
           "facts": [
@@ -3661,50 +3927,57 @@
       "narration": "In 1997, a pilot flying over the Gulf of California watched two adult males charge each other and collide head-on.",
       "holdSeconds": 0.6,
       "cues": {
-        "watched#1": {
-          "word": "watched",
+        "1997#1": {
+          "word": "1997",
           "nth": 1
         },
         "charge#1": {
           "word": "charge",
           "nth": 1
         },
-        "1997#1": {
-          "word": "1997",
+        "watched#1": {
+          "word": "watched",
           "nth": 1
         }
       },
       "shots": [
         {
-          "file": "assets/shot-og18-two-males.jpg",
+          "file": "assets/shot-og18-males-collide.jpg",
           "note": "ILLUSTRATION",
           "zoom": [
             2.2,
-            2.0
+            2.05
           ],
           "focus": [
-            12,
-            62
+            8,
+            92
           ]
         },
         {
-          "file": "assets/shot-og18-two-males.jpg",
+          "file": "assets/shot-og18-males-collide.jpg",
           "cue": "watched#1",
           "note": "ILLUSTRATION",
           "zoom": [
-            2.2,
-            2.0
+            2.3,
+            2.15
           ],
           "focus": [
-            88,
-            30
+            100,
+            8
           ]
         },
         {
-          "file": "assets/shot-og18-two-males.mp4",
+          "file": "assets/shot-og18-males-collide.jpg",
           "cue": "charge#1",
           "note": "ILLUSTRATION",
-          "startAt": 0.8
+          "zoom": [
+            1,
+            1.1
+          ],
+          "focus": [
+            52,
+            40
+          ]
         }
       ],
       "texts": [
@@ -3753,7 +4026,7 @@
       "shots": [
         {
           "file": "assets/shot-sperm-head-impact.mp4",
-          "note": "ILLUSTRATION"
+          "note": "ILLUSTRATION: SCHEMATIC OF THE MODEL'S FINDING"
         }
       ],
       "texts": [
@@ -3830,12 +4103,12 @@
           "file": "assets/shot-og18-ramming.jpg",
           "note": "RECONSTRUCTION",
           "zoom": [
-            1.5,
-            1.75
+            2.3,
+            2.5
           ],
           "focus": [
-            45,
-            70
+            72,
+            55
           ],
           "shade": "all"
         }

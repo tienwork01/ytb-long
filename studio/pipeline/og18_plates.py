@@ -254,6 +254,8 @@ def approach_whales(plate, bow, scale):
         whales.append((nose, whale))
     (far_nose, _), (near_nose, _) = whales
     plate.dotted(far_nose - out * 18, near_nose + out * (CHASE_WHALE_FT * scale + 14), INFERENCE, 5, 18, 0.6)
+    for number, (nose, _) in enumerate(whales, 1):
+        plate.write(str(number), nose + out * CHASE_WHALE_FT * scale / 2 + np.array([out[1], -out[0]]) * 74, 60, TEXT, "mm", 700)
     return out, whales
 
 
@@ -269,6 +271,7 @@ def plate_p1():
     plate.measure(bow + rail, far_nose + rail, MUTED, ticks=rods)
     stern = hull[:, 0].max()
     plate.measure(bow, near_nose, ACCENT, 5, 14)
+    plate.write("~1 SHIP LENGTH", (bow + near_nose) / 2 + [-46, 86], 42, ACCENT, "mt")
     plate.measure((bow[0], bow[1] + 82), (stern, bow[1] + 82), ACCENT, 5, 14)
     ship = reach(hull, np.array([1, 0]))
     first, second = ((whale @ out).min() - FINE_STROKE / 2 - bow @ out for whale in (far, near))
@@ -349,11 +352,12 @@ def plate_p2():
     draw_eye(plate, eye)
     plate.measure((eye[0], ground), (eye[0] + FAR_FT * scale, ground), MUTED, ticks=np.arange(10, FAR_FT, 10) * scale)
     plate.dotted((eye[0], ship[:, 1].max() + 14), (eye[0], ground - 18), MUTED, 3, 14, 0.7)
-    for whale, distance in ((near, NEAR_FT), (far, FAR_FT)):
+    for whale, distance, label in ((near, NEAR_FT, f"{NEAR_WHALE_FT} FT"), (far, FAR_FT, f"{FAR_WHALE_FT} FT?")):
         x = eye[0] + distance * scale
         plate.dotted((x, whale[:, 1].max() + 16), (x, ground - 18), MUTED, 3, 14, 0.7)
         plate.lines([((x, ground - 14), (x, ground + 14))], TEXT, 5)
         plate.write(f"{distance} FT", (x, ground + 24), 42, TEXT, "mt")
+        plate.write(label, (x - 90, eye[1] - 60), 52, TEXT, "rm", 700)
     seen = []
     for whale, stroke in ((near, 0), (far, STROKE)):
         length = reach(whale, up, stroke)
@@ -413,7 +417,9 @@ def plate_p3b(name, body_opacity):
     tilt = heading(-8.5)
     jaw = draw_jaw(plate, (left + 0.092 * length, top + 0.047 * length), tilt, ASSUMED_JAW_SHARE * length, 4, 20, 0.35, 2)
     jaw_px, body_px = reach(jaw, tilt, 4), reach(body, right, STROKE)
-    plate.measure((left, ground), (left + body_px, ground), MUTED, ticks=np.arange(1, int(body_px / jaw_px) + 1) * jaw_px, tick=12)
+    plate.measure((left, ground), (left + body_px, ground), MUTED, ticks=np.arange(10, BODY_FT, 10) * scale)
+    for foot in (0, 20, 40, 60, BODY_FT):
+        plate.write(f"{foot} FT", (left + foot * scale, ground + 22), 36, TEXT, "mt")
     figure = draw_person(plate, (1560, ground - 2), scale)
     person_px = reach(figure, up)
     report(name, f"body {body_px:.1f} px = {body_px / scale:.2f} ft; jaw {jaw_px:.1f} px = {jaw_px / scale:.2f} ft; jaw / body {jaw_px / body_px:.4f} (assumed {ASSUMED_JAW_SHARE:.4f})")

@@ -35,6 +35,13 @@
    "source": "Generated in Muse on 2026-12-25 from a prompt written for this project",
    "changes": "Resized, slow zoom, captions added"
   },
+  "muse-still-cut3": {
+   "folder": "../research/sources/og18/generated",
+   "licence": "Own work",
+   "author": "Studio, generated with Muse",
+   "source": "Generated in Muse on 2026-12-26 from a prompt written for this project",
+   "changes": "Resized, slow zoom, captions added"
+  },
   "muse-clip": {
    "folder": "../research/sources/og18/generated",
    "licence": "Own work",
@@ -131,6 +138,12 @@
    "seconds": 5
   },
   {
+   "file": "shot-og18-heeling-ship.jpg",
+   "from": "G6a_v4.png",
+   "origin": "muse-still-cut3",
+   "make": "still"
+  },
+  {
    "file": "shot-og18-on-her-side.mp4",
    "from": "G6b.mp4",
    "origin": "muse-clip",
@@ -151,6 +164,12 @@
    "make": "still"
   },
   {
+   "file": "shot-og18-capsized-hull.jpg",
+   "from": "G8_v2.png",
+   "origin": "muse-still-cut3",
+   "make": "still"
+  },
+  {
    "file": "shot-og18-two-males.jpg",
    "from": "G9.png",
    "origin": "muse-still",
@@ -163,6 +182,12 @@
    "make": "video",
    "start": 0,
    "seconds": 5
+  },
+  {
+   "file": "shot-og18-males-collide.jpg",
+   "from": "G9_v2.png",
+   "origin": "muse-still-cut3",
+   "make": "still"
   },
   {
    "file": "still-essex-title.jpg",
