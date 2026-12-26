@@ -5,6 +5,16 @@
 | 1 | 7,0 | 7,2 |
 | 2 | 7,0 | 7,5 |
 | 3 | 7,0 | 7,6 |
+| 4 | 7,5 | 7,7 |
+
+## Bản 4 (26/12/2026): lỗi còn lại
+
+Bản 4 sửa 10 lỗi của bản 3 (bớt hình lặp, nhãn 84 FT, bảng tổng kết một lần, đuôi cá nhìn từ trên) và thêm 5 ảnh thật: cá nhà táng NOAA (2-07), mẹ con (3-01), trạm Iceland 1903 (3-02), bảo tàng London (4-05), trang Littell's 1851 (6-06).
+
+- Cả hai: 4:51–5:42 bảng ví dụ nhỏ trên điện thoại và gần 45 s thẻ chữ trên nền biển tối; 5:42–6:45 hình hàm nét đứt quay lại quá lâu; 2:00–2:12 sơ đồ ghi WHALE SIZE UNKNOWN mà vẽ cá đúng 85 ft (ghi rõ "CHASE'S 85 FT ESTIMATE"); nhãn và credit nhỏ.
+- Claude: "~1 SHIP LENGTH" đọc thành "-1" (1:39); ảnh sọ Nagoya ở 6:48 dưới lời "tìm hồ sơ bảo tàng" gây khó hiểu; tàu căng buồm dưới lời "bắt đầu chìm" ở 2:21 và 8:03; cá há hàm khi húc (0:27); kết thúc đột ngột trên thẻ chữ.
+- Codex: "GUINNESS, LONDON JAW" cạnh NEARLY 84 FT? dễ đọc thành hàm dài 84 ft; OPEN QUESTION ở 7:45 nghe như kết phim, còn gần 2 phút sau (đổi thứ tự, cần người dùng duyệt).
+- Mạnh nhất: trang in của Chase, thí nghiệm phối cảnh, bảng tổng kết dẫn sang cảnh tàu chìm.
 
 ## Bản 3 (26/12/2026): lỗi còn lại
 
