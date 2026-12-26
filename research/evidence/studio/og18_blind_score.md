@@ -6,6 +6,16 @@
 | 2 | 7,0 | 7,5 |
 | 3 | 7,0 | 7,6 |
 | 4 | 7,5 | 7,7 |
+| 5 | 7,5 | 7,8 |
+
+## Bản 5 (26/12/2026): lỗi còn lại
+
+Bản 5 sửa lỗi của bản 4 ở 27 cảnh, giữ lời đọc và thứ tự cảnh: bảng ví dụ thành hai dòng lớn, bớt hình hàm nét đứt, nhãn CHASE'S 85 FT ESTIMATE, ABOUT 1 SHIP LENGTH, GUINNESS: CLAIMED WHALE LENGTH; thêm ảnh hàm Lausanne (CC BY 3.0) và trạm Iceland 1974 (public domain); 1-09 dùng tranh bơm nước, 6-01 dùng sơ đồ vị trí cá sau cú đầu.
+
+- Cả hai: đoạn kiểm nguồn hàm và tên bảo tàng (5:42–7:16) vẫn dài; 4:51–5:15 vẫn là thẻ chữ trên nền trống; nhãn và credit nhỏ trên điện thoại; mặt cắt đầu cá trông như mô hình nhựa.
+- Claude: 15 s đầu chỉ một tranh Chase đóng vải; sơ đồ góc nhìn trượt khỏi khung ở 3:18; bóng tàu hiện như mảnh vỡ ở 0:42; ảnh Iceland 1903 cạnh chữ IWC mâu thuẫn, và cả ảnh 1903 lẫn 1974 không chắc là cá nhà táng; khung trống ở 4:51, 6:27; hàm Lausanne cắt quá sát ở 5:48 trông như que gỗ; ảnh thật lặp 3 lần, thân tàu lật 4 lần; trục thước dừng ở 80 ft.
+- Codex: gắn nguồn McClain/IWC cạnh 79 FT; nhãn trực tiếp trên hai hình ở thí nghiệm phối cảnh; sơ đồ đường áp sát lặp dưới "AFTER THE FIRST HIT" (6-01), nên dùng tàu thẳng nhưng chìm thấp; nhãn "ILLUSTRATION OF A REPORTED SIGHTING" ở 9:14; bảng tổng kết giữa phim và kết cuối phim trùng nhau (đổi thứ tự, cần người dùng duyệt).
+- Mạnh nhất: trang in của Chase, thí nghiệm phối cảnh, mở phim và bảng tổng kết.
 
 ## Bản 4 (26/12/2026): lỗi còn lại
 
