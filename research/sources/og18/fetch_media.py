@@ -1,6 +1,7 @@
-"""Download the approved OG18 real assets from Wikimedia Commons and write rights.json."""
+"""Download the approved OG18 real assets and append their rows to rights.json."""
 import hashlib
 import json
+import os
 import sys
 import time
 import urllib.parse
@@ -31,6 +32,29 @@ ASSETS = [
      "licence": "CC BY-SA 4.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
      "author": "KKPCW (Kyu3)",
      "note": "Nagoya University Museum. Not the London jaw."},
+    {"file": "sperm-whale-mother-calf.jpg", "title": "File:Mother_and_baby_sperm_whale.jpg", "page": None,
+     "licence": "CC BY-SA 2.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "author": "Gabriel Barathieu",
+     "note": "Living sperm whale and calf underwater off Mauritius, 2013-01-26."},
+    {"file": "sperm-whale-aerial-noaa.jpg", "title": "File:Sperm_whale_Tim_Cole_NMFS_crop.jpg", "page": None,
+     "licence": "Public domain (US Government work, NOAA)", "licenceUrl": None,
+     "author": "Tim Cole, NMFS (NOAA)",
+     "note": "Living sperm whale at the surface seen from the air; Commons copy is cropped from the NOAA original. Commons date: 2012-06-21."},
+    {"file": "sperm-whale-station-iceland-1903.jpg", "title": "File:Sperm_whale_with_giant_squid_tentacle.jpg", "page": None,
+     "licence": "Public domain (published 1912)", "licenceUrl": None,
+     "author": "Photographer not stated; Murray & Hjort, The Depths of the Ocean, 1912, fig. 485",
+     "note": "Dead sperm whale and whalers at Mjofjord, Iceland, 1903-08-15. Before the IWC (1946); no measuring shown."},
+    {"file": "natural-history-museum-london.jpg",
+     "title": "File:Museo_de_Historia_Natural,_Londres,_Inglaterra,_2022-11-25,_DD_38-40_PAN.jpg", "page": None,
+     "licence": "CC BY-SA 4.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "author": "Diego Delso",
+     "note": "Natural History Museum, London, front facade, 2022-11-25."},
+    {"file": "littells-1851-ship-sunk-by-a-whale.jpg",
+     "url": "https://archive.org/download/sim_living-age_1851-11-29_31_393/page/n30_w2400.jpg",
+     "source": "https://archive.org/details/sim_living-age_1851-11-29_31_393/page/n30/mode/1up",
+     "licence": "Public domain (published 1851)", "licenceUrl": None,
+     "author": "Littell's Living Age, vol. 31, no. 393, 29 November 1851; microfilm scan: Internet Archive",
+     "note": "Page with 'A Ship Sunk by a Whale', reprinted from the Panama Herald (Ann Alexander)."},
 ]
 
 
@@ -57,30 +81,38 @@ def fetch(url, path):
     raise RuntimeError(f"download failed: {url}")
 
 
-rights = []
+RIGHTS = f"{OUT}/rights.json"
+rights = json.load(open(RIGHTS, encoding="utf-8")) if os.path.exists(RIGHTS) else []
+done = {row["file"] for row in rights}
 for asset in ASSETS:
-    params = {"action": "query", "titles": asset["title"], "prop": "imageinfo", "iiprop": "url|extmetadata"}
-    if asset["page"]:
-        params.update({"iiurlwidth": 2400, "iiurlparam": f"page{asset['page']}-2400px"})
-    info = next(iter(api(params)["query"]["pages"].values()))["imageinfo"][0]
-    meta = info["extmetadata"]
-    shown = meta.get("LicenseShortName", {}).get("value", "")
-    url = info["thumburl"] if asset["page"] else info["url"]
+    if asset["file"] in done:
+        continue
+    if "url" in asset:
+        url, source, shown = asset["url"], asset["source"], None
+    else:
+        params = {"action": "query", "titles": asset["title"], "prop": "imageinfo", "iiprop": "url|extmetadata"}
+        if asset["page"]:
+            params.update({"iiurlwidth": 2400, "iiurlparam": f"page{asset['page']}-2400px"})
+        info = next(iter(api(params)["query"]["pages"].values()))["imageinfo"][0]
+        shown = info["extmetadata"].get("LicenseShortName", {}).get("value", "")
+        url = info["thumburl"] if asset["page"] else info["url"]
+        source = "https://commons.wikimedia.org/wiki/" + asset["title"]
     data = fetch(url, f"{OUT}/{asset['file']}")
-    rights.append({
+    row = {
         "file": asset["file"],
         "sha256": hashlib.sha256(data).hexdigest(),
         "licence": asset["licence"],
         "licenceUrl": asset["licenceUrl"],
         "licenceShownOnCommons": shown,
         "author": asset["author"],
-        "source": "https://commons.wikimedia.org/wiki/" + asset["title"],
+        "source": source,
         "downloaded": url,
         "changes": "none yet",
         "note": asset["note"],
-    })
+    }
+    rights.append(row)
     print(asset["file"], len(data), "bytes;", "Commons licence:", shown)
     time.sleep(3)
 
-json.dump(rights, open(f"{OUT}/rights.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+json.dump(rights, open(RIGHTS, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 print("rights.json written")

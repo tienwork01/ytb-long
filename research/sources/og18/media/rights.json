@@ -58,5 +58,65 @@
     "downloaded": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Skeletal_specimen_of_sperm_whale_head.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "changes": "none yet",
     "note": "Nagoya University Museum. Not the London jaw."
+  },
+  {
+    "file": "sperm-whale-mother-calf.jpg",
+    "sha256": "edfdb84e211d6e0e3e56c6f48f9cb1c96337e5810a6378e9cae7b38217c3ce82",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "licenceShownOnCommons": "CC BY-SA 2.0",
+    "author": "Gabriel Barathieu",
+    "source": "https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Mother_and_baby_sperm_whale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "changes": "none yet",
+    "note": "Living sperm whale and calf underwater off Mauritius, 2013-01-26."
+  },
+  {
+    "file": "sperm-whale-aerial-noaa.jpg",
+    "sha256": "67b758e74632ca59574e7c5f8431fe21f95d4e1140a598c15c0d13a0691be220",
+    "licence": "Public domain (US Government work, NOAA)",
+    "licenceUrl": null,
+    "licenceShownOnCommons": "Public domain",
+    "author": "Tim Cole, NMFS (NOAA)",
+    "source": "https://commons.wikimedia.org/wiki/File:Sperm_whale_Tim_Cole_NMFS_crop.jpg",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Sperm_whale_Tim_Cole_NMFS_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "changes": "none yet",
+    "note": "Living sperm whale at the surface seen from the air; Commons copy is cropped from the NOAA original. Commons date: 2012-06-21."
+  },
+  {
+    "file": "sperm-whale-station-iceland-1903.jpg",
+    "sha256": "c18e15993fc7d6b7538d0508ad9e0aa6ac35a4fb2b1da94ec663be5f4b1cc499",
+    "licence": "Public domain (published 1912)",
+    "licenceUrl": null,
+    "licenceShownOnCommons": "Public domain",
+    "author": "Photographer not stated; Murray & Hjort, The Depths of the Ocean, 1912, fig. 485",
+    "source": "https://commons.wikimedia.org/wiki/File:Sperm_whale_with_giant_squid_tentacle.jpg",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/6/60/Sperm_whale_with_giant_squid_tentacle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "changes": "none yet",
+    "note": "Dead sperm whale and whalers at Mjofjord, Iceland, 1903-08-15. Before the IWC (1946); no measuring shown."
+  },
+  {
+    "file": "natural-history-museum-london.jpg",
+    "sha256": "33ee5dca7b2ec38d8c267cad51bcb84e0edd14048ea6f33fba0d06049fa8a638",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "licenceShownOnCommons": "CC BY-SA 4.0",
+    "author": "Diego Delso",
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_de_Historia_Natural,_Londres,_Inglaterra,_2022-11-25,_DD_38-40_PAN.jpg",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Museo_de_Historia_Natural%2C_Londres%2C_Inglaterra%2C_2022-11-25%2C_DD_38-40_PAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "changes": "none yet",
+    "note": "Natural History Museum, London, front facade, 2022-11-25."
+  },
+  {
+    "file": "littells-1851-ship-sunk-by-a-whale.jpg",
+    "sha256": "7a81a8726a20104a653fe50611c839494b3a63d9cd53dcce4ab16b07f2f8efa0",
+    "licence": "Public domain (published 1851)",
+    "licenceUrl": null,
+    "licenceShownOnCommons": null,
+    "author": "Littell's Living Age, vol. 31, no. 393, 29 November 1851; microfilm scan: Internet Archive",
+    "source": "https://archive.org/details/sim_living-age_1851-11-29_31_393/page/n30/mode/1up",
+    "downloaded": "https://archive.org/download/sim_living-age_1851-11-29_31_393/page/n30_w2400.jpg",
+    "changes": "none yet",
+    "note": "Page with 'A Ship Sunk by a Whale', reprinted from the Panama Herald (Ann Alexander)."
   }
 ]
