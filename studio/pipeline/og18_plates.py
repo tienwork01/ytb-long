@@ -2,7 +2,9 @@
 
 import argparse
 import json
+import tempfile
 from functools import cache
+from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -10,6 +12,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from plain_body import smooth_outline
 from rights import ASSETS, OWN_WORK, record_rights
 from scene_props import STUDIO
+from tools import run_ffmpeg
 
 FRAME, OVERSAMPLE = (1920, 1080), 3
 # Barlow Condensed, the font of the captions, is only fetched by Remotion while rendering; this is the closest one on the machine.
@@ -31,10 +34,11 @@ JAW_FT, BODY_FT, PERSON_FT = 16 + 5 / 12, 84, 6
 ASSUMED_JAW_SHARE = JAW_FT / BODY_FT
 
 # Seen from above, nose at x = 0, half of the body only. Widths follow the project's own 3D sperm whale.
+# The flukes lie flat, so from above both show in full: broad triangles, a nearly straight rear edge, a notch in the middle.
 WHALE_HALF = [
     (0, 0), (0.003, 0.03), (0.03, 0.048), (0.08, 0.054), (0.15, 0.058), (0.22, 0.061), (0.3, 0.067), (0.33, 0.073), (0.36, 0.098), (0.4, 0.128), (0.425, 0.136),
-    (0.432, 0.126), (0.415, 0.104), (0.398, 0.083), (0.44, 0.081), (0.54, 0.074), (0.64, 0.057), (0.74, 0.036), (0.83, 0.02), (0.885, 0.014), (0.915, 0.05),
-    (0.95, 0.115), (0.968, 0.134), (0.978, 0.118), (0.988, 0.06), (0.998, 0.02), (0.975, 0),
+    (0.432, 0.126), (0.415, 0.104), (0.398, 0.083), (0.44, 0.081), (0.54, 0.074), (0.64, 0.057), (0.74, 0.036), (0.82, 0.019), (0.855, 0.018), (0.878, 0.036),
+    (0.91, 0.074), (0.942, 0.112), (0.963, 0.132), (0.975, 0.13), (0.986, 0.1), (0.996, 0.055), (1, 0.022), (0.972, 0),
 ]  # fmt: skip
 # Seen from the side, tip at x = 0, y upward.
 JAW = [
@@ -419,11 +423,56 @@ def plate_p3b(name, body_opacity):
     jaw_px, body_px = reach(jaw, tilt, 4), reach(body, right, STROKE)
     plate.measure((left, ground), (left + body_px, ground), MUTED, ticks=np.arange(10, BODY_FT, 10) * scale)
     for foot in (0, 20, 40, 60, BODY_FT):
-        plate.write(f"{foot} FT", (left + foot * scale, ground + 22), 36, TEXT, "mt")
+        plate.write(f"{foot} FT?" if foot == BODY_FT else f"{foot} FT", (left + foot * scale, ground + 22), 36, TEXT, "mt")
     figure = draw_person(plate, (1560, ground - 2), scale)
     person_px = reach(figure, up)
     report(name, f"body {body_px:.1f} px = {body_px / scale:.2f} ft; jaw {jaw_px:.1f} px = {jaw_px / scale:.2f} ft; jaw / body {jaw_px / body_px:.4f} (assumed {ASSUMED_JAW_SHARE:.4f})")
     report(name, f"body / person {body_px / person_px:.2f} (want {BODY_FT / PERSON_FT:.2f}); jaw / person {jaw_px / person_px:.3f} (want {JAW_FT / PERSON_FT:.3f})")
+    return plate
+
+
+def plate_strip(name, whole_body):
+    """The claim along the top only, so that the captions below stand on a clean ground."""
+    plate, right, tilt = Plate(), np.array([1.0, 0.0]), heading(-8.5)
+    if whole_body:
+        length = BODY_FT * 14
+        start = np.array([(FRAME[0] - length) / 2, 110 - WHALE_BESIDE[:, 1].min() * length])
+        body = place(WHALE_BESIDE, start, right, length, STROKE)
+        plate.claim(body, 0.85, tint=0.08)
+        jaw = draw_jaw(plate, start + np.array([0.092, 0.047]) * length, tilt, ASSUMED_JAW_SHARE * length, 4, 20, 0.35, 2)
+        report(name, f"jaw / body {reach(jaw, tilt, 4) / reach(body, right, STROKE):.4f} (assumed {ASSUMED_JAW_SHARE:.4f})")
+        return plate
+    length = JAW_FT * 70
+    jaw = draw_jaw(plate, ((FRAME[0] - length) / 2, 310), right, length, STROKE, DASH_PERIOD, 0.14, 4)
+    report(name, f"jaw {reach(jaw, right, STROKE) / 70:.2f} ft (want {JAW_FT:.2f})")
+    return plate
+
+
+SUMMARY_TOP, SUMMARY_ROW, SUMMARY_ROWS = 170, 180, 3
+# The scenes pan along this plate at one zoom, so that the rules stay under the captions, focused on the row at 440.
+SUMMARY_ZOOM, SUMMARY_FOCUS = 1.2, 440
+SEA, SEA_CROP, SEA_DARK, SEA_LIGHT = "shot-open-sea-empty.mp4", (0, 420, 1000, 983), (2, 14, 24), (50, 88, 105)
+
+
+def dim_sea():
+    """Our own water, dark enough for captions, so that the pan is visible behind a table that stands still."""
+    with tempfile.TemporaryDirectory() as folder:
+        frame = Path(folder) / "sea.png"
+        run_ffmpeg("-ss", "5", "-i", str(ASSETS / SEA), "-frames:v", "1", str(frame))
+        with Image.open(frame) as picture:
+            water = np.asarray(picture.convert("L").crop(SEA_CROP), dtype=float)
+    light = ((water - water.min()) / np.ptp(water))[:, :, None]
+    picture = Image.fromarray((np.array(SEA_DARK) * (1 - light) + np.array(SEA_LIGHT) * light).astype(np.uint8))
+    return picture.resize((FRAME[0] * OVERSAMPLE, FRAME[1] * OVERSAMPLE), Image.BICUBIC)
+
+
+def plate_summary():
+    """An empty table; the three lengths are captions of the scene, so each one keeps its fact and its cue."""
+    plate, right = Plate(dim_sea()), FRAME[0]
+    rules = SUMMARY_FOCUS + (SUMMARY_TOP + SUMMARY_ROW * np.arange(SUMMARY_ROWS + 1) - SUMMARY_FOCUS) / SUMMARY_ZOOM
+    plate.fill([(0, rules[0]), (right, rules[0]), (right, rules[-1]), (0, rules[-1])], PANEL, 0.75)
+    plate.lines([((0, y), (right, y)) for y in rules[1:-1]], RULE, 3)
+    plate.lines([((0, y), (right, y)) for y in rules[[0, -1]]], MUTED, 3)
     return plate
 
 
@@ -470,6 +519,9 @@ PLATES = {
     "p3": (plate_p3, "Diagram of a claim, lengths to scale; shape of the jaw drawn by us"),
     "p3b": (lambda: plate_p3b("p3b", 0.85), "Diagram of a claim with assumed proportions, lengths to scale"),
     "p3b-faded": (lambda: plate_p3b("p3b-faded", 0.3), "Diagram of a claim with assumed proportions, lengths to scale"),
+    "p3-strip": (lambda: plate_strip("p3-strip", whole_body=False), "Diagram of a claim, shape of the jaw drawn by us"),
+    "p3b-strip": (lambda: plate_strip("p3b-strip", whole_body=True), "Diagram of a claim with assumed proportions"),
+    "summary": (plate_summary, "Empty table drawn over a darkened frame of shot-open-sea-empty.mp4, also made in this project"),
     "p4": (lambda: plate_p4(edited=False), "Table with invented example rows, not real records"),
     "p4b": (lambda: plate_p4(edited=True), "Table with invented example rows, not real records"),
 }

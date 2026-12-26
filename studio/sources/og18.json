@@ -48,6 +48,41 @@
    "author": "Studio, generated with Muse",
    "source": "Generated in Muse on 2026-12-25 from a prompt written for this project",
    "changes": "Enlarged to 1920x1080, 30 frames per second, no sound, captions added"
+  },
+  "barathieu": {
+   "folder": "../research/sources/og18/media",
+   "licence": "CC BY-SA 2.0",
+   "author": "Gabriel Barathieu",
+   "source": "https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg",
+   "changes": "Cropped to 16:9 and resized, slow zoom, bottom shaded, captions added; the adapted picture is shared under the same licence, CC BY-SA 2.0"
+  },
+  "noaa": {
+   "folder": "../research/sources/og18/media",
+   "licence": "Public domain (US Government work)",
+   "author": "Tim Cole, NOAA Fisheries",
+   "source": "https://commons.wikimedia.org/wiki/File:Sperm_whale_Tim_Cole_NMFS_crop.jpg",
+   "changes": "Cropped to 16:9 and resized, slow zoom, bottom shaded, captions added"
+  },
+  "murray-hjort": {
+   "folder": "../research/sources/og18/media",
+   "licence": "Public domain (published 1912)",
+   "author": "Murray & Hjort, The Depths of the Ocean",
+   "source": "https://commons.wikimedia.org/wiki/File:Sperm_whale_with_giant_squid_tentacle.jpg",
+   "changes": "Fig. 485, photographer not stated. Printed caption and border cropped, placed on a dark frame, slow zoom, captions added"
+  },
+  "delso": {
+   "folder": "../research/sources/og18/media",
+   "licence": "CC BY-SA 4.0",
+   "author": "Diego Delso",
+   "source": "https://commons.wikimedia.org/wiki/File:Museo_de_Historia_Natural,_Londres,_Inglaterra,_2022-11-25,_DD_38-40_PAN.jpg",
+   "changes": "Cropped to 16:9 and resized, slow zoom, bottom shaded, captions added; the adapted picture is shared under the same licence, CC BY-SA 4.0"
+  },
+  "littell": {
+   "folder": "../research/sources/og18/media",
+   "licence": "Public domain (published 1851)",
+   "author": "Littell's Living Age, 29 November 1851",
+   "source": "https://archive.org/details/sim_living-age_1851-11-29_31_393/page/n30/mode/1up",
+   "changes": "Microfilm scan by Internet Archive, page 415. Cropped and placed on a dark frame, slow zoom, captions added"
   }
  },
  "files": [
@@ -190,6 +225,70 @@
    "make": "still"
   },
   {
+   "file": "shot-og18-head-on.jpg",
+   "from": "G14_v3.png",
+   "origin": "muse-still",
+   "make": "still",
+   "crop": [
+    975,
+    370,
+    800,
+    450
+   ],
+   "changes": "Cropped, enlarged, slow zoom, captions added"
+  },
+  {
+   "file": "shot-og18-at-the-rail.jpg",
+   "from": "G14_v3.png",
+   "origin": "muse-still",
+   "make": "still",
+   "crop": [
+    0,
+    300,
+    1060,
+    596
+   ],
+   "changes": "Cropped, enlarged, slow zoom, captions added"
+  },
+  {
+   "file": "shot-og18-from-the-deck.jpg",
+   "from": "G14_v3.png",
+   "origin": "muse-still",
+   "make": "still"
+  },
+  {
+   "file": "shot-og18-strike-head.jpg",
+   "from": "G3.png",
+   "origin": "muse-still",
+   "make": "still",
+   "crop": [
+    900,
+    560,
+    800,
+    450
+   ],
+   "changes": "Cropped, enlarged, slow zoom, captions added"
+  },
+  {
+   "file": "shot-og18-beside-the-ship.jpg",
+   "from": "G13.png",
+   "origin": "muse-still",
+   "make": "still",
+   "crop": [
+    1225,
+    330,
+    800,
+    450
+   ],
+   "changes": "Cropped, enlarged, slow zoom, captions added"
+  },
+  {
+   "file": "shot-og18-lying-over.jpg",
+   "from": "G6b_v3.png",
+   "origin": "muse-still",
+   "make": "still"
+  },
+  {
    "file": "still-essex-title.jpg",
    "from": "chase-1821-title.jpg",
    "origin": "chase",
@@ -258,6 +357,23 @@
    ]
   },
   {
+   "file": "still-essex-page26-boat.jpg",
+   "from": "chase-1821-page26.jpg",
+   "origin": "chase",
+   "make": "canvas",
+   "crop": [
+    300,
+    1034,
+    1400,
+    404
+   ],
+   "place": [
+    96,
+    130,
+    1728
+   ]
+  },
+  {
    "file": "still-moby-dick-title.jpg",
    "from": "moby-dick-1851-title.jpg",
    "origin": "melville",
@@ -305,6 +421,64 @@
    "place": [
     800,
     60,
+    1000
+   ]
+  },
+  {
+   "file": "still-sperm-whale-mother-calf.jpg",
+   "from": "sperm-whale-mother-calf.jpg",
+   "origin": "barathieu",
+   "make": "still"
+  },
+  {
+   "file": "still-sperm-whale-aerial.jpg",
+   "from": "sperm-whale-aerial-noaa.jpg",
+   "origin": "noaa",
+   "make": "still",
+   "crop": [
+    0,
+    75,
+    2400,
+    1350
+   ]
+  },
+  {
+   "file": "still-iceland-station-1903.jpg",
+   "from": "sperm-whale-station-iceland-1903.jpg",
+   "origin": "murray-hjort",
+   "make": "canvas",
+   "crop": [
+    16,
+    14,
+    2130,
+    1474
+   ],
+   "place": [
+    900,
+    130,
+    924
+   ]
+  },
+  {
+   "file": "still-natural-history-museum.jpg",
+   "from": "natural-history-museum-london.jpg",
+   "origin": "delso",
+   "make": "still"
+  },
+  {
+   "file": "still-littells-ann-alexander.jpg",
+   "from": "littells-1851-ship-sunk-by-a-whale.jpg",
+   "origin": "littell",
+   "make": "canvas",
+   "crop": [
+    325,
+    268,
+    928,
+    470
+   ],
+   "place": [
+    824,
+    120,
     1000
    ]
   }

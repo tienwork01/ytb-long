@@ -171,12 +171,6 @@
       "basis": "measured",
       "source": "Ivashchenko & Clapham 2015, What's the catch?, Royal Society Open Science, doi 10.1098/rsos.150177 (C15)"
     },
-    "lithograph_year": {
-      "value": 1852,
-      "unit": "year",
-      "basis": "measured",
-      "source": "Nathaniel Currier, The Sperm Whale in a Flurry, c. 1852, Brooklyn Museum, as given on Wikimedia Commons (C35)"
-    },
     "book_year": {
       "value": 1995,
       "unit": "year",
@@ -284,6 +278,12 @@
       "unit": "%",
       "basis": "arithmetic",
       "source": "All measured sperm whales in Table 3 of McClain et al. 2015, the whole that the 95% is a share of (C13)"
+    },
+    "station_photo_year": {
+      "unit": "year",
+      "basis": "measured",
+      "value": 1903,
+      "source": "Murray & Hjort 1912, The Depths of the Ocean, fig. 485: sperm whale at Mjofjord, Iceland, 15 August 1903, as given on Wikimedia Commons"
     }
   },
   "scenes": [
@@ -436,8 +436,16 @@
       "cues": {},
       "shots": [
         {
-          "file": "assets/shot-og18-whale-near.mp4",
-          "note": "RECONSTRUCTION"
+          "file": "assets/shot-og18-head-on.jpg",
+          "note": "RECONSTRUCTION",
+          "zoom": [
+            1,
+            1.1
+          ],
+          "focus": [
+            60,
+            62
+          ]
         }
       ],
       "texts": []
@@ -455,16 +463,28 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-first-strike.mp4",
+          "file": "assets/shot-og18-head-on.jpg",
           "note": "RECONSTRUCTION",
-          "startAt": 0.6,
           "zoom": [
-            2.5,
-            2.6
+            1.1,
+            1.5
           ],
           "focus": [
-            49,
-            64
+            60,
+            62
+          ]
+        },
+        {
+          "file": "assets/shot-og18-strike-head.jpg",
+          "cue": "hits#1",
+          "note": "RECONSTRUCTION",
+          "zoom": [
+            1.02,
+            1.14
+          ],
+          "focus": [
+            62,
+            70
           ]
         }
       ],
@@ -688,23 +708,13 @@
       "disclosure": "ILLUSTRATION, LENGTHS TO SCALE",
       "items": [
         {
-          "id": "ship",
-          "shape": "ship",
-          "fact": "ship_ft",
-          "evidence": "reference",
-          "lane": [
-            110,
-            310
-          ]
-        },
-        {
           "id": "longest",
           "shape": "sperm-whale",
           "fact": "longest_recorded_ft",
           "evidence": "reference",
           "lane": [
-            340,
-            605
+            150,
+            440
           ],
           "cue": "measured#1"
         },
@@ -714,22 +724,12 @@
           "fact": "chase_claim_ft",
           "evidence": "inference",
           "lane": [
-            635,
-            925
+            540,
+            830
           ]
         }
       ],
       "texts": [
-        {
-          "text": "SHIP",
-          "facts": [],
-          "at": [
-            1320,
-            190
-          ],
-          "size": 64,
-          "tone": "quiet"
-        },
         {
           "text": "79 FT",
           "facts": [
@@ -738,7 +738,7 @@
           "cue": "seventy-nine#1",
           "at": [
             1320,
-            370
+            200
           ],
           "size": 130
         },
@@ -748,7 +748,7 @@
           "cue": "records#1",
           "at": [
             1320,
-            510
+            340
           ],
           "size": 64
         },
@@ -760,10 +760,20 @@
           "cue": "eighty-five#1",
           "at": [
             1320,
-            700
+            590
           ],
           "size": 130,
           "tone": "accent"
+        },
+        {
+          "text": "CHASE'S ESTIMATE",
+          "facts": [],
+          "cue": "eighty-five#1",
+          "at": [
+            1320,
+            730
+          ],
+          "size": 64
         }
       ]
     },
@@ -888,7 +898,7 @@
           "tone": "accent"
         },
         {
-          "text": "NO COMPARISON WITH THE SHIP",
+          "text": "NO SHIP COMPARISON RECORDED",
           "facts": [],
           "cue": "compared#1",
           "at": [
@@ -987,15 +997,15 @@
       "cues": {},
       "shots": [
         {
-          "file": "assets/shot-og18-whale-alongside.mp4",
+          "file": "assets/shot-og18-beside-the-ship.jpg",
           "note": "RECONSTRUCTION",
           "zoom": [
-            2.3,
-            2.4
+            1,
+            1.12
           ],
           "focus": [
-            80,
-            25
+            40,
+            40
           ]
         }
       ],
@@ -1103,15 +1113,15 @@
       "cues": {},
       "shots": [
         {
-          "file": "assets/shot-og18-patching-boat.jpg",
-          "note": "RECONSTRUCTION",
+          "file": "assets/still-essex-page26-boat.jpg",
+          "credit": "Owen Chase, 1821, Harvard Library, via Wikimedia Commons. Public domain (US, published 1821)",
           "zoom": [
-            2.3,
-            2.0
+            1,
+            1.06
           ],
           "focus": [
-            46,
-            66
+            50,
+            35
           ]
         }
       ],
@@ -1177,24 +1187,30 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-whale-alongside.mp4",
+          "file": "assets/shot-og18-at-the-rail.jpg",
           "note": "RECONSTRUCTION",
-          "startAt": 0.6,
           "zoom": [
-            2.6,
-            2.6
+            1,
+            1.1
           ],
           "focus": [
-            78,
+            35,
             60
           ],
           "shade": "all"
         },
         {
-          "file": "assets/shot-og18-whale-far.mp4",
+          "file": "assets/shot-og18-at-the-rail.jpg",
           "cue": "judging#1",
           "note": "RECONSTRUCTION",
-          "startAt": 0.6,
+          "zoom": [
+            1.6,
+            1.75
+          ],
+          "focus": [
+            30,
+            70
+          ],
           "shade": "all"
         }
       ],
@@ -1606,30 +1622,20 @@
       "kind": "shots",
       "narration": "So if we can't check his eyes, let's check the whales. Whales that were actually measured.",
       "holdSeconds": 0.35,
-      "cues": {
-        "Whales#2": {
-          "word": "Whales",
-          "nth": 2
-        }
-      },
+      "cues": {},
       "shots": [
         {
-          "file": "assets/shot-og18-living-whale.mp4",
-          "note": "ILLUSTRATION"
-        },
-        {
-          "file": "assets/shot-og18-living-whale.mp4",
-          "cue": "Whales#2",
-          "note": "ILLUSTRATION",
-          "startAt": 1.8,
+          "file": "assets/still-sperm-whale-aerial.jpg",
+          "credit": "Photo: Tim Cole, NOAA Fisheries. Public domain (US Government work)",
           "zoom": [
-            1.5,
-            1.6
+            1,
+            1.08
           ],
           "focus": [
-            25,
+            55,
             60
-          ]
+          ],
+          "note": "LIVING SPERM WHALE"
         }
       ],
       "texts": []
@@ -1676,7 +1682,7 @@
           "size": 84
         },
         {
-          "text": "84 FT?",
+          "text": "NEARLY 84 FT?",
           "facts": [
             "jaw_whale_ft"
           ],
@@ -1715,29 +1721,31 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-living-whale.mp4",
-          "note": "ILLUSTRATION",
+          "file": "assets/still-sperm-whale-mother-calf.jpg",
+          "credit": "Photo: Gabriel Barathieu, CC BY-SA 2.0, via Wikimedia Commons",
           "zoom": [
-            1.12,
-            1.12
-          ],
-          "focus": [
-            60,
-            40
-          ]
-        },
-        {
-          "file": "assets/shot-og18-living-whale.jpg",
-          "cue": "question#1",
-          "note": "ILLUSTRATION",
-          "zoom": [
-            1,
-            1.12
+            1.02,
+            1.05
           ],
           "focus": [
             40,
-            45
-          ]
+            100
+          ],
+          "note": "LIVING SPERM WHALE AND CALF"
+        },
+        {
+          "file": "assets/still-sperm-whale-mother-calf.jpg",
+          "cue": "question#1",
+          "credit": "Photo: Gabriel Barathieu, CC BY-SA 2.0, via Wikimedia Commons",
+          "zoom": [
+            1.7,
+            1.85
+          ],
+          "focus": [
+            5,
+            90
+          ],
+          "note": "LIVING SPERM WHALE"
         }
       ],
       "texts": [
@@ -1747,7 +1755,7 @@
           "cue": "team#1",
           "at": [
             110,
-            790
+            760
           ],
           "size": 110,
           "tone": "accent"
@@ -1760,7 +1768,7 @@
           "cue": "researchers#1",
           "at": [
             110,
-            920
+            885
           ],
           "size": 84
         },
@@ -1772,7 +1780,7 @@
           "cue": "twenty-five#1",
           "at": [
             1010,
-            920
+            885
           ],
           "size": 84
         }
@@ -1791,17 +1799,17 @@
       },
       "shots": [
         {
-          "file": "assets/shot-open-sea-empty.mp4",
-          "note": "ILLUSTRATION",
+          "file": "assets/still-iceland-station-1903.jpg",
+          "credit": "Murray & Hjort, The Depths of the Ocean, fig. 485, photographer not stated. Public domain (published 1912)",
           "zoom": [
-            1.2,
-            1.2
+            1,
+            1.05
           ],
           "focus": [
-            50,
-            0
+            75,
+            40
           ],
-          "shade": "all"
+          "shade": "none"
         }
       ],
       "texts": [
@@ -1812,7 +1820,7 @@
             110,
             330
           ],
-          "size": 84
+          "size": 72
         },
         {
           "text": "IWC WHALING RECORDS",
@@ -1820,10 +1828,22 @@
           "cue": "records#1",
           "at": [
             110,
-            450
+            440
           ],
-          "size": 130,
+          "size": 84,
           "tone": "accent"
+        },
+        {
+          "text": "WHALERS IN ICELAND, 1903: BEFORE THE IWC",
+          "facts": [
+            "station_photo_year"
+          ],
+          "at": [
+            900,
+            835
+          ],
+          "size": 52,
+          "tone": "quiet"
         }
       ]
     },
@@ -1908,13 +1928,23 @@
           "size": 110
         },
         {
-          "text": "100% = ALL MEASURED",
+          "text": "100% = ALL WHALES",
           "facts": [
             "share_all"
           ],
           "at": [
             1240,
             540
+          ],
+          "size": 60,
+          "tone": "quiet"
+        },
+        {
+          "text": "IN THIS DATASET",
+          "facts": [],
+          "at": [
+            1240,
+            610
           ],
           "size": 60,
           "tone": "quiet"
@@ -2257,17 +2287,17 @@
           "tone": "accent"
         },
         {
-          "text": "4.4 TIMES 52 FT",
+          "text": "4.4x THE WEIGHT OF A 52 FT WHALE",
           "facts": [
             "weight_ratio",
             "typical_male_ft"
           ],
           "cue": "four#1",
           "at": [
-            1010,
-            785
+            170,
+            865
           ],
-          "size": 100,
+          "size": 68,
           "tone": "accent"
         },
         {
@@ -2276,9 +2306,10 @@
           "cue": "shape#1",
           "at": [
             170,
-            930
+            955
           ],
-          "size": 60
+          "size": 56,
+          "tone": "quiet"
         }
       ]
     },
@@ -2299,17 +2330,17 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-living-whale.mp4",
+          "file": "assets/shot-og18-plate-p4.png",
           "note": "ILLUSTRATION",
           "zoom": [
-            1.3,
-            1.3
+            1,
+            1.03
           ],
           "focus": [
-            30,
-            60
+            50,
+            20
           ],
-          "shade": "all"
+          "shade": "none"
         }
       ],
       "texts": [
@@ -2318,20 +2349,20 @@
           "facts": [],
           "cue": "trust#1",
           "at": [
-            110,
-            380
+            260,
+            775
           ],
-          "size": 120
+          "size": 96
         },
         {
           "text": "NOT COMPLETELY",
           "facts": [],
           "cue": "completely#1",
           "at": [
-            110,
-            560
+            260,
+            890
           ],
-          "size": 130,
+          "size": 120,
           "tone": "accent"
         }
       ]
@@ -2416,6 +2447,30 @@
             920
           ],
           "size": 84
+        },
+        {
+          "text": "PATTERN DESCRIBED IN",
+          "facts": [],
+          "cue": "bigger#1",
+          "at": [
+            1060,
+            800
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "MCCLAIN ET AL. 2015, PEERJ",
+          "facts": [
+            "study_year"
+          ],
+          "cue": "bigger#1",
+          "at": [
+            1060,
+            870
+          ],
+          "size": 56,
+          "tone": "quiet"
         }
       ]
     },
@@ -2711,7 +2766,18 @@
           "until": "male#1"
         },
         {
-          "text": "ASSUMED SCALE: 6 FT PERSON",
+          "text": "GUINNESS-REPORTED JAW",
+          "facts": [],
+          "cue": "Sixteen#1",
+          "at": [
+            110,
+            915
+          ],
+          "size": 84,
+          "until": "male#1"
+        },
+        {
+          "text": "6 FT PERSON FOR SCALE",
           "facts": [
             "person_ft"
           ],
@@ -2723,7 +2789,7 @@
           "tone": "quiet"
         },
         {
-          "text": "84 FT AS LISTED BY GUINNESS",
+          "text": "GUINNESS: NEARLY 84 FT?",
           "facts": [
             "jaw_whale_ft"
           ],
@@ -2780,7 +2846,7 @@
       ],
       "texts": [
         {
-          "text": "84 FT",
+          "text": "NEARLY 84 FT?",
           "facts": [
             "jaw_whale_ft"
           ],
@@ -2788,7 +2854,7 @@
             1320,
             200
           ],
-          "size": 130
+          "size": 84
         },
         {
           "text": "GUINNESS CLAIM",
@@ -2841,17 +2907,17 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-plate-p3b.png",
+          "file": "assets/shot-og18-plate-p3b-strip.png",
           "note": "ILLUSTRATION OF THE CLAIM",
           "zoom": [
-            1.6,
-            2.1
+            1,
+            1.08
           ],
-          "shade": "all",
           "focus": [
-            20,
-            35
-          ]
+            50,
+            0
+          ],
+          "shade": "none"
         }
       ],
       "texts": [
@@ -2861,7 +2927,7 @@
           "cue": "Guinness#1",
           "at": [
             110,
-            380
+            560
           ],
           "size": 110
         },
@@ -2871,7 +2937,7 @@
           "cue": "doesn't#1",
           "at": [
             110,
-            520
+            690
           ],
           "size": 150,
           "tone": "accent"
@@ -2899,17 +2965,17 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-plate-p3.png",
+          "file": "assets/shot-og18-plate-p3-strip.png",
           "note": "ILLUSTRATION OF THE CLAIM",
           "zoom": [
-            2.0,
-            1.4
+            1,
+            1.25
           ],
           "focus": [
-            100,
-            50
+            50,
+            0
           ],
-          "shade": "all"
+          "shade": "none"
         }
       ],
       "texts": [
@@ -2921,7 +2987,7 @@
           "cue": "study#1",
           "at": [
             110,
-            300
+            480
           ],
           "size": 110
         },
@@ -2931,7 +2997,7 @@
           "cue": "purported#1",
           "at": [
             110,
-            440
+            610
           ],
           "size": 150,
           "tone": "accent"
@@ -2944,7 +3010,7 @@
           "cue": "book#1",
           "at": [
             110,
-            680
+            810
           ],
           "size": 110
         }
@@ -2956,10 +3022,6 @@
       "narration": "The two sources name different museums. That could just be an old name: until 1992, London's Natural History Museum was officially called the British Museum, Natural History. But that doesn't tell us whether both mean the same jaw, or who measured the whale.",
       "holdSeconds": 0.6,
       "cues": {
-        "1992#1": {
-          "word": "1992",
-          "nth": 1
-        },
         "British#1": {
           "word": "British",
           "nth": 1
@@ -2976,52 +3038,51 @@
           "word": "museums",
           "nth": 1
         },
-        "same#1": {
-          "word": "same",
+        "jaw#1": {
+          "word": "jaw",
           "nth": 1
         }
       },
       "shots": [
         {
-          "file": "assets/shot-og18-plate-p3b-faded.png",
+          "file": "assets/shot-og18-plate-p3-strip.png",
           "note": "ILLUSTRATION OF THE CLAIM",
           "zoom": [
-            1.3,
-            1
+            1.25,
+            1.05
           ],
-          "shade": "all",
           "focus": [
-            30,
+            50,
+            0
+          ],
+          "shade": "none"
+        },
+        {
+          "file": "assets/still-natural-history-museum.jpg",
+          "cue": "London's#1",
+          "credit": "Photo: Diego Delso, CC BY-SA 4.0, via Wikimedia Commons",
+          "zoom": [
+            1,
+            1.07
+          ],
+          "focus": [
+            50,
             35
           ]
         },
         {
-          "file": "assets/shot-og18-plate-p3.png",
-          "cue": "London's#1",
-          "note": "ILLUSTRATION OF THE CLAIM",
-          "zoom": [
-            1.4,
-            1.75
-          ],
-          "shade": "all",
-          "focus": [
-            100,
-            50
-          ]
-        },
-        {
-          "file": "assets/shot-og18-plate-p3b.png",
+          "file": "assets/shot-og18-plate-p3-strip.png",
           "cue": "But#1",
           "note": "ILLUSTRATION OF THE CLAIM",
           "zoom": [
-            2.2,
-            1.5
+            1.05,
+            1.25
           ],
-          "shade": "all",
           "focus": [
-            70,
-            60
-          ]
+            50,
+            0
+          ],
+          "shade": "none"
         }
       ],
       "texts": [
@@ -3031,10 +3092,11 @@
           "cue": "museums#1",
           "at": [
             110,
-            205
+            420
           ],
           "size": 56,
-          "tone": "quiet"
+          "tone": "quiet",
+          "until": "London's#1"
         },
         {
           "text": "BRITISH MUSEUM, LONDON",
@@ -3042,9 +3104,10 @@
           "cue": "museums#1",
           "at": [
             110,
-            290
+            485
           ],
-          "size": 64
+          "size": 84,
+          "until": "London's#1"
         },
         {
           "text": "2015 STUDY:",
@@ -3053,34 +3116,36 @@
           ],
           "cue": "museums#1",
           "at": [
-            900,
-            205
+            110,
+            600
           ],
           "size": 56,
-          "tone": "quiet"
+          "tone": "quiet",
+          "until": "London's#1"
         },
         {
           "text": "NATURAL HISTORY MUSEUM, LONDON",
           "facts": [],
           "cue": "museums#1",
           "at": [
-            900,
-            290
+            110,
+            665
           ],
-          "size": 64
+          "size": 84,
+          "until": "London's#1"
         },
         {
           "text": "NATURAL HISTORY MUSEUM, UNTIL 1992:",
           "facts": [
             "museum_name_year"
           ],
-          "cue": "1992#1",
+          "cue": "London's#1",
           "at": [
             110,
-            480
+            775
           ],
           "size": 84,
-          "tone": "accent"
+          "until": "But#1"
         },
         {
           "text": "BRITISH MUSEUM (NATURAL HISTORY)",
@@ -3088,19 +3153,30 @@
           "cue": "British#1",
           "at": [
             110,
-            600
+            880
           ],
-          "size": 100
+          "size": 100,
+          "until": "But#1"
         },
         {
-          "text": "SAME SPECIMEN? UNCONFIRMED",
+          "text": "SAME SPECIMEN?",
           "facts": [],
-          "cue": "same#1",
+          "cue": "But#1",
           "at": [
             110,
-            800
+            520
           ],
-          "size": 110,
+          "size": 150
+        },
+        {
+          "text": "UNCONFIRMED",
+          "facts": [],
+          "cue": "jaw#1",
+          "at": [
+            110,
+            710
+          ],
+          "size": 150,
           "tone": "accent"
         }
       ]
@@ -3228,7 +3304,7 @@
       ],
       "texts": [
         {
-          "text": "84 FT BODY LENGTH",
+          "text": "BODY LENGTH: NEARLY 84 FT?",
           "facts": [
             "jaw_whale_ft"
           ],
@@ -3254,57 +3330,23 @@
     },
     {
       "id": "5-01",
-      "kind": "lengths",
+      "kind": "shots",
       "narration": "So, could the whale that sank the Essex have been eighty-five feet long?",
       "holdSeconds": 0.8,
       "cues": {
         "eighty-five#1": {
           "word": "eighty-five",
           "nth": 1
-        },
-        "whale#1": {
-          "word": "whale",
-          "nth": 1
         }
       },
-      "pxPerFt": 13,
-      "originX": 130,
-      "rulerY": 975,
-      "disclosure": "ILLUSTRATION, LENGTHS TO SCALE",
-      "items": [
+      "shots": [
         {
-          "id": "ship",
-          "shape": "ship",
-          "fact": "ship_ft",
-          "evidence": "reference",
-          "lane": [
-            180,
-            380
-          ]
-        },
-        {
-          "id": "claim",
-          "shape": "sperm-whale",
-          "fact": "chase_claim_ft",
-          "evidence": "inference",
-          "lane": [
-            520,
-            810
-          ],
-          "cue": "whale#1"
+          "file": "assets/shot-og18-broken-bow.mp4",
+          "note": "RECONSTRUCTION",
+          "startAt": 1.6
         }
       ],
       "texts": [
-        {
-          "text": "SHIP",
-          "facts": [],
-          "at": [
-            1320,
-            250
-          ],
-          "size": 64,
-          "tone": "quiet"
-        },
         {
           "text": "85 FT?",
           "facts": [
@@ -3312,8 +3354,8 @@
           ],
           "cue": "eighty-five#1",
           "at": [
-            1320,
-            560
+            110,
+            770
           ],
           "size": 130,
           "tone": "accent"
@@ -3323,10 +3365,10 @@
           "facts": [],
           "cue": "eighty-five#1",
           "at": [
-            1320,
-            710
+            110,
+            915
           ],
-          "size": 64
+          "size": 84
         }
       ]
     },
@@ -3338,9 +3380,16 @@
       "cues": {},
       "shots": [
         {
-          "file": "assets/shot-og18-broken-bow.mp4",
+          "file": "assets/shot-og18-lying-over.jpg",
           "note": "RECONSTRUCTION",
-          "startAt": 1.6
+          "zoom": [
+            1,
+            1.1
+          ],
+          "focus": [
+            40,
+            50
+          ]
         }
       ],
       "texts": []
@@ -3351,14 +3400,6 @@
       "narration": "Here's what we don't. Owen Chase estimated about eighty-five feet. The catch records we checked top out at about seventy-nine. And we couldn't verify the body length attributed to the jaw in London.",
       "holdSeconds": 0.8,
       "cues": {
-        "catch#1": {
-          "word": "catch",
-          "nth": 1
-        },
-        "couldn't#1": {
-          "word": "couldn't",
-          "nth": 1
-        },
         "eighty-five#1": {
           "word": "eighty-five",
           "nth": 1
@@ -3374,101 +3415,107 @@
       },
       "shots": [
         {
-          "file": "assets/still-essex-page26.jpg",
-          "credit": "Owen Chase, 1821, Harvard Library, via Wikimedia Commons. Public domain (US, published 1821)",
-          "zoom": [
-            1,
-            1.1
-          ],
-          "focus": [
-            40,
-            55
-          ],
-          "shade": "all"
-        },
-        {
-          "file": "assets/shot-open-sea-empty.mp4",
-          "cue": "catch#1",
+          "file": "assets/shot-og18-plate-summary.png",
           "note": "ILLUSTRATION",
           "zoom": [
             1.2,
             1.2
           ],
           "focus": [
-            50,
-            0
+            0,
+            40.74
           ],
-          "shade": "all"
-        },
-        {
-          "file": "assets/shot-sperm-perspective-near.mp4",
-          "cue": "couldn't#1",
-          "note": "ILLUSTRATION",
-          "zoom": [
-            1.2,
-            1.2
-          ],
-          "focus": [
-            50,
-            0
-          ],
-          "shade": "all"
+          "shade": "none",
+          "focusTo": [
+            100,
+            40.74
+          ]
         }
       ],
       "texts": [
         {
-          "text": "CHASE'S ESTIMATE: 85 FT",
+          "text": "CHASE'S ESTIMATE",
+          "facts": [],
+          "cue": "eighty-five#1",
+          "at": [
+            150,
+            224
+          ],
+          "size": 72
+        },
+        {
+          "text": "85 FT?",
           "facts": [
             "chase_claim_ft"
           ],
           "cue": "eighty-five#1",
           "at": [
-            110,
-            270
+            930,
+            210
           ],
-          "size": 110,
+          "size": 100,
           "tone": "accent"
         },
         {
-          "text": "LONGEST IN ONE DATASET: 79 FT",
+          "text": "LONGEST IN ONE DATASET",
+          "facts": [],
+          "cue": "seventy-nine#1",
+          "at": [
+            150,
+            404
+          ],
+          "size": 72
+        },
+        {
+          "text": "79 FT",
           "facts": [
             "longest_recorded_ft"
           ],
           "cue": "seventy-nine#1",
           "at": [
-            110,
-            440
+            930,
+            390
           ],
-          "size": 110
+          "size": 100
         },
         {
-          "text": "GUINNESS: NEARLY 84 FT BODY LENGTH",
+          "text": "GUINNESS, LONDON JAW",
+          "facts": [],
+          "cue": "verify#1",
+          "at": [
+            150,
+            584
+          ],
+          "size": 72
+        },
+        {
+          "text": "NEARLY 84 FT?",
           "facts": [
             "jaw_whale_ft"
           ],
           "cue": "verify#1",
           "at": [
-            110,
-            610
+            930,
+            570
           ],
-          "size": 92
+          "size": 100
         },
         {
           "text": "UNVERIFIED",
           "facts": [],
           "cue": "verify#1",
           "at": [
-            110,
-            740
+            1560,
+            602
           ],
-          "size": 104,
+          "size": 56,
           "tone": "accent"
         }
       ]
     },
     {
       "id": "5-04",
-      "kind": "lengths",
+      "kind": "shots",
       "narration": "So could a sperm whale really get that big? These sources can't tell us. Eighty-five feet is still an open question.",
       "holdSeconds": 1.0,
       "cues": {
@@ -3477,32 +3524,106 @@
           "nth": 1
         }
       },
-      "pxPerFt": 19,
-      "originX": 130,
-      "rulerY": 975,
-      "disclosure": "ILLUSTRATION, LENGTHS TO SCALE",
-      "items": [
+      "shots": [
         {
-          "id": "claim",
-          "shape": "sperm-whale",
-          "fact": "chase_claim_ft",
-          "evidence": "inference",
-          "lane": [
-            170,
-            600
+          "file": "assets/shot-og18-plate-summary.png",
+          "note": "ILLUSTRATION",
+          "zoom": [
+            1.2,
+            1.2
+          ],
+          "focus": [
+            100,
+            40.74
+          ],
+          "shade": "none",
+          "focusTo": [
+            0,
+            40.74
           ]
         }
       ],
       "texts": [
         {
+          "text": "CHASE'S ESTIMATE",
+          "facts": [],
+          "at": [
+            150,
+            224
+          ],
+          "size": 72
+        },
+        {
+          "text": "85 FT?",
+          "facts": [
+            "chase_claim_ft"
+          ],
+          "at": [
+            930,
+            210
+          ],
+          "size": 100,
+          "tone": "accent"
+        },
+        {
+          "text": "LONGEST IN ONE DATASET",
+          "facts": [],
+          "at": [
+            150,
+            404
+          ],
+          "size": 72
+        },
+        {
+          "text": "79 FT",
+          "facts": [
+            "longest_recorded_ft"
+          ],
+          "at": [
+            930,
+            390
+          ],
+          "size": 100
+        },
+        {
+          "text": "GUINNESS, LONDON JAW",
+          "facts": [],
+          "at": [
+            150,
+            584
+          ],
+          "size": 72
+        },
+        {
+          "text": "NEARLY 84 FT?",
+          "facts": [
+            "jaw_whale_ft"
+          ],
+          "at": [
+            930,
+            570
+          ],
+          "size": 100
+        },
+        {
+          "text": "UNVERIFIED",
+          "facts": [],
+          "at": [
+            1560,
+            602
+          ],
+          "size": 56,
+          "tone": "accent"
+        },
+        {
           "text": "OPEN QUESTION",
           "facts": [],
           "cue": "open#1",
           "at": [
-            130,
-            720
+            150,
+            790
           ],
-          "size": 190,
+          "size": 150,
           "tone": "accent"
         }
       ]
@@ -3515,9 +3636,16 @@
       "cues": {},
       "shots": [
         {
-          "file": "assets/shot-og18-whale-far.mp4",
+          "file": "assets/shot-og18-at-the-rail.jpg",
           "note": "RECONSTRUCTION",
-          "startAt": 1.4
+          "zoom": [
+            1.6,
+            1.7
+          ],
+          "focus": [
+            25,
+            72
+          ]
         }
       ],
       "texts": []
@@ -3527,29 +3655,18 @@
       "kind": "shots",
       "narration": "He might have been off by a lot. With the look he got that morning, both are possible.",
       "holdSeconds": 0.35,
-      "cues": {
-        "With#1": {
-          "word": "With",
-          "nth": 1
-        }
-      },
+      "cues": {},
       "shots": [
         {
-          "file": "assets/shot-og18-whale-near.mp4",
-          "note": "RECONSTRUCTION"
-        },
-        {
-          "file": "assets/shot-og18-whale-near.mp4",
-          "cue": "With#1",
+          "file": "assets/shot-og18-at-the-rail.jpg",
           "note": "RECONSTRUCTION",
-          "startAt": 1.2,
           "zoom": [
-            1.7,
-            1.8
+            1.35,
+            1
           ],
           "focus": [
             70,
-            45
+            60
           ]
         }
       ],
@@ -3571,12 +3688,12 @@
           "file": "assets/shot-og18-pumps.jpg",
           "note": "RECONSTRUCTION",
           "zoom": [
-            1.5,
-            1.35
+            1,
+            1.08
           ],
           "focus": [
-            30,
-            75
+            45,
+            60
           ]
         }
       ],
@@ -3600,10 +3717,6 @@
       "narration": "Then the whale came back. The ship was making about three knots. Chase put the whale at about six. It struck the bow and stove it in.",
       "holdSeconds": 0.35,
       "cues": {
-        "It#1": {
-          "word": "It",
-          "nth": 1
-        },
         "six#1": {
           "word": "six",
           "nth": 1
@@ -3622,28 +3735,14 @@
           "file": "assets/shot-og18-plate-p1b.png",
           "note": "ILLUSTRATION",
           "zoom": [
-            1.14,
-            1
+            1,
+            1.2
           ],
-          "shade": "none",
           "focus": [
-            70,
-            40
-          ]
-        },
-        {
-          "file": "assets/shot-og18-plate-p1b.png",
-          "cue": "It#1",
-          "note": "ILLUSTRATION",
-          "zoom": [
-            1.72,
-            1.86
+            69,
+            36
           ],
-          "shade": "none",
-          "focus": [
-            90,
-            44
-          ]
+          "shade": "none"
         }
       ],
       "texts": [
@@ -3799,41 +3898,29 @@
       },
       "shots": [
         {
-          "file": "assets/still-whale-flurry.jpg",
-          "credit": "Nathaniel Currier, Brooklyn Museum. Public domain (no known copyright restrictions)",
+          "file": "assets/still-littells-ann-alexander.jpg",
+          "credit": "Littell's Living Age, 29 November 1851, scan: Internet Archive. Public domain (published 1851)",
           "zoom": [
-            1.3,
-            1.6
+            1,
+            1.05
           ],
           "focus": [
-            75,
-            45
+            70,
+            35
           ],
-          "shade": "all"
+          "shade": "none"
         }
       ],
       "texts": [
-        {
-          "text": "PERIOD PRINT, C. 1852: NOT THE ANN ALEXANDER",
-          "facts": [
-            "lithograph_year"
-          ],
-          "at": [
-            110,
-            150
-          ],
-          "size": 60,
-          "tone": "quiet"
-        },
         {
           "text": "LITTELL'S LIVING AGE,",
           "facts": [],
           "cue": "another#1",
           "at": [
             110,
-            280
+            250
           ],
-          "size": 104
+          "size": 76
         },
         {
           "text": "NOV. 29, 1851",
@@ -3844,9 +3931,9 @@
           "cue": "Ann#1",
           "at": [
             110,
-            400
+            350
           ],
-          "size": 104
+          "size": 76
         },
         {
           "text": "\"A SHIP SUNK BY A WHALE\"",
@@ -3854,7 +3941,7 @@
           "cue": "sunk#1",
           "at": [
             110,
-            580
+            780
           ],
           "size": 150,
           "tone": "accent"
@@ -4061,7 +4148,8 @@
             110
           ],
           "size": 52,
-          "tone": "quiet"
+          "tone": "quiet",
+          "cue": "model#1"
         },
         {
           "text": "MODELED SKULL STRESS, SAME LOAD",
@@ -4171,9 +4259,17 @@
           "note": "RECONSTRUCTION"
         },
         {
-          "file": "assets/shot-sperm-perspective.mp4",
+          "file": "assets/shot-og18-from-the-deck.jpg",
           "cue": "Nobody#1",
-          "note": "ILLUSTRATION"
+          "note": "RECONSTRUCTION",
+          "zoom": [
+            1,
+            1.12
+          ],
+          "focus": [
+            60,
+            50
+          ]
         },
         {
           "file": "assets/shot-open-sea-empty.mp4",
