@@ -4,6 +4,16 @@
 |---|---|---|
 | 1 | 7,0 | 7,2 |
 | 2 | 7,0 | 7,5 |
+| 3 | 7,0 | 7,6 |
+
+## Bản 3 (26/12/2026): lỗi còn lại
+
+Bản 3 sửa 10 lỗi dữ liệu của bản 2 và thay tranh 6-03, 6-05, 6-07/6-08 bằng G6a_v4, G8_v2, G9_v2.
+
+- Cả hai: phần kết vẫn hỏi lại rồi trả lời (7:18–8:04); hình lặp nhiều (sơ đồ tàu và 85 ft 4 lần, cá cạnh lan can 4 lần, cảnh tàu chìm 3 lần); nhãn ILLUSTRATION/RECONSTRUCTION và credit nhỏ trên điện thoại; thẻ chữ ở cảnh Guinness và tên bảo tàng khó đọc, giữ lâu.
+- Claude: không có ảnh chụp cá nhà táng thật nào, toàn tranh AI (đề nghị 1–2 ảnh NOAA hoặc Wikimedia, cần xin tải); 0:20 cá phun nước quay ngang thay vì hướng về tàu; 1:54 tranh nhìn từ trên vẫn cho cá to gần bằng tàu; 0:24 clip cú húc đầu mờ, giống đồ họa game; "ASSUMED SCALE: 6 FT PERSON" nên là "6 FT PERSON FOR SCALE".
+- Codex: 0:25 có ba xuồng treo ở mạn (thật ra hai xuồng đang săn); "NO COMPARISON WITH THE SHIP" nên là "NO SHIP COMPARISON RECORDED"; nhãn 84 FT thiếu dấu hỏi trong khi 85 FT có.
+- Mạnh nhất (cả hai): trang in của Chase, thí nghiệm phối cảnh, phần kiểm nguồn Guinness và tên bảo tàng.
 
 ## Bản 2 (26/12/2026): lỗi còn lại
 
