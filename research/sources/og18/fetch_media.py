@@ -55,6 +55,16 @@ ASSETS = [
      "licence": "Public domain (published 1851)", "licenceUrl": None,
      "author": "Littell's Living Age, vol. 31, no. 393, 29 November 1851; microfilm scan: Internet Archive",
      "note": "Page with 'A Ship Sunk by a Whale', reprinted from the Panama Herald (Ann Alexander)."},
+    {"file": "lausanne-sperm-whale-lower-jaw.jpg",
+     "title": "File:Musée_cantonal_de_zoologie_(Lausanne),_grand_cachalot,_physeter_macrocephalus,_mascella_inferiore.JPG",
+     "page": None, "licence": "CC BY 3.0", "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "author": "Sailko",
+     "note": "Sperm whale lower jaw, Musée cantonal de zoologie, Lausanne; museum label in frame. 2014-05-21. Not the London jaw."},
+    {"file": "sperm-whales-station-iceland-1974.jpg", "title": "File:Whales,_Iceland,_June_1974-2.jpg", "page": None,
+     "licence": "Public domain (released by the photographer)", "licenceUrl": None,
+     "author": "Szilas",
+     "note": "Two dead whales on the slip at Hvalfjörður whaling station, June 1974. Species from the Commons category "
+             "Physeter macrocephalus and the blunt heads; the lower jaws are not clearly visible."},
 ]
 
 

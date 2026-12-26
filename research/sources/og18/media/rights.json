@@ -118,5 +118,29 @@
     "downloaded": "https://archive.org/download/sim_living-age_1851-11-29_31_393/page/n30_w2400.jpg",
     "changes": "none yet",
     "note": "Page with 'A Ship Sunk by a Whale', reprinted from the Panama Herald (Ann Alexander)."
+  },
+  {
+    "file": "lausanne-sperm-whale-lower-jaw.jpg",
+    "sha256": "1d7d1a507f0f5717bc0d80431bf4a4fc2bf2873651c818007bfda8975fe9e16a",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "licenceShownOnCommons": "CC BY 3.0",
+    "author": "Sailko",
+    "source": "https://commons.wikimedia.org/wiki/File:Musée_cantonal_de_zoologie_(Lausanne),_grand_cachalot,_physeter_macrocephalus,_mascella_inferiore.JPG",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Mus%C3%A9e_cantonal_de_zoologie_%28Lausanne%29%2C_grand_cachalot%2C_physeter_macrocephalus%2C_mascella_inferiore.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "changes": "none yet",
+    "note": "Sperm whale lower jaw, Musée cantonal de zoologie, Lausanne; museum label in frame. 2014-05-21. Not the London jaw."
+  },
+  {
+    "file": "sperm-whales-station-iceland-1974.jpg",
+    "sha256": "274fda8c4010f974a98455dd3761ff80708e6d009cd9a571b26aed3d4ee1e19d",
+    "licence": "Public domain (released by the photographer)",
+    "licenceUrl": null,
+    "licenceShownOnCommons": "Public domain",
+    "author": "Szilas",
+    "source": "https://commons.wikimedia.org/wiki/File:Whales,_Iceland,_June_1974-2.jpg",
+    "downloaded": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Whales%2C_Iceland%2C_June_1974-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "changes": "none yet",
+    "note": "Two dead whales on the slip at Hvalfjörður whaling station, June 1974. Species from the Commons category Physeter macrocephalus and the blunt heads; the lower jaws are not clearly visible."
   }
 ]
