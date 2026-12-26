@@ -15,7 +15,7 @@
 >
 > At some point, something has to give. But what? The heart? The lungs? The mouth?
 >
-> In 1921, a whale turned up at the Panama Canal that an official measured at a hundred and five feet. {C2} A seventy-five-ton crane couldn't lift it. {C3}
+> About a century ago, a whale turned up at the Panama Canal. One account says an official measured it at a hundred and five feet. {C2} A seventy-five-ton crane couldn't lift it. {C3}
 >
 > So was that the limit? Or could something get bigger still?
 >
@@ -25,7 +25,7 @@
 
 **Hình:** Bản đồ Cristobal; điện báo của con tàu; cá voi và tàu trong luồng; cáp cẩu; ba toa xe chờ; xác nổi cạnh cầu cảng. Không cảnh máu me. Nhãn RECONSTRUCTION. Cuối chương: hai thước ghi "CANAL OFFICIAL 104.97 FT" và "1923 PAPER 98 FT".
 
-> It started with what looked like a shipwreck. One morning that November, a captain radioed the canal to report something in the water offshore, about a hundred and twenty feet long. In the dim light, he took it for an abandoned ship. {C4}
+> It started with what looked like a shipwreck. One morning in November 1921, a captain radioed the canal to report something in the water offshore, about a hundred and twenty feet long. In the dim light, he took it for an abandoned ship. {C4}
 >
 > The canal's own magazine told the rest of the story, forty-one years later. {C4} The wreck swam into the harbor. It nearly hit a steamship. Then it ran aground, and people came from both sides of Panama to stare at it. {C5}
 >
@@ -35,7 +35,7 @@
 >
 > So a tug dragged the body out to sea, and two seaplanes were ordered to bomb it. {C6} A few days later, it was back, lying on a beach ten miles up the coast. The crew sent to get it was given gas masks. {C6}
 >
-> Now, a scientific paper from 1923 tells what looks like the same story. {I6} The machine guns are there. So is the crane. But in that version, the whale is said to have measured ninety-eight feet. {C7} The two accounts don't even agree on the month. {C7}
+> Now, a scientific paper from 1923 tells what looks like the same story. {I6} The machine guns are there. So is the crane. But in that version, the whale is said to have measured ninety-eight feet. {C7} One account says November 1921. The other says January 1922. {C7}
 >
 > That's a seven-foot gap, on an animal that sat in a harbor with a crowd around it.
 >
@@ -57,7 +57,7 @@
 >
 > So Harmer took his hundred and one as good support for ninety-eight. {C9} It's a clever piece of work. But it's still one bone, and a ratio borrowed from a much smaller whale. And as Harmer pointed out, proportions vary from whale to whale. {C28}
 >
-> So now we have three numbers for one animal. Ninety-eight. A hundred and one. A hundred and five.
+> So if both accounts describe the same whale, we now have three numbers for it. Ninety-eight. A hundred and one. A hundred and five.
 >
 > And it wasn't the only giant on paper. One set of whaling records, from 1916 to 1949, lists eighty-eight blue whales at more than about ninety-eight feet. The longest is about a hundred and eight. {C10}
 >
@@ -149,19 +149,19 @@
 >
 > And if you had to guess, you'd probably say there just isn't enough krill to feed anything bigger.
 >
-> But their analysis suggested the opposite. At the height of the feeding season, the krill was thick enough that even the largest whales weren't being held back by it. {C20} And they wrote that the size of the largest animals doesn't seem to be limited by physiology. {C20}
+> But their analysis suggested the opposite. At the height of the feeding season, the krill was thick enough that even the largest whales in the study weren't being held back by it. {C20} And they wrote that the size of the largest animals doesn't seem to be limited by physiology. {C20}
 >
 > So maybe the body can handle it. And in season, the food is there. Then what's the problem?
 >
 > The problem is, the feast ends.
 >
-> Those huge, dense swarms of krill peak in summer. {C25} That summer feast helps the whales build up the fat they draw on for long migrations, and for having calves. {C20}
+> In cold, high-latitude seas, those huge, dense swarms of krill peak in summer. {C25} And the authors wrote that how long they last may ultimately determine how much fat a whale can store, for long migrations and for having calves. {C20}
 >
 > So the question may not be how much it can eat in one gulp. It may be how many days it gets to do it. {C20}
 >
 > A bigger whale is a bigger bet. It needs krill patches dense enough to make those giant gulps pay off, {C26} and it needs them to last. {I5}
 >
-> One of the study's authors, Nicholas Pyenson, said that a blue whale a hundred and fifteen feet long would need krill packed more densely than anything we see anywhere in the world. {C27}
+> At its peak, the krill was enough for the whales they studied. {C20} But one of the study's authors, Nicholas Pyenson, said that a blue whale a hundred and fifteen feet long would need krill packed more densely than anything we see anywhere in the world. {C27}
 >
 > That doesn't mean the gulp model was wrong. A bigger whale might run into both problems. {I5} But the wall may not be inside the whale. It may be the end of summer.
 >
@@ -171,7 +171,7 @@
 
 **Hình:** Ba cột KNOWN / DISPUTED / NOT PROVEN. Trở lại cảng Cristobal, cá voi với hai thước số đo và một thước nhãn "ESTIMATE FROM ONE BONE", đều ghi tên nguồn. Đường viền nét đứt tan dần. Màn kết riêng cho lời hẹn.
 
-> In 1921, a giant swam right up to us. We shot it, we hooked it to a crane, and we sent planes to bomb it. {C2, C3, C6} And a century later, we still can't agree on how long it was.
+> A giant once swam right up to us. We shot it, we hooked it to a crane, and planes were ordered out to bomb it. {C2, C3, C6} And a century later, we still can't say for sure how long it was.
 >
 > So what do we actually know? The blue whale is the heaviest animal we have good evidence for. {C18}
 >
@@ -179,7 +179,7 @@
 >
 > And nobody has proven there's a hard limit. A bigger whale would probably have a harder gulp, more water to strain, and a feeding season that might not last long enough. {C21, C22, C20} Those are good reasons to doubt it. Nobody's shown it's impossible.
 >
-> So could anything get bigger than a blue whale? Maybe. But a bigger body might not be enough. It might also need a longer summer.
+> So could anything get bigger than a blue whale? Maybe. But a bigger body might not be enough. It might also need denser krill, and a longer summer.
 >
 > [Dừng 2 giây]
 >

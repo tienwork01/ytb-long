@@ -1,10 +1,10 @@
 # Bàn giao: Ocean Giants
 
-Đọc file này trước khi làm bất cứ việc gì. Cập nhật lần cuối: 25/12/2026, 05:10.
+Đọc file này trước khi làm bất cứ việc gì. Cập nhật lần cuối: 25/12/2026, 22:05.
 
-Kênh YouTube video dài cho khán giả Mỹ, định vị "How do we know?" (làm sao biết sinh vật biển lớn cỡ nào). Đã dựng: **OG16, "How Big Was Megalodon, Really?"** (62 cảnh) và **OG22, "Could Anything Get Bigger Than a Blue Whale?"** (67 cảnh, 12:55), 1080p30.
+Kênh YouTube video dài cho khán giả Mỹ, định vị "How do we know?" (làm sao biết sinh vật biển lớn cỡ nào). Đã dựng: **OG16, "How Big Was Megalodon, Really?"** (62 cảnh) và **OG22, "Could Anything Get Bigger Than a Blue Whale?"** (67 cảnh, 13:14), 1080p30.
 
-**Tập 1 đã chốt: người dùng duyệt bản 4 ngày 24/12/2026. Không sửa phim nữa nếu người dùng không yêu cầu. Chưa đăng.** **Tập 2 (OG22): đã dựng xong bản 4 ngày 25/12/2026, chờ người dùng xem. Chưa đăng.** Dữ liệu cảnh ở `studio/episodes/og22.json` (67 cảnh), tranh và clip khai trong `studio/sources/og22.json`.
+**Tập 1 đã chốt: người dùng duyệt bản 4 ngày 24/12/2026. Không sửa phim nữa nếu người dùng không yêu cầu. Chưa đăng.** **Tập 2 (OG22): đã dựng xong bản 6 ngày 25/12/2026, chờ người dùng xem. Chưa đăng.** Dữ liệu cảnh ở `studio/episodes/og22.json` (67 cảnh), tranh và clip khai trong `studio/sources/og22.json`.
 
 ## 1. Bắt đầu từ đâu
 
@@ -42,8 +42,8 @@ Kênh YouTube video dài cho khán giả Mỹ, định vị "How do we know?" (l
 | Ảnh AI | 3 ảnh ChatGPT, gốc ở `studio/sources/ai/`, xuất bằng `pipeline/ai_stills.py`, dùng ở 0-05, 4-04, 8-01, 8-05, nhãn AI ILLUSTRATION. Chạy lại script này làm cả 4 cảnh thành cũ |
 | Review Codex bản 2 | FIX FIRST. Đã sửa khoảng trống ở 13:02, 13:32. Răng và chữ 11:32 đã xem lại: không phải lỗi. Còn lại: hình lặp, cột sống liền dễ gây hiểu là đủ xương, nhãn nhỏ trên điện thoại. Chưa review lại sau lần sửa cuối |
 | Thumbnail | Đã duyệt: `studio/out/thumbnails/og16/g-80ft-from-this.jpg`, `studio/out/thumbnails/og22/d4-105ft-art.jpg` |
-| Phim tập 2 (OG22) | **Xong bản 4**, chưa đăng, người dùng chưa xem: `studio/out/og22/ban-4.mp4` (giống `full.mp4`) và `ban-4.srt`. 12:55, 23.259 khung, 67/67 cảnh đạt, đỉnh −2,96 dBFS |
-| Điểm tập 2 | Bản 3: 7,5 (Claude), 6,5 (Codex). Bản 4: 7,5 (Claude), 6,0 (Codex). Lỗi còn lại: `research/evidence/studio/og22_blind_score.md` |
+| Phim tập 2 (OG22) | **Xong bản 6**, chưa đăng, người dùng chưa xem: `studio/out/og22/ban-6.mp4` (giống `full.mp4`) và `ban-6.srt`. 13:14, 23.807 khung, 67/67 cảnh đạt, đỉnh −2,99 dBFS. Đã sửa mã chung `src/kit/Shots.tsx`, `src/scenes/BarsScene.tsx`, `src/episode.ts` |
+| Điểm tập 2 | Bản 5: 7,0 (Claude), 6,5 (Codex). Bản 6, cùng đề bài: 7,0 và 7,0. Lỗi còn lại: `research/evidence/studio/og22_blind_score.md` |
 | Máy Windows | Đã cài và chạy thử ngày 25/12/2026: 0-02 của OG22 trượt kiểm độ dày viền vì khung JPEG, đã sửa bằng khung PNG và nay đạt, xem mục 4 việc 5 |
 | Bộ kiểm | Mã `src/` đã đổi khi làm tập 2, nên `ready_scenes.py --episode og16` báo cảnh cũ; phim OG16 đã chốt không bị ảnh hưởng, đừng dựng lại. `red_test.py` bắt 8/8 lỗi cài sẵn; bài thử của bộ kiểm: 104 bài, 2 bài cũ trượt (`test_round16`, cảnh 8-01 và 6-05) |
 
@@ -61,7 +61,7 @@ Mỗi công cụ chỉ thử một ảnh. Ảnh ChatGPT đã tải và dùng tro
 
 ## 4. Việc tiếp theo
 
-0. **Tập 2: đã vẽ 8 tranh thay thế cho bản 5, chưa ghép; người dùng dặn chưa dựng lại video (25/12/2026).** Danh sách và vị trí ở cuối `research/sources/og22/generated/README.md`. Phim hiện tại là `ban-4.mp4`. Nếu muốn sửa tiếp, lấy danh sách ở `research/evidence/studio/og22_blind_score.md`. Trang tạp chí Panama Canal Review 1962 (govinfo.gov) phải xin phép tải trước.
+0. **Tập 2: bản 6 đã sửa hết lỗi "phải sửa", chờ người dùng xem, nghe và chốt (25/12/2026).** Danh sách còn lại ở `research/evidence/studio/og22_blind_score.md`; muốn lên điểm rõ phải làm thêm hình hoặc clip mới. Trang tạp chí Panama Canal Review 1962 (govinfo.gov) phải xin phép tải trước.
 1. **Bản 4 của tập 1 đã được người dùng chốt ngày 24/12/2026.** 62/62 cảnh đạt. Đã ghép 8 clip Gemini, 6 tranh ChatGPT mới và hai cảnh 3D vẽ lại (`xray-swim`, `body-fades`). Chấm mù: 6,6 so với 5,6 của bản 3 (Claude), 7,3 so với 7,0 (Codex); chi tiết và điểm còn yếu ở `research/evidence/studio/og16_blind_score_cut4.md`. Kịch bản cảnh trước khi ghép: `studio/build/backup/og16-truoc-ghep-ban4-20261224.json`.
    Thay đổi của bản 4: bỏ nhãn AI và dòng ghi ChatGPT theo yêu cầu người dùng, chỉ còn chữ ILLUSTRATION; 3 tranh vẽ ở 4-01, 4-02, 4-03; cảnh quay cá thật và chữ trục to hơn ở 2-02 đến 2-04; thợ lặn 6 ft ở 0-02, 0-03. Khi đăng vẫn phải khai báo nội dung AI ở phần cài đặt của YouTube.
    **Cảnh Gemini:** người dùng chấp nhận giữ dấu Gemini, không xóa, cắt hay che. 8 clip đã nằm trong bản 4 ở các vị trí sau; clip gốc ở `studio/sources/ai-video/`, clip hỏng ở `unused/`.
@@ -199,7 +199,8 @@ Bốn skill `sound-design-foley`, `motion-graphics-direction`, `editing-montage`
 
 - Tải thêm khoảng 14 file tư liệu thật, tổng khoảng 155 MB (danh sách nền ở báo cáo 09). Chưa trả lời thì không tải.
 - Có dùng ảnh mỏ sét Gram giấy phép CC BY-SA hay không.
-- Giọng đọc, tên kênh, cách lấy dữ liệu YouTube, duyệt outline OG18.
+- Giọng đọc, cách lấy dữ liệu YouTube, duyệt outline OG18.
+- Cấu hình kênh đã nghiên cứu, có sẵn chữ để dán: `research/reports/10_cau_hinh_kenh.md`. Tên kênh đã chốt 26/12/2026: **True Fathoms** (chưa tra USPTO trực tiếp, chưa kiểm @handle). Ảnh đại diện, banner, watermark ở `studio/out/brand/`, mã ở `studio/brand/`.
 - Trước khi xuất bản: xác nhận giấy phép clip cá mập chanh trên Vimeo; nghe kiểm nhạc và giọng; tìm nguồn gốc con số tàu Essex 87 ft cho OG18.
 
 ## 11. Làm tập mới

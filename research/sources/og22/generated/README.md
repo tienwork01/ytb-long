@@ -69,9 +69,9 @@ Công cụ: ChatGPT (tranh) và Gemini Pro (clip 10 giây, có dấu Gemini, ng�
 
 Lưu ý khi dựng: từng con krill trong V5 và V6 vẫn to hơn thật nhiều. Cảnh 6-03 và 6-06 phải ghi thêm KRILL SIZE AND DENSITY NOT TO SCALE. Đường bao 150 ft ở 7-06 vẽ riêng, không có sẵn trong V8. Mỗi clip 1280×720, 24 hình/giây, 10 giây, có tiếng do Gemini tạo: tắt tiếng khi dựng.
 
-## Tranh thay thế cho bản 5 (25/12/2026, chưa ghép vào phim)
+## Tranh thay thế cho bản 5 (25/12/2026, đã ghép vào bản 5)
 
-Vẽ bằng công cụ tạo ảnh của Codex, để trong `extra/`. Người dùng dặn chỉ làm ảnh, chưa dựng lại video. Vị trí dưới đây là dự kiến.
+Vẽ bằng công cụ tạo ảnh của Codex, để trong `extra/`. Vị trí dưới đây là vị trí đã dùng.
 
 | Tệp | Cảnh dự kiến | Dùng để |
 |---|---|---|
