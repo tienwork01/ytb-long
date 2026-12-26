@@ -514,6 +514,7 @@
     "source": "research/sources/og18/generated/thumb/a1-ship-whale-v5.png",
     "crop": [0, 0, 1664],
     "outline": {
+      "width": 20,
       "points": [
         [135, 750],
         [134, 720],
@@ -594,11 +595,13 @@
       },
       {
         "text": "CHASE'S",
-        "accent": false
+        "accent": false,
+        "stroke": 16
       },
       {
         "text": "ESTIMATE",
-        "accent": false
+        "accent": false,
+        "stroke": 16
       }
     ],
     "place": {
