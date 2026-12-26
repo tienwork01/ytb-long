@@ -6,7 +6,7 @@ const HINT_COLOUR = 'rgb(255,214,92)';
 
 export type ThumbnailProps = {
 	plate: string;
-	words: {text: string; accent: boolean}[];
+	words: {text: string; accent: boolean; size?: number}[];
 	place: {left?: number; right?: number; top?: number; bottom?: number};
 	size: number;
 	outline: {points: Point[]; scale: number; shift: Point} | null;
@@ -33,8 +33,8 @@ export const Thumbnail = ({plate, words, place, size, outline, graded}: Thumbnai
 		<Img src={staticFile(plate)} style={{filter: graded ? 'contrast(1.18) brightness(1.18) saturate(1.2)' : undefined}} />
 		{outline ? <LargerSelf {...outline} /> : null}
 		<div style={{position: 'absolute', ...place, font: `700 ${size}px/0.9 ${fontFamily}`, whiteSpace: 'nowrap', textShadow: '0 6px 26px rgba(0,6,14,0.95), 0 0 70px rgba(0,6,14,0.8)'}}>
-			{words.map(({text, accent}) => (
-				<div key={text} style={{color: accent ? HINT_COLOUR : 'white'}}>{text}</div>
+			{words.map(({text, accent, size: ownSize}) => (
+				<div key={text} style={{color: accent ? HINT_COLOUR : 'white', fontSize: ownSize}}>{text}</div>
 			))}
 		</div>
 	</AbsoluteFill>

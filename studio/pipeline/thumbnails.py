@@ -4,11 +4,12 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageOps
 
 from tools import STUDIO, run_blender, run_remotion
 
 PHONE_WIDTH = 168
+PLATE_SIZE = (1920, 1080)
 
 
 def render_plates(entries, folder):
@@ -17,6 +18,19 @@ def render_plates(entries, folder):
     traced = sorted({entry["plate"] for entry in entries if entry["outline"]})
     flags = [flag for name in plates for flag in ("--plate", name)] + [flag for name in traced for flag in ("--traced", name)]
     run_blender("render_thumbnails.py", *flags, "--out", str(folder), check=True, stdout=subprocess.DEVNULL)
+
+
+def crop_plate(entry, folder):
+    left, top, width = entry["crop"]
+    scale = PLATE_SIZE[0] / width
+    source = Image.open(STUDIO.parent / entry["source"]).convert("RGB")
+    plate = source.resize(PLATE_SIZE, Image.LANCZOS, box=(left, top, left + width, top + PLATE_SIZE[1] / scale))
+    flip = entry.get("flip", False)
+    (ImageOps.mirror(plate) if flip else plate).save(folder / f"{entry['plate']}.png")
+    if entry["outline"]:
+        points = [[(x - left) * scale, (y - top) * scale] for x, y in entry["outline"]["points"]]
+        points = [[PLATE_SIZE[0] - x if flip else x, y] for x, y in points]
+        (folder / f"{entry['plate']}.json").write_text(json.dumps(points), encoding="utf-8")
 
 
 def compose(entry, folder, target):
@@ -47,6 +61,10 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     if not arguments.keep_plates:
         render_plates(entries, folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    for entry in entries:
+        if "crop" in entry:
+            crop_plate(entry, folder)
     targets = [output / f"{entry['name']}.jpg" for entry in entries]
     for entry, target in zip(entries, targets):
         compose(entry, folder, target)
