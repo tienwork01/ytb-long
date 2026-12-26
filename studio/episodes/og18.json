@@ -284,6 +284,12 @@
       "basis": "measured",
       "value": 1903,
       "source": "Murray & Hjort 1912, The Depths of the Ocean, fig. 485: sperm whale at Mjofjord, Iceland, 15 August 1903, as given on Wikimedia Commons"
+    },
+    "late_station_photo_year": {
+      "unit": "year",
+      "basis": "measured",
+      "value": 1974,
+      "source": "Szilas, photograph of the whaling station at Hvalfjordur, Iceland, June 1974, as given on Wikimedia Commons"
     }
   },
   "scenes": [
@@ -635,6 +641,28 @@
             410
           ],
           "size": 64
+        },
+        {
+          "text": "SOURCE: NEWBURYPORT",
+          "facts": [],
+          "cue": "eighty-seven#1",
+          "at": [
+            1320,
+            270
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "SHIP REGISTERS",
+          "facts": [],
+          "cue": "eighty-seven#1",
+          "at": [
+            1320,
+            335
+          ],
+          "size": 56,
+          "tone": "quiet"
         }
       ]
     },
@@ -850,7 +878,7 @@
             110,
             800
           ],
-          "size": 110,
+          "size": 130,
           "tone": "accent"
         }
       ]
@@ -1033,7 +1061,7 @@
       "pxPerFt": 13,
       "originX": 130,
       "rulerY": 975,
-      "disclosure": "ILLUSTRATION, LENGTHS TO SCALE",
+      "disclosure": "ILLUSTRATION, SHIP TO SCALE",
       "items": [
         {
           "id": "ship",
@@ -1071,37 +1099,49 @@
           "size": 64
         },
         {
-          "text": "WHALE SIZE UNKNOWN",
+          "text": "SOURCE: NEWBURYPORT",
           "facts": [],
+          "cue": "eighty-seven#1",
+          "at": [
+            1320,
+            270
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "SHIP REGISTERS",
+          "facts": [],
+          "cue": "eighty-seven#1",
+          "at": [
+            1320,
+            335
+          ],
+          "size": 56,
+          "tone": "quiet"
+        },
+        {
+          "text": "CHASE'S 85 FT ESTIMATE",
+          "facts": [
+            "chase_claim_ft"
+          ],
           "cue": "whale#1",
           "at": [
             130,
             850
           ],
-          "size": 84
-        },
-        {
-          "text": "85 FT?",
-          "facts": [
-            "chase_claim_ft"
-          ],
-          "cue": "compare#1",
-          "at": [
-            1320,
-            560
-          ],
-          "size": 130,
+          "size": 84,
           "tone": "accent"
         },
         {
-          "text": "CHASE'S ESTIMATE",
+          "text": "NEVER MEASURED",
           "facts": [],
           "cue": "compare#1",
           "at": [
             1320,
-            710
+            620
           ],
-          "size": 64
+          "size": 72
         }
       ]
     },
@@ -1140,15 +1180,15 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-pumps.jpg",
+          "file": "assets/shot-og18-broken-bow.mp4",
           "note": "RECONSTRUCTION",
           "zoom": [
-            1.3,
-            1.42
+            1.35,
+            1.35
           ],
           "focus": [
-            10,
-            75
+            25,
+            90
           ]
         }
       ],
@@ -1682,7 +1722,7 @@
           "size": 84
         },
         {
-          "text": "NEARLY 84 FT?",
+          "text": "WHALE NEARLY 84 FT?",
           "facts": [
             "jaw_whale_ft"
           ],
@@ -1874,8 +1914,8 @@
           "fact": "share_under",
           "evidence": "reference",
           "lane": [
-            330,
-            480
+            310,
+            530
           ]
         },
         {
@@ -1883,8 +1923,8 @@
           "fact": "share_all",
           "evidence": "inference",
           "lane": [
-            300,
-            510
+            280,
+            560
           ]
         }
       ],
@@ -1897,9 +1937,9 @@
           ],
           "at": [
             130,
-            180
+            165
           ],
-          "size": 60,
+          "size": 84,
           "tone": "quiet"
         },
         {
@@ -1910,9 +1950,9 @@
           "cue": "ninety-five#1",
           "at": [
             130,
-            560
+            600
           ],
-          "size": 190,
+          "size": 200,
           "tone": "accent"
         },
         {
@@ -1923,9 +1963,9 @@
           "cue": "fifty-two#1",
           "at": [
             130,
-            800
+            830
           ],
-          "size": 110
+          "size": 120
         },
         {
           "text": "100% = ALL WHALES",
@@ -1933,20 +1973,20 @@
             "share_all"
           ],
           "at": [
-            1240,
-            540
+            1130,
+            610
           ],
-          "size": 60,
+          "size": 80,
           "tone": "quiet"
         },
         {
           "text": "IN THIS DATASET",
           "facts": [],
           "at": [
-            1240,
-            610
+            1130,
+            705
           ],
-          "size": 60,
+          "size": 80,
           "tone": "quiet"
         }
       ]
@@ -2330,40 +2370,62 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-plate-p4.png",
-          "note": "ILLUSTRATION",
+          "file": "assets/still-iceland-station-1974.jpg",
+          "credit": "Photo: Szilas, 1974. Public domain (released by the photographer), via Wikimedia Commons",
           "zoom": [
-            1,
-            1.03
+            1.05,
+            1.12
           ],
           "focus": [
-            50,
-            20
+            100,
+            40
           ],
           "shade": "none"
         }
       ],
       "texts": [
         {
-          "text": "CAN WE TRUST THE RECORDS?",
+          "text": "CAN WE TRUST",
           "facts": [],
           "cue": "trust#1",
           "at": [
-            260,
-            775
+            110,
+            300
           ],
-          "size": 96
+          "size": 100
+        },
+        {
+          "text": "THE RECORDS?",
+          "facts": [],
+          "cue": "trust#1",
+          "at": [
+            110,
+            415
+          ],
+          "size": 100
         },
         {
           "text": "NOT COMPLETELY",
           "facts": [],
           "cue": "completely#1",
           "at": [
-            260,
-            890
+            110,
+            590
           ],
-          "size": 120,
+          "size": 92,
           "tone": "accent"
+        },
+        {
+          "text": "WHALING STATION, ICELAND, 1974",
+          "facts": [
+            "late_station_photo_year"
+          ],
+          "at": [
+            860,
+            850
+          ],
+          "size": 60,
+          "tone": "quiet"
         }
       ]
     },
@@ -2377,42 +2439,71 @@
           "word": "Soviet",
           "nth": 1
         },
+        "underreported#1": {
+          "word": "underreported",
+          "nth": 1
+        },
         "bigger#1": {
           "word": "bigger",
           "nth": 1
         },
-        "underreported#1": {
-          "word": "underreported",
+        "shorter#1": {
+          "word": "shorter",
+          "nth": 1
+        },
+        "undersized#1": {
+          "word": "undersized",
+          "nth": 1
+        },
+        "longer#1": {
+          "word": "longer",
           "nth": 1
         }
       },
       "shots": [
         {
-          "file": "assets/shot-open-sea-empty.mp4",
-          "note": "ILLUSTRATION",
+          "file": "assets/card-og18-plate-ground.png",
           "zoom": [
-            1.5,
-            1.5
+            1.2,
+            1.2
           ],
           "focus": [
-            80,
-            60
-          ],
-          "shade": "all"
-        },
-        {
-          "file": "assets/shot-og18-plate-p4b.png",
-          "cue": "bigger#1",
-          "note": "ILLUSTRATION",
-          "zoom": [
-            1.08,
-            1
+            0,
+            50
           ],
           "shade": "none",
-          "focus": [
-            50,
-            40
+          "focusTo": [
+            100,
+            50
           ]
+        },
+        {
+          "file": "assets/shot-og18-plate-p4-large.png",
+          "cue": "bigger#1",
+          "note": "ILLUSTRATION: EXAMPLE, NOT TO SCALE",
+          "zoom": [
+            1,
+            1.12
+          ],
+          "focus": [
+            8,
+            50
+          ],
+          "shade": "none"
+        },
+        {
+          "file": "assets/shot-og18-plate-p4-undersized.png",
+          "cue": "undersized#1",
+          "note": "ILLUSTRATION: EXAMPLE, NOT TO SCALE",
+          "zoom": [
+            1,
+            1.2
+          ],
+          "focus": [
+            8,
+            40
+          ],
+          "shade": "none"
         }
       ],
       "texts": [
@@ -2422,10 +2513,11 @@
           "cue": "Soviet#1",
           "at": [
             110,
-            780
+            400
           ],
-          "size": 130,
-          "tone": "accent"
+          "size": 140,
+          "tone": "accent",
+          "until": "bigger#1"
         },
         {
           "text": "CATCHES UNDERREPORTED",
@@ -2433,43 +2525,66 @@
           "cue": "underreported#1",
           "at": [
             110,
-            920
+            610
           ],
-          "size": 84,
+          "size": 120,
           "until": "bigger#1"
         },
         {
-          "text": "LENGTHS MISREPORTED",
+          "text": "LARGE WHALE:",
           "facts": [],
           "cue": "bigger#1",
           "at": [
             110,
-            920
+            610
           ],
-          "size": 84
+          "size": 110,
+          "until": "undersized#1"
         },
         {
-          "text": "PATTERN DESCRIBED IN",
+          "text": "RECORDED SHORTER",
           "facts": [],
-          "cue": "bigger#1",
+          "cue": "shorter#1",
           "at": [
-            1060,
-            800
+            110,
+            735
           ],
-          "size": 56,
-          "tone": "quiet"
+          "size": 150,
+          "tone": "accent",
+          "until": "undersized#1"
         },
         {
-          "text": "MCCLAIN ET AL. 2015, PEERJ",
+          "text": "UNDERSIZED WHALE:",
+          "facts": [],
+          "cue": "undersized#1",
+          "at": [
+            110,
+            610
+          ],
+          "size": 110
+        },
+        {
+          "text": "RECORDED AT LEGAL MINIMUM",
+          "facts": [],
+          "cue": "longer#1",
+          "at": [
+            110,
+            735
+          ],
+          "size": 150,
+          "tone": "accent"
+        },
+        {
+          "text": "EXAMPLE OF THE PATTERN IN MCCLAIN ET AL. 2015, PEERJ",
           "facts": [
             "study_year"
           ],
           "cue": "bigger#1",
           "at": [
-            1060,
-            870
+            110,
+            920
           ],
-          "size": 56,
+          "size": 60,
           "tone": "quiet"
         }
       ]
@@ -2495,58 +2610,38 @@
         "credible#1": {
           "word": "credible",
           "nth": 1
-        },
-        "lengths#1": {
-          "word": "lengths",
-          "nth": 1
-        },
-        "concluded#1": {
-          "word": "concluded",
-          "nth": 1
         }
       },
       "shots": [
         {
-          "file": "assets/shot-open-sea-empty.mp4",
-          "note": "ILLUSTRATION",
+          "file": "assets/card-og18-plate-ground.png",
           "zoom": [
             1.2,
             1.2
           ],
           "focus": [
-            50,
-            0
+            100,
+            20
           ],
-          "shade": "all"
+          "shade": "none",
+          "focusTo": [
+            0,
+            80
+          ]
         },
         {
-          "file": "assets/shot-sperm-perspective-near.mp4",
-          "cue": "lengths#1",
-          "note": "ILLUSTRATION",
+          "file": "assets/still-sperm-whale-mother-calf.jpg",
+          "cue": "female#1",
+          "note": "LIVING SPERM WHALE AND CALF",
+          "credit": "Photo: Gabriel Barathieu, CC BY-SA 2.0, via Wikimedia Commons",
           "zoom": [
-            1.2,
+            1.3,
             1.2
           ],
           "focus": [
             50,
-            0
-          ],
-          "shade": "all"
-        },
-        {
-          "file": "assets/shot-open-sea-empty.mp4",
-          "cue": "concluded#1",
-          "note": "ILLUSTRATION",
-          "startAt": 3,
-          "zoom": [
-            1.2,
-            1.2
-          ],
-          "focus": [
-            50,
-            0
-          ],
-          "shade": "all"
+            100
+          ]
         }
       ],
       "texts": [
@@ -2558,10 +2653,11 @@
           "cue": "study#1",
           "at": [
             110,
-            230
+            380
           ],
-          "size": 84,
-          "tone": "quiet"
+          "size": 110,
+          "tone": "plain",
+          "until": "female#1"
         },
         {
           "text": "JAPANESE LENGTH DATA",
@@ -2569,19 +2665,20 @@
           "cue": "Japanese#1",
           "at": [
             110,
-            360
+            530
           ],
-          "size": 110
+          "size": 150,
+          "until": "female#1"
         },
         {
-          "text": "FOR FEMALE SPERM WHALES",
+          "text": "JAPANESE DATA, FEMALE SPERM WHALES:",
           "facts": [],
           "cue": "female#1",
           "at": [
             110,
-            490
+            725
           ],
-          "size": 110
+          "size": 84
         },
         {
           "text": "\"NOT CREDIBLE\"",
@@ -2589,9 +2686,9 @@
           "cue": "credible#1",
           "at": [
             110,
-            780
+            830
           ],
-          "size": 150,
+          "size": 140,
           "tone": "accent"
         }
       ]
@@ -2631,7 +2728,7 @@
             80,
             50
           ],
-          "shade": "all"
+          "shade": "left"
         }
       ],
       "texts": [
@@ -2643,7 +2740,7 @@
             110,
             260
           ],
-          "size": 100
+          "size": 84
         },
         {
           "text": "NEITHER STUDY SHOWS THAT:",
@@ -2687,19 +2784,39 @@
       "kind": "shots",
       "narration": "The records don't settle it either way. So what about that jaw in London?",
       "holdSeconds": 0.35,
-      "cues": {},
+      "cues": {
+        "jaw#1": {
+          "word": "jaw",
+          "nth": 1
+        }
+      },
       "shots": [
         {
-          "file": "assets/shot-og18-plate-p3.png",
-          "note": "ILLUSTRATION OF THE CLAIM",
+          "file": "assets/still-natural-history-museum.jpg",
+          "credit": "Photo: Diego Delso, CC BY-SA 4.0, via Wikimedia Commons",
           "zoom": [
-            1,
-            1.05
+            1.3,
+            1.2
           ],
-          "shade": "none"
+          "focus": [
+            50,
+            20
+          ]
         }
       ],
-      "texts": []
+      "texts": [
+        {
+          "text": "THE JAW IN LONDON?",
+          "facts": [],
+          "cue": "jaw#1",
+          "at": [
+            110,
+            820
+          ],
+          "size": 130,
+          "tone": "accent"
+        }
+      ]
     },
     {
       "id": "4-01",
@@ -2722,7 +2839,21 @@
       },
       "shots": [
         {
+          "file": "assets/still-lausanne-jaw-teeth.jpg",
+          "credit": "Photo: Sailko, CC BY 3.0, via Wikimedia Commons",
+          "zoom": [
+            1,
+            1.08
+          ],
+          "focus": [
+            60,
+            30
+          ],
+          "shade": "left"
+        },
+        {
           "file": "assets/shot-og18-plate-p3.png",
+          "cue": "Sixteen#1",
           "note": "ILLUSTRATION OF THE CLAIM",
           "zoom": [
             1.2,
@@ -2782,14 +2913,15 @@
             "person_ft"
           ],
           "at": [
-            1120,
+            1190,
             934
           ],
           "size": 58,
-          "tone": "quiet"
+          "tone": "quiet",
+          "cue": "Sixteen#1"
         },
         {
-          "text": "GUINNESS: NEARLY 84 FT?",
+          "text": "GUINNESS: WHALE NEARLY 84 FT?",
           "facts": [
             "jaw_whale_ft"
           ],
@@ -2798,7 +2930,40 @@
             110,
             915
           ],
-          "size": 84
+          "size": 76
+        },
+        {
+          "text": "SPERM WHALE LOWER JAW,",
+          "facts": [],
+          "at": [
+            110,
+            380
+          ],
+          "size": 64,
+          "tone": "accent",
+          "until": "Sixteen#1"
+        },
+        {
+          "text": "LAUSANNE",
+          "facts": [],
+          "at": [
+            110,
+            465
+          ],
+          "size": 64,
+          "tone": "accent",
+          "until": "Sixteen#1"
+        },
+        {
+          "text": "NOT THE LONDON JAW",
+          "facts": [],
+          "at": [
+            110,
+            580
+          ],
+          "size": 76,
+          "tone": "accent",
+          "until": "Sixteen#1"
         }
       ]
     },
@@ -2907,17 +3072,20 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-plate-p3b-strip.png",
-          "note": "ILLUSTRATION OF THE CLAIM",
+          "file": "assets/card-og18-plate-ground.png",
           "zoom": [
-            1,
-            1.08
+            1.2,
+            1.2
           ],
           "focus": [
-            50,
-            0
+            0,
+            50
           ],
-          "shade": "none"
+          "shade": "none",
+          "focusTo": [
+            100,
+            50
+          ]
         }
       ],
       "texts": [
@@ -2927,9 +3095,9 @@
           "cue": "Guinness#1",
           "at": [
             110,
-            560
+            380
           ],
-          "size": 110
+          "size": 130
         },
         {
           "text": "NO SOURCE GIVEN",
@@ -2937,9 +3105,9 @@
           "cue": "doesn't#1",
           "at": [
             110,
-            690
+            540
           ],
-          "size": 150,
+          "size": 180,
           "tone": "accent"
         }
       ]
@@ -2965,17 +3133,18 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-plate-p3-strip.png",
-          "note": "ILLUSTRATION OF THE CLAIM",
+          "file": "assets/still-sperm-whale-aerial.jpg",
+          "note": "LIVING SPERM WHALE",
+          "credit": "Photo: Tim Cole, NOAA Fisheries. Public domain (US Government work)",
           "zoom": [
-            1,
-            1.25
+            1.35,
+            1.45
           ],
           "focus": [
-            50,
-            0
+            0,
+            40
           ],
-          "shade": "none"
+          "shade": "left"
         }
       ],
       "texts": [
@@ -2987,7 +3156,7 @@
           "cue": "study#1",
           "at": [
             110,
-            480
+            330
           ],
           "size": 110
         },
@@ -2997,9 +3166,9 @@
           "cue": "purported#1",
           "at": [
             110,
-            610
+            465
           ],
-          "size": 150,
+          "size": 130,
           "tone": "accent"
         },
         {
@@ -3010,7 +3179,7 @@
           "cue": "book#1",
           "at": [
             110,
-            810
+            665
           ],
           "size": 110
         }
@@ -3045,17 +3214,20 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-plate-p3-strip.png",
-          "note": "ILLUSTRATION OF THE CLAIM",
+          "file": "assets/card-og18-plate-ground.png",
           "zoom": [
-            1.25,
-            1.05
+            1.2,
+            1.2
           ],
           "focus": [
-            50,
-            0
+            0,
+            50
           ],
-          "shade": "none"
+          "shade": "none",
+          "focusTo": [
+            100,
+            50
+          ]
         },
         {
           "file": "assets/still-natural-history-museum.jpg",
@@ -3071,18 +3243,21 @@
           ]
         },
         {
-          "file": "assets/shot-og18-plate-p3-strip.png",
+          "file": "assets/card-og18-plate-ground.png",
           "cue": "But#1",
-          "note": "ILLUSTRATION OF THE CLAIM",
           "zoom": [
-            1.05,
-            1.25
+            1.2,
+            1.2
           ],
           "focus": [
-            50,
-            0
+            0,
+            50
           ],
-          "shade": "none"
+          "shade": "none",
+          "focusTo": [
+            100,
+            50
+          ]
         }
       ],
       "texts": [
@@ -3092,9 +3267,9 @@
           "cue": "museums#1",
           "at": [
             110,
-            420
+            240
           ],
-          "size": 56,
+          "size": 84,
           "tone": "quiet",
           "until": "London's#1"
         },
@@ -3104,9 +3279,9 @@
           "cue": "museums#1",
           "at": [
             110,
-            485
+            340
           ],
-          "size": 84,
+          "size": 100,
           "until": "London's#1"
         },
         {
@@ -3117,9 +3292,9 @@
           "cue": "museums#1",
           "at": [
             110,
-            600
+            520
           ],
-          "size": 56,
+          "size": 84,
           "tone": "quiet",
           "until": "London's#1"
         },
@@ -3129,9 +3304,9 @@
           "cue": "museums#1",
           "at": [
             110,
-            665
+            620
           ],
-          "size": 84,
+          "size": 100,
           "until": "London's#1"
         },
         {
@@ -3164,9 +3339,9 @@
           "cue": "But#1",
           "at": [
             110,
-            520
+            380
           ],
-          "size": 150
+          "size": 170
         },
         {
           "text": "UNCONFIRMED",
@@ -3174,9 +3349,9 @@
           "cue": "jaw#1",
           "at": [
             110,
-            710
+            590
           ],
-          "size": 150,
+          "size": 170,
           "tone": "accent"
         }
       ]
@@ -3186,48 +3361,90 @@
       "kind": "shots",
       "narration": "We looked for the museum's own record of the jaw: where it came from, who measured the whale, and how. We couldn't find one.",
       "holdSeconds": 0.6,
-      "cues": {},
+      "cues": {
+        "where#1": {
+          "word": "where",
+          "nth": 1
+        },
+        "who#1": {
+          "word": "who",
+          "nth": 1
+        },
+        "how#1": {
+          "word": "how",
+          "nth": 1
+        },
+        "couldn't#1": {
+          "word": "couldn't",
+          "nth": 1
+        }
+      },
       "shots": [
         {
-          "file": "assets/still-nagoya-head.jpg",
-          "credit": "Photo: KKPCW (Kyu3), CC BY-SA 4.0, via Wikimedia Commons",
+          "file": "assets/still-natural-history-museum.jpg",
+          "credit": "Photo: Diego Delso, CC BY-SA 4.0, via Wikimedia Commons",
           "zoom": [
-            1,
-            1.06
+            2,
+            2.2
           ],
           "focus": [
-            75,
-            45
-          ]
+            50,
+            90
+          ],
+          "shade": "left"
         }
       ],
       "texts": [
         {
-          "text": "A SPERM WHALE",
+          "text": "WHERE IT CAME FROM?",
           "facts": [],
+          "cue": "where#1",
           "at": [
             110,
-            340
+            300
           ],
-          "size": 64
+          "size": 84
         },
         {
-          "text": "HEAD SPECIMEN, NAGOYA",
+          "text": "WHO MEASURED THE WHALE?",
           "facts": [],
+          "cue": "who#1",
           "at": [
             110,
-            425
+            420
           ],
-          "size": 64
+          "size": 84
         },
         {
-          "text": "NOT THE LONDON JAW",
+          "text": "HOW?",
           "facts": [],
+          "cue": "how#1",
           "at": [
             110,
-            560
+            540
           ],
-          "size": 72,
+          "size": 84
+        },
+        {
+          "text": "WE FOUND",
+          "facts": [],
+          "cue": "couldn't#1",
+          "at": [
+            110,
+            680
+          ],
+          "size": 120,
+          "tone": "accent"
+        },
+        {
+          "text": "NO RECORD",
+          "facts": [],
+          "cue": "couldn't#1",
+          "at": [
+            110,
+            810
+          ],
+          "size": 120,
           "tone": "accent"
         }
       ]
@@ -3238,6 +3455,10 @@
       "narration": "And even if the jaw is exactly as long as Guinness says, a jaw isn't a whole whale. To get from one bone to a body length, you have to assume the animal had ordinary proportions.",
       "holdSeconds": 0.5,
       "cues": {
+        "To#1": {
+          "word": "To",
+          "nth": 1
+        },
         "assume#1": {
           "word": "assume",
           "nth": 1
@@ -3245,10 +3466,24 @@
       },
       "shots": [
         {
+          "file": "assets/still-lausanne-jaw.jpg",
+          "credit": "Photo: Sailko, CC BY 3.0, via Wikimedia Commons",
+          "zoom": [
+            1,
+            1.06
+          ],
+          "focus": [
+            78,
+            50
+          ],
+          "shade": "none"
+        },
+        {
           "file": "assets/shot-og18-plate-p3b.png",
+          "cue": "To#1",
           "note": "ILLUSTRATION OF THE CLAIM",
           "zoom": [
-            1.9,
+            1.5,
             1
           ],
           "shade": "none",
@@ -3259,6 +3494,37 @@
         }
       ],
       "texts": [
+        {
+          "text": "SPERM WHALE LOWER JAW,",
+          "facts": [],
+          "at": [
+            110,
+            340
+          ],
+          "size": 84,
+          "until": "To#1"
+        },
+        {
+          "text": "LAUSANNE",
+          "facts": [],
+          "at": [
+            110,
+            445
+          ],
+          "size": 84,
+          "until": "To#1"
+        },
+        {
+          "text": "NOT THE LONDON JAW",
+          "facts": [],
+          "at": [
+            110,
+            600
+          ],
+          "size": 110,
+          "tone": "accent",
+          "until": "To#1"
+        },
         {
           "text": "ASSUMED PROPORTIONS",
           "facts": [],
@@ -3415,8 +3681,7 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-plate-summary.png",
-          "note": "ILLUSTRATION",
+          "file": "assets/card-og18-plate-summary.png",
           "zoom": [
             1.2,
             1.2
@@ -3479,14 +3744,24 @@
           "size": 100
         },
         {
-          "text": "GUINNESS, LONDON JAW",
+          "text": "GUINNESS: CLAIMED",
           "facts": [],
           "cue": "verify#1",
           "at": [
             150,
-            584
+            553
           ],
-          "size": 72
+          "size": 66
+        },
+        {
+          "text": "WHALE LENGTH",
+          "facts": [],
+          "cue": "verify#1",
+          "at": [
+            150,
+            627
+          ],
+          "size": 66
         },
         {
           "text": "NEARLY 84 FT?",
@@ -3526,8 +3801,7 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-plate-summary.png",
-          "note": "ILLUSTRATION",
+          "file": "assets/card-og18-plate-summary.png",
           "zoom": [
             1.2,
             1.2
@@ -3586,13 +3860,22 @@
           "size": 100
         },
         {
-          "text": "GUINNESS, LONDON JAW",
+          "text": "GUINNESS: CLAIMED",
           "facts": [],
           "at": [
             150,
-            584
+            553
           ],
-          "size": 72
+          "size": 66
+        },
+        {
+          "text": "WHALE LENGTH",
+          "facts": [],
+          "at": [
+            150,
+            627
+          ],
+          "size": 66
         },
         {
           "text": "NEARLY 84 FT?",
@@ -3685,15 +3968,28 @@
       },
       "shots": [
         {
-          "file": "assets/shot-og18-pumps.jpg",
+          "file": "assets/shot-og18-lying-over.jpg",
           "note": "RECONSTRUCTION",
           "zoom": [
-            1,
-            1.08
+            1.3,
+            1.45
           ],
           "focus": [
-            45,
+            20,
             60
+          ]
+        },
+        {
+          "file": "assets/shot-og18-heeling-ship.jpg",
+          "cue": "after#1",
+          "note": "RECONSTRUCTION",
+          "zoom": [
+            1.7,
+            1.55
+          ],
+          "focus": [
+            42,
+            100
           ]
         }
       ],
@@ -3993,9 +4289,9 @@
           "cue": "controversial#1",
           "at": [
             110,
-            815
+            800
           ],
-          "size": 84,
+          "size": 96,
           "tone": "accent"
         },
         {
@@ -4006,9 +4302,9 @@
           "cue": "2016#1",
           "at": [
             110,
-            940
+            922
           ],
-          "size": 56,
+          "size": 64,
           "tone": "quiet"
         }
       ]
@@ -4081,9 +4377,9 @@
           "cue": "1997#1",
           "at": [
             110,
-            840
+            790
           ],
-          "size": 84
+          "size": 110
         },
         {
           "text": "REPORTED IN PANAGIOTOPOULOU ET AL. 2016, PEERJ",
@@ -4093,9 +4389,9 @@
           "cue": "1997#1",
           "at": [
             110,
-            950
+            922
           ],
-          "size": 56,
+          "size": 64,
           "tone": "quiet"
         }
       ]
@@ -4127,18 +4423,18 @@
           "facts": [],
           "at": [
             110,
-            250
+            225
           ],
-          "size": 60
+          "size": 84
         },
         {
           "text": "WITHOUT PARTITIONS",
           "facts": [],
           "at": [
             1050,
-            250
+            225
           ],
-          "size": 60
+          "size": 84
         },
         {
           "text": "BLUE = LOWER, RED = HIGHER STRESS",
@@ -4147,7 +4443,7 @@
             110,
             110
           ],
-          "size": 52,
+          "size": 64,
           "tone": "quiet",
           "cue": "model#1"
         },
@@ -4157,9 +4453,9 @@
           "cue": "soften#1",
           "at": [
             110,
-            870
+            835
           ],
-          "size": 80,
+          "size": 84,
           "tone": "accent"
         },
         {
@@ -4170,9 +4466,9 @@
           "cue": "model#1",
           "at": [
             110,
-            965
+            935
           ],
-          "size": 56
+          "size": 64
         }
       ]
     },
@@ -4240,16 +4536,20 @@
           "word": "Nobody",
           "nth": 1
         },
+        "Eighty-five#1": {
+          "word": "Eighty-five",
+          "nth": 1
+        },
+        "estimate#1": {
+          "word": "estimate",
+          "nth": 1
+        },
         "and#1": {
           "word": "and",
           "nth": 1
         },
-        "nothing#1": {
-          "word": "nothing",
-          "nth": 1
-        },
-        "rule#1": {
-          "word": "rule",
+        "out#1": {
+          "word": "out",
           "nth": 1
         }
       },
@@ -4272,10 +4572,17 @@
           ]
         },
         {
-          "file": "assets/shot-open-sea-empty.mp4",
+          "file": "assets/shot-og18-living-whale.jpg",
           "cue": "and#1",
           "note": "ILLUSTRATION",
-          "shade": "all"
+          "zoom": [
+            1,
+            1.14
+          ],
+          "focus": [
+            60,
+            45
+          ]
         }
       ],
       "texts": [
@@ -4284,23 +4591,25 @@
           "facts": [
             "chase_claim_ft"
           ],
-          "cue": "nothing#1",
+          "cue": "Eighty-five#1",
           "at": [
             110,
-            380
+            685
           ],
-          "size": 190,
-          "tone": "accent"
+          "size": 160,
+          "tone": "accent",
+          "until": "out#1"
         },
         {
           "text": "ONE ESTIMATE, NEVER MEASURED",
           "facts": [],
-          "cue": "rule#1",
+          "cue": "estimate#1",
           "at": [
             110,
-            620
+            860
           ],
-          "size": 84
+          "size": 92,
+          "until": "out#1"
         }
       ]
     }

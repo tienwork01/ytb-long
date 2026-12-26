@@ -2,9 +2,7 @@
 
 import argparse
 import json
-import tempfile
 from functools import cache
-from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -12,7 +10,6 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from plain_body import smooth_outline
 from rights import ASSETS, OWN_WORK, record_rights
 from scene_props import STUDIO
-from tools import run_ffmpeg
 
 FRAME, OVERSAMPLE = (1920, 1080), 3
 # Barlow Condensed, the font of the captions, is only fetched by Remotion while rendering; this is the closest one on the machine.
@@ -275,7 +272,7 @@ def plate_p1():
     plate.measure(bow + rail, far_nose + rail, MUTED, ticks=rods)
     stern = hull[:, 0].max()
     plate.measure(bow, near_nose, ACCENT, 5, 14)
-    plate.write("~1 SHIP LENGTH", (bow + near_nose) / 2 + [-46, 86], 42, ACCENT, "mt")
+    plate.write("ABOUT 1 SHIP LENGTH", bow + [-26, 48], 60, ACCENT, "rt", 700)
     plate.measure((bow[0], bow[1] + 82), (stern, bow[1] + 82), ACCENT, 5, 14)
     ship = reach(hull, np.array([1, 0]))
     first, second = ((whale @ out).min() - FINE_STROKE / 2 - bow @ out for whale in (far, near))
@@ -431,83 +428,47 @@ def plate_p3b(name, body_opacity):
     return plate
 
 
-def plate_strip(name, whole_body):
-    """The claim along the top only, so that the captions below stand on a clean ground."""
-    plate, right, tilt = Plate(), np.array([1.0, 0.0]), heading(-8.5)
-    if whole_body:
-        length = BODY_FT * 14
-        start = np.array([(FRAME[0] - length) / 2, 110 - WHALE_BESIDE[:, 1].min() * length])
-        body = place(WHALE_BESIDE, start, right, length, STROKE)
-        plate.claim(body, 0.85, tint=0.08)
-        jaw = draw_jaw(plate, start + np.array([0.092, 0.047]) * length, tilt, ASSUMED_JAW_SHARE * length, 4, 20, 0.35, 2)
-        report(name, f"jaw / body {reach(jaw, tilt, 4) / reach(body, right, STROKE):.4f} (assumed {ASSUMED_JAW_SHARE:.4f})")
-        return plate
-    length = JAW_FT * 70
-    jaw = draw_jaw(plate, ((FRAME[0] - length) / 2, 310), right, length, STROKE, DASH_PERIOD, 0.14, 4)
-    report(name, f"jaw {reach(jaw, right, STROKE) / 70:.2f} ft (want {JAW_FT:.2f})")
-    return plate
-
-
 SUMMARY_TOP, SUMMARY_ROW, SUMMARY_ROWS = 170, 180, 3
 # The scenes pan along this plate at one zoom, so that the rules stay under the captions, focused on the row at 440.
 SUMMARY_ZOOM, SUMMARY_FOCUS = 1.2, 440
-SEA, SEA_CROP, SEA_DARK, SEA_LIGHT = "shot-open-sea-empty.mp4", (0, 420, 1000, 983), (2, 14, 24), (50, 88, 105)
+GROUND_TOP, GROUND_BOTTOM = (10, 40, 56), (4, 18, 28)
+# Grain size in pixels and strength in grey levels: too soft to read as a picture, strong enough to show that the camera moves.
+GRAIN = ((12, 2.4), (60, 3.0))
 
 
-def dim_sea():
-    """Our own water, dark enough for captions, so that the pan is visible behind a table that stands still."""
-    with tempfile.TemporaryDirectory() as folder:
-        frame = Path(folder) / "sea.png"
-        run_ffmpeg("-ss", "5", "-i", str(ASSETS / SEA), "-frames:v", "1", str(frame))
-        with Image.open(frame) as picture:
-            water = np.asarray(picture.convert("L").crop(SEA_CROP), dtype=float)
-    light = ((water - water.min()) / np.ptp(water))[:, :, None]
-    picture = Image.fromarray((np.array(SEA_DARK) * (1 - light) + np.array(SEA_LIGHT) * light).astype(np.uint8))
+@cache
+def ground():
+    """A plain card for captions. It illustrates nothing, so the scenes show it without a note."""
+    rng = np.random.default_rng(5)
+    rows = np.linspace(GROUND_TOP, GROUND_BOTTOM, FRAME[1])[:, None, :]
+    grain = np.zeros(FRAME[::-1])
+    for size, strength in GRAIN:
+        coarse = rng.normal(size=(FRAME[1] // size, FRAME[0] // size)).astype(np.float32)
+        noise = np.asarray(Image.fromarray(coarse).resize(FRAME, Image.BICUBIC), dtype=float)
+        grain += noise / noise.std() * strength
+    picture = Image.fromarray(np.clip(rows + grain[:, :, None], 0, 255).astype(np.uint8))
     return picture.resize((FRAME[0] * OVERSAMPLE, FRAME[1] * OVERSAMPLE), Image.BICUBIC)
 
 
 def plate_summary():
     """An empty table; the three lengths are captions of the scene, so each one keeps its fact and its cue."""
-    plate, right = Plate(dim_sea()), FRAME[0]
+    plate, right = Plate(ground()), FRAME[0]
     rules = SUMMARY_FOCUS + (SUMMARY_TOP + SUMMARY_ROW * np.arange(SUMMARY_ROWS + 1) - SUMMARY_FOCUS) / SUMMARY_ZOOM
-    plate.fill([(0, rules[0]), (right, rules[0]), (right, rules[-1]), (0, rules[-1])], PANEL, 0.75)
     plate.lines([((0, y), (right, y)) for y in rules[1:-1]], RULE, 3)
     plate.lines([((0, y), (right, y)) for y in rules[[0, -1]]], MUTED, 3)
     return plate
 
 
-# Invented rows. The heading on the plate says so, and no year, ship, name or place is given.
-HEADING, COLUMNS = "EXAMPLE ENTRIES, NOT REAL RECORDS", (("DATE", 300), ("SPECIES", 560), ("SEX", 880), ("LENGTH (FT)", 1110))
-ENTRIES = (("JAN 4", "M", 47), ("JAN 4", "F", 31), ("JAN 9", "M", 58), ("JAN 15", "M", 44), ("JAN 22", "F", 29), ("FEB 2", "M", 56), ("FEB 3", "M", 42), ("FEB 11", "M", 49))
-# The new number, or None for a small whale lifted to the legal minimum: that length is not in the evidence lock, so it stays a word.
-EDITS = {1: None, 2: 51, 4: None, 5: 50}
-TABLE, HEAD_HEIGHT, ROW_HEIGHT = (260, 150, 1660), 66, 63
+# An example, not a record: no length is given, and the two sizes only say "large" and "undersized".
+LARGE_PX, UNDERSIZED_PX = 1500, 720
 
 
-def plate_p4(edited):
-    plate = Plate()
-    left, top, right = TABLE
-    bottom = top + HEAD_HEIGHT + ROW_HEIGHT * len(ENTRIES)
-    corners = lambda y0, y1: [(left, y0), (right, y0), (right, y1), (left, y1)]
-    plate.fill(corners(top, bottom), PANEL, 0.92)
-    plate.fill(corners(top, top + HEAD_HEIGHT), RULE, 0.55)
-    rows = top + HEAD_HEIGHT + ROW_HEIGHT * np.arange(len(ENTRIES))
-    plate.lines([((left, y), (right, y)) for y in rows[1:]], RULE, 2)
-    plate.lines([((x - 40, top), (x - 40, bottom)) for _, x in COLUMNS[1:]], RULE, 2)
-    plate.lines([((left, y), (right, y)) for y in (top, rows[0], bottom)], MUTED, 3)
-    plate.write(HEADING, (left, top - 22), 68, TEXT, "ls", 700)
-    for title, x in COLUMNS:
-        plate.write(title, (x, top + HEAD_HEIGHT / 2), 38, QUIET, "lm", 700)
-    for index, (y, (date, sex, length)) in enumerate(zip(rows + ROW_HEIGHT / 2 + 1, ENTRIES)):
-        changed = edited and index in EDITS
-        for text, (_, x) in zip((date, "SPERM WHALE", sex), COLUMNS):
-            plate.write(text, (x, y), 42, TEXT, "lm")
-        x = COLUMNS[-1][1]
-        width = plate.write(str(length), (x, y), 44, QUIET if changed else TEXT, "lm", 700)
-        if changed:
-            plate.lines([((x - 10, y + 5), (x + width + 10, y - 7))], ACCENT, 3)
-            plate.arrow((x + width + 32, y - 1), (x + width + 86, y - 1), ACCENT, 5, 18)
-            plate.write("LEGAL MINIMUM" if EDITS[index] is None else str(EDITS[index]), (x + width + 108, y), 44, ACCENT, "lm", 700)
+def plate_example(name, length):
+    """One whale over an empty lower half, where the scene writes how it was recorded."""
+    plate, right = Plate(), np.array([1.0, 0.0])
+    whale = place(WHALE_BESIDE, (110, 0), right, length)
+    plate.fill(whale + [0, 540 - whale[:, 1].max()], REFERENCE)
+    report(name, f"whale {reach(whale, right):.0f} px long; not to scale")
     return plate
 
 
@@ -519,12 +480,13 @@ PLATES = {
     "p3": (plate_p3, "Diagram of a claim, lengths to scale; shape of the jaw drawn by us"),
     "p3b": (lambda: plate_p3b("p3b", 0.85), "Diagram of a claim with assumed proportions, lengths to scale"),
     "p3b-faded": (lambda: plate_p3b("p3b-faded", 0.3), "Diagram of a claim with assumed proportions, lengths to scale"),
-    "p3-strip": (lambda: plate_strip("p3-strip", whole_body=False), "Diagram of a claim, shape of the jaw drawn by us"),
-    "p3b-strip": (lambda: plate_strip("p3b-strip", whole_body=True), "Diagram of a claim with assumed proportions"),
-    "summary": (plate_summary, "Empty table drawn over a darkened frame of shot-open-sea-empty.mp4, also made in this project"),
-    "p4": (lambda: plate_p4(edited=False), "Table with invented example rows, not real records"),
-    "p4b": (lambda: plate_p4(edited=True), "Table with invented example rows, not real records"),
+    "p4-large": (lambda: plate_example("p4-large", LARGE_PX), "Example of a large whale, not to scale"),
+    "p4-undersized": (lambda: plate_example("p4-undersized", UNDERSIZED_PX), "Example of an undersized whale, not to scale"),
+    "summary": (plate_summary, "Empty table on a plain ground"),
+    "ground": (lambda: Plate(ground()), "Plain ground for captions"),
 }
+# These two show no animal, ship or place. The contract asks a note of files named shot-*, and here a note would describe nothing.
+PLAIN = {"summary", "ground"}
 
 
 def main():
@@ -532,7 +494,7 @@ def main():
     parser.add_argument("--only", action="append", choices=PLATES)
     for name in parser.parse_args().only or PLATES:
         draw, changes = PLATES[name]
-        file = f"shot-og18-plate-{name}.png"
+        file = f"{'card' if name in PLAIN else 'shot'}-og18-plate-{name}.png"
         draw().save(file)
         record_rights(file, {**OWN_WORK, "source": "Drawn in this project with Python", "changes": changes})
     print("\n".join(MEASURED))

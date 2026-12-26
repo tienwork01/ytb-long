@@ -83,6 +83,20 @@
    "author": "Littell's Living Age, 29 November 1851",
    "source": "https://archive.org/details/sim_living-age_1851-11-29_31_393/page/n30/mode/1up",
    "changes": "Microfilm scan by Internet Archive, page 415. Cropped and placed on a dark frame, slow zoom, captions added"
+  },
+  "sailko": {
+   "folder": "../research/sources/og18/media",
+   "licence": "CC BY 3.0",
+   "author": "Sailko",
+   "source": "https://commons.wikimedia.org/wiki/File:Musée_cantonal_de_zoologie_(Lausanne),_grand_cachalot,_physeter_macrocephalus,_mascella_inferiore.JPG",
+   "changes": "Cropped and resized, or placed whole on a dark frame, slow zoom, left side shaded, captions added"
+  },
+  "szilas": {
+   "folder": "../research/sources/og18/media",
+   "licence": "Public domain (released by the photographer)",
+   "author": "Szilas",
+   "source": "https://commons.wikimedia.org/wiki/File:Whales,_Iceland,_June_1974-2.jpg",
+   "changes": "Placed whole on a dark frame, slow zoom, captions added"
   }
  },
  "files": [
@@ -262,10 +276,10 @@
    "origin": "muse-still",
    "make": "still",
    "crop": [
-    900,
-    560,
-    800,
-    450
+    1000,
+    440,
+    640,
+    360
    ],
    "changes": "Cropped, enlarged, slow zoom, captions added"
   },
@@ -275,10 +289,10 @@
    "origin": "muse-still",
    "make": "still",
    "crop": [
-    1225,
+    900,
     330,
-    800,
-    450
+    1100,
+    619
    ],
    "changes": "Cropped, enlarged, slow zoom, captions added"
   },
@@ -480,6 +494,52 @@
     824,
     120,
     1000
+   ]
+  },
+  {
+   "file": "still-lausanne-jaw.jpg",
+   "from": "lausanne-sperm-whale-lower-jaw.jpg",
+   "origin": "sailko",
+   "make": "canvas",
+   "crop": [
+    100,
+    40,
+    1560,
+    3560
+   ],
+   "place": [
+    1230,
+    30,
+    447
+   ]
+  },
+  {
+   "file": "still-lausanne-jaw-teeth.jpg",
+   "from": "lausanne-sperm-whale-lower-jaw.jpg",
+   "origin": "sailko",
+   "make": "still",
+   "crop": [
+    0,
+    80,
+    1716,
+    965
+   ]
+  },
+  {
+   "file": "still-iceland-station-1974.jpg",
+   "from": "sperm-whales-station-iceland-1974.jpg",
+   "origin": "szilas",
+   "make": "canvas",
+   "crop": [
+    0,
+    0,
+    776,
+    520
+   ],
+   "place": [
+    900,
+    130,
+    924
    ]
   }
  ]
