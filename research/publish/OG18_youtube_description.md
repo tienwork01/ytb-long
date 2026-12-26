@@ -45,7 +45,7 @@ All pictures below were cropped, resized, slowly zoomed and captioned for this v
 - Moby-Dick (1851) title page: public domain. Source: https://commons.wikimedia.org/wiki/File:Moby-Dick_(1851)_US_edition.djvu
 - Littell's Living Age, 29 November 1851, p. 415: public domain, scan by Internet Archive. Source: https://archive.org/details/sim_living-age_1851-11-29_31_393
 
-#SpermWhale #Essex #MobyDick #OceanGiants
+#SpermWhale #Essex #MobyDick
 ---
 
 ## Ghi chú kiểm
@@ -54,3 +54,4 @@ All pictures below were cropped, resized, slowly zoomed and captioned for this v
 - Danh sách ảnh lấy từ các file thật có trong `studio/episodes/og18.json` bản 6 và dòng quyền ở `studio/public/assets/rights.json`. Tranh Currier và ảnh Iceland 1903 không còn trong phim nên không ghi.
 - Tên bài và tác giả của ba DOI đã đối chiếu với Crossref ngày 26/12/2026; ba link Gutenberg và archive.org trả 200.
 - Clapham & Ivashchenko 2018 và Burslem 2026 không được nêu trên màn hình nên không ghi.
+- Kênh đổi tên thành True Fathoms (26/12/2026): bỏ hashtag cũ, còn 3 hashtag theo `research/reports/10_cau_hinh_kenh.md`. Chapter và link bấm được chỉ hiện khi kênh đã bật quyền nâng cao (xác minh số điện thoại và giấy tờ hoặc lịch sử kênh).
