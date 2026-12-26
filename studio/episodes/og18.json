@@ -447,7 +447,12 @@
       "kind": "shots",
       "narration": "Then it comes at them, and hits the ship with its head.",
       "holdSeconds": 0.3,
-      "cues": {},
+      "cues": {
+        "hits#1": {
+          "word": "hits",
+          "nth": 1
+        }
+      },
       "shots": [
         {
           "file": "assets/shot-og18-first-strike.mp4",
