@@ -7,6 +7,16 @@
 | 3 | 7,0 | 7,6 |
 | 4 | 7,5 | 7,7 |
 | 5 | 7,5 | 7,8 |
+| 6 | 7,5 | 8,0 |
+
+## Bản 6 (26/12/2026): lỗi còn lại
+
+Bản 6 sửa 24 cảnh, giữ lời đọc và thứ tự: mở phim 4 cảnh, đoạn Liên Xô có hình, thẻ "WHERE DOES THE 84 FT COME FROM?", UNVERIFIED BODY LENGTH từ lần đầu, bỏ ảnh Iceland 1903, ảnh 1974 chỉ ghi trạm săn, hàm Lausanne hiện cả bộ, sơ đồ góc nhìn không trượt, bóng tàu 0-08 hiện ngay, 6-01 là tàu đứng thẳng có người bơm, thân tàu lật chỉ ở 6-03.
+
+- Cả hai: tranh nhìn từ trên (1:53, 7:54) đặt cá cạnh tàu với cỡ cụ thể, nên ghi "SIZES NOT TO SCALE" hoặc cắt khung; nhãn góc và credit nhỏ trên điện thoại; ảnh Iceland 1974 không gắn với nội dung.
+- Claude: tranh hai con đực húc nhau ở 9:09 hỏng giải phẫu (đầu dính nhau, thân cong), nên thay bằng sơ đồ; ảnh sọ Nagoya ở 6:57 là hình đệm, bỏ; ảnh mẹ con dùng lần hai dưới chữ NOT CREDIBLE; sơ đồ góc nhìn nên ghi SCHEMATIC; tranh từ trên ở 1:54 có sọc lạ trên lưng.
+- Codex: hình 4 con có báo cáo, 3 con bỏ sót gợi tỷ lệ thật; bảng OPEN QUESTION ở 7:51 nên chuyển về cuối (đổi thứ tự, cần người dùng duyệt).
+- Mạnh nhất: trang in của Chase, thí nghiệm phối cảnh, chuỗi nguồn 84 ft.
 
 ## Bản 5 (26/12/2026): lỗi còn lại
 
