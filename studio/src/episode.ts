@@ -75,7 +75,7 @@ export type GraphSpec = SceneBase & {
 };
 
 export type Bar = {id: string; fact: string; toFact?: string; fromFact?: string; cue?: string; evidence: Evidence; lane: Point};
-export type BarsSpec = SceneBase & {kind: 'bars'; plot: Point; max: number; bars: Bar[]; benchmark?: {fact: string; cue: string}};
+export type BarsSpec = SceneBase & {kind: 'bars'; plot: Point; max: number; bars: Bar[]; benchmark?: {fact: string; cue: string}; ticks?: string[]};
 
 export type TallyGroup = {id: string; fact: string; area: [number, number, number, number]; columns: number; cue?: string; evidence: Evidence; drawSeconds?: number};
 export type TallySpec = SceneBase & {kind: 'tally'; groups: TallyGroup[]};

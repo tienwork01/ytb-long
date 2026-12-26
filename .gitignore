@@ -22,6 +22,7 @@ studio/out/thumbnails/og22/*
 studio/public/build/
 studio/public/assets/*
 !studio/public/assets/body-*.png
+!studio/public/assets/blue-whale-*.mp4
 studio/verify/tmp*/
 
 studio/sources/ai/

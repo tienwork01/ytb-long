@@ -8,7 +8,7 @@ Now make it bigger. A hundred feet. A hundred and ten. A hundred and fifty.
 
 At some point, something has to give. But what? The heart? The lungs? The mouth?
 
-In 1921, a whale turned up at the Panama Canal that an official measured at a hundred and five feet. A seventy-five-ton crane couldn't lift it.
+About a century ago, a whale turned up at the Panama Canal. One account says an official measured it at a hundred and five feet. A seventy-five-ton crane couldn't lift it.
 
 So was that the limit? Or could something get bigger still?
 
@@ -16,7 +16,7 @@ One possible answer isn't really about the whale's body. It's about the calendar
 
 ## The Whale They Couldn't Lift
 
-It started with what looked like a shipwreck. One morning that November, a captain radioed the canal to report something in the water offshore, about a hundred and twenty feet long. In the dim light, he took it for an abandoned ship.
+It started with what looked like a shipwreck. One morning in November 1921, a captain radioed the canal to report something in the water offshore, about a hundred and twenty feet long. In the dim light, he took it for an abandoned ship.
 
 The canal's own magazine told the rest of the story, forty-one years later. The wreck swam into the harbor. It nearly hit a steamship. Then it ran aground, and people came from both sides of Panama to stare at it.
 
@@ -26,7 +26,7 @@ It was killed with machine-gun fire and towed to a pier, where three railroad ca
 
 So a tug dragged the body out to sea, and two seaplanes were ordered to bomb it. A few days later, it was back, lying on a beach ten miles up the coast. The crew sent to get it was given gas masks.
 
-Now, a scientific paper from 1923 tells what looks like the same story. The machine guns are there. So is the crane. But in that version, the whale is said to have measured ninety-eight feet. The two accounts don't even agree on the month.
+Now, a scientific paper from 1923 tells what looks like the same story. The machine guns are there. So is the crane. But in that version, the whale is said to have measured ninety-eight feet. One account says November 1921. The other says January 1922.
 
 That's a seven-foot gap, on an animal that sat in a harbor with a crowd around it.
 
@@ -46,7 +46,7 @@ Then he tried the trick on another whale, one from Ireland that was on record at
 
 So Harmer took his hundred and one as good support for ninety-eight. It's a clever piece of work. But it's still one bone, and a ratio borrowed from a much smaller whale. And as Harmer pointed out, proportions vary from whale to whale.
 
-So now we have three numbers for one animal. Ninety-eight. A hundred and one. A hundred and five.
+So if both accounts describe the same whale, we now have three numbers for it. Ninety-eight. A hundred and one. A hundred and five.
 
 And it wasn't the only giant on paper. One set of whaling records, from 1916 to 1949, lists eighty-eight blue whales at more than about ninety-eight feet. The longest is about a hundred and eight.
 
@@ -128,19 +128,19 @@ They wanted to know whether these whales get enough food for the effort. So they
 
 And if you had to guess, you'd probably say there just isn't enough krill to feed anything bigger.
 
-But their analysis suggested the opposite. At the height of the feeding season, the krill was thick enough that even the largest whales weren't being held back by it. And they wrote that the size of the largest animals doesn't seem to be limited by physiology.
+But their analysis suggested the opposite. At the height of the feeding season, the krill was thick enough that even the largest whales in the study weren't being held back by it. And they wrote that the size of the largest animals doesn't seem to be limited by physiology.
 
 So maybe the body can handle it. And in season, the food is there. Then what's the problem?
 
 The problem is, the feast ends.
 
-Those huge, dense swarms of krill peak in summer. That summer feast helps the whales build up the fat they draw on for long migrations, and for having calves.
+In cold, high-latitude seas, those huge, dense swarms of krill peak in summer. And the authors wrote that how long they last may ultimately determine how much fat a whale can store, for long migrations and for having calves.
 
 So the question may not be how much it can eat in one gulp. It may be how many days it gets to do it.
 
 A bigger whale is a bigger bet. It needs krill patches dense enough to make those giant gulps pay off, and it needs them to last.
 
-One of the study's authors, Nicholas Pyenson, said that a blue whale a hundred and fifteen feet long would need krill packed more densely than anything we see anywhere in the world.
+At its peak, the krill was enough for the whales they studied. But one of the study's authors, Nicholas Pyenson, said that a blue whale a hundred and fifteen feet long would need krill packed more densely than anything we see anywhere in the world.
 
 That doesn't mean the gulp model was wrong. A bigger whale might run into both problems. But the wall may not be inside the whale. It may be the end of summer.
 
@@ -148,7 +148,7 @@ So, could anything get bigger?
 
 ## The Verdict
 
-In 1921, a giant swam right up to us. We shot it, we hooked it to a crane, and we sent planes to bomb it. And a century later, we still can't agree on how long it was.
+A giant once swam right up to us. We shot it, we hooked it to a crane, and planes were ordered out to bomb it. And a century later, we still can't say for sure how long it was.
 
 So what do we actually know? The blue whale is the heaviest animal we have good evidence for.
 
@@ -156,6 +156,6 @@ The records above about a hundred feet are in dispute. They could be real. They 
 
 And nobody has proven there's a hard limit. A bigger whale would probably have a harder gulp, more water to strain, and a feeding season that might not last long enough. Those are good reasons to doubt it. Nobody's shown it's impossible.
 
-So could anything get bigger than a blue whale? Maybe. But a bigger body might not be enough. It might also need a longer summer.
+So could anything get bigger than a blue whale? Maybe. But a bigger body might not be enough. It might also need denser krill, and a longer summer.
 
 Next time, the whale that sank a ship. A survivor said it was about eighty-five feet long. Could a sperm whale really get that big?

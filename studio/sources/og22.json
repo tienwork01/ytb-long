@@ -69,6 +69,13 @@
    "author": "Studio, generated with the Codex image tool",
    "source": "Generated on 2026-12-24 from a prompt written for this project",
    "changes": "Enlarged, slow zoom, captions added"
+  },
+  "codex25": {
+   "folder": "../research/sources/og22/generated/extra",
+   "licence": "Own work",
+   "author": "Studio, generated with the Codex image tool",
+   "source": "Generated on 2026-12-25 from a prompt written for this project",
+   "changes": "Enlarged, slow zoom, captions added"
   }
  },
  "files": [
@@ -660,6 +667,54 @@
    "file": "shot-og22-biplanes.jpg",
    "from": "e2-tug.png",
    "origin": "codex",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-heart-tag.jpg",
+   "from": "h1-heart-tag.png",
+   "origin": "codex25",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-pole-tag.jpg",
+   "from": "h2-pole-tag.png",
+   "origin": "codex25",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-long-summer.jpg",
+   "from": "h3-long-summer.png",
+   "origin": "codex25",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-sperm-eye.jpg",
+   "from": "h4-sperm-eye-v3.png",
+   "origin": "codex25",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-factory-deck.jpg",
+   "from": "h5-factory-deck.png",
+   "origin": "codex25",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-many-whales.jpg",
+   "from": "h6-many-whales-v2.png",
+   "origin": "codex25",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-gulp-pink.jpg",
+   "from": "h7-gulp-pink-v2.png",
+   "origin": "codex25",
+   "make": "still"
+  },
+  {
+   "file": "shot-og22-strain.jpg",
+   "from": "h8-crane-strain.png",
+   "origin": "codex25",
    "make": "still"
   }
  ]

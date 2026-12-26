@@ -5,6 +5,8 @@ import {EVIDENCE_COLOUR, MUTED_COLOUR} from '../theme';
 
 const STROKE = 6;
 const GUIDE_REACH = 30;
+const TICK_GAP = 6;
+const TICK_LENGTH = 16;
 const BACKDROP_DIMMER = 'rgba(2,14,26,0.45)';
 
 const progressOf = (elapsed: number, seconds: number) => interpolate(elapsed, [0, seconds], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
@@ -57,6 +59,19 @@ const Benchmark = ({scene, fact, cue}: {scene: BarsSpec; fact: string; cue: stri
 	return drawn > 0 ? <line x1={x} x2={x} y1={top} y2={top + (bottom - top) * drawn} stroke={EVIDENCE_COLOUR.reference} strokeWidth={5} /> : null;
 };
 
+const Ticks = ({scene, marks}: {scene: BarsSpec; marks: string[]}) => {
+	const xOf = useScale(scene);
+	const top = Math.max(...scene.bars.map(({lane}) => lane[1])) + GUIDE_REACH + TICK_GAP;
+	return (
+		<g stroke={MUTED_COLOUR} strokeWidth={3}>
+			<line x1={scene.plot[0]} x2={scene.plot[1]} y1={top} y2={top} />
+			{marks.map((fact) => (
+				<line key={fact} x1={xOf(fact)} x2={xOf(fact)} y1={top} y2={top + TICK_LENGTH} />
+			))}
+		</g>
+	);
+};
+
 export const BarsScene = ({scene}: {scene: BarsSpec}) => {
 	const zero = scene.plot[0];
 	const tops = scene.bars.map(({lane}) => lane[0]);
@@ -68,6 +83,7 @@ export const BarsScene = ({scene}: {scene: BarsSpec}) => {
 				{scene.bars.map((bar) => (
 					<BarShape key={bar.id} bar={bar} scene={scene} />
 				))}
+				{scene.ticks ? <Ticks scene={scene} marks={scene.ticks} /> : null}
 				{scene.benchmark ? <Benchmark scene={scene} {...scene.benchmark} /> : null}
 			</svg>
 		</AbsoluteFill>

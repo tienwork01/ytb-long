@@ -24,7 +24,7 @@ const isOwnPicture = (file: string) => file.includes('/shot-');
 
 const isStill = (file: string) => /\.(png|jpe?g)$/.test(file);
 
-const ShotPicture = ({shot, frames, isFirst}: {shot: Shot; frames: number; isFirst: boolean}) => {
+const ShotPicture = ({shot, frames, dissolves}: {shot: Shot; frames: number; dissolves: boolean}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const travel = interpolate(frame, [0, frames], [0, 1], {extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin)});
@@ -32,7 +32,7 @@ const ShotPicture = ({shot, frames, isFirst}: {shot: Shot; frames: number; isFir
 	const [focus, focusTo] = [shot.focus ?? CENTRED, shot.focusTo ?? shot.focus ?? CENTRED];
 	const [x, y] = [between([focus[0], focusTo[0]]), between([focus[1], focusTo[1]])];
 	const style: CSSProperties = {width: 1920, height: 1080, objectFit: 'cover', objectPosition: `${x}% ${y}%`, scale: String(between(shot.zoom ?? NO_ZOOM)), transformOrigin: `${x}% ${y}%`, filter: shot.grade};
-	const opacity = isFirst ? 1 : interpolate(frame, [0, DISSOLVE_FRAMES], [0, 1], {extrapolateRight: 'clamp'});
+	const opacity = dissolves ? interpolate(frame, [0, DISSOLVE_FRAMES], [0, 1], {extrapolateRight: 'clamp'}) : 1;
 	return (
 		<AbsoluteFill style={{opacity, overflow: 'hidden', backgroundColor: 'rgb(2,9,17)'}}>
 			{isStill(shot.file) ? <Img src={staticFile(shot.file)} style={style} /> : <Video src={staticFile(shot.file)} trimBefore={Math.round((shot.startAt ?? 0) * fps)} muted style={style} />}
@@ -54,7 +54,7 @@ export const Shots = ({shots}: {shots: Shot[]}) => {
 				const end = index === shots.length - 1 ? durationInFrames : starts[index + 1] + DISSOLVE_FRAMES;
 				return (
 					<Sequence key={`${shot.file}-${index}`} from={starts[index]} durationInFrames={end - starts[index]}>
-						<ShotPicture shot={shot} frames={end - starts[index]} isFirst={index === 0} />
+						<ShotPicture shot={shot} frames={end - starts[index]} dissolves={index > 0 && shot.note === shots[index - 1].note} />
 					</Sequence>
 				);
 			})}

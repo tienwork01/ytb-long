@@ -416,6 +416,30 @@
    "unit": "ft",
    "basis": "arithmetic",
    "source": "100 - 93.5"
+  },
+  "axis_100": {
+   "value": 100,
+   "unit": "US tons",
+   "basis": "illustrative",
+   "source": "Chart axis mark, not a measurement"
+  },
+  "axis_200": {
+   "value": 200,
+   "unit": "US tons",
+   "basis": "illustrative",
+   "source": "Chart axis mark, not a measurement"
+  },
+  "axis_300": {
+   "value": 300,
+   "unit": "US tons",
+   "basis": "illustrative",
+   "source": "Chart axis mark, not a measurement"
+  },
+  "axis_400": {
+   "value": 400,
+   "unit": "US tons",
+   "basis": "illustrative",
+   "source": "Chart axis mark, not a measurement"
   }
  },
  "scenes": [
@@ -432,9 +456,19 @@
     "ninety#1": {
      "word": "ninety",
      "nth": 1
+    },
+    "big#1": {
+     "word": "big",
+     "nth": 1
     }
    },
    "shots": [
+    {
+     "file": "assets/shot-og22-dive.mp4",
+     "note": "ILLUSTRATION",
+     "startAt": 1.2,
+     "shade": "bottom"
+    },
     {
      "file": "assets/still-whale-air.jpg",
      "credit": "Photo: Jess Morten/NOAA, Public domain",
@@ -443,7 +477,8 @@
       1,
       1.1
      ],
-     "shade": "bottom"
+     "shade": "bottom",
+     "cue": "big#1"
     }
    ],
    "texts": [
@@ -661,7 +696,7 @@
   {
    "id": "0-04",
    "kind": "shots",
-   "narration": "In 1921, a whale turned up at the Panama Canal that an official measured at a hundred and five feet. A seventy-five-ton crane couldn't lift it.",
+   "narration": "About a century ago, a whale turned up at the Panama Canal. One account says an official measured it at a hundred and five feet. A seventy-five-ton crane couldn't lift it.",
    "holdSeconds": 0.35,
    "cues": {
     "official#1": {
@@ -672,16 +707,16 @@
      "word": "seventy-five-ton",
      "nth": 1
     },
-    "1921#1": {
-     "word": "1921",
-     "nth": 1
-    },
     "hundred#1": {
      "word": "hundred",
      "nth": 1
     },
     "couldn't#1": {
      "word": "couldn't",
+     "nth": 1
+    },
+    "panama#1": {
+     "word": "Panama",
      "nth": 1
     }
    },
@@ -712,27 +747,25 @@
      "shade": "bottom"
     },
     {
-     "file": "assets/shot-og22-taut.jpg",
+     "file": "assets/shot-og22-strain.jpg",
      "cue": "seventy-five-ton#1",
      "note": "RECONSTRUCTION",
      "zoom": [
       1,
-      1.09
+      1.12
      ],
      "shade": "bottom",
      "focus": [
-      70,
-      30
+      65,
+      55
      ]
     }
    ],
    "texts": [
     {
-     "text": "PANAMA CANAL, 1921",
-     "facts": [
-      "y1921"
-     ],
-     "cue": "1921#1",
+     "text": "PANAMA CANAL",
+     "facts": [],
+     "cue": "panama#1",
      "at": [
       110,
       770
@@ -867,7 +900,7 @@
   {
    "id": "1-01",
    "kind": "shots",
-   "narration": "It started with what looked like a shipwreck. One morning that November, a captain radioed the canal to report something in the water offshore, about a hundred and twenty feet long. In the dim light, he took it for an abandoned ship.",
+   "narration": "It started with what looked like a shipwreck. One morning in November 1921, a captain radioed the canal to report something in the water offshore, about a hundred and twenty feet long. In the dim light, he took it for an abandoned ship.",
    "holdSeconds": 0.35,
    "cues": {
     "captain#1": {
@@ -1343,7 +1376,7 @@
   {
    "id": "1-10",
    "kind": "shots",
-   "narration": "Now, a scientific paper from 1923 tells what looks like the same story. The machine guns are there. So is the crane. But in that version, the whale is said to have measured ninety-eight feet. The two accounts don't even agree on the month.",
+   "narration": "Now, a scientific paper from 1923 tells what looks like the same story. The machine guns are there. So is the crane. But in that version, the whale is said to have measured ninety-eight feet. One account says November 1921. The other says January 1922.",
    "holdSeconds": 0.35,
    "cues": {
     "machine#1": {
@@ -1358,8 +1391,8 @@
      "word": "ninety-eight",
      "nth": 1
     },
-    "month#1": {
-     "word": "month",
+    "november#1": {
+     "word": "November",
      "nth": 1
     }
    },
@@ -1416,12 +1449,12 @@
      "tone": "accent"
     },
     {
-     "text": "JANUARY 1922? OR NOVEMBER 1921?",
+     "text": "NOVEMBER 1921? OR JANUARY 1922?",
      "facts": [
-      "y1922",
-      "y1921"
+      "y1921",
+      "y1922"
      ],
-     "cue": "month#1",
+     "cue": "november#1",
      "at": [
       160,
       885
@@ -2097,7 +2130,7 @@
   {
    "id": "2-07",
    "kind": "lengths",
-   "narration": "So now we have three numbers for one animal. Ninety-eight. A hundred and one. A hundred and five.",
+   "narration": "So if both accounts describe the same whale, we now have three numbers for it. Ninety-eight. A hundred and one. A hundred and five.",
    "holdSeconds": 1.2,
    "cues": {
     "ninety-eight#1": {
@@ -2587,7 +2620,7 @@
    ],
    "texts": [
     {
-     "text": "NORWEGIAN WHALING STATISTICS",
+     "text": "A DIFFERENT SET: NORWEGIAN STATISTICS",
      "facts": [],
      "at": [
       110,
@@ -2974,18 +3007,18 @@
      "shade": "bottom"
     },
     {
-     "file": "assets/shot-og22-slipway.jpg",
-     "cue": "could#1",
+     "file": "assets/shot-og22-many-whales.jpg",
+     "cue": "fraction#1",
      "note": "ILLUSTRATION",
      "zoom": [
-      1.5,
-      1.3
+      1.12,
+      1
      ],
+     "shade": "bottom",
      "focus": [
       60,
-      60
-     ],
-     "shade": "bottom"
+      40
+     ]
     },
     {
      "file": "assets/shot-og22-study.jpg",
@@ -3144,7 +3177,7 @@
    "id": "4-01",
    "kind": "shots",
    "narration": "People have nominated a few. There's Ichthyotitan, a marine reptile that lived about two hundred million years ago. We know it from pieces of jawbone.",
-   "holdSeconds": 0.35,
+   "holdSeconds": 1.6,
    "cues": {
     "know#1": {
      "word": "know",
@@ -3383,6 +3416,10 @@
     "three#1": {
      "word": "three",
      "nth": 1
+    },
+    "knocked#1": {
+     "word": "knocked",
+     "nth": 1
     }
    },
    "plot": [
@@ -3410,7 +3447,8 @@
      "lane": [
       660,
       780
-     ]
+     ],
+     "cue": "knocked#1"
     }
    ],
    "texts": [
@@ -3461,8 +3499,63 @@
       130,
       560
      ],
-     "size": 72
+     "size": 72,
+     "cue": "knocked#1"
+    },
+    {
+     "text": "100",
+     "facts": [
+      "axis_100"
+     ],
+     "at": [
+      504,
+      838
+     ],
+     "size": 52,
+     "tone": "quiet"
+    },
+    {
+     "text": "200",
+     "facts": [
+      "axis_200"
+     ],
+     "at": [
+      924,
+      838
+     ],
+     "size": 52,
+     "tone": "quiet"
+    },
+    {
+     "text": "300",
+     "facts": [
+      "axis_300"
+     ],
+     "at": [
+      1344,
+      838
+     ],
+     "size": 52,
+     "tone": "quiet"
+    },
+    {
+     "text": "400",
+     "facts": [
+      "axis_400"
+     ],
+     "at": [
+      1747,
+      838
+     ],
+     "size": 52,
+     "tone": "quiet"
     }
+   ],
+   "ticks": [
+    "axis_100",
+    "axis_200",
+    "axis_300",
+    "axis_400"
    ]
   },
   {
@@ -3573,7 +3666,61 @@
      ],
      "size": 56,
      "tone": "quiet"
+    },
+    {
+     "text": "100",
+     "facts": [
+      "axis_100"
+     ],
+     "at": [
+      504,
+      952
+     ],
+     "size": 52,
+     "tone": "quiet"
+    },
+    {
+     "text": "200",
+     "facts": [
+      "axis_200"
+     ],
+     "at": [
+      924,
+      952
+     ],
+     "size": 52,
+     "tone": "quiet"
+    },
+    {
+     "text": "300",
+     "facts": [
+      "axis_300"
+     ],
+     "at": [
+      1344,
+      952
+     ],
+     "size": 52,
+     "tone": "quiet"
+    },
+    {
+     "text": "400",
+     "facts": [
+      "axis_400"
+     ],
+     "at": [
+      1747,
+      952
+     ],
+     "size": 52,
+     "tone": "quiet"
     }
+   ],
+   "ticks": [
+    "axis_100",
+    "axis_200",
+    "axis_300",
+    "axis_400"
    ]
   },
   {
@@ -3597,13 +3744,17 @@
    },
    "shots": [
     {
-     "file": "assets/shot-og22-slipway.jpg",
+     "file": "assets/shot-og22-factory-deck.jpg",
      "note": "ILLUSTRATION. NOT THE WHALE THAT WAS WEIGHED.",
      "zoom": [
-      1.05,
-      1.15
+      1,
+      1.1
      ],
-     "shade": "bottom"
+     "shade": "bottom",
+     "focus": [
+      50,
+      40
+     ]
     },
     {
      "file": "assets/shot-og22-scale.jpg",
@@ -3708,10 +3859,13 @@
      "cue": "whole#1"
     },
     {
-     "file": "assets/shot-og22-dive.mp4",
+     "file": "assets/shot-og22-head-on.jpg",
      "cue": "what's#1",
      "note": "ILLUSTRATION",
-     "startAt": 0,
+     "zoom": [
+      1,
+      1.12
+     ],
      "shade": "bottom"
     }
    ],
@@ -3893,7 +4047,7 @@
      "size": 80
     },
     {
-     "text": "2019 STUDY",
+     "text": "BIGGEST WHALES, 2019 STUDY",
      "facts": [
       "y2019"
      ],
@@ -3902,7 +4056,7 @@
       110,
       690
      ],
-     "size": 48,
+     "size": 44,
      "tone": "quiet"
     }
    ]
@@ -3989,6 +4143,10 @@
     "twenty#1": {
      "word": "twenty",
      "nth": 1
+    },
+    "needs#1": {
+     "word": "needs",
+     "nth": 1
     }
    },
    "plot": [
@@ -4005,7 +4163,8 @@
      "lane": [
       330,
       486
-     ]
+     ],
+     "cue": "needs#1"
     }
    ],
    "benchmark": {
@@ -4026,7 +4185,7 @@
      "tone": "quiet"
     },
     {
-     "text": "100%: WHAT EACH WHALE'S OXYGEN CAN SUPPLY",
+     "text": "100%: ESTIMATED LIMIT ON OXYGEN ALONE",
      "facts": [
       "aerobic"
      ],
@@ -4177,13 +4336,13 @@
      "tone": "quiet"
     },
     {
-     "text": "100%: WHAT EACH WHALE'S OXYGEN CAN SUPPLY",
+     "text": "100%: ESTIMATED LIMIT ON OXYGEN ALONE",
      "facts": [
       "aerobic"
      ],
      "at": [
       500,
-      640
+      775
      ],
      "size": 56
     },
@@ -4195,7 +4354,7 @@
      "cue": "eighty#1",
      "at": [
       790,
-      745
+      610
      ],
      "size": 120,
      "tone": "accent"
@@ -4223,7 +4382,7 @@
      "tone": "quiet"
     }
    ],
-   "disclosure": "MODEL RESULT, 2012"
+   "disclosure": "MODEL RESULT, 2012. DURING PART OF THE GULP."
   },
   {
    "id": "5-08",
@@ -4250,14 +4409,17 @@
    },
    "shots": [
     {
-     "file": "assets/still-lunge-2.jpg",
-     "credit": "Torres et al. 2020, Figure 2, CC BY 4.0",
-     "note": "REAL BLUE WHALE. DRONE STILLS, 2020 STUDY",
+     "file": "assets/shot-og22-gulp-pink.jpg",
+     "note": "ILLUSTRATION. KRILL NOT TO SCALE.",
      "zoom": [
-      1.12,
-      1
+      1,
+      1.08
      ],
-     "shade": "bottom"
+     "shade": "bottom",
+     "focus": [
+      45,
+      40
+     ]
     },
     {
      "file": "assets/shot-og22-horse.jpg",
@@ -4279,14 +4441,14 @@
    ],
    "texts": [
     {
-     "text": "IT IS A MODEL",
+     "text": "THE POWER NUMBERS COME FROM A MODEL",
      "facts": [],
      "cue": "model#1",
      "at": [
       110,
       770
      ],
-     "size": 96,
+     "size": 76,
      "until": "points#1"
     },
     {
@@ -4619,11 +4781,18 @@
      "shade": "bottom"
     },
     {
-     "file": "assets/shot-og22-tag.mp4",
+     "file": "assets/shot-og22-heart-tag.jpg",
      "cue": "2019#1",
-     "note": "ILLUSTRATION. TAG PLACEMENT SIMPLIFIED.",
-     "startAt": 0,
-     "shade": "bottom"
+     "note": "ILLUSTRATION. TAG SIMPLIFIED.",
+     "zoom": [
+      1,
+      1.14
+     ],
+     "shade": "bottom",
+     "focus": [
+      75,
+      50
+     ]
     },
     {
      "file": "assets/shot-og22-heart.jpg",
@@ -4681,18 +4850,18 @@
    "id": "5-13",
    "kind": "pulse",
    "narration": "Listen to the gap between beats. And this is sped up.",
-   "holdSeconds": 7.4,
+   "holdSeconds": 7.2,
    "cues": {
-    "sped#1": {
-     "word": "sped",
+    "listen#1": {
+     "word": "listen",
      "nth": 1
     }
    },
-   "start": "sped#1",
-   "spanSeconds": 7.5,
+   "start": "listen#1",
+   "spanSeconds": 9.5,
    "beats": [
-    1.2,
-    6.2
+    3.5,
+    8.5
    ],
    "texts": [
     {
@@ -4712,7 +4881,6 @@
      "facts": [
       "shown_gap"
      ],
-     "cue": "sped#1",
      "at": [
       160,
       235
@@ -4843,8 +5011,10 @@
      "until": "another#1"
     },
     {
-     "text": "ANOTHER STUDY",
-     "facts": [],
+     "text": "SCIENCE, DECEMBER 2019",
+     "facts": [
+      "y2019"
+     ],
      "cue": "another#1",
      "at": [
       110,
@@ -4872,10 +5042,17 @@
    },
    "shots": [
     {
-     "file": "assets/shot-og22-tag.mp4",
-     "note": "ILLUSTRATION. TAG PLACEMENT SIMPLIFIED.",
-     "startAt": 3,
-     "shade": "bottom"
+     "file": "assets/shot-og22-pole-tag.jpg",
+     "note": "ILLUSTRATION. TAG SIMPLIFIED.",
+     "zoom": [
+      1,
+      1.12
+     ],
+     "shade": "bottom",
+     "focus": [
+      50,
+      35
+     ]
     },
     {
      "file": "assets/shot-og22-survey.jpg",
@@ -4960,7 +5137,7 @@
   {
    "id": "6-03",
    "kind": "shots",
-   "narration": "But their analysis suggested the opposite. At the height of the feeding season, the krill was thick enough that even the largest whales weren't being held back by it. And they wrote that the size of the largest animals doesn't seem to be limited by physiology.",
+   "narration": "But their analysis suggested the opposite. At the height of the feeding season, the krill was thick enough that even the largest whales in the study weren't being held back by it. And they wrote that the size of the largest animals doesn't seem to be limited by physiology.",
    "holdSeconds": 0.35,
    "cues": {
     "held#1": {
@@ -4999,14 +5176,14 @@
    ],
    "texts": [
     {
-     "text": "PEAK SEASON: THICK ENOUGH",
+     "text": "THICK ENOUGH FOR THE WHALES STUDIED",
      "facts": [],
      "cue": "thick#1",
      "at": [
       110,
       840
      ],
-     "size": 104,
+     "size": 96,
      "tone": "accent",
      "until": "held#1"
     },
@@ -5110,23 +5287,15 @@
   {
    "id": "6-06",
    "kind": "shots",
-   "narration": "The problem is, the feast ends. Those huge, dense swarms of krill peak in summer. That summer feast helps the whales build up the fat they draw on for long migrations, and for having calves.",
+   "narration": "The problem is, the feast ends. In cold, high-latitude seas, those huge, dense swarms of krill peak in summer. And the authors wrote that how long they last may ultimately determine how much fat a whale can store, for long migrations and for having calves.",
    "holdSeconds": 0.35,
    "cues": {
     "those#1": {
      "word": "those",
      "nth": 1
     },
-    "long#1": {
-     "word": "long",
-     "nth": 1
-    },
     "ends#1": {
      "word": "ends",
-     "nth": 1
-    },
-    "helps#1": {
-     "word": "helps",
      "nth": 1
     },
     "migrations#1": {
@@ -5135,6 +5304,14 @@
     },
     "summer#1": {
      "word": "summer",
+     "nth": 1
+    },
+    "long#2": {
+     "word": "long",
+     "nth": 2
+    },
+    "ultimately#1": {
+     "word": "ultimately",
      "nth": 1
     }
    },
@@ -5168,7 +5345,7 @@
     },
     {
      "file": "assets/shot-og22-calf.jpg",
-     "cue": "long#1",
+     "cue": "long#2",
      "note": "ILLUSTRATION",
      "zoom": [
       1,
@@ -5191,15 +5368,15 @@
      "until": "those#1"
     },
     {
-     "text": "SUMMER BUILDS THE FAT",
+     "text": "HOW MUCH FAT CAN IT STORE?",
      "facts": [],
-     "cue": "helps#1",
+     "cue": "ultimately#1",
      "at": [
       110,
       840
      ],
      "size": 104,
-     "until": "long#1"
+     "until": "long#2"
     },
     {
      "text": "FOR MIGRATION, AND FOR CALVES",
@@ -5221,7 +5398,7 @@
      ],
      "size": 72,
      "tone": "accent",
-     "until": "long#1"
+     "until": "long#2"
     },
     {
      "text": "ONE YEAR",
@@ -5233,7 +5410,7 @@
      ],
      "size": 64,
      "tone": "quiet",
-     "until": "long#1"
+     "until": "long#2"
     }
    ]
   },
@@ -5258,10 +5435,17 @@
    },
    "shots": [
     {
-     "file": "assets/shot-og22-gulp.mp4",
-     "note": "ILLUSTRATION",
-     "startAt": 4.75,
-     "shade": "bottom"
+     "file": "assets/shot-og22-gulp-pink.jpg",
+     "note": "ILLUSTRATION. KRILL NOT TO SCALE.",
+     "zoom": [
+      1.25,
+      1.12
+     ],
+     "shade": "bottom",
+     "focus": [
+      70,
+      0
+     ]
     },
     {
      "file": "assets/shot-og22-season.jpg",
@@ -5349,7 +5533,7 @@
   {
    "id": "6-11",
    "kind": "lengths",
-   "narration": "One of the study's authors, Nicholas Pyenson, said that a blue whale a hundred and fifteen feet long would need krill packed more densely than anything we see anywhere in the world.",
+   "narration": "At its peak, the krill was enough for the whales they studied. But one of the study's authors, Nicholas Pyenson, said that a blue whale a hundred and fifteen feet long would need krill packed more densely than anything we see anywhere in the world.",
    "holdSeconds": 0.35,
    "cues": {
     "whale#1": {
@@ -5439,7 +5623,7 @@
      "cue": "hundred#1",
      "at": [
       130,
-      668
+      692
      ],
      "size": 88
     },
@@ -5449,7 +5633,7 @@
      "cue": "densely#1",
      "at": [
       130,
-      775
+      799
      ],
      "size": 92,
      "tone": "accent"
@@ -5540,7 +5724,7 @@
   {
    "id": "7-01",
    "kind": "shots",
-   "narration": "In 1921, a giant swam right up to us. We shot it, we hooked it to a crane, and we sent planes to bomb it. And a century later, we still can't agree on how long it was.",
+   "narration": "A giant once swam right up to us. We shot it, we hooked it to a crane, and planes were ordered out to bomb it. And a century later, we still can't say for sure how long it was.",
    "holdSeconds": 0.8,
    "cues": {
     "hooked#1": {
@@ -5555,12 +5739,12 @@
      "word": "later",
      "nth": 1
     },
-    "1921#1": {
-     "word": "1921",
-     "nth": 1
-    },
     "can't#1": {
      "word": "can't",
+     "nth": 1
+    },
+    "giant#1": {
+     "word": "giant",
      "nth": 1
     }
    },
@@ -5575,17 +5759,17 @@
      "shade": "bottom"
     },
     {
-     "file": "assets/shot-og22-taut.jpg",
+     "file": "assets/shot-og22-strain.jpg",
      "cue": "hooked#1",
      "note": "RECONSTRUCTION",
      "zoom": [
-      1.7,
-      1.5
+      1.45,
+      1.3
      ],
      "shade": "bottom",
      "focus": [
-      80,
-      60
+      70,
+      70
      ]
     },
     {
@@ -5620,11 +5804,9 @@
    ],
    "texts": [
     {
-     "text": "PANAMA CANAL, 1921",
-     "facts": [
-      "y1921"
-     ],
-     "cue": "1921#1",
+     "text": "PANAMA CANAL",
+     "facts": [],
+     "cue": "giant#1",
      "at": [
       110,
       830
@@ -5921,15 +6103,11 @@
   {
    "id": "7-06",
    "kind": "shots",
-   "narration": "So could anything get bigger than a blue whale? Maybe. But a bigger body might not be enough. It might also need a longer summer.",
+   "narration": "So could anything get bigger than a blue whale? Maybe. But a bigger body might not be enough. It might also need denser krill, and a longer summer.",
    "holdSeconds": 2.4,
    "cues": {
     "but#1": {
      "word": "but",
-     "nth": 1
-    },
-    "longer#1": {
-     "word": "longer",
      "nth": 1
     },
     "bigger#1": {
@@ -5938,6 +6116,10 @@
     },
     "maybe#1": {
      "word": "maybe",
+     "nth": 1
+    },
+    "denser#1": {
+     "word": "denser",
      "nth": 1
     }
    },
@@ -5963,14 +6145,18 @@
      "shade": "bottom"
     },
     {
-     "file": "assets/shot-og22-season-long.jpg",
-     "cue": "longer#1",
-     "note": "ILLUSTRATION. CONCEPT, NOT DATA.",
+     "file": "assets/shot-og22-long-summer.jpg",
+     "cue": "denser#1",
+     "note": "ILLUSTRATION. IMAGINED WHALE.",
      "zoom": [
       1,
-      1.05
+      1.08
      ],
-     "shade": "none"
+     "shade": "bottom",
+     "focus": [
+      45,
+      35
+     ]
     }
    ],
    "texts": [
@@ -5991,16 +6177,16 @@
      "cue": "maybe#1",
      "at": [
       110,
-      810
+      640
      ],
      "size": 150,
      "tone": "accent",
-     "until": "longer#1"
+     "until": "denser#1"
     },
     {
-     "text": "IT MIGHT NEED A LONGER SUMMER",
+     "text": "DENSER KRILL? A LONGER SUMMER?",
      "facts": [],
-     "cue": "longer#1",
+     "cue": "denser#1",
      "at": [
       110,
       830
@@ -6030,12 +6216,26 @@
      "note": "ILLUSTRATION. NOT TO SCALE.",
      "zoom": [
       1,
-      1.4
+      1.2
      ],
      "shade": "bottom",
      "focus": [
       80,
       30
+     ]
+    },
+    {
+     "file": "assets/shot-og22-sperm-eye.jpg",
+     "cue": "eighty-five#1",
+     "note": "ILLUSTRATION",
+     "zoom": [
+      1,
+      1.12
+     ],
+     "shade": "bottom",
+     "focus": [
+      70,
+      55
      ]
     }
    ],
