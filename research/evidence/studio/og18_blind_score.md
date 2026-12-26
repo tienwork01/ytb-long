@@ -3,6 +3,26 @@
 | Bản | Agent Claude mới | Codex |
 |---|---|---|
 | 1 | 7,0 | 7,2 |
+| 2 | 7,0 | 7,5 |
+
+## Bản 2 (26/12/2026): lỗi còn lại
+
+Bản 2 sửa 9 lỗi hình và nhãn của bản 1, đổi lời đọc 3-03 và 3-06, thêm cảnh kết 6-11. Người chấm mới, cùng cách chấm.
+
+| Thời điểm | Lỗi | Ai nêu | Loại việc |
+|---|---|---|---|
+| 0:24–0:30, 1:54–2:30 | Tranh AI cho thấy cá dài khoảng 70–100% thân tàu, trái với thông điệp "chưa biết cỡ" | Claude | Cắt khung hoặc đổi hình |
+| 3:00–3:25 | Cần giữ nhãn 52 ft/200 ft và 85 ft/330 ft cùng lúc; cú zoom 3:18 cắt mất con xa | Codex | Dữ liệu cảnh |
+| 4:09 | Thanh 95% không có vạch 100%, nhãn "LENGTHS TO SCALE" sai | Cả hai | Dữ liệu cảnh |
+| 4:34–4:50 | "25% MORE THAN 79 FT" mà không có cột 79 ft; "4.4 TIMES" thiếu "vs 52 ft"; 85 FT thiếu dấu hỏi | Cả hai | Dữ liệu cảnh |
+| 4:51–5:42 | Bảng mẫu giữ hơn 20 s; tranh săn cá 1852 dưới lời về dữ liệu thế kỷ 20 | Cả hai | Dữ liệu cảnh; ảnh tư liệu thế kỷ 20 cần xin tải |
+| 6:28–6:56 | "RENAMED 1992" cần tên đầy đủ và "SAME SPECIMEN? UNCONFIRMED" | Codex | Dữ liệu cảnh, kiểm bằng chứng |
+| 8:24–8:30 | Hình 6-03 vẫn là tàu đứng thẳng, căng buồm | Claude (bản 1 cũng nêu) | Cần tranh mới (tàu nghiêng hẳn) |
+| 8:42–8:51 | Cắt sàn trên tàu đứng thẳng, trong khi tàu đã lật | Claude | Tranh mới |
+| 8:51–9:00 | Tranh Currier dễ bị hiểu là vụ Ann Alexander | Cả hai | Ghi "PERIOD PRINT, NOT THE ANN ALEXANDER" |
+| 9:09–9:35 | Nguồn Panagiotopoulou nằm dưới tranh cá húc tàu; cùng tranh khi ILLUSTRATION khi RECONSTRUCTION | Claude | Dữ liệu cảnh |
+| 9:15–9:24 | Hai con đực đối xứng như soi gương, trông như AI | Cả hai | Tranh hoặc clip mới |
+| 7:18–9:55 | Trả lời ở 7:51 rồi kể tiếp vụ đắm, trả lời lần nữa ở cuối; đoạn sau kết luận bị chùng | Cả hai | Đổi thứ tự chương, cần người dùng duyệt |
 
 Mỗi người chấm xem 195 khung cách nhau 3 giây, đọc `ban-1.srt`, không nghe tiếng.
 
