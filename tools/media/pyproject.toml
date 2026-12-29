@@ -1,0 +1,14 @@
+[project]
+name = "media-tools"
+version = "0.1.0"
+description = "Công cụ phụ cho kênh hàng không: OCR bản scan, đổi bản vẽ sang vector, tách nền thumbnail"
+requires-python = "==3.12.*"
+dependencies = [
+    "ocrmypdf",
+    "pypdfium2",
+    "vtracer",
+    "rembg[cpu]",
+    "pillow",
+    # numba (cần cho rembg qua pymatting) còn gọi np.row_stack, đã bị bỏ ở numpy mới.
+    "numpy<2.4",
+]
