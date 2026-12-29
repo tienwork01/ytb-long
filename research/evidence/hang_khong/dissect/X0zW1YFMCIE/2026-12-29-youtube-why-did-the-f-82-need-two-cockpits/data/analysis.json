@@ -1,0 +1,1842 @@
+{
+ "dissect_version": "3.0.0",
+ "measured_at": "2026-12-29T10:54:04",
+ "source": "https://www.youtube.com/watch?v=X0zW1YFMCIE",
+ "title": "Why Did the F-82 Need Two Cockpits?",
+ "platform_name": "Youtube",
+ "depth": "standard",
+ "cut_threshold": 0.3,
+ "hook_window_s": 3.0,
+ "analysed_seconds": 651.25,
+ "video": {
+  "width": 1280,
+  "height": 720,
+  "aspect": "16:9",
+  "fps": 30.0,
+  "duration": 651.25,
+  "video_codec": "av1",
+  "audio_codec": "aac",
+  "has_audio": true
+ },
+ "pacing": {
+  "shots": 111,
+  "cuts": 110,
+  "cuts_per_min": 10.1,
+  "cuts_found_by_second_pass": 7,
+  "uncertain_changes": 15,
+  "uncertain_at": [
+   1.45,
+   33.55,
+   33.85,
+   81.45,
+   107.95,
+   328.75,
+   329.05,
+   454.55,
+   454.85,
+   516.65,
+   516.95,
+   535.35,
+   559.15,
+   633.05,
+   633.35
+  ],
+  "cuts_per_min_if_all_uncertain_are_cuts": 11.5,
+  "step_changes_inside_shots": 135,
+  "picture_changes_per_min": 22.6,
+  "shot_len": {
+   "mean": 5.87,
+   "median": 4.27,
+   "min": 0.8,
+   "max": 38.7,
+   "sd": 5.52
+  },
+  "first_cut_at": 3.067,
+  "first_picture_change_at": 3.067,
+  "cuts_first_3s": 0,
+  "cuts_first_10s": 2,
+  "changes_first_3s": 0,
+  "window_s": 30,
+  "cuts_per_window": [
+   7,
+   6,
+   4,
+   3,
+   2,
+   1,
+   7,
+   3,
+   0,
+   5,
+   5,
+   3,
+   7,
+   6,
+   7,
+   5,
+   10,
+   4,
+   6,
+   6,
+   9,
+   4
+  ],
+  "cuts_spark": "▆▅▄▃▂▁▆▃▁▄▄▃▆▅▆▄█▄▅▅█▄",
+  "changes_per_window": [
+   16,
+   9,
+   10,
+   7,
+   16,
+   5,
+   13,
+   12,
+   5,
+   9,
+   20,
+   10,
+   13,
+   6,
+   14,
+   9,
+   13,
+   7,
+   13,
+   15,
+   15,
+   8
+  ],
+  "changes_spark": "▇▄▄▃▇▂▆▅▂▄█▄▆▃▆▄▆▃▆▆▆▄",
+  "motion_per_window": [
+   6.5,
+   17.9,
+   9.2,
+   6.8,
+   1.4,
+   1.1,
+   3.8,
+   4.7,
+   0.9,
+   1.9,
+   6.3,
+   5.7,
+   2.8,
+   9.0,
+   2.5,
+   10.8,
+   16.5,
+   16.3,
+   5.0,
+   4.4,
+   5.6,
+   10.7
+  ],
+  "motion_spark": "▃█▅▄▁▁▂▃▁▁▃▃▂▅▂▅██▃▂▃▅"
+ },
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 3.067,
+   "dur": 3.07,
+   "changes_inside": [],
+   "uncertain_inside": [
+    1.45
+   ]
+  },
+  {
+   "n": 2,
+   "start": 3.067,
+   "end": 7.967,
+   "dur": 4.9,
+   "changes_inside": [
+    3.75,
+    4.75,
+    5.85
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 3,
+   "start": 7.967,
+   "end": 11.8,
+   "dur": 3.83,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 4,
+   "start": 11.8,
+   "end": 16.133,
+   "dur": 4.33,
+   "changes_inside": [
+    12.45,
+    13.45,
+    14.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 5,
+   "start": 16.133,
+   "end": 18.233,
+   "dur": 2.1,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 6,
+   "start": 18.233,
+   "end": 23.233,
+   "dur": 5.0,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 7,
+   "start": 23.233,
+   "end": 28.05,
+   "dur": 4.82,
+   "changes_inside": [
+    25.15,
+    26.35,
+    27.35
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 8,
+   "start": 28.05,
+   "end": 39.8,
+   "dur": 11.75,
+   "changes_inside": [
+    35.15
+   ],
+   "uncertain_inside": [
+    33.55,
+    33.85
+   ]
+  },
+  {
+   "n": 9,
+   "start": 39.8,
+   "end": 43.3,
+   "dur": 3.5,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 10,
+   "start": 43.3,
+   "end": 45.5,
+   "dur": 2.2,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 11,
+   "start": 45.5,
+   "end": 49.0,
+   "dur": 3.5,
+   "changes_inside": [
+    46.35,
+    47.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 12,
+   "start": 49.0,
+   "end": 54.667,
+   "dur": 5.67,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 13,
+   "start": 54.667,
+   "end": 59.567,
+   "dur": 4.9,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 14,
+   "start": 59.567,
+   "end": 73.733,
+   "dur": 14.17,
+   "changes_inside": [
+    64.95,
+    68.85
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 15,
+   "start": 73.733,
+   "end": 78.45,
+   "dur": 4.72,
+   "changes_inside": [
+    74.65,
+    75.65,
+    76.85
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 16,
+   "start": 78.45,
+   "end": 83.867,
+   "dur": 5.42,
+   "changes_inside": [
+    79.65
+   ],
+   "uncertain_inside": [
+    81.45
+   ]
+  },
+  {
+   "n": 17,
+   "start": 83.867,
+   "end": 87.3,
+   "dur": 3.43,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 18,
+   "start": 87.3,
+   "end": 92.667,
+   "dur": 5.37,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 19,
+   "start": 92.667,
+   "end": 105.333,
+   "dur": 12.67,
+   "changes_inside": [
+    96.75,
+    101.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 20,
+   "start": 105.333,
+   "end": 112.333,
+   "dur": 7.0,
+   "changes_inside": [
+    109.95
+   ],
+   "uncertain_inside": [
+    107.95
+   ]
+  },
+  {
+   "n": 21,
+   "start": 112.333,
+   "end": 127.267,
+   "dur": 14.93,
+   "changes_inside": [
+    116.85,
+    120.45,
+    121.45,
+    122.65,
+    123.65,
+    125.25
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 22,
+   "start": 127.267,
+   "end": 147.033,
+   "dur": 19.77,
+   "changes_inside": [
+    133.15,
+    134.35,
+    135.45,
+    136.45,
+    138.15,
+    141.95,
+    143.05,
+    144.35,
+    145.35
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 23,
+   "start": 147.033,
+   "end": 150.933,
+   "dur": 3.9,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 24,
+   "start": 150.933,
+   "end": 183.6,
+   "dur": 32.67,
+   "changes_inside": [
+    158.45,
+    164.65,
+    168.05,
+    179.95
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 25,
+   "start": 183.6,
+   "end": 188.6,
+   "dur": 5.0,
+   "changes_inside": [
+    184.35,
+    185.35,
+    186.35,
+    187.35
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 26,
+   "start": 188.6,
+   "end": 191.233,
+   "dur": 2.63,
+   "changes_inside": [
+    189.25
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 27,
+   "start": 191.233,
+   "end": 193.833,
+   "dur": 2.6,
+   "changes_inside": [
+    192.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 28,
+   "start": 193.833,
+   "end": 197.6,
+   "dur": 3.77,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 29,
+   "start": 197.6,
+   "end": 201.3,
+   "dur": 3.7,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 30,
+   "start": 201.3,
+   "end": 205.933,
+   "dur": 4.63,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 31,
+   "start": 205.933,
+   "end": 213.967,
+   "dur": 8.03,
+   "changes_inside": [
+    211.65
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 32,
+   "start": 213.967,
+   "end": 223.833,
+   "dur": 9.87,
+   "changes_inside": [
+    220.25
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 33,
+   "start": 223.833,
+   "end": 231.6,
+   "dur": 7.77,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 34,
+   "start": 231.6,
+   "end": 270.3,
+   "dur": 38.7,
+   "changes_inside": [
+    232.35,
+    233.35,
+    234.35,
+    235.35,
+    236.35,
+    238.05,
+    239.15,
+    240.85,
+    246.95,
+    252.85,
+    262.35,
+    266.35
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 35,
+   "start": 270.3,
+   "end": 274.433,
+   "dur": 4.13,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 36,
+   "start": 274.433,
+   "end": 286.1,
+   "dur": 11.67,
+   "changes_inside": [
+    276.85,
+    282.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 37,
+   "start": 286.1,
+   "end": 289.333,
+   "dur": 3.23,
+   "changes_inside": [
+    286.85,
+    287.95
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 38,
+   "start": 289.333,
+   "end": 297.433,
+   "dur": 8.1,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 39,
+   "start": 297.433,
+   "end": 301.367,
+   "dur": 3.93,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 40,
+   "start": 301.367,
+   "end": 307.533,
+   "dur": 6.17,
+   "changes_inside": [
+    302.05,
+    303.15,
+    304.15,
+    305.15,
+    306.15
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 41,
+   "start": 307.533,
+   "end": 313.3,
+   "dur": 5.77,
+   "changes_inside": [
+    309.55
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 42,
+   "start": 313.3,
+   "end": 318.667,
+   "dur": 5.37,
+   "changes_inside": [
+    314.25,
+    317.15
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 43,
+   "start": 318.667,
+   "end": 325.133,
+   "dur": 6.47,
+   "changes_inside": [
+    319.75,
+    320.85,
+    322.25,
+    323.25
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 44,
+   "start": 325.133,
+   "end": 347.567,
+   "dur": 22.43,
+   "changes_inside": [
+    325.75,
+    326.75,
+    327.75,
+    331.05,
+    339.05,
+    340.15,
+    342.95,
+    344.05,
+    345.05,
+    346.05
+   ],
+   "uncertain_inside": [
+    328.75,
+    329.05
+   ]
+  },
+  {
+   "n": 45,
+   "start": 347.567,
+   "end": 352.5,
+   "dur": 4.93,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 46,
+   "start": 352.5,
+   "end": 355.9,
+   "dur": 3.4,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 47,
+   "start": 355.9,
+   "end": 362.567,
+   "dur": 6.67,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 48,
+   "start": 362.567,
+   "end": 365.533,
+   "dur": 2.97,
+   "changes_inside": [
+    363.25,
+    364.25
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 49,
+   "start": 365.533,
+   "end": 369.833,
+   "dur": 4.3,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 50,
+   "start": 369.833,
+   "end": 373.067,
+   "dur": 3.23,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 51,
+   "start": 373.067,
+   "end": 375.467,
+   "dur": 2.4,
+   "changes_inside": [
+    373.75
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 52,
+   "start": 375.467,
+   "end": 379.7,
+   "dur": 4.23,
+   "changes_inside": [
+    376.15,
+    377.25,
+    378.25
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 53,
+   "start": 379.7,
+   "end": 389.4,
+   "dur": 9.7,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 54,
+   "start": 389.4,
+   "end": 396.15,
+   "dur": 6.75,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 55,
+   "start": 396.15,
+   "end": 399.2,
+   "dur": 3.05,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 56,
+   "start": 399.2,
+   "end": 403.133,
+   "dur": 3.93,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 57,
+   "start": 403.133,
+   "end": 405.8,
+   "dur": 2.67,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 58,
+   "start": 405.8,
+   "end": 411.033,
+   "dur": 5.23,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 59,
+   "start": 411.033,
+   "end": 415.0,
+   "dur": 3.97,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 60,
+   "start": 415.0,
+   "end": 420.367,
+   "dur": 5.37,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 61,
+   "start": 420.367,
+   "end": 425.6,
+   "dur": 5.23,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 62,
+   "start": 425.6,
+   "end": 427.6,
+   "dur": 2.0,
+   "changes_inside": [
+    426.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 63,
+   "start": 427.6,
+   "end": 430.1,
+   "dur": 2.5,
+   "changes_inside": [
+    428.25
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 64,
+   "start": 430.1,
+   "end": 433.733,
+   "dur": 3.63,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 65,
+   "start": 433.733,
+   "end": 439.533,
+   "dur": 5.8,
+   "changes_inside": [
+    434.35,
+    435.35,
+    436.35,
+    437.55
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 66,
+   "start": 439.533,
+   "end": 444.167,
+   "dur": 4.63,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 67,
+   "start": 444.167,
+   "end": 452.0,
+   "dur": 7.83,
+   "changes_inside": [
+    448.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 68,
+   "start": 452.0,
+   "end": 459.267,
+   "dur": 7.27,
+   "changes_inside": [
+    452.65
+   ],
+   "uncertain_inside": [
+    454.55,
+    454.85
+   ]
+  },
+  {
+   "n": 69,
+   "start": 459.267,
+   "end": 461.933,
+   "dur": 2.67,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 70,
+   "start": 461.933,
+   "end": 468.45,
+   "dur": 6.52,
+   "changes_inside": [
+    462.65,
+    463.85,
+    464.95
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 71,
+   "start": 468.45,
+   "end": 477.667,
+   "dur": 9.22,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 72,
+   "start": 477.667,
+   "end": 480.167,
+   "dur": 2.5,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 73,
+   "start": 480.167,
+   "end": 483.9,
+   "dur": 3.73,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 74,
+   "start": 483.9,
+   "end": 487.033,
+   "dur": 3.13,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 75,
+   "start": 487.033,
+   "end": 490.05,
+   "dur": 3.02,
+   "changes_inside": [
+    487.75
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 76,
+   "start": 490.05,
+   "end": 493.0,
+   "dur": 2.95,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 77,
+   "start": 493.0,
+   "end": 494.667,
+   "dur": 1.67,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 78,
+   "start": 494.667,
+   "end": 496.7,
+   "dur": 2.03,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 79,
+   "start": 496.7,
+   "end": 500.967,
+   "dur": 4.27,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 80,
+   "start": 500.967,
+   "end": 501.767,
+   "dur": 0.8,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 81,
+   "start": 501.767,
+   "end": 505.1,
+   "dur": 3.33,
+   "changes_inside": [
+    502.45,
+    503.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 82,
+   "start": 505.1,
+   "end": 527.4,
+   "dur": 22.3,
+   "changes_inside": [
+    511.15,
+    518.65,
+    522.85
+   ],
+   "uncertain_inside": [
+    516.65,
+    516.95
+   ]
+  },
+  {
+   "n": 83,
+   "start": 527.4,
+   "end": 531.733,
+   "dur": 4.33,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 84,
+   "start": 531.733,
+   "end": 534.05,
+   "dur": 2.32,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 85,
+   "start": 534.05,
+   "end": 537.267,
+   "dur": 3.22,
+   "changes_inside": [],
+   "uncertain_inside": [
+    535.35
+   ]
+  },
+  {
+   "n": 86,
+   "start": 537.267,
+   "end": 540.433,
+   "dur": 3.17,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 87,
+   "start": 540.433,
+   "end": 544.467,
+   "dur": 4.03,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 88,
+   "start": 544.467,
+   "end": 548.1,
+   "dur": 3.63,
+   "changes_inside": [
+    545.25,
+    546.25
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 89,
+   "start": 548.1,
+   "end": 556.9,
+   "dur": 8.8,
+   "changes_inside": [
+    553.25
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 90,
+   "start": 556.9,
+   "end": 562.567,
+   "dur": 5.67,
+   "changes_inside": [],
+   "uncertain_inside": [
+    559.15
+   ]
+  },
+  {
+   "n": 91,
+   "start": 562.567,
+   "end": 566.633,
+   "dur": 4.07,
+   "changes_inside": [
+    563.55,
+    564.75,
+    565.95
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 92,
+   "start": 566.633,
+   "end": 576.533,
+   "dur": 9.9,
+   "changes_inside": [
+    568.85,
+    570.25,
+    572.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 93,
+   "start": 576.533,
+   "end": 581.95,
+   "dur": 5.42,
+   "changes_inside": [
+    577.45,
+    578.65,
+    579.95,
+    580.95
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 94,
+   "start": 581.95,
+   "end": 586.333,
+   "dur": 4.38,
+   "changes_inside": [
+    583.05,
+    584.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 95,
+   "start": 586.333,
+   "end": 588.7,
+   "dur": 2.37,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 96,
+   "start": 588.7,
+   "end": 593.0,
+   "dur": 4.3,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 97,
+   "start": 593.0,
+   "end": 595.167,
+   "dur": 2.17,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 98,
+   "start": 595.167,
+   "end": 600.967,
+   "dur": 5.8,
+   "changes_inside": [
+    597.85
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 99,
+   "start": 600.967,
+   "end": 604.3,
+   "dur": 3.33,
+   "changes_inside": [
+    602.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 100,
+   "start": 604.3,
+   "end": 607.633,
+   "dur": 3.33,
+   "changes_inside": [
+    604.95,
+    606.35
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 101,
+   "start": 607.633,
+   "end": 612.7,
+   "dur": 5.07,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 102,
+   "start": 612.7,
+   "end": 616.833,
+   "dur": 4.13,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 103,
+   "start": 616.833,
+   "end": 620.167,
+   "dur": 3.33,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 104,
+   "start": 620.167,
+   "end": 623.0,
+   "dur": 2.83,
+   "changes_inside": [
+    620.85,
+    621.85
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 105,
+   "start": 623.0,
+   "end": 624.667,
+   "dur": 1.67,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 106,
+   "start": 624.667,
+   "end": 628.7,
+   "dur": 4.03,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 107,
+   "start": 628.7,
+   "end": 636.933,
+   "dur": 8.23,
+   "changes_inside": [
+    629.45,
+    630.55,
+    631.55,
+    633.15
+   ],
+   "uncertain_inside": [
+    633.05,
+    633.35
+   ]
+  },
+  {
+   "n": 108,
+   "start": 636.933,
+   "end": 639.267,
+   "dur": 2.33,
+   "changes_inside": [
+    637.95
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 109,
+   "start": 639.267,
+   "end": 643.067,
+   "dur": 3.8,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 110,
+   "start": 643.067,
+   "end": 645.5,
+   "dur": 2.43,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 111,
+   "start": 645.5,
+   "end": 651.25,
+   "dur": 5.75,
+   "changes_inside": [],
+   "uncertain_inside": []
+  }
+ ],
+ "platform": {
+  "id": "X0zW1YFMCIE",
+  "title": "Why Did the F-82 Need Two Cockpits?",
+  "description": "Why would anyone build a fighter that looked like two airplanes joined together? The North American F-82 Twin Mustang had two fuselages, two cockpits, two engines, and two propellers, all connected by a shared center wing and tailplane. But its unusual shape was not simply an experiment. It was designed to solve a major problem facing long-range fighters near the end of World War II.\n\nDeveloped from the P-51 Mustang and originally designated the P-82, the Twin Mustang was intended to escort American bombers across the enormous distances of the Pacific. Although it arrived too late to serve in World War II, the Twin Mustang soon demonstrated its exceptional range. In 1947, the F-82B Betty Jo flew nonstop from Hawaii to New York, setting a record for the longest nonstop flight by a propeller-driven fighter. As the Cold War began, later F-82F and F-82G variants were developed as radar-equipped all-weather interceptors and night fighters, and the Twin Mustang would soon see combat in the Korean War.\n\nIn this Airspeed video, we take a close look at the F-82 Twin Mustang to see why its unusual design was the answer to a problem that went beyond simply carrying more fuel, and why this remarkable aircraft found itself caught between the piston-engine fighter and the emerging jet age.\n\nThis video was created entirely by humans.\n\nChapters\n00:00 – 00:28 — Why Two Cockpits?\n00:28 – 05:29 — Building the Twin Mustang\n05:29 – 06:43 — The F-82’s Incredible Range\n06:43 – 07:35 — From Escort Fighter to Interceptor\n07:35 – 08:57 — The Twin Mustang in Korea\n08:57 – 10:51 — Why the F-82 Needed Two Pilots \n\nCredits\n🎬Special thanks to our team\n-Hubert M, Stefan Z and Edin S: 3D Animation\n-Liam S: Editing & Sound Design\n-Sydney O: Research & Script\n-Ben S: Narration\n-Lion & Louis: Direction\n\n🧩 3D Assets\nThird-party 3D assets used in this video have been purchased under royalty-free licenses.\n\n🎵 Music and Sound\nSound design in this video is original work, created with fully licensed music and audio material.\n\n📚 Photo and Video Sources\nImages and video used in this video are part of the public domain and sourced from: \n-Wikimedia Commons: https://commons.wikimedia.org\n-Internet Archive: https://archive.org\n\n#F82 #militaryaviationhistory #AviationHistory",
+  "uploader": "Airspeed",
+  "uploader_id": "@AirspeedChannel",
+  "channel": "Airspeed",
+  "channel_follower_count": 34100,
+  "upload_date": "20260909",
+  "timestamp": 1788962437,
+  "duration": 651,
+  "view_count": 1073712,
+  "like_count": 5203,
+  "comment_count": 176,
+  "tags": [
+   "F-82 Twin Mustang",
+   "F-82",
+   "F82",
+   "F82 Twin Mustang",
+   "North American F-82",
+   "P-82 Twin Mustang",
+   "P-82",
+   "P51 Mustang",
+   "Mustang fighter",
+   "Twin Mustang",
+   "twin fuselage fighter",
+   "twin cockpit fighter",
+   "two cockpit fighter",
+   "two cockpits",
+   "Korean War aircraft",
+   "Korean War fighter",
+   "US Air Force",
+   "USAF fighter",
+   "long range fighter",
+   "escort fighter",
+   "night fighter",
+   "all weather interceptor",
+   "Betty Jo",
+   "F-82 Betty Jo",
+   "aviation history",
+   "military aviation",
+   "aircraft history",
+   "aircraft engineering",
+   "p61",
+   "p-61"
+  ],
+  "categories": [
+   "Science & Technology"
+  ],
+  "chapters": [
+   {
+    "start_time": 0,
+    "title": "Why Two Cockpits?",
+    "end_time": 28
+   },
+   {
+    "start_time": 28,
+    "title": "Building the Twin Mustang",
+    "end_time": 329
+   },
+   {
+    "start_time": 329,
+    "title": "The F-82’s Incredible Range",
+    "end_time": 403
+   },
+   {
+    "start_time": 403,
+    "title": "From Escort Fighter to Interceptor",
+    "end_time": 455
+   },
+   {
+    "start_time": 455,
+    "title": "The Twin Mustang in Korea",
+    "end_time": 537
+   },
+   {
+    "start_time": 537,
+    "title": "Why the F-82 Needed Two Pilots",
+    "end_time": 651
+   }
+  ],
+  "webpage_url": "https://www.youtube.com/watch?v=X0zW1YFMCIE",
+  "extractor_key": "Youtube",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "language": "en",
+  "age_limit": 0,
+  "availability": "public",
+  "live_status": "not_live",
+  "media_type": "video"
+ },
+ "engagement": {
+  "likes_per_1k_views": 4.8,
+  "comments_per_1k_views": 0.16,
+  "views_per_follower": 31.49,
+  "age_days": 111,
+  "views_per_day": 9673
+ },
+ "replays": {
+  "peaks": [
+   {
+    "start": 397.7,
+    "end": 404.2,
+    "value": 1.0
+   },
+   {
+    "start": 299.9,
+    "end": 306.4,
+    "value": 0.81
+   },
+   {
+    "start": 182.6,
+    "end": 189.1,
+    "value": 0.55
+   }
+  ],
+  "lowest": {
+   "start": 606.4,
+   "end": 612.9,
+   "value": 0.0
+  },
+  "curve_spark": "▃▁▁▁▁▁▁▄▁▂▂▂▂▅▆▄▂▂▂▂▂▂▂█▂▂▂▂▃▂▂▃▃▃▁▂▂▁▁▅▁▁▁▁▁▁▁▁▁▂",
+  "top_moment_outside_window": null
+ },
+ "comments": [
+  {
+   "likes": 337,
+   "text": "\"Why did the F-82 look like two fighters joined together?\" Because it was",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 139,
+   "text": "0:21 It’s incredible that human beings now have to label their content \"created entirely by humans\" to distinguish it from machine-generated creations. Well done. Let’s all keep going like this.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 92,
+   "text": "One thing that a lot of people don’t realize is it’s actually because of this very issue with escort fighters and bombers and everything. Why a number of the islands that were captured by the Americans in the Pacific campaigns were actually fought over. They had airfields. The islands that were capt",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 54,
+   "text": "The saddest part of the F-82 is that it did NOT have a lot of parts commonality with the P-51",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 44,
+   "text": "After watching fern's video about AI slop taking over, I want to say thanks for being one of the channels still making high quality HUMAN MADE videos. Great stuff man 👍",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 23,
+   "text": "Betty Jo is on permanent exhibit in the Cold War Gallery of the National Museum of the US Air Force in Dayton Ohio where I volunteer. An RF82 is displayed in the Korean War Gallery. Admission is free to the oldest and largest military aviation museum on earth.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 18,
+   "text": "What do you think is the strangest-looking aircraft ever built? Everything you see and hear in our videos was made by real people who put a lot of time and effort into creating them, including the research, scriptwriting, narration, 3D modeling, animation, editing, and sound design. Thank you for wa",
+   "by_creator": true,
+   "pinned": true
+  },
+  {
+   "likes": 8,
+   "text": "When I had a sore throat I took 2 fusulodges",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 8,
+   "text": "Great vid! I really hope this channel will grow into a major one!",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 5,
+   "text": "That first victory in Korea? Yeah that was my dad’s squadron, the 68 fighter squadron, “ the lightning lancers,” operating out of Itazuke Air Base in Japan. My dad wasn’t a fighter pilot. He was a radar technician, so he worked on maintaining and repairing the electronics on the huge radar pods on t",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 5,
+   "text": "Was the inspiration for the Cloud car speeder In star wars episode V empire strikes back.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 4,
+   "text": "6:55 ayo, keep your F82 in check!",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 4,
+   "text": "Shoulda added the outer elevators and add a split button lol",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 4,
+   "text": "Researching in in War Thunder rn, I’m super excited.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 4,
+   "text": "I Love videos like this without AI, narration Long live the human race long live BEN S. 🙏🏻❤️👍🏻",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 4,
+   "text": "nice video",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 3,
+   "text": "Imagine getting into a dogfight while the other pilot was in control… ultimate “backseat gamer” moment",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 3,
+   "text": "It should of named “P-102” lol",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 3,
+   "text": "Simple explanation: Mission profile. Slightly less simple: Long range escort. Pilots became fatigued, and having alert pilots to defend the rather vulnerable B-29 (especially vulnerable due to being the first ever pressurized high altitude bomber), having two pilots that can take shifts to fly escor",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2,
+   "text": "After the success of the P-38, I could see why a design combining the P-51 and P-38 would take traction.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2,
+   "text": "Maybe you can make a video about the Bf-109z aswell? Or the He-111z? Same concept, different planes and purposes",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2,
+   "text": "Double the fighter Double the fuel",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2,
+   "text": "Love the videos, amazing production quality and most importantly made by humans. Peek content",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2,
+   "text": "Cool video.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "This reminds me a lot of the shows I watched on the History Channel growing up. Not that they were bad then, but your animations are way better.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "As an aviation enthusiast I love your channel and the animation is flawless as it is made by humans, perhaps in the future you guys could expand to ships and boats... As of now I am simply requesting that you consider doing ww1 aviation as there is close to no videos on ww1 planes besides the fokker",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "Absolutely lovely video! Really like how you have your own unique art style and still presenting stunning visuals! 🔥 Peak aviation content!",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "A flying version of this airplane (XP-82) is on display at the Valiant Air Command Warbird museum in Florida.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "If the war goes onto 1946, I believe it will be the best ever piston engine fighter aircraft in WWII.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "The F82 E,F,G and H had Allison V1710, 2300HP (max) engines. I flew in the F model from mid 1948 through mid 1950 with the 319th Fighter Squadron of the 325th Fighter Group. Great aircraft!",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "Might be a dumb question, but how did the pilots communicate? Radio like normal? Or was there some sort of cable through the center wing?",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "But what if the left pilot turn left and the right pilot turned right did it split into two smaller fighters?",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "Amazing video",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "I got a question for the folks doing the animation, do you source your 3D models? Or do you make them yourself?",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "I live near the Air Force Museum in Dayton. I have seen the Betty Jo for years. If there is a plane that is there and you would like some pictures for a video I am happy to do so",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "Rock paper scissors over who got to fly that day......awesome.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 0,
+   "text": "Love how clearly the 3D model shows this wasn't just two P-51s bolted together. Running counter-rotating propellers off those twin Packard Merlins to cancel out torque while packing all six .50-caliber guns tight into the shared center wing instead of the outer wings is super clean mechanical packag",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 0,
+   "text": "Would it be a constant awkward moment not knowing if the guy in the car next to you is looking at you?",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 0,
+   "text": "You should cover the twin spitfire next, critically underappreciated",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 0,
+   "text": "At first I honestly thought it was just two Mustangs stuck together 😅",
+   "by_creator": false,
+   "pinned": false
+  }
+ ],
+ "loudness": {
+  "integrated_lufs": -15.6,
+  "range_lu": 3.2,
+  "true_peak_dbfs": 0.4
+ },
+ "transcript_note": null,
+ "transcript": {
+  "model": "small",
+  "language": "en",
+  "language_probability": 0.999
+ },
+ "speech": {
+  "words": 1663,
+  "first_word_at": 0.0,
+  "last_word_end": 649.42,
+  "speech_share_of_video": 1.0,
+  "wpm": 154,
+  "wpm_excluding_pauses": 181,
+  "window_s": 30,
+  "wpm_per_window": [
+   154,
+   144,
+   164,
+   152,
+   164,
+   142,
+   148,
+   142,
+   152,
+   160,
+   152,
+   156,
+   152,
+   162,
+   154,
+   148,
+   164,
+   158,
+   150,
+   152,
+   162,
+   94
+  ],
+  "wpm_spark": "█████▇█▇█████████████▅",
+  "pauses": {
+   "count": 178,
+   "per_min": 16.4,
+   "median_s": 0.5,
+   "p90_s": 0.82,
+   "max_s": 1.38,
+   "longest": [
+    {
+     "at": 312.24,
+     "length_s": 1.38,
+     "next_word": "By"
+    },
+    {
+     "at": 91.54,
+     "length_s": 1.02,
+     "next_word": "But"
+    },
+    {
+     "at": 223.18,
+     "length_s": 1.02,
+     "next_word": "Their"
+    },
+    {
+     "at": 346.9,
+     "length_s": 1.0,
+     "next_word": "Its"
+    },
+    {
+     "at": 39.26,
+     "length_s": 0.96,
+     "next_word": "American"
+    },
+    {
+     "at": 213.64,
+     "length_s": 0.92,
+     "next_word": "The"
+    },
+    {
+     "at": 252.54,
+     "length_s": 0.92,
+     "next_word": "The"
+    },
+    {
+     "at": 190.58,
+     "length_s": 0.88,
+     "next_word": "That"
+    }
+   ]
+  },
+  "sentences": 96,
+  "words_per_sentence": 17.3,
+  "questions": 4,
+  "you_per_100_words": 0.0,
+  "number_mentions": 79,
+  "fillers": 0,
+  "low_confidence_words": 18,
+  "first_sentence": "The North American F-82 twin Mustang had two fuselages, two cockpits, two engines, two propellers, and a center wing section tying the whole plane together."
+ },
+ "voice": {
+  "median_hz": 138,
+  "p10_hz": 86,
+  "p90_hz": 190,
+  "range_semitones": 13.6,
+  "variability_semitones": 4.8,
+  "register": "medium",
+  "expressiveness": "very animated",
+  "sentence_endings": {
+   "rise": 25,
+   "fall": 35,
+   "level": 25
+  }
+ },
+ "emphasis": [
+  {
+   "at": 30.72,
+   "word": "aircraft",
+   "loud_z": 2.1,
+   "pitch_z": 1.8
+  },
+  {
+   "at": 34.62,
+   "word": "overcome.",
+   "loud_z": 3.1,
+   "pitch_z": 3.1
+  },
+  {
+   "at": 66.82,
+   "word": "fight",
+   "loud_z": 2.4,
+   "pitch_z": 0.8
+  },
+  {
+   "at": 87.14,
+   "word": "protection",
+   "loud_z": 1.4,
+   "pitch_z": 3.4
+  },
+  {
+   "at": 94.62,
+   "word": "problem",
+   "loud_z": 2.4,
+   "pitch_z": 1.4
+  },
+  {
+   "at": 121.04,
+   "word": "fighter",
+   "loud_z": 2.2,
+   "pitch_z": 1.5
+  },
+  {
+   "at": 145.84,
+   "word": "common",
+   "loud_z": 2.2,
+   "pitch_z": 3.4
+  },
+  {
+   "at": 243.2,
+   "word": "power",
+   "loud_z": 2.7,
+   "pitch_z": 1.0
+  },
+  {
+   "at": 299.2,
+   "word": "shared",
+   "loud_z": 2.4,
+   "pitch_z": 1.6
+  },
+  {
+   "at": 445.58,
+   "word": "airframe,",
+   "loud_z": 3.0,
+   "pitch_z": 0.5
+  },
+  {
+   "at": 473.94,
+   "word": "aircraft",
+   "loud_z": 2.7,
+   "pitch_z": 1.0
+  },
+  {
+   "at": 501.16,
+   "word": "armed,",
+   "loud_z": 2.9,
+   "pitch_z": 0.9
+  }
+ ],
+ "bed": {
+  "speech": true,
+  "voice_level_dbfs": -18.8,
+  "level_in_pauses_dbfs": -26.8,
+  "intro_level_dbfs": null,
+  "outro_level_dbfs": -30.6,
+  "bed_present": true,
+  "bed_below_voice_db": 8.1,
+  "bed_texture": "tonal (music-like)",
+  "bed_flatness": 0.001
+ },
+ "tempo": null,
+ "cut_accents": {
+  "cuts_checked": 110,
+  "median_jump_at_cuts_db": 2.8,
+  "median_jump_elsewhere_db": 3.7,
+  "share_of_cuts_louder_than_usual": 0.23,
+  "likely_sfx_on_cuts": false
+ },
+ "sheets": [
+  "sheets\\hook.jpg",
+  "sheets\\shots-01.jpg",
+  "sheets\\shots-02.jpg",
+  "sheets\\shots-03.jpg",
+  "sheets\\shots-04.jpg",
+  "sheets\\shots-05.jpg",
+  "sheets\\shots-06.jpg",
+  "sheets\\most-replayed.jpg",
+  "sheets\\cover.jpg",
+  "sheets\\timeline-01.jpg",
+  "sheets\\timeline-02.jpg",
+  "sheets\\timeline-03.jpg",
+  "sheets\\timeline-04.jpg",
+  "sheets\\transitions-01.jpg",
+  "sheets\\transitions-02.jpg",
+  "sheets\\transitions-03.jpg",
+  "sheets\\transitions-04.jpg",
+  "sheets\\motion-01.jpg",
+  "sheets\\motion-02.jpg",
+  "sheets\\motion-03.jpg",
+  "sheets\\motion-04.jpg",
+  "sheets\\motion-05.jpg",
+  "sheets\\motion-06.jpg",
+  "sheets\\motion-07.jpg",
+  "sheets\\motion-08.jpg",
+  "sheets\\motion-09.jpg",
+  "sheets\\motion-10.jpg"
+ ],
+ "timeline_note": null
+}

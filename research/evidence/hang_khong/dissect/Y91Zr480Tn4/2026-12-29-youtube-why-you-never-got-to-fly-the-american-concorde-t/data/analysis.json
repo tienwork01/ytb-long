@@ -1,0 +1,1318 @@
+{
+ "dissect_version": "3.0.0",
+ "measured_at": "2026-12-29T11:43:59",
+ "source": "https://www.youtube.com/watch?v=Y91Zr480Tn4",
+ "title": "Why You Never Got to Fly The American Concorde: The 2707 SST Story",
+ "platform_name": "Youtube",
+ "depth": "standard",
+ "cut_threshold": 0.3,
+ "hook_window_s": 3.0,
+ "analysed_seconds": 720.028,
+ "video": {
+  "width": 1280,
+  "height": 720,
+  "aspect": "16:9",
+  "fps": 30.0,
+  "duration": 720.028,
+  "video_codec": "av1",
+  "audio_codec": "aac",
+  "has_audio": true
+ },
+ "pacing": {
+  "shots": 40,
+  "cuts": 39,
+  "cuts_per_min": 3.2,
+  "cuts_found_by_second_pass": 2,
+  "uncertain_changes": 17,
+  "uncertain_at": [
+   33.05,
+   42.35,
+   69.45,
+   177.35,
+   220.75,
+   428.05,
+   486.85,
+   487.25,
+   487.55,
+   491.85,
+   492.25,
+   492.55,
+   492.85,
+   534.75,
+   565.55,
+   565.85,
+   571.55
+  ],
+  "cuts_per_min_if_all_uncertain_are_cuts": 4.7,
+  "step_changes_inside_shots": 213,
+  "picture_changes_per_min": 21.0,
+  "shot_len": {
+   "mean": 18.0,
+   "median": 7.05,
+   "min": 0.65,
+   "max": 130.03,
+   "sd": 24.04
+  },
+  "first_cut_at": 18.6,
+  "first_picture_change_at": 7.55,
+  "cuts_first_3s": 0,
+  "cuts_first_10s": 0,
+  "changes_first_3s": 0,
+  "window_s": 30,
+  "cuts_per_window": [
+   1,
+   5,
+   2,
+   0,
+   2,
+   3,
+   3,
+   0,
+   1,
+   2,
+   2,
+   1,
+   0,
+   1,
+   4,
+   3,
+   0,
+   4,
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "cuts_spark": "▂█▄▁▄▅▅▁▂▄▄▂▁▂▇▅▁▇▇▂▁▁▁▁▁",
+  "changes_per_window": [
+   7,
+   12,
+   10,
+   8,
+   10,
+   6,
+   15,
+   6,
+   16,
+   18,
+   18,
+   22,
+   1,
+   10,
+   16,
+   20,
+   15,
+   6,
+   19,
+   9,
+   5,
+   2,
+   0,
+   1,
+   0
+  ],
+  "changes_spark": "▃▅▄▃▄▃▆▃▆▇▇█▁▄▆█▆▃▇▄▂▁▁▁▁",
+  "motion_per_window": [
+   12.6,
+   10.5,
+   5.9,
+   11.3,
+   13.5,
+   15.9,
+   5.8,
+   10.3,
+   3.3,
+   0.9,
+   2.8,
+   0.4,
+   5.5,
+   4.1,
+   9.6,
+   4.3,
+   13.1,
+   14.2,
+   17.8,
+   11.7,
+   1.5,
+   4.8,
+   12.4,
+   2.4,
+   0.0
+  ],
+  "motion_spark": "▆▅▃▆▇█▃▅▂▁▂▁▃▂▅▂▆▇█▆▁▃▆▂▁"
+ },
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 18.6,
+   "dur": 18.6,
+   "changes_inside": [
+    7.55,
+    8.75,
+    13.95
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 2,
+   "start": 18.6,
+   "end": 32.567,
+   "dur": 13.97,
+   "changes_inside": [
+    21.95,
+    24.75,
+    26.85
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 3,
+   "start": 32.567,
+   "end": 48.933,
+   "dur": 16.37,
+   "changes_inside": [
+    42.35,
+    45.55,
+    46.85,
+    47.85
+   ],
+   "uncertain_inside": [
+    33.05,
+    42.35
+   ]
+  },
+  {
+   "n": 4,
+   "start": 48.933,
+   "end": 52.633,
+   "dur": 3.7,
+   "changes_inside": [
+    50.55,
+    51.65
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 5,
+   "start": 52.633,
+   "end": 55.2,
+   "dur": 2.57,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 6,
+   "start": 55.2,
+   "end": 57.8,
+   "dur": 2.6,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 7,
+   "start": 57.8,
+   "end": 61.0,
+   "dur": 3.2,
+   "changes_inside": [
+    58.85
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 8,
+   "start": 61.0,
+   "end": 63.1,
+   "dur": 2.1,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 9,
+   "start": 63.1,
+   "end": 120.5,
+   "dur": 57.4,
+   "changes_inside": [
+    63.85,
+    65.15,
+    67.25,
+    69.65,
+    85.15,
+    86.25,
+    87.35,
+    88.85,
+    105.15,
+    106.35,
+    107.55,
+    108.65,
+    109.65,
+    110.75,
+    111.75,
+    112.75
+   ],
+   "uncertain_inside": [
+    69.45
+   ]
+  },
+  {
+   "n": 10,
+   "start": 120.5,
+   "end": 126.2,
+   "dur": 5.7,
+   "changes_inside": [
+    123.05,
+    125.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 11,
+   "start": 126.2,
+   "end": 169.433,
+   "dur": 43.23,
+   "changes_inside": [
+    126.95,
+    135.45,
+    136.55,
+    137.65,
+    138.85,
+    140.05,
+    159.85,
+    167.85
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 12,
+   "start": 169.433,
+   "end": 171.8,
+   "dur": 2.37,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 13,
+   "start": 171.8,
+   "end": 174.633,
+   "dur": 2.83,
+   "changes_inside": [
+    172.75
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 14,
+   "start": 174.633,
+   "end": 201.467,
+   "dur": 26.83,
+   "changes_inside": [
+    181.45,
+    182.85,
+    184.25,
+    185.65,
+    186.95,
+    189.65,
+    194.35,
+    195.45
+   ],
+   "uncertain_inside": [
+    177.35
+   ]
+  },
+  {
+   "n": 15,
+   "start": 201.467,
+   "end": 205.8,
+   "dur": 4.33,
+   "changes_inside": [
+    202.25,
+    203.25,
+    204.25
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 16,
+   "start": 205.8,
+   "end": 209.967,
+   "dur": 4.17,
+   "changes_inside": [
+    207.85
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 17,
+   "start": 209.967,
+   "end": 262.9,
+   "dur": 52.93,
+   "changes_inside": [
+    212.75,
+    213.75,
+    216.15,
+    234.05,
+    235.05,
+    239.05,
+    240.55,
+    245.25,
+    248.55,
+    250.45,
+    253.65,
+    254.95,
+    256.55,
+    257.65,
+    259.15,
+    260.75,
+    261.75
+   ],
+   "uncertain_inside": [
+    220.75
+   ]
+  },
+  {
+   "n": 18,
+   "start": 262.9,
+   "end": 272.3,
+   "dur": 9.4,
+   "changes_inside": [
+    263.95,
+    267.25,
+    268.55,
+    269.75,
+    271.15
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 19,
+   "start": 272.3,
+   "end": 293.1,
+   "dur": 20.8,
+   "changes_inside": [
+    272.95,
+    274.45,
+    275.85,
+    277.25,
+    280.45,
+    282.55,
+    285.75,
+    289.05,
+    290.15
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 20,
+   "start": 293.1,
+   "end": 310.333,
+   "dur": 17.23,
+   "changes_inside": [
+    293.95,
+    295.05,
+    296.05,
+    297.15,
+    298.65,
+    299.95,
+    301.15,
+    302.45,
+    303.45,
+    304.95,
+    306.95,
+    308.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 21,
+   "start": 310.333,
+   "end": 327.233,
+   "dur": 16.9,
+   "changes_inside": [
+    311.45,
+    315.65,
+    317.15,
+    318.15,
+    319.15,
+    320.55,
+    321.55,
+    322.75,
+    323.75,
+    325.35
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 22,
+   "start": 327.233,
+   "end": 350.167,
+   "dur": 22.93,
+   "changes_inside": [
+    331.05,
+    333.05,
+    334.25,
+    335.45,
+    337.05,
+    338.45,
+    339.55,
+    340.65,
+    341.75,
+    342.95,
+    344.35,
+    345.45,
+    346.85,
+    347.85,
+    349.35
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 23,
+   "start": 350.167,
+   "end": 397.45,
+   "dur": 47.28,
+   "changes_inside": [
+    351.55,
+    352.55,
+    353.65,
+    354.75,
+    356.15,
+    357.25,
+    363.65,
+    394.85
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 24,
+   "start": 397.45,
+   "end": 432.0,
+   "dur": 34.55,
+   "changes_inside": [
+    402.65,
+    408.95,
+    410.05,
+    411.15,
+    412.25,
+    413.25,
+    414.65,
+    415.75,
+    420.45,
+    421.45,
+    422.45,
+    423.85,
+    424.85,
+    425.85,
+    428.05
+   ],
+   "uncertain_inside": [
+    428.05
+   ]
+  },
+  {
+   "n": 25,
+   "start": 432.0,
+   "end": 434.7,
+   "dur": 2.7,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 26,
+   "start": 434.7,
+   "end": 436.0,
+   "dur": 1.3,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 27,
+   "start": 436.0,
+   "end": 441.033,
+   "dur": 5.03,
+   "changes_inside": [
+    437.05,
+    439.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 28,
+   "start": 441.033,
+   "end": 450.233,
+   "dur": 9.2,
+   "changes_inside": [
+    444.35,
+    447.35,
+    448.75
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 29,
+   "start": 450.233,
+   "end": 456.433,
+   "dur": 6.2,
+   "changes_inside": [
+    451.15,
+    452.35,
+    454.15,
+    455.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 30,
+   "start": 456.433,
+   "end": 463.267,
+   "dur": 6.83,
+   "changes_inside": [
+    457.05,
+    459.25,
+    460.85,
+    462.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 31,
+   "start": 463.267,
+   "end": 511.3,
+   "dur": 48.03,
+   "changes_inside": [
+    464.45,
+    468.95,
+    470.75,
+    471.95,
+    472.95,
+    473.95,
+    475.75,
+    476.85,
+    479.95,
+    481.35,
+    483.15,
+    484.25,
+    485.45,
+    488.65,
+    490.35,
+    496.65,
+    497.75,
+    499.35,
+    500.35,
+    501.35,
+    502.75,
+    504.15,
+    505.15,
+    506.55
+   ],
+   "uncertain_inside": [
+    486.85,
+    487.25,
+    487.55,
+    491.85,
+    492.25,
+    492.55,
+    492.85
+   ]
+  },
+  {
+   "n": 32,
+   "start": 511.3,
+   "end": 514.567,
+   "dur": 3.27,
+   "changes_inside": [
+    512.25,
+    513.55
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 33,
+   "start": 514.567,
+   "end": 521.833,
+   "dur": 7.27,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 34,
+   "start": 521.833,
+   "end": 524.333,
+   "dur": 2.5,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 35,
+   "start": 524.333,
+   "end": 562.2,
+   "dur": 37.87,
+   "changes_inside": [
+    540.35,
+    541.55,
+    542.55,
+    543.65,
+    544.65,
+    545.65,
+    547.15,
+    548.15,
+    549.55,
+    550.55,
+    551.55,
+    553.15,
+    554.45,
+    555.45,
+    556.95
+   ],
+   "uncertain_inside": [
+    534.75
+   ]
+  },
+  {
+   "n": 36,
+   "start": 562.2,
+   "end": 562.85,
+   "dur": 0.65,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 37,
+   "start": 562.85,
+   "end": 565.133,
+   "dur": 2.28,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 38,
+   "start": 565.133,
+   "end": 568.367,
+   "dur": 3.23,
+   "changes_inside": [],
+   "uncertain_inside": [
+    565.55,
+    565.85
+   ]
+  },
+  {
+   "n": 39,
+   "start": 568.367,
+   "end": 590.0,
+   "dur": 21.63,
+   "changes_inside": [
+    581.15,
+    582.15,
+    583.15,
+    584.25,
+    585.85,
+    588.65
+   ],
+   "uncertain_inside": [
+    571.55
+   ]
+  },
+  {
+   "n": 40,
+   "start": 590.0,
+   "end": 720.028,
+   "dur": 130.03,
+   "changes_inside": [
+    593.95,
+    595.75,
+    600.95,
+    604.35,
+    605.35,
+    608.45,
+    617.95,
+    648.75,
+    658.15,
+    708.25
+   ],
+   "uncertain_inside": []
+  }
+ ],
+ "platform": {
+  "id": "Y91Zr480Tn4",
+  "title": "Why You Never Got to Fly The American Concorde: The 2707 SST Story",
+  "description": "Watch More Mustard Videos & Support The Channel:  https://go.nebula.tv/mustard\n\nPatreon: https://www.patreon.com/MustardChannel\nMustard Store: https://mustardchannel.com/\nInstagram: https://www.instagram.com/mustard_channel\nTwitter:  https://twitter.com/MustardVideos\nFacebook: https://www.facebook.com/Mustard-109952378202335\n\nSpecial thanks to Periscope Film (https://www.youtube.com/PeriscopeFilm) for letting us use exclusive and rare footage for this video! Checkout their YouTube channel for a  huge collection of exciting historical footage.\n\nIt was to fly even faster than the Concorde, at speeds approaching Mach 3. And even carry more passengers. It would have flown the distance from Los Angeles to New York in under two hours. America’s effort to build a supersonic airliner was an ambitious project spanning a decade and costing a billion in government funding. But even an army of aerospace engineers and the latest in aviation technology was not enough to get America’s Supersonic Transport (SST) off the ground. \n\nIn 1962, the British and French announced a partnership to build the world’s first supersonic airliner, the Concorde. A few months later, the Soviets also jumped into the race with SST plans of their own supersonic airliner, the Tupolev 144. As America had watched these programs transform from concepts into serious enterprises, officials began to worry about maintaining America’s lead in civil aviation. \n\nSo in 1962, President Kennedy announced that the U.S. government would help fund the development of an American supersonic transport. Manufacturers were invited to participate in a design competition. Design entries from Lockheed (L-2000) and North American Aviation (NAC-60) were reviewed. After years of evaluation, Boeing’s 2707 was selected as the winning design.\n\nBut it turns out that building an SST significantly faster and larger than the Concorde would be enormously challenging, requiring completely new aviation designs and technologies. As the 1960s wore on, the Boeing 2707 program was plagued by technical setbacks, and the program’s ambitious goals were not being met. An anti-SST movement had grown around opposition to sonic booms and other environmental concerns. \n\nWhen funding for the Boeing 2707 project was canceled in 1971, foreign competition and concerns about national prestige were not enough to offset political, economic and environmental pressures. The public’s view of government programs and optimism over technology had waned. Over the course of the 1960’s, the world had changed. #SST #Boeing2707 #Airplanes\n\nGo to http://audible.com/mustard or text 'mustard' to 500-500 to get one free audiobook and a 30 day free trial of Audible\n\nThanks for watching! Please Like, Comment and Subscribe!",
+  "uploader": "Mustard",
+  "uploader_id": "@MustardChannel",
+  "channel": "Mustard",
+  "channel_follower_count": 2400000,
+  "channel_is_verified": true,
+  "upload_date": "20180306",
+  "timestamp": 1520362888,
+  "duration": 720,
+  "view_count": 13112454,
+  "like_count": 117398,
+  "comment_count": 5900,
+  "tags": [
+   "2707",
+   "Boeing 2707",
+   "Concorde",
+   "SST",
+   "Supersonic",
+   "Passenger Plane",
+   "Supersonic Airliner",
+   "Sonic Boom",
+   "Operation Bongo",
+   "Fastest Airliner",
+   "Soviet",
+   "2707 documentary",
+   "Turbojet",
+   "Civil Aviation",
+   "Swing Wing",
+   "Aviation History",
+   "american sst aircraft",
+   "Lockheed L-2000",
+   "pan-am",
+   "Supersonic Transport Aircraft",
+   "American Concorde",
+   "Tupolev Tu-144",
+   "Supersonic Passanger Jet",
+   "Boeing Model 733",
+   "National Supersonic Transport Program",
+   "Sonic Boom Ban",
+   "FAA sonic boom",
+   "NAC-60 SST",
+   "Mustard",
+   "Mach 3 Airliner",
+   "sst"
+  ],
+  "categories": [
+   "Education"
+  ],
+  "webpage_url": "https://www.youtube.com/watch?v=Y91Zr480Tn4",
+  "extractor_key": "Youtube",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "age_limit": 0,
+  "availability": "public",
+  "live_status": "not_live",
+  "media_type": "video"
+ },
+ "engagement": {
+  "likes_per_1k_views": 9.0,
+  "comments_per_1k_views": 0.45,
+  "views_per_follower": 5.46,
+  "age_days": 3220,
+  "views_per_day": 4072
+ },
+ "replays": {
+  "peaks": [
+   {
+    "start": 691.2,
+    "end": 698.4,
+    "value": 1.0
+   },
+   {
+    "start": 489.6,
+    "end": 496.8,
+    "value": 0.18
+   },
+   {
+    "start": 129.6,
+    "end": 136.8,
+    "value": 0.11
+   }
+  ],
+  "lowest": {
+   "start": 684.0,
+   "end": 691.2,
+   "value": 0.0
+  },
+  "curve_spark": "▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁█▁",
+  "top_moment_outside_window": null
+ },
+ "comments": [
+  {
+   "likes": 7400,
+   "text": "I never got to fly ANY supersonic. Born into this world too late. 😔",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 5300,
+   "text": "The idea of flying across the country in two hours probably sounded much more interesting in a time when you didn't have to show up to the airport 2 hours early for security and lines, didn't spend an hour getting to the airport, and didn't have a 1 hour drive or worse through traffic to get to your",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 4800,
+   "text": "Fun fact, Boeing did not know how to overcome the problems of B2707 because they did not sign up for Audible's \"How to build supersonic planes 101\"",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 4100,
+   "text": "Thanks for watching! Just quick note... I made a typo @ 1:47 .. it should read \"Convair\" not \"Corvair\". Good luck getting a Corvair to hit Mach 1 ;)",
+   "by_creator": true,
+   "pinned": true
+  },
+  {
+   "likes": 3800,
+   "text": "\"Why you never got to fly the American Concorde.\" I never got to fly on the ordinary Concorde to begin with...",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2400,
+   "text": "I'm suprised lockheed didn't get the green light to make it considering their SR 71 Blackbird success.... And yes i do know about the blackbirds fuel issues and expensive build process. Doesn't mean that with future improvements it couldn't of been improved 👍 thanks for the likes and comments",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1700,
+   "text": "America: Stop that program Engineer: Why? America: It causes many problems Engineer: Ok America: But I have an idea Engineer: Yes? America: Lets make a super sonic spy plane! Engineer: ... America: Would you agree? Engineer: Do you have enough funds for that? America: Yes Engineer: Aight Lets do thi",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1600,
+   "text": "USA: Ohh thats a nice foreign plane you have there, it would be a shame if someone BANNED It",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1300,
+   "text": "There aren't many YouTube channel's editing and animation I would describe as \"sexy,\" but this is definitely one of them. Are you using a CAD program to create 3D models?",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1200,
+   "text": "Video: “But this made the plane rear heavy and this meant the 2707 needed...” Me: MCAS",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1100,
+   "text": "4:54: \"The 2707 would be powered by by 4 turbojets fitted with afterburners. To counter the heat they generated they were uniquely positioned under the aircraft at the rear. But this made the plane rear heavy and that meant the 2707 was able to pull fucking dank wheelies\"",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1000,
+   "text": "I remember the sonic boom on a semi-regular basis as a boy in Kentucky. I also remember seeing aircraft flying well ahead of the sound of their engines. My father explained that the jet was flying faster than sound. This was in the early 1960s. A few years later, sonic booms were absent from the ski",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 777,
+   "text": "Not enough is made of the design criteria having to be \"bigger and faster\" than the Concorde. Had they just wanted to compete rather than seek to overshadow Concorde, the build would have been a much easier proposition.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 665,
+   "text": "I’m gonna create a channel called “Ketchup” just to rival you",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 651,
+   "text": "Damn, 3 times the speed of sound would be 2301.807MPH, which would have made the route NY-London go from 7 hours to an hour and a half. Just imagine... :(",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 618,
+   "text": "Wow.. The government listened to citizens once upon a time.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 616,
+   "text": "\"Operation Bongo\", that's some big brain naming.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 575,
+   "text": "They can make multiple SR-71 Blackbirds but not an american concorde (Talking bout the material thing. I mean they have that much titanium. Why the shortage of material tho)",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 532,
+   "text": "Your animation of the folding wing 2707 is totally stunning.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 490,
+   "text": "Imagine how many more complaints there would have been if supersonic aircraft created hadoukens instead of sonic booms.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 404,
+   "text": "we're approaching 2020 and we still dont fly anything remotely close to this. and Elon wants to fly people with rockets....lmfao",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 400,
+   "text": "I remember when the space shuttles would fly in from the Pacific, over Southern CA, and land into Edwards AFB. Not only would the supersonic boom not only create that booming sound, but shake buildings with a quick jolt, similarly to a 3.0-4.0 earthquake. It always freaked people out!",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 396,
+   "text": "The irony is that Boeing gave up and build a giant cargo ship instead... which came to be no other than the 747. Yes, a humble cargo (hence the raised cockpit). It became the most successful airliner ever.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 390,
+   "text": "Your production quality man!! 👌🏼👌🏼👌🏼👌🏼",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 363,
+   "text": "Mom worked in Boeing's wind tunnel section as an engineering aid, among other thing plotting the test results by hand. When Boeing opened up viewing of the SST mockup mom took me along. I remember it had a complete interior, It was probably pretty narrow but I was still small enough I didn't really ",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 349,
+   "text": "I've experienced the sonic boom from an SR-71 overflight. It's impressive.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 336,
+   "text": "Beautiful graphics and an engaging story. As always :) Thank you for working on this!",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 298,
+   "text": "One thing you failed to mention was that when Nixon canceled the contract it cost the taxpayers more in penalties than if they had completed the 2 prototypes. When informed by Bill Allen, CEO of Boeing he (Nixon) tried to reverse the announcement. Unfortunately the numerous subcontractors that had b",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 272,
+   "text": "when you can't compete with other peoples, so you ban their creations Edit: boy everyone sure is at each other's throats when it comes to this argument. Edit 2: at first i meant this as a joke because the story of the American supersonic transportwas very similiar to the \"if you can't beat it ban it",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 270,
+   "text": "Fun Fact- The Boeing 2707 almost crippled Boeing economically but was ultimately saved by an aircraft that was meant to be a stopgap. And that aircraft was the 747",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 241,
+   "text": "I live in Leeds in the UK and can remember when a jet went overhead at super sonic speeds a couple of years ago, my whole house shook, at the time I thought a bomb had gone off, I can definitely see why people would complain lol",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 237,
+   "text": "When you look back on it now, that was one particular project Boeing never should have gotten. Lockheed had far more experience in building supersonic aircraft having built among other things the SR-71 reconnaissance aircraft for the Air Force. The government made a big mistake.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 232,
+   "text": "I often wondered why America tried everything to ban concord flights to US it all make sense now",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 202,
+   "text": "Even in 2018, the 2707 looks very futuristic. But lots of technical challenges held it back. Nice video.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 190,
+   "text": "As a little kid, I was the proud owner of a battery operated metal American SST toy in Pan American livery - complete with operating swing wings and lighted engines. In good condition, these things are worth a fortune today.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 181,
+   "text": "This is fascinating. The last video I made is about the future of supersonic commercial flight, and many of the companies working on \"the new Concorde\" are based in the United States. So we may still get the chance!",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 167,
+   "text": "You should do a video on the Canadian Avro arrow",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 155,
+   "text": "I flew the British Concorde in 1981 or '82. Seeing the curvature of the horizon was the most exciting thing about it. Very tiny fuselage. Two by two seats. No laying down on a three across - as luxury flights often afforded back then.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 150,
+   "text": "Shorter explanation: Boeing didn't like that it didn't start with a '7'.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 137,
+   "text": "Who cares about studying when mustard uploads ?!",
+   "by_creator": false,
+   "pinned": false
+  }
+ ],
+ "loudness": {
+  "integrated_lufs": -20.5,
+  "range_lu": 5.8,
+  "true_peak_dbfs": 0.1
+ },
+ "transcript_note": null,
+ "transcript": {
+  "model": "small",
+  "language": "en",
+  "language_probability": 0.995
+ },
+ "speech": {
+  "words": 1736,
+  "first_word_at": 7.88,
+  "last_word_end": 705.7,
+  "speech_share_of_video": 0.97,
+  "wpm": 149,
+  "wpm_excluding_pauses": 170,
+  "window_s": 30,
+  "wpm_per_window": [
+   120,
+   98,
+   164,
+   144,
+   160,
+   158,
+   150,
+   134,
+   124,
+   148,
+   150,
+   146,
+   144,
+   146,
+   158,
+   148,
+   152,
+   144,
+   150,
+   146,
+   142,
+   172,
+   176,
+   98,
+   0
+  ],
+  "wpm_spark": "▆▅█▇██▇▇▆▇▇▇▇▇█▇▇▇▇▇▇██▅▁",
+  "pauses": {
+   "count": 137,
+   "per_min": 11.8,
+   "median_s": 0.54,
+   "p90_s": 0.73,
+   "max_s": 9.08,
+   "longest": [
+    {
+     "at": 32.02,
+     "length_s": 9.08,
+     "next_word": "The"
+    },
+    {
+     "at": 363.14,
+     "length_s": 2.56,
+     "next_word": "To"
+    },
+    {
+     "at": 393.04,
+     "length_s": 1.76,
+     "next_word": "At"
+    },
+    {
+     "at": 246.96,
+     "length_s": 1.24,
+     "next_word": "And"
+    },
+    {
+     "at": 544.9,
+     "length_s": 1.12,
+     "next_word": "The"
+    },
+    {
+     "at": 166.92,
+     "length_s": 1.0,
+     "next_word": "Over"
+    },
+    {
+     "at": 485.88,
+     "length_s": 0.98,
+     "next_word": "Growing"
+    },
+    {
+     "at": 666.74,
+     "length_s": 0.94,
+     "next_word": "Recently,"
+    }
+   ]
+  },
+  "sentences": 101,
+  "words_per_sentence": 17.2,
+  "questions": 0,
+  "you_per_100_words": 0.2,
+  "number_mentions": 71,
+  "fillers": 0,
+  "low_confidence_words": 27,
+  "first_sentence": "It would have flown nearly three times the speed of sound and carried more than 250 passengers the distance from New York to Los Angeles in under two hours."
+ },
+ "voice": {
+  "median_hz": 108,
+  "p10_hz": 87,
+  "p90_hz": 141,
+  "range_semitones": 8.3,
+  "variability_semitones": 3.4,
+  "register": "low",
+  "expressiveness": "moderate",
+  "sentence_endings": {
+   "rise": 50,
+   "fall": 18,
+   "level": 28
+  }
+ },
+ "emphasis": [
+  {
+   "at": 13.84,
+   "word": "passengers",
+   "loud_z": 2.6,
+   "pitch_z": 1.4
+  },
+  {
+   "at": 19.42,
+   "word": "development",
+   "loud_z": 2.0,
+   "pitch_z": 2.7
+  },
+  {
+   "at": 26.26,
+   "word": "airlines",
+   "loud_z": 1.8,
+   "pitch_z": 2.4
+  },
+  {
+   "at": 55.38,
+   "word": "propeller",
+   "loud_z": 1.6,
+   "pitch_z": 2.6
+  },
+  {
+   "at": 60.16,
+   "word": "while",
+   "loud_z": 2.5,
+   "pitch_z": 1.4
+  },
+  {
+   "at": 65.64,
+   "word": "Air",
+   "loud_z": 2.0,
+   "pitch_z": 2.7
+  },
+  {
+   "at": 219.48,
+   "word": "Manufacturers",
+   "loud_z": 2.0,
+   "pitch_z": 1.8
+  },
+  {
+   "at": 293.32,
+   "word": "2707",
+   "loud_z": 1.9,
+   "pitch_z": 2.3
+  },
+  {
+   "at": 342.02,
+   "word": "passengers,",
+   "loud_z": 1.7,
+   "pitch_z": 2.3
+  },
+  {
+   "at": 373.38,
+   "word": "swing",
+   "loud_z": 1.5,
+   "pitch_z": 2.9
+  },
+  {
+   "at": 461.16,
+   "word": "realities",
+   "loud_z": 2.2,
+   "pitch_z": 1.3
+  },
+  {
+   "at": 623.84,
+   "word": "course",
+   "loud_z": 1.7,
+   "pitch_z": 2.3
+  }
+ ],
+ "bed": {
+  "speech": true,
+  "voice_level_dbfs": -27.1,
+  "level_in_pauses_dbfs": -39.8,
+  "intro_level_dbfs": -20.3,
+  "outro_level_dbfs": -27.6,
+  "bed_present": true,
+  "bed_below_voice_db": 12.7,
+  "bed_texture": "tonal (music-like)",
+  "bed_flatness": 0.012
+ },
+ "tempo": {
+  "bpm": 156,
+  "confidence": 0.78,
+  "measured_from_s": 705.7,
+  "to_s": 720.0
+ },
+ "cut_accents": {
+  "cuts_checked": 39,
+  "median_jump_at_cuts_db": 7.6,
+  "median_jump_elsewhere_db": 6.3,
+  "share_of_cuts_louder_than_usual": 0.33,
+  "likely_sfx_on_cuts": false
+ },
+ "sheets": [
+  "sheets\\hook.jpg",
+  "sheets\\shots-01.jpg",
+  "sheets\\shots-02.jpg",
+  "sheets\\shots-03.jpg",
+  "sheets\\shots-04.jpg",
+  "sheets\\most-replayed.jpg",
+  "sheets\\cover.jpg",
+  "sheets\\timeline-01.jpg",
+  "sheets\\timeline-02.jpg",
+  "sheets\\timeline-03.jpg",
+  "sheets\\timeline-04.jpg",
+  "sheets\\transitions-01.jpg",
+  "sheets\\transitions-02.jpg",
+  "sheets\\transitions-03.jpg",
+  "sheets\\transitions-04.jpg",
+  "sheets\\motion-01.jpg",
+  "sheets\\motion-02.jpg",
+  "sheets\\motion-03.jpg",
+  "sheets\\motion-04.jpg",
+  "sheets\\motion-05.jpg",
+  "sheets\\motion-06.jpg",
+  "sheets\\motion-07.jpg",
+  "sheets\\motion-08.jpg",
+  "sheets\\motion-09.jpg",
+  "sheets\\motion-10.jpg"
+ ],
+ "timeline_note": null
+}

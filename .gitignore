@@ -37,3 +37,15 @@ research/sources/**/*.jpg
 research/sources/**/*.jpeg
 research/sources/**/*.mp4
 research/sources/**/*.webm
+
+# KEY hàng không: file tải về và khung hình mẫu, không đưa vào git
+research/sources/hang-khong/
+
+# Ảnh chụp và log của trình duyệt Playwright
+.playwright-mcp/
+
+# Công cụ phụ: môi trường, Tesseract giải nén, mô hình rembg (tải lại được)
+tools/media/.venv/
+tools/media/bin/
+tools/media/models/
+research/evidence/hang_khong/dissect/_video/

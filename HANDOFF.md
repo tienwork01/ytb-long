@@ -26,8 +26,8 @@ Kênh YouTube video dài cho khán giả Mỹ, định vị "How do we know?" (l
 - Không bịa dữ liệu. Mỗi con số trong video phải có trong `facts` của JSON, kèm nguồn.
 - Hình phải phân biệt rõ: hóa thạch có thật, phần suy đoán, sinh vật đang sống. Cảnh 3D luôn có nhãn RECONSTRUCTION hoặc ILLUSTRATION.
 - Chưa được làm nếu người dùng chưa đồng ý: xuất bản, dùng dịch vụ mất phí, tải thêm file, cài thêm gói. Đã được phép cài: Remotion, Kokoro, Tesseract, chỉ trong dự án.
-- Không dùng yt-dlp hoặc tự động lấy dữ liệu YouTube cho đến khi người dùng chốt cách lấy.
-- Không gửi tên, email hay thông tin dự án ra dịch vụ ngoài.
+- Được tải video YouTube để nghiên cứu đối thủ (người dùng cho phép ngày 29/12/2026). Chỉ học nhịp và cấu trúc, không dùng lại hình hay lời của video gốc, không dùng cookie của trình duyệt.
+- Không gửi tên, email hay thông tin dự án ra dịch vụ ngoài. **Ngoại lệ người dùng đồng ý ngày 29/12/2026:** được đưa lời đọc của các tập lên Google Colab (tài khoản Colab của người dùng, qua Chrome của người dùng) để tạo giọng và căn mốc thời gian. Không đưa tư liệu, kịch bản đầy đủ hay thông tin khác.
 - Bên dựng hình không sửa `studio/verify/`. Bên viết bộ kiểm chỉ đọc `CONTRACT.md`, không đọc mã dựng hình.
 - Kiểm trượt thì xem khung hình để biết cảnh sai hay thước đo sai, rồi sửa đúng chỗ. Không nới sai số cho qua.
 
@@ -45,6 +45,7 @@ Kênh YouTube video dài cho khán giả Mỹ, định vị "How do we know?" (l
 | Phim tập 2 (OG22) | **Xong bản 6**, chưa đăng, người dùng chưa xem: `studio/out/og22/ban-6.mp4` (giống `full.mp4`) và `ban-6.srt`. 13:14, 23.807 khung, 67/67 cảnh đạt, đỉnh −2,99 dBFS. Đã sửa mã chung `src/kit/Shots.tsx`, `src/scenes/BarsScene.tsx`, `src/episode.ts` |
 | Điểm tập 2 | Bản 5: 7,0 (Claude), 6,5 (Codex). Bản 6, cùng đề bài: 7,0 và 7,0. Lỗi còn lại: `research/evidence/studio/og22_blind_score.md` |
 | Máy Windows | Đã cài và chạy thử ngày 25/12/2026: 0-02 của OG22 trượt kiểm độ dày viền vì khung JPEG, đã sửa bằng khung PNG và nay đạt, xem mục 4 việc 5 |
+| KEY mới (nghiên cứu riêng) | **Người dùng chốt ngày 28/12/2026:** hàng không và cỗ máy thời Chiến tranh Lạnh, có 30 tập (báo cáo 12). Phương án 2 đã kiểm và không mạnh hơn (báo cáo 13). Vòng dò ngách thứ ba cũng không thấy ngách nào hơn rõ (báo cáo 14). Đã tải 5 file (khoảng 34 MB), làm 3 khung mẫu và chấm mù: Codex 7,5/10, Claude mới 6/10 (`research/evidence/hang_khong/khung_mau_cham_mu.md`). Chưa có tên kênh, chưa có kịch bản |
 | Bộ kiểm | Mã `src/` đã đổi khi làm tập 2, nên `ready_scenes.py --episode og16` báo cảnh cũ; phim OG16 đã chốt không bị ảnh hưởng, đừng dựng lại. `red_test.py` bắt 8/8 lỗi cài sẵn; bài thử của bộ kiểm: 104 bài, 2 bài cũ trượt (`test_round16`, cảnh 8-01 và 6-05) |
 
 **Yếu nhất:** đĩa đốt sống lặp ở 6:32 đến 7:37, biểu đồ giữ lâu ở 3:12 đến 3:47, cá trong suốt lặp nhiều; nhãn AI nên to hơn và có nền tối.
@@ -74,6 +75,13 @@ Mỗi công cụ chỉ thử một ảnh. Ảnh ChatGPT đã tải và dùng tro
    **6 tranh ChatGPT mới đã ghép:** 1-06 clay-tooth, 2-05 scan-lab, 4-04 old-photos, 5-02 fossil-tray, 6-06 shark-shadow, 8-07 dusk-cliff.
    Clip cá mập trắng có sẵn mà chưa dùng: white-below, white-rise, white-dive, white-jaws, white-boat, white-bait.
 2. Chờ quyết định: tải khoảng 14 file tư liệu thật (khoảng 155 MB), giọng đọc, tên kênh.
+   **KEY hàng không:** đã có khung mẫu và điểm chấm mù. Việc tiếp theo:
+   - Luật phong cách đã viết ngày 28/12: `docs/LUAT_PHONG_CACH_HANG_KHONG.md` (5 loại cảnh, cỡ chữ, màu, nguồn phim, nhãn nguồn, số, kiểm trước và sau khi dựng). Chưa áp vào tập nào; chưa kiểm quyền dùng font Bahnschrift, Consolas.
+   - Skill cho kênh: `research/reports/15_skill_cho_kenh_hang_khong.md`. 9 skill dùng lại được; `ocean-shot-look` và `verify-ocean-studio` phải viết bản hàng không; studio thiếu 4 loại cảnh (bản vẽ chuyển động, trang tài liệu, thẻ thông số, bản đồ); `remotion-best-practices` ghi ở mục 7 nhưng máy này chưa cài; chưa có công cụ tra NTRS. Skill phân tích ngược video đối thủ (mục 5): nên thử `dissect` và `reverse-engineer-video` trên file người dùng tự đưa vào; chưa cài, cần xin phép (khoảng 600 MB gói Python). Mục 6: 13 nhu cầu, phần lớn không có skill sẵn; danh sách tự viết và danh sách cần xin phép ở mục 7.
+   - Giọng đọc: `research/reports/16_giong_doc.md`. Kokoro hạng khoảng 76/116 (Elo 1062) trên Artificial Analysis. Đề xuất nghe mù 4 nhánh: Kokoro hiện tại, Phonon 31M (Apache 2.0, chạy CPU, Elo 1107), Ming-3.0-tts 0.5B (MIT, chỉnh cảm xúc bằng lời, CPU chưa kiểm), ElevenLabs v4 (Elo 1344, khoảng 22 USD/tháng). Người dùng bỏ mọi lựa chọn mất phí và yêu cầu chạy được trên máy (mục 6 báo cáo 16): Phonon gần như chắc chạy được (65 MB và chương trình `ptts` cho Windows 8 MB); Ming chưa chắc vì tác giả chỉ thử trên GPU. Người dùng chọn thử trên Colab: notebook `research/scripts/giong_doc/thu_giong_colab.ipynb` (sinh từ `build_notebook.py`) cho Kokoro, Phonon, Qwen3-TTS 1.7B và Ming 0.5B đọc cùng đoạn văn mẫu về CID 1984, đo tốc độ, chỉnh cùng âm lượng, đóng gói nghe mù. Codex đã review 2 lượt, đã sửa. Đã chạy trên Colab ngày 29/12/2026, bằng Chrome của người dùng: 13 mẫu. Gói nghe mù ở `Downloads\nghe_mu.zip`, đáp án chưa mở ở `Downloads\dap_an_CHUA_MO.zip`. Phonon RTF khoảng 0,4 trên CPU; Qwen và Ming khoảng 2,1–2,6 trên T4. Chấm tự động (UTMOS, Whisper, cao độ) xếp mẫu 01 đầu nhóm; mở đáp án: mẫu 01 là Qwen3-TTS VoiceDesign `design_tense`. Chờ người dùng nghe các mẫu 01, 08, 13, 02, 04 và chốt. Đang làm: skill `aviation-retention` (cách giữ chân người xem). Bước 1 tìm hiểu xong: `research/reports/17_giu_chan_nguoi_xem.md`. Người dùng cho phép tải video YouTube ngày 29/12/2026. Bước 2 đang chạy `dissect` trên 3 video: Mustard MiG-25 (`W1L1sU0uI0o`), Airspeed F-82 (`X0zW1YFMCIE`), Found And Explained drone CIA 1960 (`ysjz7KjNYOA`), Mustard Boeing 2707 (`Y91Zr480Tn4`) và Airspeed Spirit of St. Louis (`N4pMhLZNEaE`, video nổi nhất kênh, 2,37 triệu lượt xem), hai video sau do người dùng yêu cầu thêm, kết quả ở `research/evidence/hang_khong/dissect/`. Đã đo xong cả 5 video ngày 29/12/2026; kết quả và bảng so sánh ở mục 6–7 của báo cáo 17. Đã viết skill `.claude/skills/aviation-retention/` (Codex review 3 lượt, đã sửa). Chưa áp vào tập nào; các mốc là mục tiêu tạm, chỉnh theo đồ thị giữ chân sau mỗi tập. yt-dlp toàn cục bản cũ bị lỗi 403; `dissect` tự chuyển sang `uvx yt-dlp --impersonate chrome` thì tải được. Khi `dissect` tải lỗi khóa file trên Windows, tải trước bằng `uvx --from "yt-dlp[default,curl-cffi]@latest" yt-dlp --impersonate chrome` vào `research/evidence/hang_khong/dissect/_video/` (đã gitignore) rồi đo trên file.
+   - Chọn tập 1 trong 18 tập giữ ở báo cáo 12; nên chọn tập có phim NASA chuyển số tốt, như CID 1984.
+   - Muốn so trực tiếp với đối thủ thì cần người dùng chụp khung hình Airspeed, Found And Explained, Mustard.
+   File tải về và khung mẫu nằm ở `research/sources/hang-khong/` (không vào git). Wikimedia trả lỗi 429 nếu ffmpeg tua qua mạng; dùng `research/scripts/hang_khong/webm_ranges.py` để lấy đúng khoảng byte.
 3. Trước khi xuất bản: người nghe kiểm giọng và nhạc, xác nhận giấy phép clip cá mập chanh trên Vimeo, khai báo nội dung AI, ghi nguồn tư liệu trong mô tả.
 4. Sửa cảnh nào thì chạy lại, trong `studio/`:
 
@@ -103,6 +111,21 @@ Mỗi công cụ chỉ thử một ảnh. Ảnh ChatGPT đã tải và dùng tro
 | Người kiểm chéo | Codex CLI | Viết `studio/verify/` |
 
 Máy: GTX 1650 Ti 4 GB, 8 luồng CPU, RAM 16 GB.
+
+**Chia việc giữa máy nhà và Colab (KEY hàng không, người dùng chốt ngày 29/12/2026):**
+
+| Bước | Làm ở đâu | Lý do |
+|---|---|---|
+| Tạo giọng (Qwen3-TTS, nếu chốt giọng này) | Colab miễn phí, T4 | Cần GPU NVIDIA; máy Windows chỉ có AMD RX 550 |
+| Căn mốc từng từ (WhisperX) | Colab, cùng phiên | Có GPU thì nhanh |
+| Xử lý phim lưu trữ, tiếng cũ (ffmpeg) | Máy nhà | CPU, file lớn |
+| Dựng Remotion, bộ kiểm, ghép, thumbnail, QA | Máy nhà | Remotion gần như chỉ dùng CPU; Colab chỉ 2 nhân, phải tải lại tư liệu mỗi phiên, cấm Remotion Studio trên bản miễn phí |
+
+- Mỗi tập chỉ đưa lời đọc lên Colab. Mang về file WAV và mốc thời gian từng từ.
+- Chia lời theo cảnh, xong đoạn nào lưu ngay đoạn đó vào Drive hoặc tải về, vì Colab tắt máy là mất file.
+- Tạo giọng sớm, không để sát ngày đăng, vì Colab không bảo đảm cấp GPU.
+- Giới hạn Colab và cách tăng tốc (gom nhiều câu một lượt, float16): `research/reports/16_giong_doc.md`.
+- Chưa đo tốc độ dựng Remotion trên Colab.
 
 **Dòng chảy:** `episodes/og16.json` → giọng đọc → cảnh 3D và tư liệu thật vào `public/assets` → Remotion ra `out/og16/ID.mp4` → bộ kiểm đo trên MP4 → ghép thành `full.mp4`.
 
@@ -151,13 +174,38 @@ Mã, kịch bản, bằng chứng và luật nằm trong git từ 25/12/2026. Ph
 | Bảng âm thanh theo mốc, sổ bản quyền âm thanh | `sound-design-foley` |
 | Chuyển động vật thể 3D, kiểm khung hình khi máy quay chạy | `blender-animation`, `blender-camera-framing` |
 | Dựng 3D và ánh sáng | `blender-core`, `blender-lighting-lookdev`, `blender-asset-qa` |
-| Sửa component Remotion | `remotion-best-practices` |
+| Sửa component Remotion, bản đồ, phụ đề, dựng | `remotion-best-practices` (cửa vào), `remotion-markup`, `remotion-maps`, `remotion-captions`, `remotion-render`… (cài 29/12/2026) |
+| Kiểm sự thật kịch bản trước khi đăng | `fact-check-workflow` (cài 29/12/2026) |
+| Tạo giọng, mốc từng từ trên Colab bằng Chrome của người dùng | `colab-voice` (của dự án, viết 29/12/2026; phần làm tập thật ở mục 7 của skill chưa thử) |
+| Phân tích ngược video đối thủ (link YouTube hoặc file) | `dissect`, `reverse-engineer-video` (cài 29/12/2026) |
+| Khung tập, mở đầu, kết, nhịp lời và hình, kiểm bản dựng bằng `dissect`, đọc đồ thị giữ chân (KEY hàng không) | `aviation-retention` (của dự án, viết 29/12/2026 từ 5 video đối thủ; mục tiêu tạm) |
+| OCR bản scan, đổi bản vẽ sang SVG, tách nền thumbnail | `tools/media/media_tools.py` (`ocr`, `trace`, `cutout`) |
 | Nhịp dựng và ghép phim | `ecc:video-editing` |
 | Hai người review độc lập | `ecc:santa-method` |
 | Giao việc cho Codex | `delegate-coding` |
 | Trước khi viết mã | `coding-standards` |
 
 Các con số trong skill viết kịch bản và tiêu đề là giả thuyết, không trích như sự thật. Skill mới phải đọc kiểm an toàn trước khi cài.
+
+**Cài ngày 29/12/2026, người dùng yêu cầu "cài toàn bộ skill và công cụ hỗ trợ":**
+- **15 skill**, đọc kiểm trong thư mục cách ly trước khi chép:
+  - 12 skill Remotion từ `remotion-dev/skills`, commit `f5a5c35`. Bỏ `remotion-license` (có luồng mua giấy phép) và `remotion-saas`.
+  - `fact-check-workflow`, MIT, commit `a357198`.
+  - `dissect`, MIT, commit `c18fbe2`.
+  - `reverse-engineer-video`, MIT, simcraft commit `426b190`.
+  - Đầu mỗi skill có ghi chú luật dự án. `dissect` được nhận link YouTube từ 29/12/2026, không dùng cookie.
+- **Sửa cho chạy được trên máy này:**
+  - `dissect`: ghim `numpy<2.4`.
+  - `reverse-engineer-video`: venv riêng có `av<16`, đổi `-filter_script:v` thành `-/filter:v` cho ffmpeg 9.
+  - Cả hai đã chạy thử trên video mẫu.
+- **Công cụ trong `tools/media`** (uv, Python 3.12):
+  - OCRmyPDF 17.16, đọc trang bằng pypdfium2, không cần Ghostscript.
+  - vtracer 1.1, rembg 2.0.98 với mô hình `isnet-general-use`. Đã xóa mô hình mặc định `bria-rmbg`: giấy phép cấm thương mại theo hiểu biết của Claude, **chưa mở trang giấy phép để kiểm**.
+  - Tesseract 5.4.0 giải nén từ bộ cài UB Mannheim vào `tools/media/bin/tesseract`, không chạy bộ cài.
+  - Cả 3 lệnh đã thử thật.
+  - `bin/`, `models/`, `.venv/` không đưa vào git.
+- **Giấy phép Remotion:** miễn phí cho cá nhân và tổ chức tối đa 3 người. Nếu kênh thuộc công ty trên 3 người thì phải mua giấy phép công ty. **Người dùng cần xác nhận.**
+- **WhisperX** không cài vào máy, chạy trên Colab.
 
 Bốn skill `sound-design-foley`, `motion-graphics-direction`, `editing-montage`, `cinematic-shot-direction` lấy ngày 25/12/2026 từ `calesthio/generative-media-skills` (MIT, commit `8c85352d`), đã đọc hết trước khi cài. Phần chúng nói về nhãn AI, Shorts hay quảng cáo không áp dụng: nhãn trên hình chỉ là ILLUSTRATION hoặc RECONSTRUCTION.
 
@@ -202,6 +250,17 @@ Bốn skill `sound-design-foley`, `motion-graphics-direction`, `editing-montage`
 - Giọng đọc, cách lấy dữ liệu YouTube, duyệt outline OG18.
 - Cấu hình kênh đã nghiên cứu, có sẵn chữ để dán: `research/reports/10_cau_hinh_kenh.md`. Tên kênh đã chốt 26/12/2026: **True Fathoms** (chưa tra USPTO trực tiếp, chưa kiểm @handle). Ảnh đại diện, banner, watermark ở `studio/out/brand/`, mã ở `studio/brand/`.
 - Trước khi xuất bản: xác nhận giấy phép clip cá mập chanh trên Vimeo; nghe kiểm nhạc và giọng; tìm nguồn gốc con số tàu Essex 87 ft cho OG18.
+- **KEY mới (27/12/2026), người dùng chốt ngày 28/12/2026:** hàng không và cỗ máy thời Chiến tranh Lạnh, kể bằng tư liệu thật của chính phủ Mỹ. Đây là nghiên cứu riêng, không ràng buộc với Ocean Giants. Báo cáo: `research/reports/11_key_moi_hang_khong.md`. Phương án 2 là lịch sử doanh nghiệp.
+  - **Người dùng giữ KEY sau khi biết điểm yếu (28/12):** chưa đạt ngưỡng 3 kênh mới của ZFOT (chỉ Airspeed), tư liệu phần lớn SD, dễ trùng đề tài, RPM chưa có số riêng. Không mở vòng dò ngách mới.
+  - **Vòng dò ngách thứ ba (28/12, `14_do_ngach_vong_3.md`):** kiểm thêm 14 ngách và hơn 60 kênh, không ngách nào hơn rõ hàng không. Chỉ hoạt hình giải thích tiền đạt 3 kênh mới (Crayon Capital, Casual Finance, Primate Economics), nhưng không có phim thật, dính luật AI persona tài chính, RPM đo thật 2,01 USD. Ngoài lề: ngách thú săn mồi, đại dương có 2 kênh mới giữ view (BeyondTheGreen, Depth Theory), hữu ích cho Ocean Giants.
+  - **Vòng kiểm thứ hai** (`12_kiem_vong_2_hang_khong.md`): ngoài Airspeed không có kênh mới nào bứt lên, nên ngách là thị trường sâu chứ không bỏ ngỏ. Có 30 tập (18 giữ, 12 có thể; ngày 28/12 đã kiểm trùng nốt, Pogo chuyển xuống có thể).
+  - **Phương án 2 đã kiểm vòng 2 ngày 28/12** (`13_kiem_vong_2_doanh_nghiep.md`): không mạnh hơn hàng không.
+    - Tính đúng ngách chỉ có 1 kênh mới giữ được view (Crayon Capital).
+    - RPM đo thật 2,01 USD (AIR, 3 kênh).
+    - Tư liệu khó hơn, kênh thắng dùng hoạt hình vẽ.
+    - Kiểm trùng không làm trọn được vì công cụ không lấy được toàn bộ video của kênh đối thủ.
+  - **Khung mẫu và chấm mù xong ngày 28/12** (`research/evidence/hang_khong/khung_mau_cham_mu.md`).
+  - **Còn chờ người dùng:** tên kênh mới; chọn tập 1; có chụp khung hình đối thủ để chấm so sánh không.
 
 ## 11. Làm tập mới
 

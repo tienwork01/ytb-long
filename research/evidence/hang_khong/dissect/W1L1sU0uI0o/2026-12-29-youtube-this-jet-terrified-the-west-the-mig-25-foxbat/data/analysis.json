@@ -1,0 +1,1254 @@
+{
+ "dissect_version": "3.0.0",
+ "measured_at": "2026-12-29T10:11:03",
+ "source": "https://www.youtube.com/watch?v=W1L1sU0uI0o",
+ "title": "This Jet Terrified the West: The MiG-25 Foxbat",
+ "platform_name": "Youtube",
+ "depth": "standard",
+ "cut_threshold": 0.3,
+ "hook_window_s": 3.0,
+ "analysed_seconds": 791.034,
+ "video": {
+  "width": 1280,
+  "height": 720,
+  "aspect": "16:9",
+  "fps": 30.0,
+  "duration": 791.034,
+  "video_codec": "av1",
+  "audio_codec": "aac",
+  "has_audio": true
+ },
+ "pacing": {
+  "shots": 15,
+  "cuts": 14,
+  "cuts_per_min": 1.1,
+  "cuts_found_by_second_pass": 1,
+  "uncertain_changes": 52,
+  "uncertain_at": [
+   136.85,
+   253.15,
+   253.55,
+   253.95,
+   254.25,
+   267.05,
+   267.35,
+   267.75,
+   268.05,
+   345.55,
+   361.25,
+   369.05,
+   369.35,
+   369.75,
+   370.05,
+   390.85,
+   395.25,
+   395.55,
+   581.45,
+   582.15,
+   582.45,
+   582.85,
+   583.25,
+   583.65,
+   583.95,
+   584.35,
+   584.75,
+   585.15,
+   585.45,
+   585.85,
+   587.05,
+   587.95,
+   595.55,
+   595.85,
+   596.25,
+   596.65,
+   596.95,
+   597.35,
+   640.35,
+   640.75,
+   641.15,
+   658.75,
+   737.75,
+   738.15,
+   738.45,
+   738.85,
+   739.25,
+   739.65,
+   739.95,
+   740.35,
+   770.65,
+   770.95
+  ],
+  "cuts_per_min_if_all_uncertain_are_cuts": 5.0,
+  "step_changes_inside_shots": 222,
+  "picture_changes_per_min": 17.9,
+  "shot_len": {
+   "mean": 52.73,
+   "median": 38.6,
+   "min": 1.1,
+   "max": 175.43,
+   "sd": 54.1
+  },
+  "first_cut_at": 81.4,
+  "first_picture_change_at": 1.05,
+  "cuts_first_3s": 0,
+  "cuts_first_10s": 0,
+  "changes_first_3s": 1,
+  "window_s": 30,
+  "cuts_per_window": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   6,
+   0
+  ],
+  "cuts_spark": "▁▁▂▂▁▁▁▁▂▁▁▁▁▁▂▁▂▁▂▁▂▂▁▁▁█▁",
+  "changes_per_window": [
+   12,
+   11,
+   6,
+   8,
+   10,
+   15,
+   10,
+   16,
+   12,
+   16,
+   5,
+   7,
+   2,
+   6,
+   7,
+   12,
+   14,
+   2,
+   9,
+   2,
+   12,
+   3,
+   17,
+   7,
+   4,
+   11,
+   0
+  ],
+  "changes_spark": "▆▆▃▄▅█▅█▆█▃▄▁▃▄▆▇▁▅▁▆▂█▄▂▆▁",
+  "motion_per_window": [
+   4.8,
+   12.5,
+   20.0,
+   14.5,
+   19.3,
+   3.5,
+   2.6,
+   5.4,
+   16.2,
+   11.5,
+   20.7,
+   13.3,
+   41.6,
+   12.9,
+   11.3,
+   6.1,
+   7.9,
+   19.6,
+   14.2,
+   51.3,
+   11.6,
+   24.1,
+   2.4,
+   10.3,
+   37.3,
+   10.9,
+   2.4
+  ],
+  "motion_spark": "▁▂▄▃▄▁▁▁▃▂▄▃▇▃▂▁▂▄▃█▂▄▁▂▆▂▁"
+ },
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 81.4,
+   "dur": 81.4,
+   "changes_inside": [
+    1.05,
+    13.45,
+    14.55,
+    15.65,
+    17.15,
+    18.15,
+    19.15,
+    20.55,
+    21.65,
+    24.15,
+    28.85,
+    29.85,
+    34.75,
+    35.85,
+    37.25,
+    41.35,
+    42.45,
+    43.55,
+    46.35,
+    47.35,
+    48.85,
+    50.85,
+    52.25,
+    65.25,
+    66.25,
+    67.65,
+    68.85,
+    70.85
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 2,
+   "start": 81.4,
+   "end": 101.333,
+   "dur": 19.93,
+   "changes_inside": [
+    96.65,
+    97.85,
+    98.85,
+    99.95
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 3,
+   "start": 101.333,
+   "end": 255.633,
+   "dur": 154.3,
+   "changes_inside": [
+    104.55,
+    105.65,
+    115.75,
+    120.85,
+    124.75,
+    134.65,
+    139.85,
+    140.85,
+    142.35,
+    143.35,
+    147.45,
+    148.55,
+    149.55,
+    152.55,
+    155.65,
+    156.65,
+    157.85,
+    159.65,
+    162.35,
+    165.55,
+    167.55,
+    169.15,
+    172.35,
+    173.35,
+    174.45,
+    175.45,
+    178.75,
+    179.75,
+    186.95,
+    188.25,
+    192.55,
+    193.55,
+    194.55,
+    199.95,
+    201.35,
+    202.65,
+    203.85,
+    204.95,
+    213.15,
+    214.15,
+    215.25,
+    216.55,
+    218.25,
+    219.35,
+    220.55,
+    221.55,
+    226.55,
+    227.85,
+    229.35,
+    232.65,
+    234.65,
+    236.05,
+    238.75,
+    239.85,
+    241.45,
+    242.45,
+    249.35,
+    250.35
+   ],
+   "uncertain_inside": [
+    136.85,
+    253.15,
+    253.55,
+    253.95,
+    254.25
+   ]
+  },
+  {
+   "n": 4,
+   "start": 255.633,
+   "end": 431.067,
+   "dur": 175.43,
+   "changes_inside": [
+    256.35,
+    259.05,
+    260.15,
+    263.35,
+    265.15,
+    268.95,
+    269.95,
+    271.25,
+    272.55,
+    273.65,
+    274.85,
+    276.75,
+    277.95,
+    278.95,
+    280.25,
+    282.05,
+    283.05,
+    284.05,
+    285.05,
+    286.05,
+    287.45,
+    288.45,
+    289.65,
+    320.25,
+    322.25,
+    324.05,
+    326.15,
+    327.35,
+    336.75,
+    337.85,
+    338.85,
+    340.25,
+    341.25,
+    352.55,
+    354.45,
+    362.55,
+    365.85,
+    392.05,
+    403.15,
+    416.25,
+    417.25,
+    418.35,
+    419.65,
+    421.05,
+    428.35,
+    429.45
+   ],
+   "uncertain_inside": [
+    267.05,
+    267.35,
+    267.75,
+    268.05,
+    345.55,
+    361.25,
+    369.05,
+    369.35,
+    369.75,
+    370.05,
+    390.85,
+    395.25,
+    395.55
+   ]
+  },
+  {
+   "n": 5,
+   "start": 431.067,
+   "end": 502.033,
+   "dur": 70.97,
+   "changes_inside": [
+    444.75,
+    447.95,
+    449.05,
+    450.15,
+    451.35,
+    462.55,
+    463.75,
+    464.75,
+    465.75,
+    467.05,
+    468.15,
+    469.25,
+    470.25,
+    471.35,
+    475.45,
+    480.45,
+    482.05,
+    489.15,
+    490.75,
+    491.75,
+    492.85,
+    494.05,
+    495.05,
+    496.25,
+    497.45,
+    498.45,
+    499.95
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 6,
+   "start": 502.033,
+   "end": 567.267,
+   "dur": 65.23,
+   "changes_inside": [
+    503.35,
+    525.75,
+    537.65,
+    556.85,
+    558.25,
+    559.35,
+    560.85,
+    561.85,
+    562.85,
+    564.35,
+    565.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 7,
+   "start": 567.267,
+   "end": 605.867,
+   "dur": 38.6,
+   "changes_inside": [
+    598.35,
+    599.45,
+    600.95,
+    602.15,
+    603.25,
+    604.85
+   ],
+   "uncertain_inside": [
+    581.45,
+    582.15,
+    582.45,
+    582.85,
+    583.25,
+    583.65,
+    583.95,
+    584.35,
+    584.75,
+    585.15,
+    585.45,
+    585.85,
+    587.05,
+    587.95,
+    595.55,
+    595.85,
+    596.25,
+    596.65,
+    596.95,
+    597.35
+   ]
+  },
+  {
+   "n": 8,
+   "start": 605.867,
+   "end": 654.133,
+   "dur": 48.27,
+   "changes_inside": [
+    612.15,
+    613.55,
+    615.15,
+    616.15,
+    617.25,
+    624.15,
+    625.15,
+    631.65
+   ],
+   "uncertain_inside": [
+    640.35,
+    640.75,
+    641.15
+   ]
+  },
+  {
+   "n": 9,
+   "start": 654.133,
+   "end": 755.8,
+   "dur": 101.67,
+   "changes_inside": [
+    658.75,
+    660.05,
+    661.15,
+    662.15,
+    663.15,
+    669.05,
+    670.05,
+    671.05,
+    673.55,
+    676.25,
+    677.25,
+    678.35,
+    680.05,
+    682.75,
+    684.45,
+    685.65,
+    687.05,
+    688.35,
+    691.75,
+    695.75,
+    697.15,
+    698.75,
+    699.75,
+    702.05,
+    707.95,
+    720.65,
+    721.65,
+    732.95,
+    735.55
+   ],
+   "uncertain_inside": [
+    658.75,
+    737.75,
+    738.15,
+    738.45,
+    738.85,
+    739.25,
+    739.65,
+    739.95,
+    740.35
+   ]
+  },
+  {
+   "n": 10,
+   "start": 755.8,
+   "end": 757.55,
+   "dur": 1.75,
+   "changes_inside": [
+    756.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 11,
+   "start": 757.55,
+   "end": 759.933,
+   "dur": 2.38,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 12,
+   "start": 759.933,
+   "end": 764.667,
+   "dur": 4.73,
+   "changes_inside": [
+    761.85,
+    762.85
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 13,
+   "start": 764.667,
+   "end": 767.2,
+   "dur": 2.53,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 14,
+   "start": 767.2,
+   "end": 768.3,
+   "dur": 1.1,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 15,
+   "start": 768.3,
+   "end": 791.034,
+   "dur": 22.73,
+   "changes_inside": [
+    770.75,
+    773.55
+   ],
+   "uncertain_inside": [
+    770.65,
+    770.95
+   ]
+  }
+ ],
+ "platform": {
+  "id": "W1L1sU0uI0o",
+  "title": "This Jet Terrified the West: The MiG-25 Foxbat",
+  "description": "Get Nebula for 50% off using my link: https://go.nebula.tv/mustard\n\nWatch ‘Building The World’s Best Interceptor: The MiG-31 Foxhound’ here: https://nebula.tv/videos/mustard-building-the-worlds-best-interceptor-the-mig31-foxhound\n\nWatch ‘The MiG-25 Business Jet’ here: https://nebula.tv/videos/mustard-the-mig25-business-jet\n\nPatreon: https://www.patreon.com/MustardChannel\nMustard Store: https://mustardchannel.com/\nInstagram: https://www.instagram.com/mustard_channel\nTwitter:  https://twitter.com/MustardVideos\nFacebook: https://www.facebook.com/Mustard-109952378202335\n\nThanks to Azzecco for producing the incredible MiG-25 and MiG-31 models used in this video, visit: https://www.artstation.com/acez3d\n\nIn the late 1950s, Soviet intelligence learned that the Americans were developing a new state-of the art supersonic bomber that could render the entire Soviet Air Force and air defense system virtually obsolete. The nuclear-armed North American XB-70 Valkyrie would fly more than three times the speed of sound and at an altitude of 75,000 feet. Only a handful of the XB-70’s would be needed to overwhelm any target. \n\nThe Soviets would have just a few short years to respond to the threat by designing a new interceptor that could match the incredible performance of America’s XB-70 aircraft. But to guard the enormous air space of the Soviet Union, the interceptor would have to be quickly engineered and mass produced by the hundreds. \n\nThe result would be the Mikoyan-Gurevich MiG-25, an interceptor engineered to do one thing; climb, catch and bring down the American bomber. But the aircraft would end up as one of the most misunderstood jets of the Cold War. \n\nSelect imagery/video supplied by Getty Images: https://www.gettyimages.com/\n\nThanks for watching!",
+  "uploader": "Mustard",
+  "uploader_id": "@MustardChannel",
+  "channel": "Mustard",
+  "channel_follower_count": 2400000,
+  "channel_is_verified": true,
+  "upload_date": "20211119",
+  "timestamp": 1637349570,
+  "duration": 791,
+  "view_count": 14062419,
+  "like_count": 236909,
+  "comment_count": 10000,
+  "tags": [
+   "MiG-25",
+   "Mig 25",
+   "Mig25",
+   "mig",
+   "MiG-25 Foxbat",
+   "Mikoyan",
+   "fastest jet",
+   "fastest airplane",
+   "supersonic",
+   "Viktor Belenko",
+   "Spy plane",
+   "foxbat",
+   "soviet air force",
+   "air force",
+   "interceptor",
+   "spy plane",
+   "XB-70",
+   "fastest planes",
+   "military aircraft",
+   "turbojet",
+   "fighter jet",
+   "F4 Phantom",
+   "Cold War",
+   "B-70 bomber",
+   "Mig-31",
+   "mig 31",
+   "F-15",
+   "air superiority fighter",
+   "Belenko defection",
+   "soviet union defection",
+   "radar",
+   "best fighter plane",
+   "best fighter jet",
+   "mustard documentary",
+   "mustard videos",
+   "mustard",
+   "mustard aviation"
+  ],
+  "categories": [
+   "Education"
+  ],
+  "chapters": [
+   {
+    "start_time": 0,
+    "title": "Introduction",
+    "end_time": 14
+   },
+   {
+    "start_time": 14,
+    "title": "The MiG-25 mystery",
+    "end_time": 52
+   },
+   {
+    "start_time": 52,
+    "title": "Cold war bomber arms race",
+    "end_time": 136
+   },
+   {
+    "start_time": 136,
+    "title": "Designing the MiG-25",
+    "end_time": 170
+   },
+   {
+    "start_time": 170,
+    "title": "Technical specifications",
+    "end_time": 269
+   },
+   {
+    "start_time": 269,
+    "title": "Panic in the West",
+    "end_time": 354
+   },
+   {
+    "start_time": 354,
+    "title": "Monitoring the threat",
+    "end_time": 431
+   },
+   {
+    "start_time": 431,
+    "title": "Defection in Japan",
+    "end_time": 514
+   },
+   {
+    "start_time": 514,
+    "title": "Analyzing the MiG-25",
+    "end_time": 623
+   },
+   {
+    "start_time": 623,
+    "title": "Modernization and records",
+    "end_time": 682
+   },
+   {
+    "start_time": 682,
+    "title": "The MiG-31 successor",
+    "end_time": 719
+   },
+   {
+    "start_time": 719,
+    "title": "Conclusion and promotions",
+    "end_time": 791
+   }
+  ],
+  "webpage_url": "https://www.youtube.com/watch?v=W1L1sU0uI0o",
+  "extractor_key": "Youtube",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "language": "en-US",
+  "age_limit": 0,
+  "availability": "public",
+  "live_status": "not_live",
+  "media_type": "video"
+ },
+ "engagement": {
+  "likes_per_1k_views": 16.8,
+  "comments_per_1k_views": 0.71,
+  "views_per_follower": 5.86,
+  "age_days": 1866,
+  "views_per_day": 7536
+ },
+ "replays": {
+  "peaks": [
+   {
+    "start": 284.8,
+    "end": 292.7,
+    "value": 0.94
+   },
+   {
+    "start": 79.1,
+    "end": 87.0,
+    "value": 0.71
+   },
+   {
+    "start": 601.2,
+    "end": 609.1,
+    "value": 0.57
+   }
+  ],
+  "lowest": {
+   "start": 775.2,
+   "end": 783.1,
+   "value": 0.0
+  },
+  "curve_spark": "█▇▅▂▂▆▂▁▁▂▃▂▂▂▂▂▁▂█▂▂▂▃▂▂▂▂▄▅▃▃▂▂▂▂▃▂▂▅▂▂▂▂▃▂▂▂▂▁▁",
+  "top_moment_outside_window": null
+ },
+ "comments": [
+  {
+   "likes": 20000,
+   "text": "The MIG 25 was an interceptor built to chase nuclear bombers during a nuclear war not to dogfight fighter planes. It was built to get high fast and had vacuum tubes instead off microchips because tubes can resist and EMP from a nuclear explosion. It was a doomsday fighter.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 14000,
+   "text": "Fun fact: the Japanese government billed the Soviet Union $40,000 for the shipping fees and airfield damage when negotiating the return of the plane",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 13000,
+   "text": "These illustrating animations are getting better and better.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 9200,
+   "text": "US: plans to build the Valkyrie Soviet: builds incredible numbers of single-purpose high-performence Interceptors US: cancels the Valkyrie Soviet: you moth....",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 8000,
+   "text": "Soviet-era brute force approach to everything is incredible to think about. Everything they did was brutal, overbuilt, and designed to be made quickly, cheaply, and easily maintained or replaced. I remember reading a story of American pilots in shock at a Russian airforce base, as they saw worked us",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 7600,
+   "text": "Being an engineer myself, I can only imagine the anguish of the Soviet engineers and scientists when they would have realized that their years of calculations and iterations were compromised by a defector o.O",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 5100,
+   "text": "If someone said this was a IMAX documentary with a massive budget, I would totally believe them, this is awesome",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 4400,
+   "text": "The US assumed the MiG-25 was meant for dogfighting, while in reality it was meant to hunt high-altitude bombers that never even were.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 4000,
+   "text": "123k feet of elevation for air-breathing engines is an INCREDIBLE feat, even today. I don't think most people even understand how astonishing this is.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 3800,
+   "text": "Lt. Viktor Belenko's defection to the West is a rather interesting story in itself, not just for the delivery of a MiG-25 largely intact to Western intelligence, but also his personal experience before, during, and after his defection. While the basics of Belenko's defection is outlined well in the ",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 3100,
+   "text": "I’m still staggered by the sheer size of this aircraft. It is ENORMOUS.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2900,
+   "text": "When I was a kid, I had a book of fighter jets. It wasn't a kid's book, it was really quite a dry listing of a few technical details for each plane, accompanied by a small photo. I became truly obsessed with the Foxbat, simply because of all the planes in the book, it had the highest listed top spee",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2800,
+   "text": "In the words of the timeless Discovery Wings on the MiG-25: “The design of the MiG-25 was directed entirely at achieving high speed and high altitude. It was not meant to be maneuverable. It was not meant to have good low speed performance. It was simply meant to travel through the air as fast as So",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2500,
+   "text": "My dad was a MiG-25 pilot in the 102nd Squadron \"The Trisonics\" of the Indian Air Force. He was there in 1997 when an indian MiG-25 flew over pakistan's capital Islamabad at over Mach 2 generating a very loud sonic boom which was mistaken for a bomb blast. He told me that a few years later in Englan",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2300,
+   "text": "I was lucky to sit in one of these planes wen I was 5-6 years old,there was 3 of these in my hometown air base back in the day… you guys cannot understand from this video how large that plane is , a grown man can walk straight into the intake of the engine.great video man , thank u",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2300,
+   "text": "wow! perfectly ilustrated",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1900,
+   "text": "This is why I love Soviet engineers. Designing cutting-edge new jet engines is expensive and takes a long time. But re-using engines from a cruise missile to power an ultra-fast interceptor is kinda genius. Who cares about engine longevity if you can produce all the parts pretty cheaply, and your re",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1900,
+   "text": "The concept was an interceptor that could get to the intruder before the intruder got to the target. At that time the Soviets didn't have in-flight refueling and the 25 had to be big enough to carry its own fuel all the way to the intercept and back to base. A beautiful monster.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1700,
+   "text": "One thing that you can guarantee with just about all Soviet engineering is that they found a way to achieve impressive specifications using relatively simplistic materials and techniques. I remember reading a story how in the 1975 joint US-Soviet Soyuz/Apollo mission, the Soviet cosmonaut purchased ",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1300,
+   "text": "Engineer 1: \"But comrade, we don't have the right turbojets for this plane!\" Engineer 2: \"🤔🤔🤔 ... there are some cruise missiles lying in the corner, why don't we take their jets!!\" Engineer 1: \"Brilliant idea, comrade!!!\"",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1100,
+   "text": "One of the reason why the MiG-25's radar is so powerful is that it uses vacuum tubes instead of transistors and integrated circuits. They did this because vacuum tubes are less susceptible to interference from the EMP of nuclear weapons and NATO electronic warfare capabilities. In the Persian Gulf W",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 985,
+   "text": "Soviets: “Defector, return to the USSR immediately” Defector: “lol no thx 😊”",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 879,
+   "text": "The MiG-25's maneuverability wasn't actually particularly limited by its aerodynamics and lift-to-weight. While the manual's figure is a paltry 4.5g, this actually because the plane began to suffer risk of aerodynamic issues due to wing flexing; the wings would flex enough beyond this to incur a ris",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 809,
+   "text": "The Foxbat and the Eagle are perfect examples of why a good intelligence agency is a must for any country.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 763,
+   "text": "Don't think any plane so perfectly achieved its mission like the Mig25. It was in and of itself a powerfully fearsome deterrent for over a decade. I have no love for the Soviet Union but respect for their engineers given limited resources, pretty amazing stuff. You don't have to love your adversary ",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 739,
+   "text": "We don’t care about how frequently you post, just keep making great content like this. We’ll always be there to watch it",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 687,
+   "text": "Good on you for doing your research and showing that the Valkyrie was the catalyst of MiG-25's inception. A lot of people erroneously attribute it to the SR-71.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 675,
+   "text": "US agents: What you got there? Random Japanese people just standing around MiG-25: A plane.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 670,
+   "text": "The Valkyririe was a mastyery of engineering. The Foxbat was the the monstrous counterpart. Those engines. That payload. What an achievement. Phenomenal engineering.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 626,
+   "text": "I had a very interesting chat with an SR-71 pilot at Mildenhall airshow some years back. He said one of their regular missions used to involve flying to the northern coast of Germany and then flying south as fast as they could just west of the border with the DDR. They would always be met by a MiG-2",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 615,
+   "text": "MIG engineers when designing the foxbat be like: \"if engine doesn't work, use more engine\".",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 580,
+   "text": "Fun fact. My great uncle was one of the test pilots for the XB-70 Valkyrie. His name was Van H. Shepard. That man is a legend to me growing up.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 573,
+   "text": "I remember when you posted a picture of the foxbat a while back and i immediately made it my lock screen, i just love the design and how everything flows so nicely.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 528,
+   "text": "In western 'popular mechanics' equivalent magazines, I read that American intelligence officers who flew over to examine the Mig-25 that landed in Japan, were rather disappointed, feeling that the Soviets were playing a trick on them. They suspected that the Soviets had sent a much downgraded versio",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 527,
+   "text": "Imagine building the mig 25 in composites and rare and lighter metal, you'd have a space shuttle.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 380,
+   "text": "America: NOOOO, YOU CANT JUST MAKE A JET FASTER THEN THE F4 PHANTOM AND ANTI AIRCRAFT DEFENSES! Soviet Union: Haha, Mig-25 engine go zoom",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 329,
+   "text": "US: “Oh no, Russia now has the best jet…” Soviet Union: *Laughs in speedy brick*",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 302,
+   "text": "You should totally do the Avro Arrow next, it's one great but sad story.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 221,
+   "text": "This plane was like a muscle car.... fast as hell, don't expect to turn, don't expect to go far, hope it doesn't fall apart at top speeds",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 180,
+   "text": "A shame you didn't talk about the avionics. Because a head on interception of the X-70 would not allow enough time for a manual missile launch, the pilot would activate an automated launch system. The machine would decide on its own when to launch missiles. Also, it had the earliest fly-by-wire supp",
+   "by_creator": false,
+   "pinned": false
+  }
+ ],
+ "loudness": {
+  "integrated_lufs": -16.3,
+  "range_lu": 2.7,
+  "true_peak_dbfs": 0.3
+ },
+ "transcript_note": null,
+ "transcript": {
+  "model": "small",
+  "language": "en",
+  "language_probability": 0.996
+ },
+ "speech": {
+  "words": 2020,
+  "first_word_at": 2.74,
+  "last_word_end": 781.98,
+  "speech_share_of_video": 0.99,
+  "wpm": 156,
+  "wpm_excluding_pauses": 181,
+  "window_s": 30,
+  "wpm_per_window": [
+   134,
+   118,
+   148,
+   180,
+   172,
+   140,
+   152,
+   156,
+   156,
+   138,
+   160,
+   144,
+   166,
+   170,
+   142,
+   184,
+   170,
+   166,
+   152,
+   162,
+   146,
+   160,
+   122,
+   160,
+   166,
+   162,
+   14
+  ],
+  "wpm_spark": "▆▆▇██▇▇▇▇▆▇▇██▇███▇█▇▇▆▇██▁",
+  "pauses": {
+   "count": 167,
+   "per_min": 12.9,
+   "median_s": 0.52,
+   "p90_s": 0.79,
+   "max_s": 6.8,
+   "longest": [
+    {
+     "at": 44.64,
+     "length_s": 6.8,
+     "next_word": "In"
+    },
+    {
+     "at": 610.04,
+     "length_s": 5.04,
+     "next_word": "The"
+    },
+    {
+     "at": 290.16,
+     "length_s": 4.26,
+     "next_word": "In"
+    },
+    {
+     "at": 158.58,
+     "length_s": 4.06,
+     "next_word": "The"
+    },
+    {
+     "at": 430.48,
+     "length_s": 3.38,
+     "next_word": "On"
+    },
+    {
+     "at": 683.2,
+     "length_s": 1.84,
+     "next_word": "Development"
+    },
+    {
+     "at": 12.64,
+     "length_s": 1.36,
+     "next_word": "In"
+    },
+    {
+     "at": 80.58,
+     "length_s": 1.1,
+     "next_word": "The"
+    }
+   ]
+  },
+  "sentences": 96,
+  "words_per_sentence": 21.0,
+  "questions": 0,
+  "you_per_100_words": 0.2,
+  "number_mentions": 78,
+  "fillers": 0,
+  "low_confidence_words": 35,
+  "first_sentence": "This video was made possible by CuriosityStream, watch thousands of high-quality documentaries and get access to my streaming service Nebula using the link in the description."
+ },
+ "voice": {
+  "median_hz": 131,
+  "p10_hz": 94,
+  "p90_hz": 178,
+  "range_semitones": 11.1,
+  "variability_semitones": 4.3,
+  "register": "medium",
+  "expressiveness": "very animated",
+  "sentence_endings": {
+   "rise": 54,
+   "fall": 25,
+   "level": 15
+  }
+ },
+ "emphasis": [
+  {
+   "at": 35.98,
+   "word": "nearly",
+   "loud_z": 1.8,
+   "pitch_z": 2.3
+  },
+  {
+   "at": 75.32,
+   "word": "started",
+   "loud_z": 2.4,
+   "pitch_z": 0.9
+  },
+  {
+   "at": 171.02,
+   "word": "catch",
+   "loud_z": 1.5,
+   "pitch_z": 2.6
+  },
+  {
+   "at": 176.84,
+   "word": "wouldn't",
+   "loud_z": 1.9,
+   "pitch_z": 1.8
+  },
+  {
+   "at": 398.82,
+   "word": "radar",
+   "loud_z": 1.9,
+   "pitch_z": 1.9
+  },
+  {
+   "at": 416.12,
+   "word": "jets",
+   "loud_z": 2.0,
+   "pitch_z": 1.9
+  },
+  {
+   "at": 451.8,
+   "word": "first",
+   "loud_z": 1.8,
+   "pitch_z": 1.6
+  },
+  {
+   "at": 506.56,
+   "word": "provided",
+   "loud_z": 2.0,
+   "pitch_z": 1.4
+  },
+  {
+   "at": 637.32,
+   "word": "ability",
+   "loud_z": 1.5,
+   "pitch_z": 1.9
+  },
+  {
+   "at": 725.94,
+   "word": "Nebula",
+   "loud_z": 0.8,
+   "pitch_z": 3.0
+  },
+  {
+   "at": 731.1,
+   "word": "proposal",
+   "loud_z": 2.1,
+   "pitch_z": 1.8
+  },
+  {
+   "at": 735.88,
+   "word": "Nebula",
+   "loud_z": 1.6,
+   "pitch_z": 2.5
+  }
+ ],
+ "bed": {
+  "speech": true,
+  "voice_level_dbfs": -19.4,
+  "level_in_pauses_dbfs": -31.5,
+  "intro_level_dbfs": -19.6,
+  "outro_level_dbfs": -26.3,
+  "bed_present": true,
+  "bed_below_voice_db": 12.0,
+  "bed_texture": "tonal (music-like)",
+  "bed_flatness": 0.002
+ },
+ "tempo": {
+  "bpm": 96,
+  "confidence": 0.6,
+  "measured_from_s": 782.0,
+  "to_s": 791.0
+ },
+ "cut_accents": {
+  "cuts_checked": 14,
+  "median_jump_at_cuts_db": 6.1,
+  "median_jump_elsewhere_db": 4.3,
+  "share_of_cuts_louder_than_usual": 0.21,
+  "likely_sfx_on_cuts": false
+ },
+ "sheets": [
+  "sheets\\hook.jpg",
+  "sheets\\shots-01.jpg",
+  "sheets\\shots-02.jpg",
+  "sheets\\shots-03.jpg",
+  "sheets\\shots-04.jpg",
+  "sheets\\most-replayed.jpg",
+  "sheets\\cover.jpg",
+  "sheets\\timeline-01.jpg",
+  "sheets\\timeline-02.jpg",
+  "sheets\\timeline-03.jpg",
+  "sheets\\timeline-04.jpg",
+  "sheets\\transitions-01.jpg",
+  "sheets\\transitions-02.jpg",
+  "sheets\\transitions-03.jpg",
+  "sheets\\transitions-04.jpg",
+  "sheets\\motion-01.jpg",
+  "sheets\\motion-02.jpg",
+  "sheets\\motion-03.jpg",
+  "sheets\\motion-04.jpg",
+  "sheets\\motion-05.jpg",
+  "sheets\\motion-06.jpg",
+  "sheets\\motion-07.jpg",
+  "sheets\\motion-08.jpg",
+  "sheets\\motion-09.jpg",
+  "sheets\\motion-10.jpg"
+ ],
+ "timeline_note": null
+}

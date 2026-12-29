@@ -1,0 +1,120 @@
+[0:00.0] Brought to you by Squarespace
+[0:02.6] On May 1st 1960 the Soviets managed to shoot down the U2 spy plane
+[0:09.0] flown by Francis Gary Powers. A victory for the Soviets and an embarrassing moment for the CIA
+[0:15.6] This event pushed forward the development of one of the most insane and futuristic projects of the Cold War
+[0:23.4] Drone spy planes in the 1960s
+[0:26.5] Developed to be a small unmanned version of the A-12, this drone would have been a game
+[0:32.8] changer for the CIA and reconnaissance missions. But it actually ended up in the Soviet hands
+[0:39.7] instead and led to the creation of America's worst nightmare. This is the black sheep of
+[0:46.2] the Lockheed family, the A-12's daughter, the top secret, D-21.
+[0:55.2] Hey, don't forget we've got a new merch store where you can jump on and check out some cool
+[0:59.8] items from our shop. Thanks for supporting the channel.
+[1:06.0] The American government was taken by surprise. The fact that the Soviets were finally able
+[1:11.7] to shoot down planes like the U-2 pushed the CIA and the US Air Force to come up with a
+[1:17.6] new solution for spying on the vast territory of the Soviet Union.
+[1:22.7] The Lockheed Skunk Works answered the call with the legendary A-12 and its subsequent
+[1:27.6] variant the SR-71, but there was still that fear of pilots being captured in the unlikely
+[1:34.6] case of a shoot down somewhere over the Soviet territory.
+[1:37.7] The mad lad himself, Kelly Johnson, the lead engineer behind the A12 offered another solution
+[1:44.9] to the problem, with a simple twist, removing the pilot out of the equation.
+[1:50.2] No pilot, no problem.
+[1:52.3] And without a pilot, this aircraft could go a heck of a lot faster.
+[1:58.9] This spy plane idea was incredible for the time.
+[2:02.0] In a world with computers too big to even fit in buildings, to come up with something
+[2:06.2] like this took the right stuff. And you can show the world your own right stuff with a
+[2:11.6] square space website, today's video sponsor. They have plenty of great templates or you can
+[2:17.2] have a go building your own design with their powerful code free builder. They have built
+[2:21.4] in e-commerce tech to add products and start selling in built email campaign marketing that's
+[2:26.0] easy to use and their science are already optimized for mobile phones. Plus when you click that
+[2:30.9] link you're actually supporting the channel and everybody who works here to fund the animations
+[2:35.4] and videos that you love so much, so clicking that link is a big win-win. To get it, simply go to
+[2:41.2] www.squarespace.com slash found and get 10% off your first site and domain. Become a supporter of
+[2:47.3] the channel and click that link when you need a website. Back to the show.
+[2:53.1] The drone was basically designed around the engine. Unlike the A12 which had turbojet engines,
+[2:59.1] the D21 was powered by a single Markard RJ41 ramjet engine with a maximum speed of Mach 3.4.
+[3:10.5] René Leduc, eat your heart out. Slightly modified delta wing design was also chosen as the best
+[3:16.5] one for this project similar to the A12 and a very flat fuselage to lower the radar cross
+[3:21.9] section. A single high resolution camera was placed inside the so-called hatch,
+[3:27.3] a small bay right behind the air intake which was waterproof and could be picked up after
+[3:32.5] the mission. But let's not get ahead of ourselves just yet. As we mentioned the main engine
+[3:37.5] was a ramjet one but ramjet engines have one major flaw. They require a high starting
+[3:44.6] speed and aircraft powered by them can't operate from the ground. Hence the drone
+[3:50.4] would have to be launched from the air. To solve this problem the engineers took
+[3:55.2] and A12 and used it as a launch platform, giving it the designation M21 where M stands
+[4:03.4] for mothership and D not for drone but for daughter, keeping the Lockheed spy business
+[4:10.1] literally in the family. The remaining question is, how would the CIA put this new toy to
+[4:16.7] work?
+[4:19.8] It's actually pretty simple. The M21 takes off and reaches a certain altitude and speed
+[4:25.4] where the ramjet engine of the D21 can be turned on safely. It then separates from the
+[4:31.0] mothership, moves on a pre-programmed path and takes pictures, gets out of the Soviet
+[4:35.9] airspace to international waters and releases the camera. Then a JC-130, a modified C-130,
+[4:42.8] would capture the camera parachuting down mid-air or if that failed a Navy ship would pick it up when it lands in the sea
+[4:50.2] Meanwhile the drone itself would self-destruct to avoid capture by the Soviets and
+[4:55.8] Risking any ramjet technology getting into their hands
+[4:59.0] Burning up in the night sky somewhere over Siberia pretty easy right well not quite on March 5th
+[5:07.9] 1966 the D21 had its first launch from its mother ship and soon after
+[5:12.8] they were confident for a second test, where the drone reached its operational speed and
+[5:18.0] altitude of Mach 3.3 and 27,000 meters, but it was lost due to a mechanical failure.
+[5:25.8] The third test flight, although partially successful, wasn't a real win because the camera hatch
+[5:31.1] wasn't released and it was lost with the drone burning up in the sky.
+[5:35.8] So once success and two failures, they decided to try it one last time, which would be
+[5:41.0] a fatal mistake. The drone detached from the mothership, but didn't actually move out of the
+[5:46.7] way and hit the tail section of the aircraft. At supersonic speed, the M21 was soon a ball of fire
+[5:53.2] dropping into the sea, and even though the pilots managed to eject in time, one of them was
+[5:58.4] unfortunately killed. This would be the last attempt with the M21 mothership, but the program
+[6:05.3] ramp was far from over.
+[6:07.6] After the tragedy, Kelly Johnson proposed another solution.
+[6:11.4] The problem wasn't with the drone, he said, but rather the mothership.
+[6:15.7] So with yet another simple twist, he removed the problem.
+[6:19.4] By modifying the B-52 to carry two drones on wing pylons, which was easy because of
+[6:25.2] the already developed technology for cruise missiles, they now had a new mothership.
+[6:30.1] But because the B52 couldn't actually achieve the launch speed required for the ramjet to
+[6:35.9] work, a sword fuel booster was added below the D21 fuselage.
+[6:41.1] Now by this point, the program was kind of hacked together and the CIA wasn't really
+[6:45.5] impressed and wanted to pull the plug.
+[6:48.1] But the Air Force said hey, we spent all this money, let's at least test the concept
+[6:52.6] and see how it works, stealing the program away from the CIA buddies.
+[6:57.8] these, and the first real recon mission soon followed.
+[7:04.2] During the development of all these spy technologies, the world situation had changed, China had
+[7:11.3] managed to successfully test their first nuclear bomb, so the US government suddenly found
+[7:16.4] itself spying in two places at once, and a great position to test their new aircraft.
+[7:22.9] The first mission would be to spy on the Lop-Nor nuclear test site.
+[7:28.0] But this became a colossal failure when not only the drone lost its way, it actually flew
+[7:34.0] over the border into the Soviet Union where it landed and self-destruct.
+[7:39.8] I say that in air quotes and we'll come straight back to that in a minute.
+[7:44.0] The second and third missions resulted in failure as well because although the route was
+[7:48.7] completed successfully, the camera compartment was lost in both scenarios. The C-130 and Navy
+[7:55.2] couldn't find it in the sea. The fourth and final mission in 1971 was, as you can guess,
+[8:01.6] a failure with the drone crashing into China and the Chinese finding the wreck. Faced with massive
+[8:08.1] international embarrassment, the program was cancelled soon after that because Nixon didn't
+[8:13.3] want to upset China anymore. And by then, NASA had come knocking with a completely new concept,
+[8:21.5] spy satellites. Now you could simply send up a rocket with a camera on board and get all of
+[8:28.2] the footage you needed with no crazy ramjets involved. But remember that first mission
+[8:34.6] that we mentioned where it crashed in the Soviet Union? Well, the Soviets came back with a little
+[8:40.5] bit more than a wreck.
+[8:45.1] After obtaining parts of the D-21 that failed to explode, the Tupolev bureau, who was responsible
+[8:51.1] for some of the very best Soviet aircraft, was quickly tasked with reverse engineering
+[8:56.1] the drone. They came up with something called the Tupolev Voron, also powered by a ramjet
+[9:03.2] RD-21 engine. Their Soviets didn't have a launch platform like the M-21, so their
+[9:09.0] first thought was to launch the new drone with a booster from a 295 or a modified bomber
+[9:15.3] variant of the 2144. The drone would be equipped with a camera just like the D21 and used for
+[9:22.2] a single mission where the camera and equipment landed separately with a parachute upon completing
+[9:27.3] the route. So pretty much completely reverse engineering the American spy drone.
+[9:33.0] And just like the US, the Soviets realised that this was just too much work when you
+[9:37.8] can use the satellite and the project was abandoned before the flight testing phase could begin.
+[9:46.7] So with spy satellites all the range, the Air Force found themselves with a warehouse
+[9:50.6] of D-21 drones that didn't have a mothership to fly them anymore and didn't serve
+[9:56.7] any purpose.
+[9:58.1] Not to waste all their efforts, the Air Force tried to turn the D-21 into a cruise
+[10:03.2] missile instead with a nuclear warhead. But further developments with nuclear rocket technology
+[10:09.4] led them to realize this was a dumb idea as well. Several D-21s were built and never used
+[10:16.1] and one M-21 mothership also survived where they're both displayed in a museum today.
+[10:21.8] But do you know what's really funny? It's that the Chinese also have a D-21 on display
+[10:26.7] in their museum, the fourth one that apparently crashed and self-destructed in China during
+[10:33.3] the 1960s.
+[10:35.1] So this whole drone technology never really even worked in the first place.
+[10:39.7] It's just a very interesting concept and far ahead of the time proved to be just
+[10:44.0] too complicated and prone to failure.
+[10:46.7] However, it's a perfect topic for Found and Explained to cover today.
+[10:51.0] Thanks so much for watching and please do subscribe if you're new around here and
+[10:54.7] And check out many of our other videos on the channel.

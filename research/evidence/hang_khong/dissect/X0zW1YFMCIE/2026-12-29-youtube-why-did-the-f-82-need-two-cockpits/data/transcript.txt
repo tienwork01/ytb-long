@@ -1,0 +1,144 @@
+[0:00.0] The North American F-82 twin Mustang had two fuselages, two cockpits, two engines, two propellers,
+[0:08.0] and a center wing section tying the whole plane together.
+[0:11.9] From a distance, it looked like someone had taken two P-51 Mustangs, stitched them together
+[0:17.1] side by side, and decided that the result was somehow ready for war.
+[0:21.9] But why?
+[0:23.2] Why would anyone design a fighter that looked like two airplanes joined together?
+[0:27.4] By the end of World War II, American aircraft were facing problems that normal fighters
+[0:33.3] were not equipped to overcome.
+[0:35.9] The war in the skies was stretching across impossible distances.
+[0:40.2] American B-29 Super Fortress bombers were designed to strike distant targets, particularly
+[0:46.0] in Japan, far across the Pacific.
+[0:48.9] But sending bombers that far created a dangerous problem.
+[0:52.1] problem.
+[0:52.8] They needed fighter protection, yet conventional fighters could only travel so far before they
+[0:58.1] had to turn back.
+[0:59.7] A fighter escort had to take off from a forward airfield, climb, reach the bombers, stay
+[1:05.3] with them for hours, fight if enemy aircraft appeared, and after all that still have
+[1:10.9] enough fuel to return to their base safely.
+[1:13.7] In Europe, the P-51 Mustang had helped solve part of that problem.
+[1:18.1] Its combination of exceptional range and high speed allowed it to accompany American bombers
+[1:24.0] much deeper into enemy territory, giving them fighter protection during parts of the mission
+[1:29.0] that had previously left them dangerously exposed.
+[1:32.6] But the Pacific pushed that same problem to another level.
+[1:36.8] The distances were greater, the routes stretched across vast expanses of ocean, and there
+[1:41.9] were far fewer places to land if something went wrong.
+[1:44.6] Even an aircraft as capable as the P-51 was being pushed toward the limits of what a conventional
+[1:50.9] fighter could do.
+[1:52.5] So in 1943, North American aviation began developing an aircraft with the goal of answering the
+[1:59.4] question, what if a fighter could be stretched beyond the limits of a normal fighter without
+[2:04.7] becoming something else entirely?
+[2:07.2] The answer became the P-82, later renamed to be the F-82 twin Mustang.
+[2:12.7] Mustang.
+[2:13.5] Based on the P-51 Mustang, it looked like two aircraft fused together, but it was not
+[2:19.0] simply two Mustangs bolted side by side.
+[2:22.1] It was a new design, built around a shared center wing, a common tailplane, and a mission
+[2:27.7] that demanded extraordinary range and endurance.
+[2:31.1] To understand the twin Mustang as it was originally designed, let's look at the F-82B,
+[2:36.7] the first production version.
+[2:38.1] The F-82B was about 11.6 meters long and 4.2 meters high, with a wingspan of about 15.6
+[2:47.2] meters.
+[2:48.4] It could reach a service ceiling of around 39,000 feet, a maximum speed of about 770 kilometers
+[2:55.2] per hour, and had a range of roughly 3,500 kilometers, significantly greater than that
+[3:01.7] of the P-51 Mustang.
+[3:03.1] And inside, it carried two crew members, each in their own cockpit.
+[3:08.6] Both were equipped with flight controls.
+[3:11.5] That was an important distinction.
+[3:14.0] Other multi-crew fighters, like the P-61 Black Widow,
+[3:17.6] carried additional crew members to perform specialized jobs.
+[3:21.3] But in the twin Mustang, either crew member could actually fly the aircraft.
+[3:26.3] Starting at the front, the twin Mustang had two fuselages and two long noses,
+[3:31.4] each housing a powerful piston engine.
+[3:34.6] The F-82B used two Packard-built V-1650 Merlin engines,
+[3:40.2] each producing 1,380 horsepower.
+[3:44.2] Their propellers rotated in opposite directions,
+[3:47.0] helping balance the forces that would otherwise cause the aircraft to pull to one side.
+[3:52.0] Together, these engines gave the aircraft the power of a heavy twin-engine fighter
+[3:56.6] but with a slim profile and speed of a Mustang-derived design.
+[4:00.5] The two engines also provided the power needed to carry the larger airframe and its heavy
+[4:06.2] fuel load, with four main internal fuel tanks over long distances while retaining fighter-level
+[4:12.0] performance.
+[4:13.5] The twin fuselage layout provided more space for fuel, but that alone doesn't explain
+[4:18.5] why the second cockpit had its own complete set of flight controls.
+[4:22.8] Between the two fuselages sat the center wing section.
+[4:26.0] It tied both halves together, carried important systems, and held the main battery of 650-caliber
+[4:33.2] machine guns.
+[4:34.7] That gun placement was vital.
+[4:37.1] Unlike fighters such as the P-51 Mustang, which mounted its guns farther out in the
+[4:41.9] wings, the twin Mustang concentrated its fire near the center line, giving the aircraft
+[4:47.1] a hard-hitting forward punch.
+[4:49.6] Out along the wings, hard points allowed it to carry external stores, such as rock
+[4:54.2] tanks with extra fuel, rockets, or bombs. The tails were joined by a shared horizontal stabilizer.
+[5:01.6] From nose to tail, every control surface had to make two long bodies move like one aircraft.
+[5:07.7] The first XP-82 prototype flew on June 15, 1945.
+[5:13.6] By then, World War II was almost over. The aircraft that had been created to escort
+[5:19.2] bombers across the Pacific arrived too late to perform the role for the war it was built for.
+[5:25.2] For many aircraft, that would have made it a historical footnote.
+[5:29.4] But the twin Mustang entered service at an unusual moment.
+[5:33.7] The piston-engine fighter was fading, yet the jet age had not fully taken over.
+[5:38.9] Early jets were fast, but they often lacked the range and endurance needed for long patrols,
+[5:44.3] long-distance escort, and all-weather defense.
+[5:47.9] Its long-range design allowed it to carry far more fuel than a typical fighter,
+[5:52.6] and external tanks could extend that range even further.
+[5:56.1] But in 1947, one twin Mustang was modified to push that capability to the extreme.
+[6:03.0] An F-82B named Betty Jo was prepared for a long-range demonstration flight from Hawaii to New York.
+[6:09.6] Its guns and armor were removed to reduce weight, additional fuel capacity was added,
+[6:15.6] and four large external fuel tanks were fitted beneath the wings.
+[6:19.7] It flew non-stop across nearly 8,000 kilometers without refueling,
+[6:24.8] setting a record for the longest non-stop flight by a propeller-driven fighter.
+[6:29.7] This proved that the twin Mustang could cover distances that were unprecedented for a fighter.
+[6:35.2] And suddenly, its strange shape started to make more sense.
+[6:38.7] But the aircraft's story did not end with distance records.
+[6:43.4] As the Cold War began, the United States needed aircraft that could defend large areas at night
+[6:49.1] and in hazardous weather.
+[6:51.2] Versions of the twin Mustang were developed as all-weather interceptors, equipped with
+[6:55.6] radar to locate and engage enemy aircraft at night or in poor visibility, with F-82F
+[7:01.8] and F-82G models entering operational service and replacing older night fighters like the
+[7:08.0] P-61 Black Widow. The second cockpit now took on a new kind of importance. In these versions,
+[7:15.4] the flight controls were replaced with radar equipment for a radar operator, turning the
+[7:20.1] twin Mustang from a long-range escort fighter into a night fighter. It was the same unique
+[7:25.6] airframe, but the mission had shifted. The twin Mustang was powerful, unusual, and capable,
+[7:31.7] but it was also a machine caught between eras.
+[7:35.2] Then, in 1950, North Korea invaded South Korea,
+[7:39.3] and the United States entered the conflict.
+[7:42.1] F-82Gs based in Japan were among the first U.S. Air Force aircraft sent into action.
+[7:48.6] On June 27, 1950,
+[7:51.2] twin Mustangs shot down the first three North Korean aircraft destroyed by U.S. forces in the Korean War.
+[7:57.1] An aircraft designed for the last war had scored the opening American aerial victories of the
+[8:03.0] next one.
+[8:04.1] In the early months of the conflict, the F-82 flew air defense, escort, combat patrol,
+[8:10.3] reconnaissance, and ground attack missions.
+[8:13.2] Its center-mounted guns and wing hardpoints made it useful when the fighting moved rapidly,
+[8:18.3] and there was a need for aircraft that were available, armed, and able to stay in the
+[8:22.7] air for long periods of time.
+[8:24.4] But the future was already closing in.
+[8:27.9] Jet fighters were advancing fast.
+[8:30.7] The Lockheed F-94 Starfire began replacing the F-82 in the all-weather interceptor role.
+[8:37.4] The twin mustangs still had exceptional endurance, but jet interceptors were becoming faster,
+[8:42.9] more capable, and increasingly better suited to the all-weather defense mission.
+[8:47.8] The aircraft had arrived too late for the mission that created it, served briefly but
+[8:52.4] dramatically in Korea, and then faded as jet aircraft took over the sky.
+[8:57.5] Which brings us back to the question we started with.
+[9:00.8] Why design a fighter that looks like two airplanes joined together?
+[9:04.8] A conventional single-seat fighter could be given more fuel.
+[9:08.4] It could be modified for longer range, made lighter, stronger, and more efficient.
+[9:13.3] But eventually, the pilot inside became the limit.
+[9:16.4] One pilot could not easily fly for hour after hour, navigate over nothing but ocean, manage
+[9:23.2] the aircraft, scan for enemies, fight if necessary, and still come home safely.
+[9:29.0] And simply adding a second crew member wasn't enough.
+[9:32.5] Other multi-crew fighters already existed.
+[9:35.6] The P-61 Black Widow, for example, carried a single pilot, alongside specialists who
+[9:41.1] operated equipment such as the radar or, in some configurations, served as a gunner.
+[9:46.7] The twin Mustang was different. Two fuselages gave it room for two fully operational cockpits,
+[9:53.0] each equipped with flight controls. That meant the pilots could alternate during the
+[9:57.6] hours-long missions the aircraft had been designed to fly. One could fly while the
+[10:02.4] other rested, helped navigate, monitored equipment, or handled other duties.
+[10:07.0] It looked like two airplanes because it was built for missions too long and too demanding
+[10:12.4] for one conventional fighter and one exhausted pilot to handle alone.
+[10:17.3] The twin Mustang's unusual design was what happened when engineers tried to stretch the
+[10:21.9] piston engine fighter to its absolute limit.
+[10:24.8] And for a brief moment between World War II and the jet age, that unusual double aircraft
+[10:30.2] solved a problem no normal fighter could.
+[10:32.8] But decades earlier, another famous aircraft made an even more extreme trade.
+[10:39.6] It sacrificed something most pilots would consider essential, all to cross an ocean alone.
+[10:45.6] Find out why by watching our video on the spirit of St. Louis now.

@@ -1,0 +1,44 @@
+# Timeline
+
+| Shot | Time | Dur | Medium | Camera (ease) | Bursts | SFX | Detail |
+|---|---|---:|---|---|---:|---:|---|
+| S01 | 0.00–18.60s | 18.60s | `live_or_3d_check_visual` | `complex` (ease_out) | 0 | 5 | `video/shots/S01.md` |
+| S02 | 18.60–32.57s | 13.97s | `hybrid` | `pull_out` (irregular) | 0 | 10 | `video/shots/S02.md` |
+| S03 | 32.57–48.93s | 16.37s | `code_motion` | `static` (hold) | 1 | 6 | `video/shots/S03.md` |
+| S04 | 48.93–52.63s | 3.70s | `live_or_3d_check_visual` | `static` (hold) | 0 | 3 | `video/shots/S04.md` |
+| S05 | 52.63–55.20s | 2.57s | `live_or_3d_check_visual` | `handheld` (irregular) | 0 | 2 | `video/shots/S05.md` |
+| S06 | 55.20–57.80s | 2.60s | `live_or_3d_check_visual` | `handheld` (irregular) | 0 | 3 | `video/shots/S06.md` |
+| S07 | 57.80–61.00s | 3.20s | `hybrid` | `static` (hold) | 0 | 1 | `video/shots/S07.md` |
+| S08 | 61.00–63.10s | 2.10s | `live_or_3d_check_visual` | `static` (hold) | 0 | 2 | `video/shots/S08.md` |
+| S09 | 63.10–120.50s | 57.40s | `live_or_3d_check_visual` | `complex` (irregular) | 0 | 60 | `video/shots/S09.md` |
+| S10 | 120.50–126.20s | 5.70s | `live_or_3d_check_visual` | `handheld` (irregular) | 0 | 5 | `video/shots/S10.md` |
+| S11 | 126.20–169.43s | 43.23s | `live_or_3d_check_visual` | `pan_right` (irregular) | 1 | 32 | `video/shots/S11.md` |
+| S12 | 169.43–171.80s | 2.37s | `live_or_3d_check_visual` | `complex` (irregular) | 0 | 2 | `video/shots/S12.md` |
+| S13 | 171.80–174.63s | 2.83s | `live_or_3d_check_visual` | `handheld` (irregular) | 0 | 3 | `video/shots/S13.md` |
+| S14 | 174.63–201.47s | 26.83s | `live_or_3d_check_visual` | `complex` (irregular) | 2 | 28 | `video/shots/S14.md` |
+| S15 | 201.47–205.80s | 4.33s | `live_or_3d_check_visual` | `pan_left` (ease_out) | 0 | 4 | `video/shots/S15.md` |
+| S16 | 205.80–209.97s | 4.17s | `live_or_3d_check_visual` | `static` (hold) | 0 | 6 | `video/shots/S16.md` |
+| S17 | 209.97–262.90s | 52.93s | `live_or_3d_check_visual` | `handheld` (irregular) | 1 | 54 | `video/shots/S17.md` |
+| S18 | 262.90–272.30s | 9.40s | `live_or_3d_check_visual` | `complex` (linear) | 0 | 12 | `video/shots/S18.md` |
+| S19 | 272.30–293.10s | 20.80s | `live_or_3d_check_visual` | `static` (hold) | 0 | 20 | `video/shots/S19.md` |
+| S20 | 293.10–310.33s | 17.23s | `live_or_3d_check_visual` | `pull_out` (irregular) | 0 | 20 | `video/shots/S20.md` |
+| S21 | 310.33–327.23s | 16.90s | `live_or_3d_check_visual` | `complex` (ease_in_out) | 0 | 23 | `video/shots/S21.md` |
+| S22 | 327.23–350.17s | 22.93s | `live_or_3d_check_visual` | `pan_left` (irregular) | 0 | 27 | `video/shots/S22.md` |
+| S23 | 350.17–397.50s | 47.33s | `live_or_3d_check_visual` | `pan_right` (irregular) | 1 | 67 | `video/shots/S23.md` |
+| S24 | 397.50–432.00s | 34.50s | `live_or_3d_check_visual` | `complex` (irregular) | 1 | 37 | `video/shots/S24.md` |
+| S25 | 432.00–434.70s | 2.70s | `code_motion` | `pan_left` (ease_in) | 0 | 3 | `video/shots/S25.md` |
+| S26 | 434.70–436.00s | 1.30s | `live_or_3d_check_visual` | `static` (hold) | 0 | 1 | `video/shots/S26.md` |
+| S27 | 436.00–441.03s | 5.03s | `live_or_3d_check_visual` | `handheld` (irregular) | 0 | 1 | `video/shots/S27.md` |
+| S28 | 441.03–450.23s | 9.20s | `live_or_3d_check_visual` | `complex` (ease_out) | 0 | 12 | `video/shots/S28.md` |
+| S29 | 450.23–456.43s | 6.20s | `live_or_3d_check_visual` | `complex` (irregular) | 0 | 2 | `video/shots/S29.md` |
+| S30 | 456.43–463.27s | 6.83s | `live_or_3d_check_visual` | `static` (hold) | 0 | 3 | `video/shots/S30.md` |
+| S31 | 463.27–511.30s | 48.03s | `live_or_3d_check_visual` | `complex` (irregular) | 1 | 34 | `video/shots/S31.md` |
+| S32 | 511.30–514.57s | 3.27s | `live_or_3d_check_visual` | `handheld` (irregular) | 0 | 2 | `video/shots/S32.md` |
+| S33 | 514.57–521.83s | 7.27s | `live_or_3d_check_visual` | `static` (hold) | 0 | 13 | `video/shots/S33.md` |
+| S34 | 521.83–524.33s | 2.50s | `live_or_3d_check_visual` | `pan_left` (linear) | 0 | 3 | `video/shots/S34.md` |
+| S35 | 524.33–562.20s | 37.87s | `live_or_3d_check_visual` | `handheld` (irregular) | 1 | 42 | `video/shots/S35.md` |
+| S36 | 562.20–562.87s | 0.67s | `live_or_3d_check_visual` | `handheld` (irregular) | 0 | 1 | `video/shots/S36.md` |
+| S37 | 562.87–565.13s | 2.27s | `live_or_3d_check_visual` | `pan_left` (irregular) | 0 | 5 | `video/shots/S37.md` |
+| S38 | 565.13–568.37s | 3.23s | `live_or_3d_check_visual` | `static` (hold) | 0 | 3 | `video/shots/S38.md` |
+| S39 | 568.37–590.00s | 21.63s | `live_or_3d_check_visual` | `handheld` (irregular) | 1 | 32 | `video/shots/S39.md` |
+| S40 | 590.00–600.00s | 10.00s | `live_or_3d_check_visual` | `pan_right` (ease_in) | 0 | 11 | `video/shots/S40.md` |

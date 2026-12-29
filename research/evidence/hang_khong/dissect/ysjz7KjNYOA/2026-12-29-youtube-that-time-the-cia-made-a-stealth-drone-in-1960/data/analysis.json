@@ -1,0 +1,1636 @@
+{
+ "dissect_version": "3.0.0",
+ "measured_at": "2026-12-29T11:10:17",
+ "source": "https://www.youtube.com/watch?v=ysjz7KjNYOA",
+ "title": "That time the CIA made a Stealth Drone in... 1960??",
+ "platform_name": "Youtube",
+ "depth": "standard",
+ "cut_threshold": 0.3,
+ "hook_window_s": 3.0,
+ "analysed_seconds": 658.239,
+ "video": {
+  "width": 1280,
+  "height": 720,
+  "aspect": "16:9",
+  "fps": 29.97,
+  "duration": 658.239,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "has_audio": true
+ },
+ "pacing": {
+  "shots": 77,
+  "cuts": 76,
+  "cuts_per_min": 6.9,
+  "cuts_found_by_second_pass": 5,
+  "uncertain_changes": 69,
+  "uncertain_at": [
+   10.95,
+   11.35,
+   13.55,
+   13.95,
+   52.45,
+   52.85,
+   53.55,
+   54.85,
+   58.45,
+   74.05,
+   111.65,
+   112.05,
+   112.45,
+   117.15,
+   117.55,
+   122.05,
+   171.75,
+   172.05,
+   172.45,
+   215.65,
+   232.55,
+   251.85,
+   252.15,
+   258.35,
+   258.75,
+   259.05,
+   360.25,
+   364.25,
+   379.35,
+   402.65,
+   402.95,
+   403.95,
+   418.35,
+   418.75,
+   421.75,
+   422.05,
+   422.35,
+   461.85,
+   462.35,
+   462.95,
+   463.35,
+   464.95,
+   466.25,
+   495.15,
+   495.45,
+   495.75,
+   496.75,
+   503.45,
+   503.75,
+   521.85,
+   522.25,
+   542.85,
+   552.45,
+   552.95,
+   583.05,
+   584.75,
+   585.15,
+   585.45,
+   597.55,
+   597.85,
+   598.25,
+   605.55,
+   605.85,
+   646.05,
+   646.35,
+   646.75,
+   657.15,
+   657.45,
+   657.85
+  ],
+  "cuts_per_min_if_all_uncertain_are_cuts": 13.2,
+  "step_changes_inside_shots": 112,
+  "picture_changes_per_min": 17.1,
+  "shot_len": {
+   "mean": 8.55,
+   "median": 4.44,
+   "min": 0.27,
+   "max": 50.42,
+   "sd": 9.61
+  },
+  "first_cut_at": 3.303,
+  "first_picture_change_at": 0.95,
+  "cuts_first_3s": 0,
+  "cuts_first_10s": 3,
+  "changes_first_3s": 2,
+  "window_s": 30,
+  "cuts_per_window": [
+   6,
+   6,
+   4,
+   3,
+   11,
+   7,
+   3,
+   3,
+   0,
+   1,
+   1,
+   2,
+   3,
+   4,
+   4,
+   3,
+   5,
+   2,
+   3,
+   4,
+   1,
+   0
+  ],
+  "cuts_spark": "▅▅▃▃█▆▃▃▁▁▁▂▃▃▃▃▄▂▃▃▁▁",
+  "changes_per_window": [
+   8,
+   12,
+   6,
+   14,
+   16,
+   19,
+   13,
+   5,
+   2,
+   4,
+   4,
+   10,
+   7,
+   12,
+   6,
+   5,
+   8,
+   4,
+   9,
+   14,
+   6,
+   4
+  ],
+  "changes_spark": "▄▆▃▆▇█▆▃▁▂▂▅▃▆▃▃▄▂▄▆▃▂",
+  "motion_per_window": [
+   36.2,
+   32.5,
+   36.9,
+   19.7,
+   15.2,
+   15.0,
+   6.9,
+   28.2,
+   18.5,
+   3.7,
+   19.1,
+   11.2,
+   13.7,
+   23.5,
+   38.8,
+   41.7,
+   24.7,
+   23.1,
+   11.4,
+   20.6,
+   22.5,
+   16.7
+  ],
+  "motion_spark": "▇▇█▄▃▃▂▆▄▁▄▃▃▅██▅▅▃▄▅▄"
+ },
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 3.303,
+   "dur": 3.3,
+   "changes_inside": [
+    0.95,
+    1.95
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 2,
+   "start": 3.303,
+   "end": 5.339,
+   "dur": 2.04,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 3,
+   "start": 5.339,
+   "end": 6.24,
+   "dur": 0.9,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 4,
+   "start": 6.24,
+   "end": 11.812,
+   "dur": 5.57,
+   "changes_inside": [],
+   "uncertain_inside": [
+    10.95,
+    11.35
+   ]
+  },
+  {
+   "n": 5,
+   "start": 11.812,
+   "end": 12.079,
+   "dur": 0.27,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 6,
+   "start": 12.079,
+   "end": 23.457,
+   "dur": 11.38,
+   "changes_inside": [],
+   "uncertain_inside": [
+    13.55,
+    13.95
+   ]
+  },
+  {
+   "n": 7,
+   "start": 23.457,
+   "end": 36.67,
+   "dur": 13.21,
+   "changes_inside": [
+    32.55,
+    33.75,
+    34.75,
+    36.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 8,
+   "start": 36.67,
+   "end": 40.607,
+   "dur": 3.94,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 9,
+   "start": 40.607,
+   "end": 44.745,
+   "dur": 4.14,
+   "changes_inside": [
+    41.65,
+    42.85
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 10,
+   "start": 44.745,
+   "end": 49.182,
+   "dur": 4.44,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 11,
+   "start": 49.182,
+   "end": 55.188,
+   "dur": 6.01,
+   "changes_inside": [],
+   "uncertain_inside": [
+    52.45,
+    52.85,
+    53.55,
+    54.85
+   ]
+  },
+  {
+   "n": 12,
+   "start": 55.188,
+   "end": 57.75,
+   "dur": 2.56,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 13,
+   "start": 57.75,
+   "end": 60.994,
+   "dur": 3.24,
+   "changes_inside": [],
+   "uncertain_inside": [
+    58.45
+   ]
+  },
+  {
+   "n": 14,
+   "start": 60.994,
+   "end": 65.432,
+   "dur": 4.44,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 15,
+   "start": 65.432,
+   "end": 74.875,
+   "dur": 9.44,
+   "changes_inside": [],
+   "uncertain_inside": [
+    74.05
+   ]
+  },
+  {
+   "n": 16,
+   "start": 74.875,
+   "end": 76.643,
+   "dur": 1.77,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 17,
+   "start": 76.643,
+   "end": 98.198,
+   "dur": 21.55,
+   "changes_inside": [
+    87.85,
+    89.55,
+    90.75,
+    91.75,
+    93.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 18,
+   "start": 98.198,
+   "end": 101.101,
+   "dur": 2.9,
+   "changes_inside": [
+    98.85,
+    100.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 19,
+   "start": 101.101,
+   "end": 105.939,
+   "dur": 4.84,
+   "changes_inside": [
+    102.35,
+    104.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 20,
+   "start": 105.939,
+   "end": 125.359,
+   "dur": 19.42,
+   "changes_inside": [
+    108.55,
+    110.65,
+    118.85,
+    119.85,
+    120.85,
+    122.15
+   ],
+   "uncertain_inside": [
+    111.65,
+    112.05,
+    112.45,
+    117.15,
+    117.55,
+    122.05
+   ]
+  },
+  {
+   "n": 21,
+   "start": 125.359,
+   "end": 128.161,
+   "dur": 2.8,
+   "changes_inside": [
+    126.05,
+    127.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 22,
+   "start": 128.161,
+   "end": 131.064,
+   "dur": 2.9,
+   "changes_inside": [
+    128.95
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 23,
+   "start": 131.064,
+   "end": 133.233,
+   "dur": 2.17,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 24,
+   "start": 133.233,
+   "end": 134.968,
+   "dur": 1.73,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 25,
+   "start": 134.968,
+   "end": 136.75,
+   "dur": 1.78,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 26,
+   "start": 136.75,
+   "end": 139.272,
+   "dur": 2.52,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 27,
+   "start": 139.272,
+   "end": 142.109,
+   "dur": 2.84,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 28,
+   "start": 142.109,
+   "end": 143.643,
+   "dur": 1.53,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 29,
+   "start": 143.643,
+   "end": 146.046,
+   "dur": 2.4,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 30,
+   "start": 146.046,
+   "end": 147.347,
+   "dur": 1.3,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 31,
+   "start": 147.347,
+   "end": 150.317,
+   "dur": 2.97,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 32,
+   "start": 150.317,
+   "end": 151.852,
+   "dur": 1.53,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 33,
+   "start": 151.852,
+   "end": 154.388,
+   "dur": 2.54,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 34,
+   "start": 154.388,
+   "end": 158.592,
+   "dur": 4.2,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 35,
+   "start": 158.592,
+   "end": 166.733,
+   "dur": 8.14,
+   "changes_inside": [
+    159.55,
+    161.05,
+    162.25,
+    163.45,
+    164.65
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 36,
+   "start": 166.733,
+   "end": 167.534,
+   "dur": 0.8,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 37,
+   "start": 167.534,
+   "end": 169.403,
+   "dur": 1.87,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 38,
+   "start": 169.403,
+   "end": 192.793,
+   "dur": 23.39,
+   "changes_inside": [
+    173.15,
+    174.25,
+    175.25,
+    176.25,
+    177.25,
+    178.35,
+    179.55,
+    180.65,
+    181.95,
+    182.95,
+    183.95,
+    185.35,
+    186.75,
+    187.75
+   ],
+   "uncertain_inside": [
+    171.75,
+    172.05,
+    172.45
+   ]
+  },
+  {
+   "n": 39,
+   "start": 192.793,
+   "end": 202.75,
+   "dur": 9.96,
+   "changes_inside": [
+    196.15,
+    197.35,
+    200.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 40,
+   "start": 202.75,
+   "end": 208.508,
+   "dur": 5.76,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 41,
+   "start": 208.508,
+   "end": 220.253,
+   "dur": 11.74,
+   "changes_inside": [
+    219.05
+   ],
+   "uncertain_inside": [
+    215.65
+   ]
+  },
+  {
+   "n": 42,
+   "start": 220.253,
+   "end": 227.761,
+   "dur": 7.51,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 43,
+   "start": 227.761,
+   "end": 239.673,
+   "dur": 11.91,
+   "changes_inside": [
+    229.15
+   ],
+   "uncertain_inside": [
+    232.55
+   ]
+  },
+  {
+   "n": 44,
+   "start": 239.673,
+   "end": 290.09,
+   "dur": 50.42,
+   "changes_inside": [
+    254.35,
+    255.85,
+    275.85,
+    287.95
+   ],
+   "uncertain_inside": [
+    251.85,
+    252.15,
+    258.35,
+    258.75,
+    259.05
+   ]
+  },
+  {
+   "n": 45,
+   "start": 290.09,
+   "end": 322.656,
+   "dur": 32.57,
+   "changes_inside": [
+    291.05,
+    311.55,
+    312.55
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 46,
+   "start": 322.656,
+   "end": 335.669,
+   "dur": 13.01,
+   "changes_inside": [
+    329.95,
+    332.75,
+    334.15
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 47,
+   "start": 335.669,
+   "end": 346.646,
+   "dur": 10.98,
+   "changes_inside": [
+    344.45,
+    345.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 48,
+   "start": 346.646,
+   "end": 366.533,
+   "dur": 19.89,
+   "changes_inside": [
+    347.25,
+    348.75,
+    352.55,
+    355.25
+   ],
+   "uncertain_inside": [
+    360.25,
+    364.25
+   ]
+  },
+  {
+   "n": 49,
+   "start": 366.533,
+   "end": 367.467,
+   "dur": 0.93,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 50,
+   "start": 367.467,
+   "end": 369.45,
+   "dur": 1.98,
+   "changes_inside": [
+    368.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 51,
+   "start": 369.45,
+   "end": 401.034,
+   "dur": 31.58,
+   "changes_inside": [
+    376.35,
+    379.35,
+    385.55,
+    390.65,
+    391.65,
+    392.65,
+    393.65,
+    394.65,
+    396.35
+   ],
+   "uncertain_inside": [
+    379.35
+   ]
+  },
+  {
+   "n": 52,
+   "start": 401.034,
+   "end": 408.074,
+   "dur": 7.04,
+   "changes_inside": [],
+   "uncertain_inside": [
+    402.65,
+    402.95,
+    403.95
+   ]
+  },
+  {
+   "n": 53,
+   "start": 408.074,
+   "end": 411.645,
+   "dur": 3.57,
+   "changes_inside": [
+    409.55,
+    410.65
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 54,
+   "start": 411.645,
+   "end": 413.113,
+   "dur": 1.47,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 55,
+   "start": 413.113,
+   "end": 425.592,
+   "dur": 12.48,
+   "changes_inside": [],
+   "uncertain_inside": [
+    418.35,
+    418.75,
+    421.75,
+    422.05,
+    422.35
+   ]
+  },
+  {
+   "n": 56,
+   "start": 425.592,
+   "end": 428.228,
+   "dur": 2.64,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 57,
+   "start": 428.228,
+   "end": 439.339,
+   "dur": 11.11,
+   "changes_inside": [
+    437.15,
+    438.55
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 58,
+   "start": 439.339,
+   "end": 447.881,
+   "dur": 8.54,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 59,
+   "start": 447.881,
+   "end": 457.324,
+   "dur": 9.44,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 60,
+   "start": 457.324,
+   "end": 464.23,
+   "dur": 6.91,
+   "changes_inside": [],
+   "uncertain_inside": [
+    461.85,
+    462.35,
+    462.95,
+    463.35
+   ]
+  },
+  {
+   "n": 61,
+   "start": 464.23,
+   "end": 473.94,
+   "dur": 9.71,
+   "changes_inside": [],
+   "uncertain_inside": [
+    464.95,
+    466.25
+   ]
+  },
+  {
+   "n": 62,
+   "start": 473.94,
+   "end": 480.246,
+   "dur": 6.31,
+   "changes_inside": [
+    474.85,
+    478.55
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 63,
+   "start": 480.246,
+   "end": 498.064,
+   "dur": 17.82,
+   "changes_inside": [
+    483.45,
+    489.55
+   ],
+   "uncertain_inside": [
+    495.15,
+    495.45,
+    495.75,
+    496.75
+   ]
+  },
+  {
+   "n": 64,
+   "start": 498.064,
+   "end": 500.834,
+   "dur": 2.77,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 65,
+   "start": 500.834,
+   "end": 506.473,
+   "dur": 5.64,
+   "changes_inside": [],
+   "uncertain_inside": [
+    503.45,
+    503.75
+   ]
+  },
+  {
+   "n": 66,
+   "start": 506.473,
+   "end": 509.909,
+   "dur": 3.44,
+   "changes_inside": [
+    508.45
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 67,
+   "start": 509.909,
+   "end": 512.645,
+   "dur": 2.74,
+   "changes_inside": [
+    511.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 68,
+   "start": 512.645,
+   "end": 533.433,
+   "dur": 20.79,
+   "changes_inside": [
+    531.85
+   ],
+   "uncertain_inside": [
+    521.85,
+    522.25
+   ]
+  },
+  {
+   "n": 69,
+   "start": 533.433,
+   "end": 557.991,
+   "dur": 24.56,
+   "changes_inside": [
+    543.85,
+    544.85,
+    546.05,
+    547.55
+   ],
+   "uncertain_inside": [
+    542.85,
+    552.45,
+    552.95
+   ]
+  },
+  {
+   "n": 70,
+   "start": 557.991,
+   "end": 561.961,
+   "dur": 3.97,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 71,
+   "start": 561.961,
+   "end": 565.932,
+   "dur": 3.97,
+   "changes_inside": [
+    562.85,
+    563.95
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 72,
+   "start": 565.932,
+   "end": 570.97,
+   "dur": 5.04,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 73,
+   "start": 570.97,
+   "end": 573.44,
+   "dur": 2.47,
+   "changes_inside": [
+    572.05
+   ],
+   "uncertain_inside": []
+  },
+  {
+   "n": 74,
+   "start": 573.44,
+   "end": 579.179,
+   "dur": 5.74,
+   "changes_inside": [],
+   "uncertain_inside": []
+  },
+  {
+   "n": 75,
+   "start": 579.179,
+   "end": 592.892,
+   "dur": 13.71,
+   "changes_inside": [
+    586.15,
+    587.15,
+    588.55,
+    589.65,
+    590.75,
+    592.15
+   ],
+   "uncertain_inside": [
+    583.05,
+    584.75,
+    585.15,
+    585.45
+   ]
+  },
+  {
+   "n": 76,
+   "start": 592.892,
+   "end": 613.25,
+   "dur": 20.36,
+   "changes_inside": [
+    593.55,
+    594.95,
+    595.95,
+    611.45
+   ],
+   "uncertain_inside": [
+    597.55,
+    597.85,
+    598.25,
+    605.55,
+    605.85
+   ]
+  },
+  {
+   "n": 77,
+   "start": 613.25,
+   "end": 658.239,
+   "dur": 44.99,
+   "changes_inside": [
+    620.95,
+    621.95,
+    623.05,
+    624.55,
+    630.55,
+    631.55,
+    648.95,
+    650.35
+   ],
+   "uncertain_inside": [
+    646.05,
+    646.35,
+    646.75,
+    657.15,
+    657.45,
+    657.85
+   ]
+  }
+ ],
+ "platform": {
+  "id": "ysjz7KjNYOA",
+  "title": "That time the CIA made a Stealth Drone in... 1960??",
+  "description": "Help the channel and get 10% off your first website and domain\nhttps://www.squarespace.com/found\n\nNEW CHANNEL:\nhttps://www.youtube.com/watch?v=qXxl5Ef5lFg\n\nDiscord: https://discord.gg/WXb565P9nQ\nMy News Channel: https://www.youtube.com/channel/UCD3cl0MmX6fGZzeAHt4JWJA\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCpM4zrZ9c_apiEj6CApj2yw/join\nPatreon:\nhttps://www.patreon.com/foundandexplained\n\nThe D-21 was a top-secret stealth drone developed by the United States during the Cold War. The drone was designed to fly at high altitudes and high speeds, and it was intended to gather intelligence over enemy territory without detection.\n\nThe D-21 was developed as part of the Blackbird program, which also included the A-12 and SR-71 spy planes. However, the D-21 was unique in that it was an unmanned drone, and it was one of the first drones to be designed for stealthy operations.\n\nThe D-21 was launched from a modified A-12 or SR-71 spy plane, and it was capable of flying at speeds of over Mach 3 at an altitude of up to 90,000 feet. The drone was designed to fly over enemy territory and take high-resolution photographs, which were then transmitted back to the launch aircraft.\n\nOne of the most remarkable features of the D-21 was its stealthy design. The drone was made of composite materials and had a sharp, angular shape, which helped to reduce its radar signature. Additionally, the drone was coated with a special radar-absorbent material that made it virtually invisible to radar.\n\nDespite its advanced technology, the D-21 was not without its flaws. The drone was notoriously difficult to control, and it was prone to crashes. In fact, the very first operational D-21 mission ended in disaster when the drone crashed into the Pacific Ocean.\n\nThe D-21 program was eventually canceled in 1971 due to cost overruns and technical difficulties. However, the legacy of the D-21 lives on, as it paved the way for the development of modern stealth drones like the RQ-170 Sentinel.\n\nToday, the D-21 is remembered as one of the most advanced and secretive drones of its time, and its legacy continues to inspire the development of cutting-edge technology in the field of unmanned aerial vehicles.",
+  "uploader": "Found And Explained",
+  "uploader_id": "@FoundAndExplained",
+  "channel": "Found And Explained",
+  "channel_follower_count": 893000,
+  "channel_is_verified": true,
+  "upload_date": "20230508",
+  "timestamp": 1683548509,
+  "duration": 658,
+  "view_count": 297008,
+  "like_count": 8555,
+  "comment_count": 469,
+  "tags": [
+   "airforce",
+   "d-21",
+   "sr-71",
+   "spy",
+   "cia"
+  ],
+  "categories": [
+   "Education"
+  ],
+  "chapters": [
+   {
+    "start_time": 0,
+    "title": "The U2 incident",
+    "end_time": 64
+   },
+   {
+    "start_time": 64,
+    "title": "Cold War recon solutions",
+    "end_time": 172
+   },
+   {
+    "start_time": 172,
+    "title": "Engineering the D-21",
+    "end_time": 304
+   },
+   {
+    "start_time": 304,
+    "title": "Flight tests and disasters",
+    "end_time": 366
+   },
+   {
+    "start_time": 366,
+    "title": "Shifting to the B-52",
+    "end_time": 421
+   },
+   {
+    "start_time": 421,
+    "title": "Operational missions",
+    "end_time": 512
+   },
+   {
+    "start_time": 512,
+    "title": "Soviet reverse engineering",
+    "end_time": 584
+   },
+   {
+    "start_time": 584,
+    "title": "Legacy of the drone project",
+    "end_time": 658
+   }
+  ],
+  "webpage_url": "https://www.youtube.com/watch?v=ysjz7KjNYOA",
+  "extractor_key": "Youtube",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "language": "en",
+  "age_limit": 0,
+  "availability": "public",
+  "live_status": "not_live",
+  "media_type": "video"
+ },
+ "engagement": {
+  "likes_per_1k_views": 28.8,
+  "comments_per_1k_views": 1.58,
+  "views_per_follower": 0.33,
+  "age_days": 1331,
+  "views_per_day": 223
+ },
+ "replays": {
+  "peaks": [
+   {
+    "start": 171.3,
+    "end": 177.9,
+    "value": 1.0
+   },
+   {
+    "start": 65.9,
+    "end": 72.5,
+    "value": 0.52
+   },
+   {
+    "start": 257.0,
+    "end": 263.6,
+    "value": 0.42
+   }
+  ],
+  "lowest": {
+   "start": 645.8,
+   "end": 652.4,
+   "value": 0.0
+  },
+  "curve_spark": "█▂▂▃▂▅▃▂▁▂▁▁▃█▄▂▂▁▁▃▂▂▃▂▂▂▃▂▁▁▁▁▂▂▂▂▁▁▁▁▂▂▁▁▁▁▁▁▁▁",
+  "top_moment_outside_window": null
+ },
+ "comments": [
+  {
+   "likes": 597,
+   "text": "Kinda funny that the American response to having one of their spy planes shot down wasn't to stop flying spy planes there, but basically to do the exact opposite. A good demonstration of how absent \"de-escalation\" is from the American military vocabulary.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 251,
+   "text": "Who would have ever guessed that flying a reconnaissance plane deep into another nation would offend anyone?",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 232,
+   "text": "This stealth drone was used in Metal Gear Solid 3 as the means to deploy Naked Snake into his mission at the start of Operation Snake Eater. The inside was modified to allow for one person to fit inside and brace for landing.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 113,
+   "text": "I saw one of these at Lockheed's plant in Palmdale; it still looks like something out of this world.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 107,
+   "text": "From the advent of stealth, VTOL and drone tech, to things like experimental nuclear rocket and jet engines and airborne aircraft carriers, I'm a little mad this kind of stuff didn't really make it off the drawing board or runway. I know there are a lot of logistical, statistical, political and ethi",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 78,
+   "text": "If you think you are seeing double, you are not wrong! This is the correct version. Help the channel and get 10% off your first website and domain https://www.squarespace.com/found",
+   "by_creator": true,
+   "pinned": true
+  },
+  {
+   "likes": 75,
+   "text": "\"It was just easier to use a satellite\". Yes, to some extent… but the first spy satellites taking photos were still using film and had to de-orbit canisters containing film to be developed. This was the Corona program from 1959 to 1972 and the satellites were called Key Hole (as in spying through a ",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 68,
+   "text": "The m-21 pilot that died actually drowned. The suits they wear to fly these things look very similar to an astronaut's pilot suit and after they landed in the Pacific he opened his visor on his helmet causing his suit to flood with water and it pulled him under.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 54,
+   "text": "Very interesting piece of secret kept history. The solution of this project is quite simple. Why not attach two lateral relative small solid fuel rockets on to the spy drone. Took it up with the B52 , loose it with the solid rockets on fire and when appropriate altitude and speed is acquired, the so",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 49,
+   "text": "it's been 3 months since i last saw a video of yours and I cannot believe how good the animation and editing looks now",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 43,
+   "text": "During the 1960s, there were proposals for the North American XB-70 Valkyrie to be used as an airborne launch vehicle or to carry a pair of GAM-87 Skybolt air-launched ballistic missiles beneath its wings. Would the Valkyrie make a viable launch platform for the Lockheed D-21, either as a reconnaiss",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 43,
+   "text": "Great videos as always, only one recommendation if I may. The AI image generators still work with a lot of artifacts (fingers tangled, the occasional missing or awkward shapes or unclear objects etc). If budget allows for it, a cleanup by an actual illustrator would improve those images a lot. The h",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 27,
+   "text": "In case no one has mentioned it yet, there is an M-21 and a D-21B on display in the Museum of Flight, Seattle.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 13,
+   "text": "hey man just wanted to let you know that i enjoyed the comic bits, combining it with the 3d renderings are somewhat unique for me. looking forward to see more of these, cheers!",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 8,
+   "text": "This is one of my favorite channels and I love all the military and commercial aviation. It would be awesome to see some general aviation content though whether it be factory aircraft like the Bellanca Ares and Beechcraft Starship or failed kit planes like the Freedom Master Airshark or Powers & Bas",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 8,
+   "text": "I have always thought that the D-21 was capable of reach 4 Mach!",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 7,
+   "text": "By the way, apparently one of the mission where the tape is successfully ejected, not only the C-130 missed the parachute and the Navy actually ran over the package and sunk it…😂",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 7,
+   "text": "It's a shame the tech wasn't quite ready for action yet. Another 10 years and it would have been perfect even with advancing surface to air technology",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 5,
+   "text": "At last a documentary about the D-21!!! Thank you so much!!! Excellent work!",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 5,
+   "text": "Hey, if y'all want to see a live one of these things, there's one sitting on display I'm Palmdale, California at their SR-71 and U2 open air museum, where you can go and learn their history of testing and (unclassified) mission use",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 5,
+   "text": "Even when it's an aircraft I've heard of, I always learn something new when I watch these videos! Thanks Found And Explained!",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 4,
+   "text": "If you ever find yourself in Seattle, WA you can see the sole surviving M-21 with a D-21 at Seattle Museum of Flight.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 4,
+   "text": "The thing about satellites is that the enemy tracks them, and know when to hide their things in the open when they would be in viewing range",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 3,
+   "text": "This drone was used in Operation Snake Eater.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2,
+   "text": "looks like a MIG-21 without a cockpit.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2,
+   "text": "I read a bit about this in Ben Rich's book, but I couldnt find any more info on it. Great video about the D-21! Love it!",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2,
+   "text": "The Pima Air & Space museum in Tuscon, AZ has a D-21 drone on display next to an SR-71.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2,
+   "text": "Saw several D-21's at the \"Bone Yard\" - 1980's !",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2,
+   "text": "Whatever happened to the LASR (Linear Aerospike Rocket engines) experiments using the A-12/SR-71?",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 2,
+   "text": "1:47 removed the pilot, but left the navigator XD",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "D-21 is my fav drone",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "Episodes like these make me so glad I grew up playing MGS3",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "This was a great video. The cartoons were nice and it was great to see Rene Leduc again, and no aircraft video is complete without Kelly Johnson.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "And no one thought that the enemy might think they are under attack and launch a \"counterstrike?\"",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "I would love to see a video on NASA’s and other X planes like the X 33, X2, X3, or the X 36",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "I was pivotal in carrying out Operation Snake Eater.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "There are several D-21 drones stored at Davis Mothan AFB in the boneyard.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 1,
+   "text": "You can see the only surviving MD-21 at the Museum of Flight in Seattle, WA.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 0,
+   "text": "The footage you made is top noth by the way! Thank you for this great quality and informative upload.",
+   "by_creator": false,
+   "pinned": false
+  },
+  {
+   "likes": 0,
+   "text": "4.41 Your 3d has always been great but I love this bit of 2d animation! Great vid as always mate.",
+   "by_creator": false,
+   "pinned": false
+  }
+ ],
+ "loudness": {
+  "integrated_lufs": -20.4,
+  "range_lu": 5.1,
+  "true_peak_dbfs": -2.2
+ },
+ "transcript_note": null,
+ "transcript": {
+  "model": "small",
+  "language": "en",
+  "language_probability": 0.997
+ },
+ "speech": {
+  "words": 1742,
+  "first_word_at": 0.0,
+  "last_word_end": 657.22,
+  "speech_share_of_video": 1.0,
+  "wpm": 159,
+  "wpm_excluding_pauses": 182,
+  "window_s": 30,
+  "wpm_per_window": [
+   138,
+   148,
+   150,
+   148,
+   200,
+   184,
+   148,
+   158,
+   140,
+   166,
+   150,
+   180,
+   156,
+   172,
+   136,
+   166,
+   150,
+   144,
+   164,
+   156,
+   166,
+   164
+  ],
+  "wpm_spark": "▆▆▆▆██▆▇▆▇▆█▇▇▆▇▆▆▇▇▇▇",
+  "pauses": {
+   "count": 130,
+   "per_min": 11.9,
+   "median_s": 0.47,
+   "p90_s": 0.8,
+   "max_s": 3.66,
+   "longest": [
+    {
+     "at": 51.54,
+     "length_s": 3.66,
+     "next_word": "Hey,"
+    },
+    {
+     "at": 582.98,
+     "length_s": 3.5,
+     "next_word": "So"
+    },
+    {
+     "at": 62.38,
+     "length_s": 3.42,
+     "next_word": "The"
+    },
+    {
+     "at": 521.68,
+     "length_s": 3.1,
+     "next_word": "After"
+    },
+    {
+     "at": 257.04,
+     "length_s": 2.74,
+     "next_word": "It's"
+    },
+    {
+     "at": 421.58,
+     "length_s": 2.66,
+     "next_word": "During"
+    },
+    {
+     "at": 171.34,
+     "length_s": 1.72,
+     "next_word": "The"
+    },
+    {
+     "at": 116.94,
+     "length_s": 1.68,
+     "next_word": "This"
+    }
+   ]
+  },
+  "sentences": 77,
+  "words_per_sentence": 22.6,
+  "questions": 3,
+  "you_per_100_words": 1.0,
+  "number_mentions": 61,
+  "fillers": 0,
+  "low_confidence_words": 37,
+  "first_sentence": "Brought to you by Squarespace On May 1st 1960 the Soviets managed to shoot down the U2 spy plane flown by Francis Gary Powers."
+ },
+ "voice": {
+  "median_hz": 118,
+  "p10_hz": 85,
+  "p90_hz": 185,
+  "range_semitones": 13.4,
+  "variability_semitones": 5.0,
+  "register": "low",
+  "expressiveness": "very animated",
+  "sentence_endings": {
+   "rise": 50,
+   "fall": 10,
+   "level": 15
+  }
+ },
+ "emphasis": [
+  {
+   "at": 149.96,
+   "word": "Plus",
+   "loud_z": 2.0,
+   "pitch_z": 1.6
+  },
+  {
+   "at": 203.06,
+   "word": "single",
+   "loud_z": 1.8,
+   "pitch_z": 1.7
+  },
+  {
+   "at": 245.78,
+   "word": "drone",
+   "loud_z": 1.9,
+   "pitch_z": 1.2
+  },
+  {
+   "at": 352.9,
+   "word": "fire",
+   "loud_z": 1.8,
+   "pitch_z": 2.0
+  },
+  {
+   "at": 430.34,
+   "word": "China",
+   "loud_z": 1.3,
+   "pitch_z": 2.2
+  },
+  {
+   "at": 458.62,
+   "word": "-destruct.",
+   "loud_z": 1.5,
+   "pitch_z": 2.1
+  },
+  {
+   "at": 529.78,
+   "word": "bureau,",
+   "loud_z": 1.5,
+   "pitch_z": 3.1
+  },
+  {
+   "at": 549.04,
+   "word": "first",
+   "loud_z": 1.9,
+   "pitch_z": 2.7
+  },
+  {
+   "at": 560.14,
+   "word": "like",
+   "loud_z": 1.0,
+   "pitch_z": 3.1
+  },
+  {
+   "at": 568.36,
+   "word": "pretty",
+   "loud_z": 1.9,
+   "pitch_z": 1.6
+  },
+  {
+   "at": 628.64,
+   "word": "fourth",
+   "loud_z": 1.8,
+   "pitch_z": 2.7
+  },
+  {
+   "at": 635.6,
+   "word": "whole",
+   "loud_z": 1.2,
+   "pitch_z": 2.3
+  }
+ ],
+ "bed": {
+  "speech": true,
+  "voice_level_dbfs": -26.4,
+  "level_in_pauses_dbfs": -39.0,
+  "intro_level_dbfs": null,
+  "outro_level_dbfs": -68.0,
+  "bed_present": true,
+  "bed_below_voice_db": 12.6,
+  "bed_texture": "tonal (music-like)",
+  "bed_flatness": 0.01
+ },
+ "tempo": null,
+ "cut_accents": {
+  "cuts_checked": 76,
+  "median_jump_at_cuts_db": 8.6,
+  "median_jump_elsewhere_db": 6.7,
+  "share_of_cuts_louder_than_usual": 0.3,
+  "likely_sfx_on_cuts": false
+ },
+ "sheets": [
+  "sheets\\hook.jpg",
+  "sheets\\shots-01.jpg",
+  "sheets\\shots-02.jpg",
+  "sheets\\shots-03.jpg",
+  "sheets\\shots-04.jpg",
+  "sheets\\most-replayed.jpg",
+  "sheets\\cover.jpg",
+  "sheets\\timeline-01.jpg",
+  "sheets\\timeline-02.jpg",
+  "sheets\\timeline-03.jpg",
+  "sheets\\timeline-04.jpg",
+  "sheets\\transitions-01.jpg",
+  "sheets\\transitions-02.jpg",
+  "sheets\\transitions-03.jpg",
+  "sheets\\transitions-04.jpg",
+  "sheets\\motion-01.jpg",
+  "sheets\\motion-02.jpg",
+  "sheets\\motion-03.jpg",
+  "sheets\\motion-04.jpg",
+  "sheets\\motion-05.jpg",
+  "sheets\\motion-06.jpg",
+  "sheets\\motion-07.jpg",
+  "sheets\\motion-08.jpg",
+  "sheets\\motion-09.jpg",
+  "sheets\\motion-10.jpg"
+ ],
+ "timeline_note": null
+}

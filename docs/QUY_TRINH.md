@@ -8,7 +8,7 @@ Luật đầy đủ ở `HANDOFF.md` mục 2, định dạng ở `studio/CONTRAC
 2. Không bịa số. Số nào lên hình cũng phải có trong `facts` kèm nguồn.
 3. Hỏi người dùng trước khi: đăng video, dùng dịch vụ mất phí, tải file mới, cài gói mới.
 4. Không soạn thư xin phép: chỉ dùng tư liệu đã có giấy phép sẵn.
-5. Không dùng yt-dlp, không tự động lấy dữ liệu YouTube.
+5. Được tải video YouTube để nghiên cứu đối thủ (người dùng cho phép ngày 29/12/2026). Chỉ học nhịp và cấu trúc, không dùng lại hình hay lời của video gốc, không dùng cookie của trình duyệt.
 6. Tranh, clip tạo bằng AI ghi ILLUSTRATION hoặc RECONSTRUCTION, không ghi "AI" trên hình. Giữ nguyên dấu Gemini, không xóa hay che. Khi đăng phải khai báo nội dung AI trong YouTube.
 7. Bên dựng không sửa `studio/verify/`. Không nới sai số để qua kiểm.
 8. Không báo "xong" khi chưa chấm mù **đúng bản cuối**. Đây là lỗi đã mắc ở tập 2.
