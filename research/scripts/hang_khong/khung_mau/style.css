@@ -1,0 +1,31 @@
+/* Sample frames for the aviation KEY: blueprint panel + archive film. 1920x1080. */
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0a1520; }
+.frame { position: absolute; inset: 0; }
+.grid {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(140, 200, 255, .11) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(140, 200, 255, .11) 1px, transparent 1px),
+    linear-gradient(rgba(140, 200, 255, .045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(140, 200, 255, .045) 1px, transparent 1px);
+  background-size: 200px 200px, 200px 200px, 40px 40px, 40px 40px;
+}
+.film { position: absolute; overflow: hidden; box-shadow: inset 0 0 120px rgba(0, 0, 0, .55); }
+.film img { position: absolute; display: block; }
+.film::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 140px rgba(0, 0, 0, .5); }
+.panel { position: absolute; color: #d6ecff; font-family: Bahnschrift, "Segoe UI", sans-serif; }
+.kicker { font-family: Consolas, monospace; font-size: 22px; letter-spacing: .14em; color: #ffb341; }
+.title { font-weight: 600; letter-spacing: .02em; line-height: 1.02; }
+.spec { font-family: Consolas, monospace; font-size: 21px; line-height: 1.45; border-collapse: collapse; }
+.spec td { padding: 9px 0; border-top: 1px solid rgba(140, 200, 255, .28); vertical-align: top; }
+.spec td:first-child { color: #7fb6e6; width: 128px; letter-spacing: .08em; }
+.amber { color: #ffb341; }
+.src {
+  position: absolute; font: 500 17px Bahnschrift, sans-serif; letter-spacing: .14em;
+  color: rgba(214, 236, 255, .82); background: rgba(10, 21, 32, .72); padding: 6px 12px;
+}
+.tag {
+  position: absolute; font: 600 25px Bahnschrift, sans-serif; letter-spacing: .1em; color: #0a1520;
+  background: #ffb341; padding: 7px 14px;
+}
+svg.overlay { position: absolute; inset: 0; width: 1920px; height: 1080px; }
