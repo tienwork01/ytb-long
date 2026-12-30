@@ -4,7 +4,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps
 
 from tools import STUDIO, run_blender, run_remotion
 
@@ -31,6 +31,24 @@ def crop_plate(entry, folder):
         points = [[(x - left) * scale, (y - top) * scale] for x, y in entry["outline"]["points"]]
         points = [[PLATE_SIZE[0] - x if flip else x, y] for x, y in points]
         (folder / f"{entry['plate']}.json").write_text(json.dumps(points), encoding="utf-8")
+        if entry.get("pop"):
+            pop(folder / f"{entry['plate']}.png", points)
+
+
+def pop(path, points):
+    """Make the outlined animal read at phone size: darken the sea around it, lift and sharpen the animal itself."""
+    plate = Image.open(path).convert("RGB")
+    inside = Image.new("L", PLATE_SIZE, 0)
+    ImageDraw.Draw(inside).polygon([tuple(point) for point in points], fill=255)
+    inside = inside.filter(ImageFilter.GaussianBlur(6))
+    waterline = min(y for _, y in points) - 40
+    sea = Image.new("L", PLATE_SIZE, 0)
+    ImageDraw.Draw(sea).rectangle([0, waterline, PLATE_SIZE[0], PLATE_SIZE[1]], fill=255)
+    sea = sea.filter(ImageFilter.GaussianBlur(40))
+    darker = ImageEnhance.Brightness(ImageEnhance.Contrast(plate).enhance(1.12)).enhance(0.78)
+    plate = Image.composite(darker, plate, sea)
+    lifted = ImageEnhance.Brightness(ImageEnhance.Contrast(plate.filter(ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2))).enhance(1.15)).enhance(1.22)
+    Image.composite(lifted, plate, inside).save(path)
 
 
 def compose(entry, folder, target):
