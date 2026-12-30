@@ -1,0 +1,32 @@
+{
+ "feed1": {
+  "ours": "g1-wingimpact-antifire",
+  "position": 6
+ },
+ "feed2": {
+  "ours": "c2-tailfire-onpurpose",
+  "position": 1
+ },
+ "feed3": {
+  "ours": "f2-tailfire-antifire",
+  "position": 2
+ },
+ "feed4": {
+  "ours": "e1-wingfire-antifire",
+  "position": 1
+ },
+ "feed5": {
+  "ours": "g2-wingimpact-crashed-on-purpose",
+  "position": 5
+ },
+ "feed6": {
+  "ours": "f1-tailfire-crashed-on-purpose",
+  "position": 2
+ },
+ "A": "g1-wingimpact-antifire",
+ "B": "c2-tailfire-onpurpose",
+ "C": "f2-tailfire-antifire",
+ "D": "e1-wingfire-antifire",
+ "E": "g2-wingimpact-crashed-on-purpose",
+ "F": "f1-tailfire-crashed-on-purpose"
+}

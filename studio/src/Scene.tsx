@@ -2,6 +2,7 @@ import {Audio} from '@remotion/media';
 import {AbsoluteFill, Sequence, staticFile, useVideoConfig} from 'remotion';
 import {ScenePropsContext} from './cues';
 import type {SceneProps, SceneSpec} from './episode';
+import {AviationGrid} from './kit/AviationGrid';
 import {Backdrop} from './kit/Backdrop';
 import {Clips} from './kit/Clips';
 import {Labels} from './kit/Labels';
@@ -40,7 +41,7 @@ export const Scene = (props: SceneProps) => {
 	return (
 		<ScenePropsContext.Provider value={props}>
 			<AbsoluteFill>
-				<Backdrop />
+				{props.scene.look === 'aviation' ? <AviationGrid /> : <Backdrop />}
 				<Shots shots={props.scene.shots ?? []} />
 				<Picture scene={props.scene} filmFile={props.filmFile} />
 				<Labels scene={props.scene} />

@@ -14,16 +14,20 @@ studio/out/*
 studio/out/thumbnails/*
 !studio/out/thumbnails/og16/
 !studio/out/thumbnails/og22/
+!studio/out/thumbnails/av01/
 studio/out/thumbnails/og16/*
 studio/out/thumbnails/og22/*
+studio/out/thumbnails/av01/*
 !studio/out/thumbnails/og16/g-80ft-from-this.jpg
 !studio/out/thumbnails/og22/d4-105ft-art.jpg
+!studio/out/thumbnails/av01/final-1-wingimpact-antifire.jpg
 
 studio/public/build/
 studio/public/assets/*
 !studio/public/assets/body-*.png
 !studio/public/assets/blue-whale-*.mp4
 studio/verify/tmp*/
+studio/verify/*_verify_report.json
 
 studio/sources/ai/
 studio/sources/ai-video/
@@ -49,3 +53,6 @@ tools/media/.venv/
 tools/media/bin/
 tools/media/models/
 research/evidence/hang_khong/dissect/_video/
+
+# scratch: frame scans and blind-test sheets (results kept under research/evidence)
+/build/

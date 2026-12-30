@@ -8,7 +8,30 @@ export type TextTone = 'plain' | 'quiet' | 'accent';
 export type SceneText = {text: string; facts: string[]; cue?: string; at: Point; size?: number; tone?: TextTone; until?: string};
 
 export type ShotShade = 'none' | 'left' | 'bottom' | 'all';
-export type Shot = {file: string; cue?: string; credit?: string; grade?: string; focus?: Point; focusTo?: Point; zoom?: Point; shade?: ShotShade; startAt?: number; note?: string};
+export type Rect = [number, number, number, number];
+export type ShotFit = 'cover' | 'contain';
+export type Shot = {
+	file?: string;
+	cue?: string;
+	credit?: string;
+	grade?: string;
+	focus?: Point;
+	focusTo?: Point;
+	zoom?: Point;
+	shade?: ShotShade;
+	startAt?: number;
+	note?: string;
+	fit?: ShotFit;
+	aspect?: Point;
+	drawing?: string;
+	steps?: string[];
+	page?: string;
+	pageSize?: Point;
+	highlight?: Rect;
+	highlightCue?: string;
+	masks?: Rect[];
+	card?: boolean;
+};
 export type GhostBodyStyle = 'plain' | 'spine';
 
 export type DepthMark = {finenessFact: string; atFraction: number; cue: string};
@@ -45,6 +68,7 @@ type SceneBase = {
 	credit?: string;
 	clips?: Clip[];
 	shots?: Shot[];
+	look?: 'aviation';
 };
 
 export type LengthsSpec = SceneBase & {kind: 'lengths'; pxPerFt: number; originX: number; rulerY: number; items: LengthItem[]; marks?: LengthMark[]; hideRuler?: boolean};

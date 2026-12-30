@@ -1,0 +1,27 @@
+{
+ "feed1": {
+  "ours": "b2-film-21000rpm",
+  "position": 1
+ },
+ "feed2": {
+  "ours": "c1-tailfire-antifire",
+  "position": 7
+ },
+ "feed3": {
+  "ours": "e1-wingfire-antifire",
+  "position": 5
+ },
+ "feed4": {
+  "ours": "c2-tailfire-onpurpose",
+  "position": 1
+ },
+ "feed5": {
+  "ours": "d1-cockpit-onpurpose",
+  "position": 3
+ },
+ "A": "c2-tailfire-onpurpose",
+ "B": "e1-wingfire-antifire",
+ "C": "d1-cockpit-onpurpose",
+ "D": "c1-tailfire-antifire",
+ "E": "b2-film-21000rpm"
+}

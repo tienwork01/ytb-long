@@ -21,7 +21,7 @@ def render_plates(entries, folder):
 
 def compose(entry, folder, target):
     outline = entry["outline"] and {**entry["outline"], "points": json.loads((folder / f"{entry['plate']}.json").read_text(encoding="utf-8"))}
-    props = {**{key: entry[key] for key in ("words", "place", "size")}, "plate": (folder / f"{entry['plate']}.png").relative_to(STUDIO / "public").as_posix(), "outline": outline, "graded": not entry.get("generated", False)}
+    props = {**{key: entry[key] for key in ("words", "place", "size")}, "plate": (folder / f"{entry['plate']}.png").relative_to(STUDIO / "public").as_posix(), "outline": outline, "graded": not entry.get("generated", False), **({"stroke": entry["stroke"]} if "stroke" in entry else {})}
     with tempfile.TemporaryDirectory() as scratch:
         props_file = Path(scratch) / "props.json"
         props_file.write_text(json.dumps(props), encoding="utf-8")

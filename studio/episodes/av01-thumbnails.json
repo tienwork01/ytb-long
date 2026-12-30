@@ -1,0 +1,68 @@
+[
+ {
+  "name": "final-1-wingimpact-antifire",
+  "plate": "g-wingimpact",
+  "words": [
+   {
+    "text": "ANTI-FIRE",
+    "accent": true
+   },
+   {
+    "text": "FUEL?",
+    "accent": false
+   }
+  ],
+  "place": {
+   "right": 50,
+   "top": 30
+  },
+  "size": 215,
+  "outline": null,
+  "generated": true,
+  "stroke": 14
+ },
+ {
+  "name": "final-2-wingimpact-crashed",
+  "plate": "g-wingimpact",
+  "words": [
+   {
+    "text": "CRASHED",
+    "accent": false
+   },
+   {
+    "text": "ON PURPOSE",
+    "accent": true
+   }
+  ],
+  "place": {
+   "right": 50,
+   "top": 30
+  },
+  "size": 185,
+  "outline": null,
+  "generated": true,
+  "stroke": 14
+ },
+ {
+  "name": "final-3-tailfire-antifire",
+  "plate": "f-tailfire-early",
+  "words": [
+   {
+    "text": "ANTI-FIRE",
+    "accent": true
+   },
+   {
+    "text": "FUEL?",
+    "accent": false
+   }
+  ],
+  "place": {
+   "left": 60,
+   "bottom": 60
+  },
+  "size": 215,
+  "outline": null,
+  "generated": true,
+  "stroke": 14
+ }
+]

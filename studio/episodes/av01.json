@@ -1,0 +1,115 @@
+{
+ "id": "av01",
+ "leadInSeconds": 0.4,
+ "facts": {
+  "degrader_krpm": {
+   "value": 21,
+   "unit": "thousand RPM",
+   "basis": "measured",
+   "source": "SR p. 22: nominal 21K RPM"
+  }
+ },
+ "scenes": [
+  {
+   "id": "3-02",
+   "kind": "shots",
+   "look": "aviation",
+   "holdSeconds": 1.5,
+   "narration": "Tests on engine parts had already shown the problem. In a report published in October 1983, Pratt and Whitney found that the treated fuel sprayed poorly and was hard to filter, and wrote that this would preclude the use of AMK in commercial aircraft engines or fuel systems until there was an acceptable way to restore the fuel's properties. So each engine got a device called a degrader. It spun at about twenty-one thousand RPM and broke the polymer chains into shorter pieces before the fuel reached the engine.",
+   "cues": {
+    "preclude": {
+     "word": "preclude",
+     "nth": 1
+    },
+    "degrader": {
+     "word": "degrader",
+     "nth": 1
+    },
+    "spun": {
+     "word": "spun",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "page": "assets/av01/pw1983-summary.png",
+     "pageSize": [
+      1221,
+      1583
+     ],
+     "highlight": [
+      296,
+      1074,
+      806,
+      114
+     ],
+     "highlightCue": "preclude",
+     "masks": [
+      [
+       218,
+       1395,
+       50,
+       50
+      ]
+     ],
+     "credit": "PRATT & WHITNEY FOR NASA · NASA CR-168081 (1983) · GOV PUBLIC USE PERMITTED (NTRS)"
+    },
+    {
+     "drawing": "degrader",
+     "cue": "degrader",
+     "steps": [
+      "degrader",
+      "spun"
+     ],
+     "note": "SCHEMATIC"
+    }
+   ],
+   "texts": [
+    {
+     "text": "~21 THOUSAND RPM",
+     "facts": [
+      "degrader_krpm"
+     ],
+     "cue": "spun",
+     "at": [
+      1240,
+      120
+     ],
+     "tone": "accent"
+    }
+   ]
+  },
+  {
+   "id": "0-02",
+   "kind": "shots",
+   "look": "aviation",
+   "holdSeconds": 1.5,
+   "narration": "Nobody was on board. Crash-test dummies sat in nearly every seat.",
+   "cues": {
+    "dummies": {
+     "word": "dummies",
+     "nth": 1
+    }
+   },
+   "shots": [
+    {
+     "file": "assets/av01/cid-cabin-overhead.mp4",
+     "fit": "contain",
+     "credit": "NASA/FAA FILM · CID 1984 · PUBLIC DOMAIN (US GOVERNMENT WORK)"
+    }
+   ],
+   "texts": [
+    {
+     "text": "INSIDE THE CABIN",
+     "facts": [],
+     "cue": "dummies",
+     "at": [
+      150,
+      130
+     ]
+    }
+   ]
+  }
+ ],
+ "voice": "am_michael"
+}

@@ -1,0 +1,9 @@
+You are judging YouTube thumbnails for CLICK APPEAL only. Imagine you are a viewer who likes aviation history, engineering and Cold War-era machines, scrolling YouTube search results for "NASA plane crash test". You see only the thumbnails (no titles).
+
+Images attached, in this order: feed1.png, feed2.png, feed3.png, feed4.png, feed5.png, headtohead.png, phone.png.
+
+Part 1. For each feed (7 numbered thumbnails), give every thumbnail a click-desire score 1-10 and name the ONE you would click first. One line per feed: "feedN: first=#, scores=[#1:x, #2:x, ...]".
+
+Part 2. headtohead.png shows options A-E (phone.png shows the same A-E at phone size, 168 px wide). Rank A-E by click desire. For each: score 1-10, the single biggest reason it pulls a click, the single biggest reason it loses a click, and whether it is readable at phone size.
+
+Part 3. Name the 3 concrete changes that would most raise the click desire of your top option (e.g. text, framing, crop, a pointer, colour), without showing anything that is not in the real 1984 NASA test film. Be concise.

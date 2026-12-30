@@ -64,8 +64,24 @@ def thumbnail(frame):
     return np.asarray(image.resize(THUMBNAIL, Image.Resampling.BILINEAR))
 
 
+def contained_picture(source, shot):
+    """Fit the whole file into the centred aspect rectangle on navy, as the aviation contain rule says."""
+    from .aviation_grid import NAVY, contain_rectangle, file_rectangle
+
+    factor = THUMBNAIL[0] / 1920
+    image = Image.fromarray(source)
+    size = shot.get('displaySize') or image.size
+    left, top, width, height = file_rectangle(contain_rectangle(shot.get('aspect', [4, 3])), size)
+    canvas = Image.new('RGB', THUMBNAIL, tuple(int(value) for value in NAVY))
+    size = (max(1, round(width * factor)), max(1, round(height * factor)))
+    canvas.paste(image.resize(size, Image.Resampling.BILINEAR), (round(left * factor), round(top * factor)))
+    return np.asarray(canvas)
+
+
 def expected_picture(source, shot, elapsed, travel):
     """Apply the contract's cover, object position and moving zoom at a shot moment."""
+    if shot.get('fit') == 'contain':
+        return contained_picture(source, shot)
     progress = min(1.0, max(0.0, elapsed / travel)) if travel > 0 else 1.0
     eased = (1 - np.cos(np.pi * progress)) / 2
     zoom_from, zoom_to = shot.get('zoom', [1, 1])
@@ -221,12 +237,17 @@ def shot_checks(root, scene, timing, frames, schedule, info):
     checks = []
     mask = comparison_mask(scene)
     for index, shot in enumerate(scene['shots']):
+        if not shot.get('file'):
+            continue
         name = f'shot.{index}'
         whale_note = blue_whale_note_checks(shot, captured, index)
         checks.extend(whale_note)
         if whale_note and index and not living_blue_whale_note(scene['shots'][index - 1].get('note')):
             checks.append(blue_whale_before(index, captured))
         source = root / 'public' / shot['file']
+        if shot.get('fit') == 'contain' and source.is_file():
+            from .aviation_frames import file_size
+            shot = dict(shot, displaySize=file_size(source))
         rights = rights_entry(root, shot['file'])
         checks.append((f'{name}.file', str(source) if source.is_file() else 'absent', 'existing source file', 0,
                        source.is_file()))

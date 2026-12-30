@@ -11,6 +11,8 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from verify.audio import audio_checks
+from verify.aviation_frames import AviationFrames
+from verify.aviation_shots import aviation_data_checks, aviation_scene
 from verify.bars import bar_text_checks
 from verify.clips import clip_checks, clip_windows, covered
 from verify.data import cue_seconds, fact_checks, film_checks, fresh_checks, read_json, rights_checks, text_checks
@@ -37,7 +39,7 @@ def unavailable(results, name, expected, detail):
     results.append(result(name, None, expected, 0, False, detail))
 
 
-def scene_frames(path, scene, facts, words, lead_in, shot_times=None):
+def scene_frames(path, scene, facts, words, lead_in, shot_times=None, observers=()):
     samples = []
     recent = deque(maxlen=5)
     previous = None
@@ -74,6 +76,8 @@ def scene_frames(path, scene, facts, words, lead_in, shot_times=None):
             continue
         if drawing is not None:
             drawing.observe(frame, index / 30)
+        for observer in observers:
+            observer.observe(frame, index)
         if scene['kind'] in ('lengths', 'radius', 'graph') and not scene.get('shots'):
             margin_peak = max(margin_peak, safe_margin_check(frame)[1])
         for text_index, entry in enumerate(scene.get('texts', [])):
@@ -238,6 +242,13 @@ def legacy_length_scene(scene):
     return dict(scene, items=items, laneItems=scene['items'])
 
 
+def stream_frames(info):
+    stream = next(stream for stream in info['streams'] if stream['codec_type'] == 'video')
+    if stream.get('nb_frames'):
+        return int(stream['nb_frames'])
+    return round(float(info['format']['duration']) * 30)
+
+
 def verify_scene(root, episode, scene):
     results = []
     scene_id = scene['id']
@@ -286,7 +297,12 @@ def verify_scene(root, episode, scene):
     try:
         info = probe(video)
         shot_times = shot_schedule(scene, words, episode['leadInSeconds'], info) if scene.get('shots') else {}
-        samples, count, final, first_seen, before, margin_peak, circle_complete, settled, text_first, text_half, radius_before, text_before, depth_before, depth_at, text_opaque_frames, text_gone, text_until_prior, shot_frames, drawing = scene_frames(video, scene, episode['facts'], words or [], episode['leadInSeconds'], shot_times)
+        aviation = (AviationFrames(root, scene, (words, episode['leadInSeconds']), stream_frames(info))
+                    if aviation_scene(scene) else None)
+        samples, count, final, first_seen, before, margin_peak, circle_complete, settled, text_first, text_half, radius_before, text_before, depth_before, depth_at, text_opaque_frames, text_gone, text_until_prior, shot_frames, drawing = scene_frames(video, scene, episode['facts'], words or [], episode['leadInSeconds'], shot_times, [aviation] if aviation else ())
+        if aviation is not None:
+            add(results, aviation_data_checks(root, scene, (words, episode['leadInSeconds']), count - 1))
+            add(results, aviation.checks())
         if drawing is not None:
             add(results, drawing.checks())
         expected_frames = round((episode['leadInSeconds'] + duration + scene['holdSeconds']) * 30) if duration is not None else None

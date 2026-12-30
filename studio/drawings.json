@@ -1,0 +1,9 @@
+{
+  "degrader": {
+    "steps": [
+      {"name": "long chains flow from the wing tank to the degrader", "box": [400, 285, 490, 165]},
+      {"name": "rotor spins, short pieces flow to the engine", "box": [920, 375, 150, 440]},
+      {"name": "the strut compressors fade out", "box": [690, 470, 140, 90]}
+    ]
+  }
+}

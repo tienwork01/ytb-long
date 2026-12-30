@@ -1,0 +1,65 @@
+[
+  {
+    "name": "a-schematic-21000rpm",
+    "plate": "a-schematic",
+    "words": [
+      {
+        "text": "21,000",
+        "accent": true
+      },
+      {
+        "text": "RPM",
+        "accent": false
+      }
+    ],
+    "place": {
+      "left": 90,
+      "bottom": 70
+    },
+    "size": 250,
+    "outline": null,
+    "generated": true
+  },
+  {
+    "name": "b-film-21000rpm",
+    "plate": "b-film",
+    "words": [
+      {
+        "text": "21,000",
+        "accent": true
+      },
+      {
+        "text": "RPM",
+        "accent": false
+      }
+    ],
+    "place": {
+      "left": 80,
+      "bottom": 60
+    },
+    "size": 250,
+    "outline": null,
+    "generated": true
+  },
+  {
+    "name": "b2-film-21000rpm",
+    "plate": "b2-film",
+    "words": [
+      {
+        "text": "21,000",
+        "accent": true
+      },
+      {
+        "text": "RPM",
+        "accent": false
+      }
+    ],
+    "place": {
+      "left": 80,
+      "bottom": 60
+    },
+    "size": 250,
+    "outline": null,
+    "generated": true
+  }
+]

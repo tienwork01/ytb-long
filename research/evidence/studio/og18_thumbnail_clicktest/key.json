@@ -1,0 +1,22 @@
+{
+ "feed1": {
+  "ours": "v5-85ft-chase",
+  "position": 4
+ },
+ "feed2": {
+  "ours": "v5-85ft-outline-yellow",
+  "position": 5
+ },
+ "feed3": {
+  "ours": "c-one-mans-estimate",
+  "position": 7
+ },
+ "feed4": {
+  "ours": "a2-85ft-chase",
+  "position": 5
+ },
+ "A": "v5-85ft-chase",
+ "B": "v5-85ft-outline-yellow",
+ "C": "c-one-mans-estimate",
+ "D": "a2-85ft-chase"
+}

@@ -46,8 +46,11 @@ def prepare_drawing(scene, facts, timing):
     if kind == 'shots' and not scene.get('shots'):
         raise ValueError('shots needs at least one source shot')
     for shot in scene.get('shots', []):
-        if not isinstance(shot['file'], str) or not shot['file']:
-            raise ValueError('shot file is missing')
+        kinds = [kind for kind in ('file', 'page', 'drawing', 'card') if shot.get(kind)]
+        if len(kinds) != 1:
+            raise ValueError('a shot needs exactly one of file, page, drawing, card')
+        if kinds[0] in ('file', 'page', 'drawing') and not isinstance(shot[kinds[0]], str):
+            raise ValueError(f'shot {kinds[0]} must be text')
         if shot.get('note') is not None and not isinstance(shot['note'], str):
             raise ValueError('shot note must be text')
     if kind == 'lengths':
